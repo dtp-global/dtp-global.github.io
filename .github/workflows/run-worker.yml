@@ -61,6 +61,8 @@ jobs:
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
           X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
           SOCIAL_WEBHOOK_URL: ${{ secrets.SOCIAL_WEBHOOK_URL }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          VAPID_CLAIMS_EMAIL: ${{ secrets.VAPID_CLAIMS_EMAIL }}
           SITE_BASE_URL: "https://dtp-global.github.io"
           DTP_GLOBAL_PORTAL_URL: "https://dtp-global.github.io/"
           BOOKMAKER_INPUT: ${{ inputs.bookmaker }}
