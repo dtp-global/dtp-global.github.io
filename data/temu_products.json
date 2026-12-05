@@ -1,11 +1,11 @@
 {
   "updated_at": "2026-12-05",
-  "source": "master_json",
+  "source": "google_sheet_csv",
   "total_catalog_items": 2,
   "promo_banner": {
     "code": "alf241562",
     "headline": "DTP Marketplace — Trending Global Deals",
-    "subtext": "Ships across US, UK, Europe, Australia & Nigeria. New Temu app users: search code alf241562 or redeem within 1 hour of download for extra bundle savings."
+    "subtext": "Ships across US, UK, Europe, Australia & Nigeria. New Temu app users: search code alf241562 or visit https://temu.to/k/earc11ebo1j within 1 hour of download."
   },
   "products": [
     {
