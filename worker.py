@@ -28,8 +28,11 @@ SOCIAL_WEBHOOK_URL = os.environ.get("SOCIAL_WEBHOOK_URL", "").strip()
 BOOKMAKER_NAME = os.environ.get("BOOKMAKER_NAME", "DTP Global").strip() or "DTP Global"
 SMART_SLIP_JSON_PATH = os.environ.get("SMART_SLIP_JSON_PATH", "data/smart_combo_slip.json").strip() or "data/smart_combo_slip.json"
 
-# Temu Marketplace Automation Config
-TEMU_SHEET_CSV_URL = os.environ.get("TEMU_SHEET_CSV_URL", "").strip()
+# Temu Marketplace Automation Config (supports either TEMU_CATALOG_CSV_URL or TEMU_SHEET_CSV_URL)
+TEMU_SHEET_CSV_URL = (
+    os.environ.get("TEMU_CATALOG_CSV_URL", "").strip()
+    or os.environ.get("TEMU_SHEET_CSV_URL", "").strip()
+)
 TEMU_MASTER_JSON_PATH = os.environ.get("TEMU_MASTER_JSON_PATH", "data/temu_master_catalog.json").strip() or "data/temu_master_catalog.json"
 TEMU_PRODUCTS_JSON_PATH = os.environ.get("TEMU_PRODUCTS_JSON_PATH", "data/temu_products.json").strip() or "data/temu_products.json"
 TEMU_PROMO_CODE = os.environ.get("TEMU_PROMO_CODE", "alf241562").strip() or "alf241562"
@@ -299,18 +302,73 @@ def pick_best_image_url(media_url: str, media_type: str, lane: str, region: str,
     return get_fallback_banner(lane, region, seed_text=seed_text)
 
 
-# === AUTOMATED TEMU MARKETPLACE SYNC & ROTATION ===
+# === AUTOMATED TEMU MARKETPLACE SYNC, OG DEAL PAGES & SOCIAL BROADCAST ===
+def export_temu_deal_pages(products: list[dict], promo_code: str, deals_dir: str = "deals") -> None:
+    os.makedirs(deals_dir, exist_ok=True)
+    for item in products:
+        pid = re.sub(r"[^a-zA-Z0-9_-]", "", str(item.get("id") or "deal")) or "deal"
+        title = clean_text(item.get("title") or "Temu Deal", max_len=140)
+        price = clean_text(item.get("price") or "", max_len=24)
+        img = (item.get("image") or "").strip()
+        aff_url = (item.get("affiliate_url") or TEMU_DEFAULT_LINK).strip()
+        page_url = f"{SITE_BASE_URL}/{deals_dir}/{pid}.html"
+
+        safe_title = html.escape(f"{title} — {price} | DTP Deals" if price else title, quote=True)
+        safe_desc = html.escape(
+            f"Shop {title} on Temu. New app users: search code {promo_code} for extra bundle savings.",
+            quote=True,
+        )
+        safe_img = html.escape(img, quote=True)
+        safe_url = html.escape(page_url, quote=True)
+        safe_aff = html.escape(aff_url, quote=True)
+
+        page_html = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{safe_title}</title>
+  <link rel="canonical" href="{safe_url}" />
+  <meta property="og:type" content="product" />
+  <meta property="og:site_name" content="DTP Global Marketplace" />
+  <meta property="og:title" content="{safe_title}" />
+  <meta property="og:description" content="{safe_desc}" />
+  <meta property="og:image" content="{safe_img}" />
+  <meta property="og:image:secure_url" content="{safe_img}" />
+  <meta property="og:url" content="{safe_url}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{safe_title}" />
+  <meta name="twitter:description" content="{safe_desc}" />
+  <meta name="twitter:image" content="{safe_img}" />
+  <meta http-equiv="refresh" content="1;url={safe_aff}" />
+</head>
+<body style="background:#0b0f14;color:#f3f6fa;font-family:system-ui,sans-serif;padding:24px;text-align:center;">
+  <h2>{html.escape(title)}</h2>
+  <img src="{safe_img}" alt="{safe_title}" style="max-width:360px;width:100%;border-radius:12px;" />
+  <p style="margin-top:14px;">Redirecting to deal... <a href="{safe_aff}" style="color:#ff8c24;">Tap here if not redirected</a></p>
+</body>
+</html>
+"""
+        with open(os.path.join(deals_dir, f"{pid}.html"), "w", encoding="utf-8") as f:
+            f.write(page_html)
+
+
 def _normalize_temu_product(raw: dict, index: int) -> dict | None:
+    active_val = str(raw.get("active", "yes")).strip().lower()
+    if active_val in ("no", "false", "0", "off", "draft"):
+        return None
+
     title = clean_text(raw.get("title") or raw.get("name") or "", max_len=140)
-    aff_url = (raw.get("affiliate_url") or raw.get("url") or raw.get("link") or "").strip()
+    aff_url = (raw.get("affiliate_url") or raw.get("url") or raw.get("link") or TEMU_DEFAULT_LINK).strip()
     if not title or not aff_url.startswith("https://"):
         return None
 
     raw_img = (raw.get("image") or raw.get("image_url") or raw.get("img") or "").strip()
     safe_img = raw_img if raw_img.startswith("https://") else get_fallback_banner("trending", "GLOBAL", title)
+    clean_id = re.sub(r"[^a-zA-Z0-9_-]", "", str(raw.get("id") or f"tm-{index + 1:02d}")) or f"tm-{index + 1:02d}"
 
     return {
-        "id": clean_text(raw.get("id") or f"tm-{index + 1:02d}", max_len=40),
+        "id": clean_id,
         "category": clean_text(raw.get("category") or "Trending", max_len=40),
         "title": title,
         "price": clean_text(raw.get("price") or "", max_len=24),
@@ -375,7 +433,8 @@ def sync_temu_marketplace() -> dict | None:
     if TEMU_SHEET_CSV_URL.startswith("https://"):
         try:
             products, promo_banner = _load_temu_products_from_sheet(TEMU_SHEET_CSV_URL)
-            source_label = "google_sheet_csv"
+            if products:
+                source_label = "google_sheet_csv"
         except Exception as e:
             print(f"[TEMU] Google Sheet CSV fetch failed: {e}")
 
@@ -417,9 +476,11 @@ def sync_temu_marketplace() -> dict | None:
     with open(TEMU_PRODUCTS_JSON_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2, ensure_ascii=False)
 
+    export_temu_deal_pages(rotated, str(banner_payload.get("code") or TEMU_PROMO_CODE))
+
     print(
         f"[TEMU] Synced {len(rotated)}/{len(products)} deals into {TEMU_PRODUCTS_JSON_PATH} "
-        f"via {source_label}."
+        f"via {source_label} & generated deal OG pages."
     )
     return payload
 
@@ -453,7 +514,7 @@ def _record_temu_tg_post(now_utc: datetime) -> None:
 
 
 def broadcast_temu_deal_to_telegram(catalog_payload: dict | None) -> None:
-    if not catalog_payload or not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHANNEL_ID:
+    if not catalog_payload:
         return
     products = catalog_payload.get("products") or []
     if not products:
@@ -461,7 +522,7 @@ def broadcast_temu_deal_to_telegram(catalog_payload: dict | None) -> None:
 
     now_utc = datetime.now(timezone.utc)
     if not _should_post_temu_to_telegram(now_utc):
-        print("[TEMU-TG] Skipping channel deal post; interval not elapsed yet.")
+        print("[TEMU-SOCIAL] Skipping deal broadcast; interval not elapsed yet.")
         return
 
     banner = catalog_payload.get("promo_banner") or {}
@@ -470,11 +531,13 @@ def broadcast_temu_deal_to_telegram(catalog_payload: dict | None) -> None:
     idx = int(hashlib.sha256(today_wat.encode("utf-8")).hexdigest(), 16) % len(products)
     item = products[idx]
 
+    pid = re.sub(r"[^a-zA-Z0-9_-]", "", str(item.get("id") or "deal")) or "deal"
     title = html.escape(str(item.get("title") or "Temu Deal"))
     category = html.escape(str(item.get("category") or "Deals"))
     price = html.escape(str(item.get("price") or ""))
     old_price = html.escape(str(item.get("old_price") or ""))
     aff_url = str(item.get("affiliate_url") or TEMU_DEFAULT_LINK).strip()
+    share_deal_url = f"{SITE_BASE_URL}/deals/{pid}.html"
     img_url = str(item.get("image") or "").strip()
 
     price_line = f"💵 Price: <b>{price}</b>" if price else ""
@@ -491,11 +554,17 @@ def broadcast_temu_deal_to_telegram(catalog_payload: dict | None) -> None:
         f"🎟️ New app users: search <code>{promo_code}</code> for extra offers",
         f"🔗 Claim Deal: {html.escape(aff_url)}",
     ])
+    caption = "\n".join(caption_lines)
 
-    ok, _ = send_telegram_raw("\n".join(caption_lines), photo_url=img_url, parse_mode="HTML")
-    if ok:
+    tg_ok, _ = send_telegram_raw(caption, photo_url=img_url, parse_mode="HTML")
+    fb_ok, li_ok, x_ok = broadcast_to_social_targets(caption, img_url, link_url=share_deal_url)
+
+    if tg_ok or fb_ok or li_ok or x_ok:
         _record_temu_tg_post(now_utc)
-        print(f"[TEMU-TG] Posted featured deal ({item.get('id')}) to Telegram.")
+        print(
+            f"[TEMU-SOCIAL] Posted featured deal ({pid}) "
+            f"(tg={tg_ok}, fb={fb_ok}, li={li_ok}, x={x_ok})."
+        )
 
 
 def build_post_slug(title: str, post_id: str) -> str:
