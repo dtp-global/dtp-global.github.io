@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "source": "google_sheet_csv",
   "total_catalog_items": 2,
   "promo_banner": {
@@ -9,16 +9,6 @@
   },
   "products": [
     {
-      "id": "tm-01",
-      "category": "Footwear",
-      "title": "Men's Breathable Running Sneakers",
-      "price": "$18.40",
-      "old_price": "$34.99",
-      "badge": "HOT DEAL",
-      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-      "affiliate_url": "https://temu.to/k/earc11ebo1j"
-    },
-    {
       "id": "tm-02",
       "category": "Tech",
       "title": "Wireless Magnetic Power Bank 10000mAh",
@@ -26,6 +16,16 @@
       "old_price": "$24.50",
       "badge": "BEST SELLER",
       "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=800&q=80",
+      "affiliate_url": "https://temu.to/k/earc11ebo1j"
+    },
+    {
+      "id": "tm-01",
+      "category": "Footwear",
+      "title": "Men's Breathable Running Sneakers",
+      "price": "$18.40",
+      "old_price": "$34.99",
+      "badge": "HOT DEAL",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
       "affiliate_url": "https://temu.to/k/earc11ebo1j"
     }
   ]
