@@ -22,6 +22,10 @@ on:
           - "true"
         default: "false"
 
+concurrency:
+  group: run-global-marketplace-worker
+  cancel-in-progress: false
+
 jobs:
   run-worker:
     runs-on: ubuntu-latest
@@ -30,6 +34,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v6
@@ -80,33 +87,52 @@ jobs:
 
       - name: Commit & Push Updated AI Discovery, Marketplace & Slip Files
         run: |
+          set -e
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add data/ sitemap.xml feed.xml llms.txt || true
-
-          # Publish generated individual post-sharing and deal-sharing pages
-          for dir in posts deals; do
-            if [ -d "$dir" ]; then
-              git add "$dir/"
-            fi
-          done
-
-          if ! git diff --staged --quiet; then
-            git commit -m "chore(dtp-global): update Temu deals, discovery files, and smart combo slip [skip ci]"
-
-            for attempt in 1 2 3; do
-              git pull --rebase --autostash origin main
-              if git push origin HEAD:main; then
-                echo "Pushed updates on attempt $attempt"
-                break
+          stage_outputs() {
+            git add data/ sitemap.xml feed.xml llms.txt 2>/dev/null || true
+            for dir in posts deals; do
+              if [ -d "$dir" ]; then
+                git add "$dir/"
               fi
-              if [ "$attempt" -eq 3 ]; then
-                echo "Failed to push after 3 attempts"
-                exit 1
-              fi
-              sleep $((attempt * 2))
             done
-          else
+          }
+
+          stage_outputs
+          if git diff --staged --quiet; then
             echo "No staged changes to commit"
+            exit 0
           fi
+
+          git commit -m "chore(dtp-global): update Temu deals, discovery files, and smart combo slip [skip ci]"
+
+          for attempt in 1 2 3; do
+            echo "Push attempt $attempt of 3..."
+            if git push origin HEAD:main; then
+              echo "Pushed updates on attempt $attempt"
+              exit 0
+            fi
+
+            echo "Push rejected; fetching origin/main and rebasing..."
+            git fetch origin main
+
+            if ! git rebase origin/main; then
+              echo "Rebase conflicted (likely feed.xml); aborting rebase and syncing with origin/main..."
+              git rebase --abort 2>/dev/null || true
+              git reset --hard origin/main
+              stage_outputs
+              if git diff --staged --quiet; then
+                echo "No remaining changes after syncing with origin/main"
+                exit 0
+              fi
+              git commit -m "chore(dtp-global): update Temu deals, discovery files, and smart combo slip [skip ci]"
+            fi
+
+            if [ "$attempt" -eq 3 ]; then
+              echo "Failed to push after 3 attempts"
+              exit 1
+            fi
+            sleep $((attempt * 2))
+          done
