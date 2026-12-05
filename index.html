@@ -204,9 +204,15 @@
 
     .quick-jump-row {
       display: grid;
-      grid-template-columns: 1.25fr 1fr;
+      grid-template-columns: repeat(3, 1fr);
       gap: 8px;
       margin-bottom: 10px;
+    }
+
+    @media (max-width: 520px) {
+      .quick-jump-row {
+        grid-template-columns: 1fr;
+      }
     }
 
     .bet9ja-nav-btn {
@@ -216,12 +222,12 @@
       gap: 6px;
       width: 100%;
       min-height: 42px;
-      padding: 8px 12px;
+      padding: 8px 10px;
       border-radius: 10px;
       border: 1px solid rgba(63, 185, 80, 0.55);
       background: linear-gradient(90deg, rgba(22, 163, 74, 0.22) 0%, rgba(35, 134, 54, 0.34) 100%);
       color: #ffffff;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 800;
       text-decoration: none;
       transition: all 0.15s ease;
@@ -232,6 +238,29 @@
       background: rgba(22, 163, 74, 0.38);
     }
 
+    .indicator-nav-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      min-height: 42px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(88, 166, 255, 0.55);
+      background: linear-gradient(90deg, rgba(88, 166, 255, 0.18) 0%, rgba(59, 130, 246, 0.28) 100%);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .indicator-nav-btn:hover {
+      border-color: var(--blue);
+      background: rgba(88, 166, 255, 0.32);
+    }
+
     .market-nav-btn {
       display: flex;
       align-items: center;
@@ -239,12 +268,12 @@
       gap: 6px;
       width: 100%;
       min-height: 42px;
-      padding: 8px 12px;
+      padding: 8px 10px;
       border-radius: 10px;
       border: 1px solid rgba(240, 136, 62, 0.55);
       background: linear-gradient(90deg, rgba(240, 136, 62, 0.18) 0%, rgba(234, 88, 12, 0.28) 100%);
       color: #ffffff;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 800;
       text-decoration: none;
       transition: all 0.15s ease;
@@ -337,6 +366,198 @@
       background: rgba(88, 166, 255, 0.16);
       color: #ffffff;
       border-color: rgba(88, 166, 255, 0.6);
+    }
+
+    /* DTP Indicator Card */
+    .dtp-indicator-card {
+      background: linear-gradient(180deg, #111b29 0%, var(--surface) 100%);
+      border: 1px solid rgba(88, 166, 255, 0.42);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .dtp-ind-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .dtp-ind-title {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .dtp-ind-clock {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--blue);
+      background: rgba(88, 166, 255, 0.12);
+      border: 1px solid rgba(88, 166, 255, 0.35);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .dtp-ind-sub {
+      font-size: 0.78rem;
+      color: var(--secondary);
+      margin-bottom: 10px;
+    }
+
+    .dtp-ind-controls {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 440px) {
+      .dtp-ind-controls {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .dtp-ind-select {
+      min-height: 38px;
+      padding: 7px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .dtp-ind-alert-btn {
+      min-height: 38px;
+      padding: 7px 12px;
+      border-radius: 9px;
+      border: none;
+      background: linear-gradient(135deg, var(--trending), #ea580c);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .dtp-ind-alert-btn.active {
+      background: var(--accent-dark);
+      color: #ffffff;
+    }
+
+    .dtp-ind-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .dtp-plat-tile {
+      background: var(--card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 9px 10px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .dtp-plat-tile.selected {
+      border-color: var(--blue);
+      background: var(--card-elevated);
+    }
+
+    .dtp-plat-name {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .dtp-plat-score {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: #ffffff;
+      margin: 2px 0;
+    }
+
+    .dtp-plat-tag {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .dtp-plat-tag.peak {
+      background: rgba(63, 185, 80, 0.16);
+      color: var(--accent);
+    }
+
+    .dtp-plat-tag.warm {
+      background: rgba(240, 136, 62, 0.16);
+      color: var(--trending);
+    }
+
+    .dtp-plat-tag.low {
+      background: rgba(139, 152, 169, 0.16);
+      color: var(--muted);
+    }
+
+    .dtp-heat-box {
+      background: var(--card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 10px;
+    }
+
+    .dtp-heat-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 0.76rem;
+      margin-bottom: 8px;
+    }
+
+    .dtp-heat-label {
+      font-weight: 700;
+      color: var(--secondary);
+    }
+
+    .dtp-heat-next {
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .dtp-bars {
+      display: grid;
+      grid-template-columns: repeat(24, 1fr);
+      gap: 3px;
+      align-items: end;
+      height: 58px;
+    }
+
+    .dtp-bar {
+      border-radius: 3px 3px 0 0;
+      min-height: 7px;
+      background: #334155;
+    }
+
+    .dtp-bar.peak { background: var(--accent); }
+    .dtp-bar.warm { background: var(--trending); }
+    .dtp-bar.now { outline: 2px solid #ffffff; }
+
+    .dtp-hours-axis {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.66rem;
+      color: var(--muted);
+      margin-top: 5px;
     }
 
     /* Smart Combo Slip & Pinned Winner Box */
@@ -1542,6 +1763,10 @@
       </nav>
 
       <div class="quick-jump-row">
+        <a class="indicator-nav-btn" href="#dtpIndicatorSection">
+          <span>📡</span>
+          <span>DTP Indicator</span>
+        </a>
         <a class="bet9ja-nav-btn" href="#bet9jaSlipSection">
           <span>⚽🔥</span>
           <span>Smart Combo Slip</span>
@@ -1571,6 +1796,44 @@
         <button type="button" class="region-pill" data-region="GLOBAL">Global</button>
       </div>
     </header>
+
+    <!-- DTP Indicator (X, Facebook, LinkedIn & WhatsApp Best Posting Windows + Background Alerts) -->
+    <section id="dtpIndicatorSection" class="dtp-indicator-card" aria-label="DTP Indicator Best Time to Post">
+      <div class="dtp-ind-head">
+        <span class="dtp-ind-title">📡 DTP INDICATOR • BEST TIME TO POST</span>
+        <span id="dtpIndClock" class="dtp-ind-clock">Syncing WAT…</span>
+      </div>
+      <div class="dtp-ind-sub">Live reach timing for X, Facebook, LinkedIn &amp; WhatsApp with background notifications even when closed.</div>
+
+      <div class="dtp-ind-controls">
+        <select id="dtpIndRegion" class="dtp-ind-select" aria-label="Target Audience Region">
+          <option value="GLOBAL">Audience: Global Overlap</option>
+          <option value="NG">Audience: Nigeria (WAT)</option>
+          <option value="US">Audience: United States (EST)</option>
+          <option value="UK">Audience: United Kingdom (GMT)</option>
+          <option value="EU">Audience: Europe (CET)</option>
+          <option value="AU">Audience: Australia (AEST)</option>
+        </select>
+        <button id="dtpIndAlertBtn" type="button" class="dtp-ind-alert-btn">🔔 Peak Push Alerts</button>
+      </div>
+
+      <div id="dtpIndGrid" class="dtp-ind-grid"></div>
+
+      <div class="dtp-heat-box">
+        <div class="dtp-heat-top">
+          <span id="dtpIndHeatTitle" class="dtp-heat-label">24h Curve (WAT)</span>
+          <span id="dtpIndNextPeak" class="dtp-heat-next">Calculating peak…</span>
+        </div>
+        <div id="dtpIndBars" class="dtp-bars"></div>
+        <div class="dtp-hours-axis">
+          <span>00:00</span>
+          <span>06:00</span>
+          <span>12:00</span>
+          <span>18:00</span>
+          <span>23:00</span>
+        </div>
+      </div>
+    </section>
 
     <!-- DTP Global Smart Combo Slip & Pinned Winner Box -->
     <section id="bet9jaSlipSection" class="bet9ja-card" aria-label="DTP Global Smart Combo Slip">
@@ -1771,7 +2034,8 @@
       LIKED_POSTS_KEY: "dtp_global_liked_posts",
       LIKED_COMMENTS_KEY: "dtp_global_liked_comments",
       SCORE_CACHE_KEY: "dtp_global_live_scores_v1",
-      SCORE_ALERTS_KEY: "dtp_global_score_alerts_enabled"
+      SCORE_ALERTS_KEY: "dtp_global_score_alerts_enabled",
+      IND_ALERTS_KEY: "dtp_indicator_alerts_enabled"
     };
 
     const FALLBACK_TEMU_PRODUCTS = [
@@ -1976,6 +2240,244 @@
       if (!res.ok) throw new Error(text || `HTTP ${res.status}`);
       return text && res.status !== 204 ? JSON.parse(text) : null;
     }
+
+    /* VAPID Web Push Helpers & Supabase Subscription Sync */
+    function urlBase64ToUint8Array(base64String) {
+      const padding = "=".repeat((4 - (base64String.length % 4)) % 4);
+      const base64 = (base64String + padding).replace(/-/g, "+").replace(/_/g, "/");
+      const rawData = atob(base64);
+      return Uint8Array.from([...rawData].map((char) => char.charCodeAt(0)));
+    }
+
+    function arrayBufferToBase64(buffer) {
+      if (!buffer) return "";
+      const bytes = new Uint8Array(buffer);
+      let binary = "";
+      for (let i = 0; i < bytes.byteLength; i++) {
+        binary += String.fromCharCode(bytes[i]);
+      }
+      return btoa(binary);
+    }
+
+    async function syncWebPushSubscription(registration, alertType = "goals") {
+      if (!registration || !("pushManager" in registration) || !CONFIG.VAPID_PUBLIC_KEY) {
+        return null;
+      }
+
+      let subscription = await registration.pushManager.getSubscription();
+      if (!subscription) {
+        subscription = await registration.pushManager.subscribe({
+          userVisibleOnly: true,
+          applicationServerKey: urlBase64ToUint8Array(CONFIG.VAPID_PUBLIC_KEY)
+        });
+      }
+
+      const json = subscription.toJSON ? subscription.toJSON() : {};
+      const p256dh = json.keys?.p256dh || arrayBufferToBase64(subscription.getKey("p256dh"));
+      const auth = json.keys?.auth || arrayBufferToBase64(subscription.getKey("auth"));
+
+      if (subscription.endpoint && p256dh && auth) {
+        await sbFetch("push_subscriptions?on_conflict=endpoint", {
+          method: "POST",
+          headers: {
+            Prefer: "resolution=merge-duplicates,return=minimal"
+          },
+          body: JSON.stringify({
+            endpoint: subscription.endpoint,
+            p256dh,
+            auth,
+            alert_type: alertType
+          })
+        });
+      }
+
+      return subscription;
+    }
+
+    /* DTP Indicator Engine (X, Facebook, LinkedIn & WhatsApp) */
+    (function initDtpIndicator() {
+      const PLATFORMS = [
+        { id: "x", label: "𝕏 X (Twitter)" },
+        { id: "facebook", label: "📘 Facebook" },
+        { id: "linkedin", label: "💼 LinkedIn" },
+        { id: "whatsapp", label: "💬 WhatsApp" }
+      ];
+
+      const BASE_CURVES = {
+        x:        [22,16,12,10,14,25,45,68,84,78,72,76,88,82,74,70,75,85,92,95,86,70,48,32],
+        facebook: [18,12,10,9,12,20,38,58,72,80,82,78,84,79,72,68,74,84,92,96,90,76,54,30],
+        linkedin: [10,8,8,10,15,24,42,68,88,94,86,78,85,82,76,70,64,55,42,28,18,14,12,10],
+        whatsapp: [15,10,8,8,12,28,62,88,92,74,66,68,84,86,72,66,70,82,90,95,94,84,58,30]
+      };
+
+      const REGION_OFFSET_FROM_WAT = {
+        GLOBAL: 0,
+        NG: 0,
+        US: -6,
+        UK: -1,
+        EU: 0,
+        AU: 9
+      };
+
+      let selectedPlatform = "x";
+      const regionSelect = document.getElementById("dtpIndRegion");
+      const alertBtn = document.getElementById("dtpIndAlertBtn");
+      const gridEl = document.getElementById("dtpIndGrid");
+      const barsEl = document.getElementById("dtpIndBars");
+      const clockEl = document.getElementById("dtpIndClock");
+      const heatTitleEl = document.getElementById("dtpIndHeatTitle");
+      const nextPeakEl = document.getElementById("dtpIndNextPeak");
+
+      if (!regionSelect || !alertBtn || !gridEl || !barsEl) return;
+
+      function getWatNow() {
+        const now = new Date();
+        const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+        return new Date(utcMs + 3600000);
+      }
+
+      function scoreForLocalHour(platformId, hour, isWeekend) {
+        let s = BASE_CURVES[platformId][hour] ?? 40;
+        if (platformId === "linkedin" && isWeekend) s = Math.round(s * 0.55);
+        if ((platformId === "facebook" || platformId === "whatsapp") && isWeekend) s = Math.min(99, Math.round(s * 1.06));
+        return Math.min(99, Math.max(8, s));
+      }
+
+      function tierFromScore(score) {
+        if (score >= 82) return { cls: "peak", label: "PEAK NOW 🔥" };
+        if (score >= 60) return { cls: "warm", label: "GOOD 📈" };
+        return { cls: "low", label: "LOW ❄️" };
+      }
+
+      function updateAlertButtonState() {
+        const active = localStorage.getItem(CONFIG.IND_ALERTS_KEY) === "1" &&
+          ("Notification" in window) &&
+          Notification.permission === "granted";
+        alertBtn.classList.toggle("active", active);
+        alertBtn.textContent = active ? "🔔 Peak Push On" : "🔔 Peak Push Alerts";
+      }
+
+      function renderIndicator() {
+        const wat = getWatNow();
+        const watHour = wat.getHours();
+        const isWeekend = wat.getDay() === 0 || wat.getDay() === 6;
+        const region = regionSelect.value || "GLOBAL";
+        const offset = REGION_OFFSET_FROM_WAT[region] || 0;
+
+        if (clockEl) {
+          clockEl.textContent = wat.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) + " WAT";
+        }
+
+        gridEl.innerHTML = PLATFORMS.map((p) => {
+          const targetHour = (watHour + offset + 24) % 24;
+          const sc = scoreForLocalHour(p.id, targetHour, isWeekend);
+          const tier = tierFromScore(sc);
+          const sel = p.id === selectedPlatform ? "selected" : "";
+          return `
+            <div class="dtp-plat-tile ${sel}" data-plat="${p.id}">
+              <div class="dtp-plat-name">${p.label}</div>
+              <div class="dtp-plat-score">${sc}%</div>
+              <span class="dtp-plat-tag ${tier.cls}">${tier.label}</span>
+            </div>
+          `;
+        }).join("");
+
+        gridEl.querySelectorAll(".dtp-plat-tile").forEach((tile) => {
+          tile.addEventListener("click", () => {
+            selectedPlatform = tile.dataset.plat;
+            renderIndicator();
+          });
+        });
+
+        const hourlyScores = [];
+        for (let h = 0; h < 24; h++) {
+          const targetHour = (h + offset + 24) % 24;
+          hourlyScores.push({
+            watHour: h,
+            score: scoreForLocalHour(selectedPlatform, targetHour, isWeekend)
+          });
+        }
+
+        barsEl.innerHTML = hourlyScores.map((item) => {
+          const tier = tierFromScore(item.score);
+          const nowCls = item.watHour === watHour ? " now" : "";
+          return `<div class="dtp-bar ${tier.cls}${nowCls}" style="height:${Math.max(12, item.score)}%;" title="${String(item.watHour).padStart(2, "0")}:00 WAT — ${item.score}%"></div>`;
+        }).join("");
+
+        const platObj = PLATFORMS.find((x) => x.id === selectedPlatform) || PLATFORMS[0];
+        if (heatTitleEl) {
+          heatTitleEl.textContent = `${platObj.label} • 24h Curve (WAT)`;
+        }
+
+        let hoursUntilPeak = null;
+        let nextPeakHour = null;
+        for (let step = 0; step < 24; step++) {
+          const checkH = (watHour + step) % 24;
+          if (hourlyScores[checkH].score >= 82) {
+            hoursUntilPeak = step;
+            nextPeakHour = checkH;
+            break;
+          }
+        }
+
+        if (nextPeakEl) {
+          if (hoursUntilPeak === 0) {
+            nextPeakEl.textContent = "🔥 Peak window is LIVE now!";
+          } else if (hoursUntilPeak !== null) {
+            const minsLeft = Math.max(1, hoursUntilPeak * 60 - wat.getMinutes());
+            nextPeakEl.textContent = `Next peak ${String(nextPeakHour).padStart(2, "0")}:00 WAT (~${minsLeft}m)`;
+          } else {
+            nextPeakEl.textContent = "Steady reach today";
+          }
+        }
+      }
+
+      alertBtn.addEventListener("click", async () => {
+        if (!("Notification" in window)) {
+          alert("Notifications are not supported in this browser.");
+          return;
+        }
+        if (Notification.permission === "denied") {
+          alert("Please allow notifications for dtp-global.github.io in your browser settings.");
+          return;
+        }
+
+        alertBtn.disabled = true;
+        const prevText = alertBtn.textContent;
+        alertBtn.textContent = "Enabling...";
+
+        try {
+          const perm = Notification.permission === "granted"
+            ? "granted"
+            : await Notification.requestPermission();
+
+          if (perm === "granted") {
+            const reg = await initServiceWorkerAndSync();
+            await syncWebPushSubscription(reg, "dtp_indicator");
+            localStorage.setItem(CONFIG.IND_ALERTS_KEY, "1");
+            updateAlertButtonState();
+            await pushPhoneNotification(
+              "📡 DTP INDICATOR • PEAK ALERTS ON",
+              "X, Facebook, LinkedIn & WhatsApp peak window alerts are active.",
+              "dtp-indicator-welcome"
+            );
+            showToast("DTP Indicator background alerts enabled");
+          } else {
+            updateAlertButtonState();
+          }
+        } catch {
+          alertBtn.textContent = prevText;
+          showToast("Could not enable DTP Indicator alerts");
+        } finally {
+          alertBtn.disabled = false;
+        }
+      });
+
+      regionSelect.addEventListener("change", renderIndicator);
+      updateAlertButtonState();
+      renderIndicator();
+      setInterval(renderIndicator, 30000);
+    })();
 
     /* DTP Global Marketplace Storefront Loader & Renderer */
     window.shareMarketplaceDeal = async function(btn, itemId) {
@@ -2311,59 +2813,6 @@
         badgeEl.textContent = "Syncing…";
         legsEl.innerHTML = `<div class="match-empty">Syncing smart combo slip...</div>`;
       }
-    }
-
-    /* VAPID Web Push Helpers & Supabase Subscription Sync */
-    function urlBase64ToUint8Array(base64String) {
-      const padding = "=".repeat((4 - (base64String.length % 4)) % 4);
-      const base64 = (base64String + padding).replace(/-/g, "+").replace(/_/g, "/");
-      const rawData = atob(base64);
-      return Uint8Array.from([...rawData].map((char) => char.charCodeAt(0)));
-    }
-
-    function arrayBufferToBase64(buffer) {
-      if (!buffer) return "";
-      const bytes = new Uint8Array(buffer);
-      let binary = "";
-      for (let i = 0; i < bytes.byteLength; i++) {
-        binary += String.fromCharCode(bytes[i]);
-      }
-      return btoa(binary);
-    }
-
-    async function syncWebPushSubscription(registration, alertType = "goals") {
-      if (!registration || !("pushManager" in registration) || !CONFIG.VAPID_PUBLIC_KEY) {
-        return null;
-      }
-
-      let subscription = await registration.pushManager.getSubscription();
-      if (!subscription) {
-        subscription = await registration.pushManager.subscribe({
-          userVisibleOnly: true,
-          applicationServerKey: urlBase64ToUint8Array(CONFIG.VAPID_PUBLIC_KEY)
-        });
-      }
-
-      const json = subscription.toJSON ? subscription.toJSON() : {};
-      const p256dh = json.keys?.p256dh || arrayBufferToBase64(subscription.getKey("p256dh"));
-      const auth = json.keys?.auth || arrayBufferToBase64(subscription.getKey("auth"));
-
-      if (subscription.endpoint && p256dh && auth) {
-        await sbFetch("push_subscriptions?on_conflict=endpoint", {
-          method: "POST",
-          headers: {
-            Prefer: "resolution=merge-duplicates,return=minimal"
-          },
-          body: JSON.stringify({
-            endpoint: subscription.endpoint,
-            p256dh,
-            auth,
-            alert_type: alertType
-          })
-        });
-      }
-
-      return subscription;
     }
 
     /* One-Click Direct-Install App Card (?install=1) */
