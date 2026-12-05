@@ -1938,12 +1938,12 @@
             <span id="temu-item-count" class="dtp-market-count">Syncing deals...</span>
           </div>
           <h2 id="temu-promo-head" class="dtp-market-title">DTP Marketplace — Trending Global Deals</h2>
-          <p id="temu-promo-sub" class="dtp-market-sub">Ships across US, UK, Europe, Australia &amp; Nigeria. New Temu app users: copy code &amp; redeem within 1 hour of download for extra bundle savings.</p>
+          <p id="temu-promo-sub" class="dtp-market-sub">Ships across US, UK, Europe, Australia &amp; Nigeria. New Temu app users: search code alf241562 or visit https://temu.to/k/earc11ebo1j within 1 hour of download.</p>
         </div>
 
         <div class="dtp-promo-box">
           <div class="dtp-promo-label">Promo Code</div>
-          <div id="temu-code-text" class="dtp-promo-code">GET40</div>
+          <div id="temu-code-text" class="dtp-promo-code">alf241562</div>
           <button id="copy-temu-code" type="button" class="dtp-copy-code-btn">Copy Code</button>
         </div>
       </div>
@@ -2016,12 +2016,15 @@
   </div>
 
   <script>
+    const SW_VERSION = "v6";
     const SITE_BASE_URL = "https://dtp-global.github.io";
 
     const CONFIG = {
       LOGO_URL: "./logo.jpg",
       SMART_SLIP_JSON_URL: "./data/smart_combo_slip.json",
       TEMU_PRODUCTS_JSON_URL: "./data/temu_products.json",
+      TEMU_DEFAULT_LINK: "https://temu.to/k/earc11ebo1j",
+      TEMU_DEFAULT_CODE: "alf241562",
       SUPABASE_URL: "https://pzaavnfswisvosgdfbgl.supabase.co",
       SUPABASE_ANON_KEY: "sb_publishable_He61GsY9EO5I6Pf8D8pUZw_jgscYPNp",
       VAPID_PUBLIC_KEY: "BGVjZjsfUK2bP87kwQRmk2UFN6eoOjI_xXXyBXqW56mITpXJdLp9ShJUWgX44H7Ww68ChXLgwRRal7lLKmNqtQ0",
@@ -2047,7 +2050,7 @@
         old_price: "$19.99",
         badge: "58% OFF",
         image: "./logo.jpg",
-        affiliate_url: "https://www.temu.com/"
+        affiliate_url: CONFIG.TEMU_DEFAULT_LINK
       },
       {
         id: "tm-02",
@@ -2057,7 +2060,7 @@
         old_price: "$24.50",
         badge: "HOT PICK",
         image: "./logo.jpg",
-        affiliate_url: "https://www.temu.com/"
+        affiliate_url: CONFIG.TEMU_DEFAULT_LINK
       },
       {
         id: "tm-03",
@@ -2067,7 +2070,7 @@
         old_price: "$34.00",
         badge: "BESTSELLER",
         image: "./logo.jpg",
-        affiliate_url: "https://www.temu.com/"
+        affiliate_url: CONFIG.TEMU_DEFAULT_LINK
       },
       {
         id: "tm-04",
@@ -2077,7 +2080,7 @@
         old_price: "$29.99",
         badge: "57% OFF",
         image: "./logo.jpg",
-        affiliate_url: "https://www.temu.com/"
+        affiliate_url: CONFIG.TEMU_DEFAULT_LINK
       }
     ];
 
@@ -2485,8 +2488,8 @@
       const item = list.find((p) => String(p.id) === String(itemId));
       if (!item) return;
 
-      const safeUrl = safeHttpsUrl(item.affiliate_url, "https://www.temu.com/");
-      const promoCode = (document.getElementById("temu-code-text")?.textContent || "GET40").trim();
+      const safeUrl = safeHttpsUrl(item.affiliate_url, CONFIG.TEMU_DEFAULT_LINK);
+      const promoCode = (document.getElementById("temu-code-text")?.textContent || CONFIG.TEMU_DEFAULT_CODE).trim();
       const priceText = item.price ? ` — ${item.price}` : "";
       const shareText = `${item.title}${priceText} | Code: ${promoCode}`;
 
@@ -2636,7 +2639,7 @@
         }
 
         grid.innerHTML = list.map((item) => {
-          const safeUrl = safeHttpsUrl(item.affiliate_url, "https://www.temu.com/");
+          const safeUrl = safeHttpsUrl(item.affiliate_url, CONFIG.TEMU_DEFAULT_LINK);
           const safeImg = safeHttpsUrl(item.image, CONFIG.FALLBACK_PROMO_IMG);
           return `
             <div class="dtp-product-card">
@@ -2917,7 +2920,7 @@
     async function initServiceWorkerAndSync() {
       if (!("serviceWorker" in navigator)) return null;
       try {
-        swReg = await navigator.serviceWorker.register("./sw.js?v=6");
+        swReg = await navigator.serviceWorker.register(`./sw.js?v=${SW_VERSION}`);
         await navigator.serviceWorker.ready;
         if (swReg && "periodicSync" in swReg && "permissions" in navigator) {
           const status = await navigator.permissions.query({ name: "periodic-background-sync" });
