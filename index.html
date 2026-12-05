@@ -412,7 +412,7 @@
       display: grid;
       grid-template-columns: 1fr auto;
       gap: 8px;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     @media (max-width: 440px) {
@@ -448,6 +448,53 @@
     .dtp-ind-alert-btn.active {
       background: var(--accent-dark);
       color: #ffffff;
+    }
+
+    .dtp-ind-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .dtp-install-app-btn {
+      min-height: 38px;
+      padding: 7px 12px;
+      border-radius: 9px;
+      border: 1px solid rgba(63, 185, 80, 0.5);
+      background: rgba(63, 185, 80, 0.14);
+      color: #dcfce7;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .dtp-install-app-btn:hover {
+      background: rgba(63, 185, 80, 0.24);
+    }
+
+    .dtp-share-app-btn {
+      min-height: 38px;
+      padding: 7px 12px;
+      border-radius: 9px;
+      border: 1px solid rgba(88, 166, 255, 0.45);
+      background: var(--card);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .dtp-share-app-btn:hover {
+      border-color: var(--blue);
+      background: var(--card-elevated);
+    }
+
+    .dtp-ind-note {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+      line-height: 1.4;
     }
 
     .dtp-ind-grid {
@@ -1801,27 +1848,37 @@
     <section id="dtpIndicatorSection" class="dtp-indicator-card" aria-label="DTP Indicator Best Time to Post">
       <div class="dtp-ind-head">
         <span class="dtp-ind-title">📡 DTP INDICATOR • BEST TIME TO POST</span>
-        <span id="dtpIndClock" class="dtp-ind-clock">Syncing WAT…</span>
+        <span id="dtpIndClock" class="dtp-ind-clock">Syncing time…</span>
       </div>
-      <div class="dtp-ind-sub">Live reach timing for X, Facebook, LinkedIn &amp; WhatsApp with background notifications even when closed.</div>
+      <div class="dtp-ind-sub">Free global reach timing for X, Facebook, LinkedIn &amp; WhatsApp with background alerts even when closed.</div>
 
       <div class="dtp-ind-controls">
-        <select id="dtpIndRegion" class="dtp-ind-select" aria-label="Target Audience Region">
-          <option value="GLOBAL">Audience: Global Overlap</option>
-          <option value="NG">Audience: Nigeria (WAT)</option>
-          <option value="US">Audience: United States (EST)</option>
-          <option value="UK">Audience: United Kingdom (GMT)</option>
-          <option value="EU">Audience: Europe (CET)</option>
-          <option value="AU">Audience: Australia (AEST)</option>
+        <select id="dtpIndRegion" class="dtp-ind-select" aria-label="Target Audience Time Zone">
+          <option value="AUTO">My Local Time (Auto)</option>
+          <option value="Africa/Lagos">Nigeria / West Africa (WAT)</option>
+          <option value="America/New_York">United States (EST/EDT)</option>
+          <option value="Europe/London">United Kingdom (GMT/BST)</option>
+          <option value="Europe/Berlin">Europe (CET/CEST)</option>
+          <option value="Australia/Sydney">Australia (AEST/AEDT)</option>
+          <option value="UTC">Global Baseline (UTC)</option>
         </select>
         <button id="dtpIndAlertBtn" type="button" class="dtp-ind-alert-btn">🔔 Peak Push Alerts</button>
+      </div>
+
+      <div class="dtp-ind-actions">
+        <button id="dtpIndInstallBtn" type="button" class="dtp-install-app-btn">📲 Install App</button>
+        <button id="dtpIndShareBtn" type="button" class="dtp-share-app-btn">📤 Share App</button>
+      </div>
+
+      <div class="dtp-ind-note">
+        Baseline global day &amp; hour signals (overnight 00:00–05:59 marked LOW). Compare against your own audience analytics for best results.
       </div>
 
       <div id="dtpIndGrid" class="dtp-ind-grid"></div>
 
       <div class="dtp-heat-box">
         <div class="dtp-heat-top">
-          <span id="dtpIndHeatTitle" class="dtp-heat-label">24h Curve (WAT)</span>
+          <span id="dtpIndHeatTitle" class="dtp-heat-label">24h Curve</span>
           <span id="dtpIndNextPeak" class="dtp-heat-next">Calculating peak…</span>
         </div>
         <div id="dtpIndBars" class="dtp-bars"></div>
@@ -2038,7 +2095,8 @@
       LIKED_COMMENTS_KEY: "dtp_global_liked_comments",
       SCORE_CACHE_KEY: "dtp_global_live_scores_v1",
       SCORE_ALERTS_KEY: "dtp_global_score_alerts_enabled",
-      IND_ALERTS_KEY: "dtp_indicator_alerts_enabled"
+      IND_ALERTS_KEY: "dtp_indicator_alerts_enabled",
+      IND_TZ_KEY: "dtp_indicator_selected_tz"
     };
 
     const FALLBACK_TEMU_PRODUCTS = [
@@ -2157,6 +2215,7 @@
     let focusedPostId = "";
     let swReg = null;
     let currentSlipData = null;
+    let deferredInstallEvent = null;
 
     function escapeHtml(str) {
       return String(str || "")
@@ -2228,6 +2287,52 @@
       window._tTimer = setTimeout(() => { el.style.display = "none"; }, 2400);
     }
 
+    async function triggerAppInstall() {
+      const banner = document.getElementById("pwaInstallBanner");
+      const guideBox = document.getElementById("pwaManualGuide");
+
+      if (deferredInstallEvent) {
+        const promptEvent = deferredInstallEvent;
+        deferredInstallEvent = null;
+        promptEvent.prompt();
+        const choice = await promptEvent.userChoice;
+        if (choice && choice.outcome === "accepted") {
+          if (banner) banner.style.display = "none";
+          showToast("DTP Global & DTP Indicator installed");
+        }
+        return;
+      }
+
+      if (banner) banner.style.display = "block";
+      if (guideBox) guideBox.style.display = "block";
+      showToast("Use browser menu ⋮ → Install app / Add to Home screen");
+    }
+
+    async function shareDtpGlobalApp() {
+      const inviteUrl = `${SITE_BASE_URL}/?install=1#dtpIndicatorSection`;
+      const shareData = {
+        title: "DTP Indicator & DTP Global — Best Time to Post",
+        text: "Use DTP Indicator (free) to see peak posting windows on X, Facebook, LinkedIn & WhatsApp with background alerts + live scores:",
+        url: inviteUrl
+      };
+
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (err) {
+          if (err && err.name === "AbortError") return;
+        }
+      }
+
+      try {
+        await navigator.clipboard.writeText(`${shareData.text}\n${inviteUrl}`);
+        showToast("App invite link & message copied!");
+      } catch {
+        alert(`${shareData.text}\n${inviteUrl}`);
+      }
+    }
+
     async function sbFetch(path, options = {}) {
       const base = CONFIG.SUPABASE_URL.replace(/\/+$/, "");
       const res = await fetch(`${base}/rest/v1/${path}`, {
@@ -2262,7 +2367,7 @@
       return btoa(binary);
     }
 
-    async function syncWebPushSubscription(registration, alertType = "goals") {
+    async function syncWebPushSubscription(registration, alertType = "goals", extraFields = {}) {
       if (!registration || !("pushManager" in registration) || !CONFIG.VAPID_PUBLIC_KEY) {
         return null;
       }
@@ -2289,7 +2394,9 @@
             endpoint: subscription.endpoint,
             p256dh,
             auth,
-            alert_type: alertType
+            alert_type: alertType,
+            plan_tier: "free",
+            ...extraFields
           })
         });
       }
@@ -2297,52 +2404,85 @@
       return subscription;
     }
 
-    /* DTP Indicator Engine (X, Facebook, LinkedIn & WhatsApp) */
+    /* DTP Indicator Engine (X, Facebook, LinkedIn & WhatsApp — Global Timezone + Day/Hour) */
     (function initDtpIndicator() {
       const PLATFORMS = [
-        { id: "x", label: "𝕏 X (Twitter)" },
-        { id: "facebook", label: "📘 Facebook" },
-        { id: "linkedin", label: "💼 LinkedIn" },
-        { id: "whatsapp", label: "💬 WhatsApp" }
+        { id: "x", label: "X (Twitter)", strongDays: [1, 2, 3], activeDays: [0, 1, 2, 3, 4] },
+        { id: "facebook", label: "📘 Facebook", strongDays: [1, 2, 3], activeDays: [0, 1, 2, 3, 4] },
+        { id: "linkedin", label: "💼 LinkedIn", strongDays: [1, 2, 3], activeDays: [1, 2, 3, 4] },
+        { id: "whatsapp", label: "💬 WhatsApp", strongDays: [1, 2, 3, 4], activeDays: [0, 1, 2, 3, 4, 5, 6] }
       ];
 
       const BASE_CURVES = {
-        x:        [22,16,12,10,14,25,45,68,84,78,72,76,88,82,74,70,75,85,92,95,86,70,48,32],
-        facebook: [18,12,10,9,12,20,38,58,72,80,82,78,84,79,72,68,74,84,92,96,90,76,54,30],
-        linkedin: [10,8,8,10,15,24,42,68,88,94,86,78,85,82,76,70,64,55,42,28,18,14,12,10],
-        whatsapp: [15,10,8,8,12,28,62,88,92,74,66,68,84,86,72,66,70,82,90,95,94,84,58,30]
-      };
-
-      const REGION_OFFSET_FROM_WAT = {
-        GLOBAL: 0,
-        NG: 0,
-        US: -6,
-        UK: -1,
-        EU: 0,
-        AU: 9
+        x:        [14,10,8,8,10,20,45,70,86,78,68,74,88,80,72,68,74,84,92,94,84,66,42,24],
+        facebook: [12,9,8,8,10,18,36,58,74,84,80,76,85,78,70,66,72,82,91,95,86,70,48,24],
+        linkedin: [8,6,6,8,10,18,40,72,90,94,84,76,86,82,75,78,66,52,36,22,14,10,8,8],
+        whatsapp: [12,8,8,8,10,24,62,88,92,72,64,66,85,86,70,64,68,82,90,95,92,80,52,24]
       };
 
       let selectedPlatform = "x";
-      const regionSelect = document.getElementById("dtpIndRegion");
+      const tzSelect = document.getElementById("dtpIndRegion");
       const alertBtn = document.getElementById("dtpIndAlertBtn");
+      const installBtn = document.getElementById("dtpIndInstallBtn");
+      const shareBtn = document.getElementById("dtpIndShareBtn");
       const gridEl = document.getElementById("dtpIndGrid");
       const barsEl = document.getElementById("dtpIndBars");
       const clockEl = document.getElementById("dtpIndClock");
       const heatTitleEl = document.getElementById("dtpIndHeatTitle");
       const nextPeakEl = document.getElementById("dtpIndNextPeak");
 
-      if (!regionSelect || !alertBtn || !gridEl || !barsEl) return;
+      if (!tzSelect || !alertBtn || !gridEl || !barsEl) return;
 
-      function getWatNow() {
-        const now = new Date();
-        const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
-        return new Date(utcMs + 3600000);
+      const savedTz = localStorage.getItem(CONFIG.IND_TZ_KEY);
+      if (savedTz && [...tzSelect.options].some((o) => o.value === savedTz)) {
+        tzSelect.value = savedTz;
       }
 
-      function scoreForLocalHour(platformId, hour, isWeekend) {
+      function resolveTimeZone() {
+        const chosen = tzSelect.value;
+        if (chosen && chosen !== "AUTO") return chosen;
+        try {
+          return Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+        } catch {
+          return "UTC";
+        }
+      }
+
+      function getZonedParts(timeZone, date = new Date()) {
+        try {
+          const parts = new Intl.DateTimeFormat("en-US", {
+            timeZone,
+            weekday: "short",
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: false
+          }).formatToParts(date);
+
+          const dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+          const wd = parts.find((p) => p.type === "weekday")?.value || "Mon";
+          const hr = Number(parts.find((p) => p.type === "hour")?.value || "0") % 24;
+          const mn = Number(parts.find((p) => p.type === "minute")?.value || "0") % 60;
+          return { day: dayMap[wd] ?? 1, hour: hr, minute: mn };
+        } catch {
+          return { day: date.getDay(), hour: date.getHours(), minute: date.getMinutes() };
+        }
+      }
+
+      function scoreForSlot(platformId, day, hour) {
+        if (hour < 6) return Math.min(20, BASE_CURVES[platformId][hour] ?? 12);
+        const plat = PLATFORMS.find((p) => p.id === platformId) || PLATFORMS[0];
         let s = BASE_CURVES[platformId][hour] ?? 40;
-        if (platformId === "linkedin" && isWeekend) s = Math.round(s * 0.55);
-        if ((platformId === "facebook" || platformId === "whatsapp") && isWeekend) s = Math.min(99, Math.round(s * 1.06));
+
+        if (!plat.activeDays.includes(day)) {
+          s = Math.round(s * 0.52);
+        } else if (plat.strongDays.includes(day)) {
+          s = Math.min(99, Math.round(s * 1.04));
+        }
+
+        if (platformId === "linkedin" && (day === 0 || day === 6)) {
+          s = Math.min(s, 36);
+        }
+
         return Math.min(99, Math.max(8, s));
       }
 
@@ -2361,19 +2501,17 @@
       }
 
       function renderIndicator() {
-        const wat = getWatNow();
-        const watHour = wat.getHours();
-        const isWeekend = wat.getDay() === 0 || wat.getDay() === 6;
-        const region = regionSelect.value || "GLOBAL";
-        const offset = REGION_OFFSET_FROM_WAT[region] || 0;
+        const now = new Date();
+        const zone = resolveTimeZone();
+        const { day, hour, minute } = getZonedParts(zone, now);
 
         if (clockEl) {
-          clockEl.textContent = wat.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) + " WAT";
+          const shortZone = zone.split("/").pop().replace("_", " ");
+          clockEl.textContent = `${String(hour).padStart(2, "0")}:${String(minute).padStart(2, "0")} (${shortZone})`;
         }
 
         gridEl.innerHTML = PLATFORMS.map((p) => {
-          const targetHour = (watHour + offset + 24) % 24;
-          const sc = scoreForLocalHour(p.id, targetHour, isWeekend);
+          const sc = scoreForSlot(p.id, day, hour);
           const tier = tierFromScore(sc);
           const sel = p.id === selectedPlatform ? "selected" : "";
           return `
@@ -2394,29 +2532,29 @@
 
         const hourlyScores = [];
         for (let h = 0; h < 24; h++) {
-          const targetHour = (h + offset + 24) % 24;
           hourlyScores.push({
-            watHour: h,
-            score: scoreForLocalHour(selectedPlatform, targetHour, isWeekend)
+            hour: h,
+            score: scoreForSlot(selectedPlatform, day, h)
           });
         }
 
         barsEl.innerHTML = hourlyScores.map((item) => {
           const tier = tierFromScore(item.score);
-          const nowCls = item.watHour === watHour ? " now" : "";
-          return `<div class="dtp-bar ${tier.cls}${nowCls}" style="height:${Math.max(12, item.score)}%;" title="${String(item.watHour).padStart(2, "0")}:00 WAT — ${item.score}%"></div>`;
+          const nowCls = item.hour === hour ? " now" : "";
+          return `<div class="dtp-bar ${tier.cls}${nowCls}" style="height:${Math.max(12, item.score)}%;" title="${String(item.hour).padStart(2, "0")}:00 — ${item.score}%"></div>`;
         }).join("");
 
         const platObj = PLATFORMS.find((x) => x.id === selectedPlatform) || PLATFORMS[0];
         if (heatTitleEl) {
-          heatTitleEl.textContent = `${platObj.label} • 24h Curve (WAT)`;
+          heatTitleEl.textContent = `${platObj.label} • 24h Curve (${zone})`;
         }
 
         let hoursUntilPeak = null;
         let nextPeakHour = null;
         for (let step = 0; step < 24; step++) {
-          const checkH = (watHour + step) % 24;
-          if (hourlyScores[checkH].score >= 82) {
+          const checkH = (hour + step) % 24;
+          const checkDay = hour + step >= 24 ? (day + 1) % 7 : day;
+          if (scoreForSlot(selectedPlatform, checkDay, checkH) >= 82) {
             hoursUntilPeak = step;
             nextPeakHour = checkH;
             break;
@@ -2427,12 +2565,20 @@
           if (hoursUntilPeak === 0) {
             nextPeakEl.textContent = "🔥 Peak window is LIVE now!";
           } else if (hoursUntilPeak !== null) {
-            const minsLeft = Math.max(1, hoursUntilPeak * 60 - wat.getMinutes());
-            nextPeakEl.textContent = `Next peak ${String(nextPeakHour).padStart(2, "0")}:00 WAT (~${minsLeft}m)`;
+            const minsLeft = Math.max(1, hoursUntilPeak * 60 - minute);
+            nextPeakEl.textContent = `Next peak ${String(nextPeakHour).padStart(2, "0")}:00 (~${minsLeft}m)`;
           } else {
-            nextPeakEl.textContent = "Steady reach today";
+            nextPeakEl.textContent = "Quiet day for this channel";
           }
         }
+      }
+
+      if (installBtn) {
+        installBtn.addEventListener("click", triggerAppInstall);
+      }
+
+      if (shareBtn) {
+        shareBtn.addEventListener("click", shareDtpGlobalApp);
       }
 
       alertBtn.addEventListener("click", async () => {
@@ -2456,12 +2602,15 @@
 
           if (perm === "granted") {
             const reg = await initServiceWorkerAndSync();
-            await syncWebPushSubscription(reg, "dtp_indicator");
+            await syncWebPushSubscription(reg, "dtp_indicator", {
+              timezone: resolveTimeZone(),
+              platforms: PLATFORMS.map((p) => p.id)
+            });
             localStorage.setItem(CONFIG.IND_ALERTS_KEY, "1");
             updateAlertButtonState();
             await pushPhoneNotification(
               "📡 DTP INDICATOR • PEAK ALERTS ON",
-              "X, Facebook, LinkedIn & WhatsApp peak window alerts are active.",
+              "X, Facebook, LinkedIn & WhatsApp peak window alerts are active even when closed.",
               "dtp-indicator-welcome"
             );
             showToast("DTP Indicator background alerts enabled");
@@ -2476,7 +2625,17 @@
         }
       });
 
-      regionSelect.addEventListener("change", renderIndicator);
+      tzSelect.addEventListener("change", async () => {
+        localStorage.setItem(CONFIG.IND_TZ_KEY, tzSelect.value);
+        renderIndicator();
+        if (localStorage.getItem(CONFIG.IND_ALERTS_KEY) === "1" && swReg) {
+          syncWebPushSubscription(swReg, "dtp_indicator", {
+            timezone: resolveTimeZone(),
+            platforms: PLATFORMS.map((p) => p.id)
+          }).catch(() => {});
+        }
+      });
+
       updateAlertButtonState();
       renderIndicator();
       setInterval(renderIndicator, 30000);
@@ -2820,7 +2979,6 @@
 
     /* One-Click Direct-Install App Card (?install=1) */
     (function initPwaInstallCard() {
-      let deferredInstallEvent = null;
       const banner = document.getElementById("pwaInstallBanner");
       const installBtn = document.getElementById("pwaInstallActionBtn");
       const shareBtn = document.getElementById("pwaShareLinkBtn");
@@ -2853,55 +3011,15 @@
         deferredInstallEvent = event;
         if (guideBox) guideBox.style.display = "none";
         installBtn.textContent = "⬇ Install App Now";
+        const indInstallBtn = document.getElementById("dtpIndInstallBtn");
+        if (indInstallBtn) indInstallBtn.textContent = "📲 Download App";
         showBanner();
       });
 
-      installBtn.addEventListener("click", async () => {
-        if (deferredInstallEvent) {
-          const promptEvent = deferredInstallEvent;
-          deferredInstallEvent = null;
-          promptEvent.prompt();
-          const choice = await promptEvent.userChoice;
-          if (choice && choice.outcome === "accepted") {
-            banner.style.display = "none";
-            showToast("DTP Global app installed");
-          }
-          return;
-        }
-
-        if (guideBox) {
-          guideBox.style.display = guideBox.style.display === "block" ? "none" : "block";
-        }
-      });
+      installBtn.addEventListener("click", triggerAppInstall);
 
       if (shareBtn) {
-        shareBtn.addEventListener("click", async () => {
-          const inviteUrl = `${SITE_BASE_URL}/?install=1`;
-          const shareData = {
-            title: "DTP Global — Live Football Scores & Breaking News",
-            text: "Install the DTP Global web app for live football scores, goal alerts, breaking news & remote jobs:",
-            url: inviteUrl
-          };
-
-          if (navigator.share) {
-            try {
-              await navigator.share(shareData);
-              return;
-            } catch (err) {
-              if (err && err.name === "AbortError") return;
-            }
-          }
-
-          try {
-            await navigator.clipboard.writeText(`${shareData.text}\n${inviteUrl}`);
-            const prev = shareBtn.textContent;
-            shareBtn.textContent = "✓ Link Copied!";
-            showToast("App install link copied to clipboard");
-            setTimeout(() => { shareBtn.textContent = prev; }, 1800);
-          } catch {
-            alert(inviteUrl);
-          }
-        });
+        shareBtn.addEventListener("click", shareDtpGlobalApp);
       }
 
       if (dismissBtn) {
@@ -2913,6 +3031,8 @@
       window.addEventListener("appinstalled", () => {
         deferredInstallEvent = null;
         banner.style.display = "none";
+        const indInstallBtn = document.getElementById("dtpIndInstallBtn");
+        if (indInstallBtn) indInstallBtn.textContent = "✅ App Installed";
       });
     })();
 
@@ -2955,7 +3075,7 @@
         badge: "./logo.jpg",
         tag,
         renotify: true,
-        data: { url: "./?install=1" }
+        data: { url: "./?install=1#dtpIndicatorSection" }
       };
       try {
         if (swReg && swReg.showNotification) {
