@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-      <script async src="https://www.googletagmanager.com/gtag/js?id=G-3VNKEKJQM2"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3VNKEKJQM2"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -53,6 +53,7 @@
       --gumroad: #ff90e8;
       --gumroad-dark: #e06fd0;
       --gold: #f59e0b;
+      --temu: #ff8c24;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -252,6 +253,17 @@
       color: var(--gumroad);
       margin-bottom: 6px;
     }
+    .temu-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: rgba(255, 140, 36, 0.16);
+      color: var(--temu);
+    }
     .seller-badge {
       display: inline-block;
       font-size: 0.7rem;
@@ -297,6 +309,8 @@
     .btn:active { transform: scale(0.99); }
     .btn-gumroad { background: var(--gumroad); color: #111111; }
     .btn-gumroad:hover { background: var(--gumroad-dark); }
+    .btn-temu { background: var(--temu); color: #111111; }
+    .btn-temu:hover { filter: brightness(0.94); }
     .btn-outline {
       background: var(--surface);
       border-color: var(--border);
@@ -313,19 +327,22 @@
     /* Mode Tabs */
     .mode-tabs {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
       margin-bottom: 14px;
+    }
+    @media (max-width: 520px) {
+      .mode-tabs { grid-template-columns: 1fr; }
     }
     .mode-tab {
       min-height: 46px;
-      padding: 10px 14px;
+      padding: 10px 12px;
       border-radius: 11px;
       border: 1px solid var(--border);
       background: var(--card);
       color: var(--muted);
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       cursor: pointer;
       text-align: center;
       transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
@@ -505,6 +522,12 @@
       padding: 3px 9px;
       border-radius: 6px;
       font-size: 0.8rem;
+    }
+    .old-price {
+      text-decoration: line-through;
+      color: var(--muted);
+      font-size: 0.78rem;
+      margin-left: 4px;
     }
     .job-title {
       font-size: 1.05rem;
@@ -707,6 +730,7 @@
     <div class="mode-tabs">
       <button id="tabJobs" type="button" class="mode-tab active">💼 Remote Jobs</button>
       <button id="tabMarket" type="button" class="mode-tab">🛒 Community Market</button>
+      <button id="tabTemu" type="button" class="mode-tab">🛍️ Temu Deals</button>
     </div>
 
     <input id="searchInput" class="search-bar" type="search" placeholder="Filter remote jobs by title, keyword, or source..." />
@@ -803,6 +827,7 @@
   </div>
 
   <script>
+    const SW_VERSION = "v6";
     const CONFIG = {
       LOGO_URL: "./logo.jpg",
       SUPABASE_URL: "https://pzaavnfswisvosgdfbgl.supabase.co",
@@ -811,6 +836,9 @@
       HUB_URL: "https://dtp-global.github.io/jobs.html",
       GUMROAD_URL: "https://chukwuma448.gumroad.com/?utm_source=dtp_global&utm_medium=jobs_hub&utm_campaign=job_seekers&utm_content=jobs_hub_banner",
       VIRALHOOK_URL: "https://chukwuma448.gumroad.com/l/dvfhm?utm_source=dtp_global&utm_medium=jobs_hub&utm_campaign=viralhook_ai&utm_content=jobs_hub_banner",
+      TEMU_JSON_URL: "./data/temu_products.json",
+      TEMU_DEFAULT_LINK: "https://temu.to/k/earc11ebo1j",
+      TEMU_DEFAULT_CODE: "alf241562",
       STORAGE_BUCKET: "marketplace-images",
       MAX_IMAGE_BYTES: 5 * 1024 * 1024
     };
@@ -996,6 +1024,8 @@
 
     let allJobs = [];
     let allListings = [];
+    let temuDeals = [];
+    let temuBanner = null;
     let commentsByJob = {};
     let openJobIds = new Set();
     let activeCategory = "all";
@@ -1007,7 +1037,7 @@
     let previewObjectUrl = null;
 
     if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("./sw.js?v=5").then((reg) => {
+      navigator.serviceWorker.register(`./sw.js?v=${SW_VERSION}`).then((reg) => {
         swRegistration = reg;
       }).catch((err) => console.warn("SW registration skipped:", err));
     }
@@ -1150,7 +1180,7 @@
 
         if (perm === "granted") {
           if ("serviceWorker" in navigator) {
-            swRegistration = swRegistration || await navigator.serviceWorker.register("./sw.js?v=5");
+            swRegistration = swRegistration || await navigator.serviceWorker.register(`./sw.js?v=${SW_VERSION}`);
             await navigator.serviceWorker.ready;
             await syncJobsPushSubscription(swRegistration, "jobs");
           }
@@ -1241,6 +1271,18 @@
       });
     }
 
+    function getFilteredTemuDeals() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      return temuDeals.filter((item) => {
+        if (!q) return true;
+        return (
+          (item.title || "").toLowerCase().includes(q) ||
+          (item.category || "").toLowerCase().includes(q) ||
+          (item.badge || "").toLowerCase().includes(q)
+        );
+      });
+    }
+
     function sanitizeDisplayText(str) {
       return String(str || "")
         .replace(/\uFFFD/g, " ")
@@ -1293,6 +1335,18 @@
         return null;
       }
       return JSON.parse(rawText);
+    }
+
+    async function loadTemuCatalog() {
+      try {
+        const res = await fetch(`${CONFIG.TEMU_JSON_URL}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        temuBanner = data && typeof data.promo_banner === "object" ? data.promo_banner : null;
+        temuDeals = Array.isArray(data?.products) ? data.products : [];
+      } catch {
+        // Keep existing deals if JSON is not present yet
+      }
     }
 
     async function loadDrawableImage(file) {
@@ -1518,6 +1572,7 @@
         ]);
         allJobs = jobs || [];
         allListings = listings || [];
+        await loadTemuCatalog();
         checkForNewJobs(allJobs);
 
         const grouped = {};
@@ -1533,6 +1588,7 @@
 
         renderCurrentTab();
       } catch (err) {
+        await loadTemuCatalog();
         if (!isBackgroundPoll) {
           const hadCache = loadCachedFallback();
           if (!hadCache) {
@@ -1545,9 +1601,61 @@
     function renderCurrentTab() {
       if (activeTab === "market") {
         renderMarket(getFilteredListings());
+      } else if (activeTab === "temu") {
+        renderTemuDeals(getFilteredTemuDeals());
       } else {
         renderJobs(getFilteredJobs());
       }
+    }
+
+    function renderTemuDeals(items) {
+      const feed = document.getElementById("feed");
+      const code = escapeHtml(temuBanner?.code || CONFIG.TEMU_DEFAULT_CODE);
+      const subtext = escapeHtml(
+        temuBanner?.subtext ||
+        `New Temu app users: search code ${CONFIG.TEMU_DEFAULT_CODE} or visit ${CONFIG.TEMU_DEFAULT_LINK} within 1 hour of download.`
+      );
+
+      const headerCard = `
+        <article class="market-item-card" style="border-left:3px solid var(--temu);">
+          <div class="job-meta">
+            <span class="temu-badge">Temu Daily Deals</span>
+            <span>Promo Code: <strong>${code}</strong></span>
+          </div>
+          <div class="job-title">${escapeHtml(temuBanner?.headline || "Trending Global Deals on Temu")}</div>
+          <p class="job-summary">${subtext}</p>
+        </article>
+      `;
+
+      if (!items.length) {
+        feed.innerHTML = headerCard + `<div class="status-msg">No Temu deals synced yet. Run the worker to populate daily deals.</div>`;
+        return;
+      }
+
+      feed.innerHTML = headerCard + items.map((item) => {
+        const dealUrl = /^https:\/\//i.test(item.affiliate_url || "") ? item.affiliate_url.trim() : CONFIG.TEMU_DEFAULT_LINK;
+        const hasImage = typeof item.image === "string" && /^https:\/\//i.test(item.image.trim());
+        const imgHtml = hasImage
+          ? `<img class="job-thumb" src="${escapeHtml(item.image.trim())}" alt="${escapeHtml(item.title)}" loading="lazy" onerror="this.style.display='none'" />`
+          : "";
+        const oldPriceHtml = item.old_price ? `<span class="old-price">${escapeHtml(item.old_price)}</span>` : "";
+
+        return `
+          <article class="market-item-card">
+            ${imgHtml}
+            <div class="job-meta">
+              <span>${escapeHtml(item.category || "Trending")} • <span class="temu-badge">${escapeHtml(item.badge || "DEAL")}</span></span>
+              <span class="price-pill">${escapeHtml(item.price || "Deal")}${oldPriceHtml}</span>
+            </div>
+            <div class="job-title">${escapeHtml(item.title)}</div>
+            <p class="job-summary">Search code <strong>${code}</strong> on the Temu app for extra bundle offers.</p>
+            <div class="job-actions">
+              <a class="btn btn-temu" href="${escapeHtml(dealUrl)}" target="_blank" rel="noopener noreferrer">Claim Deal ↗</a>
+              <button type="button" class="btn btn-outline" onclick="shareItem(this, '${escapeJsAttr(item.title)}', '${escapeJsAttr(dealUrl)}')">Share</button>
+            </div>
+          </article>
+        `;
+      }).join("");
     }
 
     function renderMarket(items) {
@@ -1654,13 +1762,21 @@
     function setActiveTab(tabName, openSellerForm = false, forceReload = false) {
       activeTab = tabName;
       const isMarket = tabName === "market";
+      const isTemu = tabName === "temu";
+      const isJobs = !isMarket && !isTemu;
+
       const tabJobsEl = document.getElementById("tabJobs");
       const tabMarketEl = document.getElementById("tabMarket");
+      const tabTemuEl = document.getElementById("tabTemu");
 
-      tabJobsEl.classList.toggle("active", !isMarket);
+      tabJobsEl.classList.toggle("active", isJobs);
       tabMarketEl.classList.toggle("active", isMarket);
-      document.getElementById("filterPills").style.display = isMarket ? "none" : "flex";
-      document.getElementById("searchInput").placeholder = isMarket
+      tabTemuEl.classList.toggle("active", isTemu);
+
+      document.getElementById("filterPills").style.display = isJobs ? "flex" : "none";
+      document.getElementById("searchInput").placeholder = isTemu
+        ? "Search Temu deals, categories, or badges..."
+        : isMarket
         ? "Search products, templates, sellers, or services..."
         : "Filter remote jobs by title, keyword, or source...";
 
@@ -1671,7 +1787,7 @@
         resetListingFormMode(true);
       }
 
-      if (!isMarket) {
+      if (isJobs) {
         tabJobsEl.textContent = "💼 Loading Jobs...";
         renderJobs(getFilteredJobs());
         if (forceReload) {
@@ -1699,6 +1815,9 @@
     });
 
     document.getElementById("tabMarket").addEventListener("click", () => setActiveTab("market", false, false));
+    document.getElementById("tabTemu").addEventListener("click", () => {
+      loadTemuCatalog().then(() => setActiveTab("temu", false, false));
+    });
 
     document.getElementById("openSellTabBtn").addEventListener("click", () => {
       resetListingFormMode(false);
