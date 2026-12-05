@@ -45,6 +45,7 @@ jobs:
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          TEMU_CATALOG_CSV_URL: ${{ secrets.TEMU_CATALOG_CSV_URL }}
           TEMU_SHEET_CSV_URL: ${{ secrets.TEMU_SHEET_CSV_URL }}
           TEMU_PROMO_CODE: "alf241562"
           TEMU_DEFAULT_LINK: "https://temu.to/k/earc11ebo1j"
@@ -69,7 +70,7 @@ jobs:
           FORCE_PROMO_INPUT: ${{ inputs.force_promo_banner }}
           FORCE_PROMO_SECRET: ${{ secrets.FORCE_PROMO_BANNER }}
         run: |
-          BOOKMAKER_NAME="${BOOKMAKER_INPUT:-$BOOKMAKER_SECRET}"
+          BOOKMAKER_NAME="${BOOKMAKER_INPUT:-${BOOKMAKER_SECRET:-DTP Global}}"
           DAILY_BOOKING_CODE="${BOOKING_CODE_INPUT:-$BOOKING_CODE_SECRET}"
           FORCE_PROMO_BANNER="${FORCE_PROMO_INPUT:-$FORCE_PROMO_SECRET}"
           export BOOKMAKER_NAME DAILY_BOOKING_CODE FORCE_PROMO_BANNER
@@ -82,10 +83,12 @@ jobs:
 
           git add data/ sitemap.xml feed.xml llms.txt || true
 
-          # Publish generated individual post-sharing pages
-          if [ -d posts ]; then
-            git add posts/
-          fi
+          # Publish generated individual post-sharing and deal-sharing pages
+          for dir in posts deals; do
+            if [ -d "$dir" ]; then
+              git add "$dir/"
+            fi
+          done
 
           if ! git diff --staged --quiet; then
             git commit -m "chore(dtp-global): update Temu deals, discovery files, and smart combo slip [skip ci]"
