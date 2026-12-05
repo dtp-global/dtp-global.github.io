@@ -1898,8 +1898,17 @@ def export_ai_discovery_files(limit: int = 30):
         f"feed_posts?status=eq.published&order=is_pinned.desc,created_at.desc&limit={limit}"
     )
     res = requests.get(query, headers=HEADERS_SB, timeout=15)
-    posts = res.json() if res.ok else []
-    now_rfc = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+    raw_posts = res.json() if res.ok else []
+
+    seen_guids = set()
+    posts = []
+    for p in (raw_posts or []):
+        guid_key = str(p.get("id") or p.get("source_url") or p.get("title") or "").strip()
+        if not guid_key or guid_key in seen_guids:
+            continue
+        seen_guids.add(guid_key)
+        posts.append(p)
+
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
     exported_count = 0
@@ -1952,13 +1961,12 @@ def export_ai_discovery_files(limit: int = 30):
     </item>"""
         )
 
-    feed_xml = f"""<?xml version="2.0" encoding="utf-8"?>
+    feed_xml = f"""<?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0">
   <channel>
     <title>DTP Global — Breaking News, Trending &amp; Football</title>
     <link>{SITE_URL}</link>
     <description>Real-time global and regional breaking news, football updates, remote job listings, and creator tools.</description>
-    <lastBuildDate>{now_rfc}</lastBuildDate>
 {chr(10).join(rss_items)}
   </channel>
 </rss>
