@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-05T19:13:11Z",
+  "updated_at": "2026-12-05T22:00:53Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "95fd9479-6ee9-4c5b-95dc-ff0e01bf1e75",
+      "dedupe_key": "eb925d1033fe0ab02140a44b",
+      "title": "Code Reviewer - Golang",
+      "summary": "Careerflow.ai — Headquarters: United States URL: About the Role: We are looking for experienced software engineers (tech lead level) who are familiar with high-quality public GitHub repositories and can contribute to…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/code-reviewer-golang-eb925d10.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-05"
+    },
+    {
+      "id": "3bb14cd6-8a74-4426-93e3-69b15700068b",
+      "dedupe_key": "2c4a746b108b5abcffcbfb86",
+      "title": "Director of Content Strategy",
+      "summary": "WeVote — Headquarters: Remote URL: Help Shape How Millions of Voters Engage with Reliable Civic Information WeVote is a nonpartisan civic technology nonprofit dedicated to increasing voter participation through…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/director-of-content-strategy-2c4a746b.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/wevote-director-of-content-strategy?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-05"
+    },
     {
       "id": "24db34f1-2e10-4c8a-b7eb-68431f56187b",
       "dedupe_key": "4fff870f7a369ba911f8fb4e",
@@ -308,28 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-data-scientist-platform-efea8525.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "9c34cf4a-5a10-4aed-990e-c99e30212acc",
-      "dedupe_key": "235e78bdf22c79b090971123",
-      "title": "Sr DevOps Engineer",
-      "summary": "BeyondTrust — BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-devops-engineer-235e78bd.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "1763d2bd-8820-4bfa-9469-357286e43588",
-      "dedupe_key": "47ce1cd362a053353d4fe775",
-      "title": "IT Support Specialist",
-      "summary": "Carrot — Headquarters: Remote About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/it-support-specialist-47ce1cd3.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/carrot-it-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "date_posted": "2026-12-05"
     }
   ]
