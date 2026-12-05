@@ -28,6 +28,10 @@ SOCIAL_WEBHOOK_URL = os.environ.get("SOCIAL_WEBHOOK_URL", "").strip()
 BOOKMAKER_NAME = os.environ.get("BOOKMAKER_NAME", "DTP Global").strip() or "DTP Global"
 SMART_SLIP_JSON_PATH = os.environ.get("SMART_SLIP_JSON_PATH", "data/smart_combo_slip.json").strip() or "data/smart_combo_slip.json"
 
+# Optional VAPID keys for Web Push alerts (e.g. pywebpush if installed)
+VAPID_PRIVATE_KEY = os.environ.get("VAPID_PRIVATE_KEY", "").strip()
+VAPID_CLAIMS_EMAIL = os.environ.get("VAPID_CLAIMS_EMAIL", "mailto:admin@dtp-global.github.io").strip()
+
 # Temu Marketplace Automation Config (supports either TEMU_CATALOG_CSV_URL or TEMU_SHEET_CSV_URL)
 TEMU_SHEET_CSV_URL = (
     os.environ.get("TEMU_CATALOG_CSV_URL", "").strip()
@@ -300,6 +304,73 @@ def pick_best_image_url(media_url: str, media_type: str, lane: str, region: str,
     ):
         return u
     return get_fallback_banner(lane, region, seed_text=seed_text)
+
+
+# === DTP INDICATOR PEAK WINDOW PUSH ALERTS ===
+DTP_INDICATOR_PEAK_HOURS_WAT = {
+    "x": {8, 12, 18, 19},
+    "facebook": {9, 12, 18, 19},
+    "linkedin": {8, 9, 12},
+    "whatsapp": {7, 8, 12, 13, 19, 20},
+}
+
+
+def send_dtp_indicator_push_alerts() -> None:
+    if not (SUPABASE_URL and SUPABASE_KEY and VAPID_PRIVATE_KEY):
+        return
+
+    try:
+        from pywebpush import webpush, WebPushException
+    except ImportError:
+        return
+
+    now_wat = datetime.now(WAT_TZ)
+    hour = now_wat.hour
+    active_plats = [p for p, hours in DTP_INDICATOR_PEAK_HOURS_WAT.items() if hour in hours]
+    if not active_plats:
+        return
+
+    try:
+        r = requests.get(
+            sb_rest_url("push_subscriptions?alert_type=eq.dtp_indicator&select=*"),
+            headers=HEADERS_SB,
+            timeout=15,
+        )
+        if not r.ok:
+            return
+        rows = r.json() or []
+    except Exception as e:
+        print(f"[DTP-IND] Subscriber query error: {e}")
+        return
+
+    payload = json.dumps({
+        "title": "DTP Indicator — Peak Posting Window!",
+        "body": f"{', '.join(p.upper() for p in active_plats)} peak reach active at {hour:02d}:00 WAT.",
+        "url": "./#dtpIndicatorSection",
+    })
+
+    for row in rows:
+        endpoint = (row.get("endpoint") or "").strip()
+        p256dh = (row.get("p256dh") or "").strip()
+        auth = (row.get("auth") or "").strip()
+        if not (endpoint and p256dh and auth):
+            continue
+
+        sub_info = {
+            "endpoint": endpoint,
+            "keys": {"p256dh": p256dh, "auth": auth},
+        }
+        try:
+            webpush(
+                subscription_info=sub_info,
+                data=payload,
+                vapid_private_key=VAPID_PRIVATE_KEY,
+                vapid_claims={"sub": VAPID_CLAIMS_EMAIL},
+            )
+        except WebPushException as e:
+            print(f"[DTP-IND] WebPush warning: {e}")
+        except Exception as e:
+            print(f"[DTP-IND] Push send error: {e}")
 
 
 # === AUTOMATED TEMU MARKETPLACE SYNC, OG DEAL PAGES & SOCIAL BROADCAST ===
@@ -787,7 +858,7 @@ def post_to_facebook(caption: str, image_url: str = "", link_url: str = "") -> b
     photo_target = image_url.strip() if is_usable_media_url(image_url) else get_fallback_banner("trending", "GLOBAL", clean_caption)
     try:
         photo_resp = requests.post(
-            f"https://graph.facebook.com/v26.0/{FB_PAGE_ID}/photos",
+            f"https://graph.facebook.com/v21.0/{FB_PAGE_ID}/photos",
             data={
                 "url": photo_target,
                 "caption": clean_caption,
@@ -803,7 +874,7 @@ def post_to_facebook(caption: str, image_url: str = "", link_url: str = "") -> b
 
         if link_url:
             comment_resp = requests.post(
-                f"https://graph.facebook.com/v26.0/{post_id}/comments",
+                f"https://graph.facebook.com/v21.0/{post_id}/comments",
                 data={
                     "message": f"More details & live updates: {link_url}",
                     "access_token": FB_PAGE_ACCESS_TOKEN,
@@ -1924,6 +1995,7 @@ if __name__ == "__main__":
         print("Warning: Missing SUPABASE_URL or SUPABASE_KEY environment variables.")
     else:
         print(f"Using Supabase endpoint: {SUPABASE_URL}")
+    send_dtp_indicator_push_alerts()
     temu_payload = sync_temu_marketplace()
     broadcast_temu_deal_to_telegram(temu_payload)
     process_daily_betting_slips()
