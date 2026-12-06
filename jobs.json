@@ -1,7 +1,95 @@
 {
-  "updated_at": "2026-12-06T01:31:39Z",
+  "updated_at": "2026-12-06T04:17:16Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "3676887c-0c45-4e4c-bb22-e62b262183e4",
+      "dedupe_key": "1090e30bd31c1b16dd11991c",
+      "title": "Member Experience, Senior Operations Specialist (12-month Fixed-Term)",
+      "summary": "ÅURA — Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/member-experience-senior-operations-specialist-12-month-fixed-ter-1090e30b.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "94667e1b-abe1-4362-9bb8-81f70d78eee5",
+      "dedupe_key": "c62253171210f070150da389",
+      "title": "Account Executive, China",
+      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/account-executive-china-c6225317.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-china-everpure-1138593",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "e1cc1a21-d09d-416f-9d41-35f2a8dbc62a",
+      "dedupe_key": "2b6473c04132754e487f7ad8",
+      "title": "Senior Solutions Architect",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-solutions-architect-2b6473c0.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-solutions-architect-gitlab-1138592",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "1717ed54-8711-4bb5-9bdd-55fbec83ff25",
+      "dedupe_key": "df07dda7d1ab649d14d4dbb0",
+      "title": "Regional Sales Director, Growth (Germany)",
+      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/regional-sales-director-growth-germany-df07dda7.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-growth-germany-grafana-labs-1138591",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "9d4cc799-751d-4fad-b7f0-ea6efc83a31f",
+      "dedupe_key": "d86d8c4dbc95296b395726e3",
+      "title": "Strategic Account Executive, Financial Services - US West",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/strategic-account-executive-financial-services-us-west-d86d8c4d.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-financial-services-us-west-gitlab-1138590",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "72ece529-195b-4fff-88d3-21de1070523b",
+      "dedupe_key": "fd1a65358680c7b2df95f634",
+      "title": "Senior Client Partner App Dev, APAC",
+      "summary": "Reddit — Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-client-partner-app-dev-apac-fd1a6535.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-client-partner-app-dev-apac-reddit-1138589",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "6168b7f1-2805-403d-b5fd-bb0504e79b08",
+      "dedupe_key": "afb469951fbef432ceb9ffa9",
+      "title": "Senior Client Account Manager App Dev, APAC",
+      "summary": "Reddit — Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-client-account-manager-app-dev-apac-afb46995.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "95934783-f8a8-4038-9d83-a78d5a5017e1",
+      "dedupe_key": "584de7df4ad9064291ce77b9",
+      "title": "Consultant AE",
+      "summary": "Talkspace — Our mission at Talkspace is to help people heal. To get there, we need exceptionally passionate, bright, and motivated people. Want to help over one million people receive quality mental healthcare? Come…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Worldwide",
+      "hub_url": "https://dtp-global.github.io/jobs/consultant-ae-584de7df.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-consultant-ae-talkspace-1138587",
+      "date_posted": "2026-12-06"
+    },
     {
       "id": "9ff659fa-cc41-4d48-b233-36e4961ff6fb",
       "dedupe_key": "f3ef0e3cec08b580699ed877",
@@ -91,6 +179,17 @@
       "date_posted": "2026-12-05"
     },
     {
+      "id": "6ab855d4-e64d-4743-b5a7-b195247a1354",
+      "dedupe_key": "908684c621b5c3619851f320",
+      "title": "Director, GTM AI Engineering",
+      "summary": "Samsara — Headquarters: Remote - US Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/director-gtm-ai-engineering-908684c6.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/samsara-director-gtm-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-05"
+    },
+    {
       "id": "24db34f1-2e10-4c8a-b7eb-68431f56187b",
       "dedupe_key": "4fff870f7a369ba911f8fb4e",
       "title": "Head of Technology",
@@ -110,17 +209,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/senior-data-engineers-097ef696.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "6ab855d4-e64d-4743-b5a7-b195247a1354",
-      "dedupe_key": "908684c621b5c3619851f320",
-      "title": "Director, GTM AI Engineering",
-      "summary": "Samsara — Headquarters: Remote - US Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/director-gtm-ai-engineering-908684c6.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/samsara-director-gtm-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "date_posted": "2026-12-05"
     },
     {
@@ -201,17 +289,6 @@
       "date_posted": "2026-12-05"
     },
     {
-      "id": "6dc957fc-fd84-4cbf-95ab-aeef219e9019",
-      "dedupe_key": "853350eb880ccf97e2f031ed",
-      "title": "Senior Software Engineer, Verticals (AI Native)",
-      "summary": "Life360 — Headquarters: Canada URL: About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-verticals-ai-native-853350eb.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-05"
-    },
-    {
       "id": "bead91d4-54d7-43bf-9736-1d1288d72b7b",
       "dedupe_key": "a42e168e8f3306d3641b59c4",
       "title": "Senior HR Business Partner",
@@ -220,6 +297,17 @@
       "location_or_type": "UK Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-hr-business-partner-a42e168e.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-hr-business-partner-lyra-health-1138572",
+      "date_posted": "2026-12-05"
+    },
+    {
+      "id": "6dc957fc-fd84-4cbf-95ab-aeef219e9019",
+      "dedupe_key": "853350eb880ccf97e2f031ed",
+      "title": "Senior Software Engineer, Verticals (AI Native)",
+      "summary": "Life360 — Headquarters: Canada URL: About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-verticals-ai-native-853350eb.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-05"
     },
     {
@@ -242,94 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/associate-product-manager-media-solutions-41da3148.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-product-manager-media-solutions-avery-dennison-1138565",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "3a0db0bb-57c7-4232-ae8b-d4d31b034c4c",
-      "dedupe_key": "fd03ea799962594106db1665",
-      "title": "Client Development Manager",
-      "summary": "Sibylline Ltd — Company Description About Sibylline Sibylline is a leading intelligence and strategic risk consultancy in the security sector. Since 2010 we have supported businesses, governments and NGOs by providing…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/client-development-manager-fd03ea79.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-client-development-manager-sibylline-ltd-1138564",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "a9b0cbdf-b2fb-4443-8a88-185e9e7ad37c",
-      "dedupe_key": "eb814fdb22855ffa9d6bca87",
-      "title": "Product Manager, Media Solutions",
-      "summary": "Avery Dennison — Company Description Why join Avery Dennison: We are a global materials science and digital identification solutions company with locations in over 50 countries, and approximately 35,000 employees…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/product-manager-media-solutions-eb814fdb.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-media-solutions-avery-dennison-1138563",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "73ccdc38-aca3-40a8-b48c-9193beb720bc",
-      "dedupe_key": "ed2ad284122ad41125bdf429",
-      "title": "Senior Technical Account Manager - Travel Supply",
-      "summary": "Hopper — About the Role Hopper's travel supply inventory, hotels, homes and cars, reaches our global partners through a wide range of connectivity providers, from brand new integrations still being certified to long…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-technical-account-manager-travel-supply-ed2ad284.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-technical-account-manager-travel-supply-hopper-1138562",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "0ed8425a-7688-4841-82c4-15e25f4112ba",
-      "dedupe_key": "b097c2dba957debd70f3d659",
-      "title": "Enterprise Account Executive",
-      "summary": "Socket — About Us Socket helps devs and security teams ship faster by cutting out security busywork. Thousands of orgs use Socket to safely find, audit, and manage open source code. Our customers - from Anthropic to…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/enterprise-account-executive-b097c2db.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-socket-1138555",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "43e8c0fd-9ea2-4623-9d44-3d70aea7646c",
-      "dedupe_key": "623bc18076d8dbe78909fdc3",
-      "title": "Client Service Representative - Inbound Phones",
-      "summary": "BetterNight — Headquarters: United States URL: Description We’re on the lookout for driven, patient-focused Client Service Representatives to join our REMOTE Call Center - seeking candidates for a variety of Pacific…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/client-service-representative-inbound-phones-623bc180.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/betternight-client-service-representative-inbound-phones?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "ba529c0a-735a-417d-833b-712202011701",
-      "dedupe_key": "19afc959887b72c76c0d4261",
-      "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
-      "summary": "Docker — About Docker Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-software-engineer-runtime-seattle-preferred-19afc959.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "b0e08164-f625-4c4c-802d-ef2ee8bbc208",
-      "dedupe_key": "724307624404e5d33ea23acf",
-      "title": "Public Sector Account Executive",
-      "summary": "ClickHouse — About the Role: ClickHouse is looking for a Sr. Account Executive to help expand our presence within large government agencies and the GovCon ecosystem. In this role, youâll own the full sales cycle with…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/public-sector-account-executive-72430762.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-public-sector-account-executive-clickhouse-1138557",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "8fa47444-e158-4e8b-9667-81d83d69961c",
-      "dedupe_key": "ec719d5265c6195ee878becd",
-      "title": "Software Engineer, Developer Relations",
-      "summary": "Vultr — Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/software-engineer-developer-relations-ec719d52.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
       "date_posted": "2026-12-05"
     }
   ]
