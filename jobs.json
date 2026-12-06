@@ -1,16 +1,27 @@
 {
-  "updated_at": "2026-12-06T16:01:49Z",
+  "updated_at": "2026-12-06T19:13:42Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
     {
-      "id": "a4dbdcb3-4bc3-4349-860d-4f9fb05b64b1",
-      "dedupe_key": "de2e9718f7185039fbe4635b",
-      "title": "QA Lead, AI Quality Engineering",
-      "summary": "Urrly — QA Lead, AI Quality Engineering Build the test infrastructure behind complex AI-driven workflows. This full-time, hands-on lead role is for an engineering-minded SDET who can design reusable CI test harnesses…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/qa-lead-ai-quality-engineering-de2e9718.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+      "id": "0088f99b-48e3-4ff6-8051-3a5a4be3dd6a",
+      "dedupe_key": "be611c8d67c998187469c736",
+      "title": "Code Reviewer - C++/C# (LATAM)",
+      "summary": "Careerflow.ai — Headquarters: United States URL: About the Role: We are looking for experienced software engineers (tech lead level) who are familiar with high-quality public GitHub repositories and can contribute to…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/code-reviewer-c-c-latam-be611c8d.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "248421e6-94ca-4cfa-9a59-bf09cf9c3aeb",
+      "dedupe_key": "e741de65324cbf6a47f97138",
+      "title": "Engagement Services Manager",
+      "summary": "Samsara — Headquarters: Remote - US; USA Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/engagement-services-manager-e741de65.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/samsara-engagement-services-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "date_posted": "2026-12-06"
     },
     {
@@ -88,6 +99,17 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/saas-onboarding-coordinator-north-america-6c793861.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "a4dbdcb3-4bc3-4349-860d-4f9fb05b64b1",
+      "dedupe_key": "de2e9718f7185039fbe4635b",
+      "title": "QA Lead, AI Quality Engineering",
+      "summary": "Urrly — QA Lead, AI Quality Engineering Build the test infrastructure behind complex AI-driven workflows. This full-time, hands-on lead role is for an engineering-minded SDET who can design reusable CI test harnesses…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/qa-lead-ai-quality-engineering-de2e9718.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
       "date_posted": "2026-12-06"
     },
     {
@@ -308,28 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/enablement-consultant-2753fd08.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/samsara-enablement-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "6168b7f1-2805-403d-b5fd-bb0504e79b08",
-      "dedupe_key": "afb469951fbef432ceb9ffa9",
-      "title": "Senior Client Account Manager App Dev, APAC",
-      "summary": "Reddit — Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-client-account-manager-app-dev-apac-afb46995.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "95934783-f8a8-4038-9d83-a78d5a5017e1",
-      "dedupe_key": "584de7df4ad9064291ce77b9",
-      "title": "Consultant AE",
-      "summary": "Talkspace — Our mission at Talkspace is to help people heal. To get there, we need exceptionally passionate, bright, and motivated people. Want to help over one million people receive quality mental healthcare? Come…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Worldwide",
-      "hub_url": "https://dtp-global.github.io/jobs/consultant-ae-584de7df.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-consultant-ae-talkspace-1138587",
       "date_posted": "2026-12-06"
     }
   ]
