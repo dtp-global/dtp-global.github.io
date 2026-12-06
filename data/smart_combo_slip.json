@@ -9,7 +9,7 @@
   "status": "active",
   "won_count": null,
   "total_legs": 4,
-  "updated_at": "2026-12-06T13:19:04.098892+01:00",
+  "updated_at": "2026-12-06T14:35:29.063604+01:00",
   "legs": [
     {
       "match": "Everton vs Fulham",
@@ -42,9 +42,9 @@
       "final_score": ""
     },
     {
-      "match": "Osasuna vs Elche",
+      "match": "Athletic vs Real Madrid",
       "league": "La Liga",
-      "kickoff_wat": "14:00 WAT",
+      "kickoff_wat": "16:15 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
