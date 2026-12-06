@@ -9,7 +9,7 @@
   "status": "active",
   "won_count": null,
   "total_legs": 4,
-  "updated_at": "2026-12-06T15:43:55.613827+01:00",
+  "updated_at": "2026-12-06T16:40:24.140389+01:00",
   "legs": [
     {
       "match": "Spurs vs Arsenal",
@@ -22,9 +22,9 @@
       "final_score": ""
     },
     {
-      "match": "Athletic vs Real Madrid",
-      "league": "La Liga",
-      "kickoff_wat": "16:15 WAT",
+      "match": "Elversberg vs Stuttgart",
+      "league": "Bundesliga",
+      "kickoff_wat": "17:30 WAT",
       "tier": "SAFE BANKER",
       "pick_label": "Over 1.5 Goals",
       "odds": "1.30",
@@ -32,9 +32,9 @@
       "final_score": ""
     },
     {
-      "match": "Getafe vs Valencia",
-      "league": "La Liga",
-      "kickoff_wat": "18:30 WAT",
+      "match": "Rennes vs Brest",
+      "league": "Ligue 1",
+      "kickoff_wat": "17:15 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
@@ -42,9 +42,9 @@
       "final_score": ""
     },
     {
-      "match": "Atlético vs Betis",
-      "league": "La Liga",
-      "kickoff_wat": "21:00 WAT",
+      "match": "Marseille vs Nice",
+      "league": "Ligue 1",
+      "kickoff_wat": "20:45 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
