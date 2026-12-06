@@ -9,35 +9,15 @@
   "status": "active",
   "won_count": null,
   "total_legs": 4,
-  "updated_at": "2026-12-06T14:35:29.063604+01:00",
+  "updated_at": "2026-12-06T15:43:55.613827+01:00",
   "legs": [
-    {
-      "match": "Everton vs Fulham",
-      "league": "Premier League",
-      "kickoff_wat": "15:00 WAT",
-      "tier": "SAFE BANKER",
-      "pick_label": "Over 1.5 Goals",
-      "odds": "1.30",
-      "result": "pending",
-      "final_score": ""
-    },
-    {
-      "match": "Newcastle vs Sunderland",
-      "league": "Premier League",
-      "kickoff_wat": "15:00 WAT",
-      "tier": "SAFE BANKER",
-      "pick_label": "Over 1.5 Goals",
-      "odds": "1.30",
-      "result": "pending",
-      "final_score": ""
-    },
     {
       "match": "Spurs vs Arsenal",
       "league": "Premier League",
       "kickoff_wat": "17:30 WAT",
-      "tier": "BIG VALUE",
-      "pick_label": "Over 2.5 Goals",
-      "odds": "1.95",
+      "tier": "SAFE BANKER",
+      "pick_label": "Over 1.5 Goals",
+      "odds": "1.30",
       "result": "pending",
       "final_score": ""
     },
@@ -45,6 +25,26 @@
       "match": "Athletic vs Real Madrid",
       "league": "La Liga",
       "kickoff_wat": "16:15 WAT",
+      "tier": "SAFE BANKER",
+      "pick_label": "Over 1.5 Goals",
+      "odds": "1.30",
+      "result": "pending",
+      "final_score": ""
+    },
+    {
+      "match": "Getafe vs Valencia",
+      "league": "La Liga",
+      "kickoff_wat": "18:30 WAT",
+      "tier": "BIG VALUE",
+      "pick_label": "Over 2.5 Goals",
+      "odds": "1.95",
+      "result": "pending",
+      "final_score": ""
+    },
+    {
+      "match": "Atlético vs Betis",
+      "league": "La Liga",
+      "kickoff_wat": "21:00 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
