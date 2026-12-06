@@ -1,7 +1,139 @@
 {
-  "updated_at": "2026-12-06T04:17:16Z",
+  "updated_at": "2026-12-06T07:31:49Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "815fe96a-2d98-4e00-9477-38da58bea156",
+      "dedupe_key": "00f96e44bbfbf892bee04773",
+      "title": "Recruiter - India",
+      "summary": "Oscilar — Shape the future of trust in the age of AI About Oscilar At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/recruiter-india-00f96e44.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-recruiter-india-oscilar-1138603",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "73c2ed09-d4ba-484f-88ed-cf67863fac51",
+      "dedupe_key": "85386f22826f0ffff9d34f9b",
+      "title": "Threat Intelligence Analyst, Asset Tracer",
+      "summary": "TRM Labs — Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/threat-intelligence-analyst-asset-tracer-85386f22.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "5855d106-9c83-413c-a86b-5b6b8d2e99bb",
+      "dedupe_key": "dcaa8906fe61f0305fda8abb",
+      "title": "Talent Operations",
+      "summary": "ONE — About OnePay OnePay is the consumer fintech trusted by millions of Americans to make money better. Our financial system is broken. High fees, low rates, and too few ways to actually grow your money. Weâre fixing…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/talent-operations-dcaa8906.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "8770ae70-5c10-4c01-b524-3b62b3a2ada2",
+      "dedupe_key": "ea214053b7f93be352557b3f",
+      "title": "Senior Commercial Counsel",
+      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-commercial-counsel-ea214053.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-commercial-counsel-sentilink-1138600",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "f85341c2-f646-494a-84db-9d1c37f75e53",
+      "dedupe_key": "72a52c9a16ecfda5dd37f37c",
+      "title": "Principal Product Manager - ClickStack",
+      "summary": "ClickHouse — ClickHouse is looking for a Principal Product Manager to join the ClickStack team and own major parts of the product end to end. This is a hands-on product role. Youâll work directly with customers, use…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-product-manager-clickstack-72a52c9a.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "da91d87a-6c99-4d47-9dec-1ef878b25610",
+      "dedupe_key": "11aef33fc7f73ac2c6302fb9",
+      "title": "Account Executive - Brazil - Mid Market",
+      "summary": "ElevenLabs — About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Latin America",
+      "hub_url": "https://dtp-global.github.io/jobs/account-executive-brazil-mid-market-11aef33f.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-brazil-mid-market-elevenlabs-1138598",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "945cdeb2-4101-4b8b-9c4c-0d25760bbadd",
+      "dedupe_key": "1bfd1ee719eb0e54cc1ffab9",
+      "title": "Account Executive, Expansion Brazil",
+      "summary": "Snowflake — At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Latin America",
+      "hub_url": "https://dtp-global.github.io/jobs/account-executive-expansion-brazil-1bfd1ee7.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "05862912-54a7-4314-8e66-0409a6df9fa4",
+      "dedupe_key": "a72d9c0b180cede7cdba084a",
+      "title": "Threat Intelligence Analyst, All Source",
+      "summary": "TRM Labs — Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/threat-intelligence-analyst-all-source-a72d9c0b.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "a9969264-2f9f-46fc-a4bc-d08a8bf83ded",
+      "dedupe_key": "9a6573b4608d04663bcc0933",
+      "title": "Senior GRC & Customer Trust Engineer",
+      "summary": "Lattice — Location Requirement: This role is open to candidates located in British Columbia or Ontario, Canada. At this time, we are only able to hire employees residing in these provinces. This is Security at Lattice…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-grc-customer-trust-engineer-9a6573b4.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "b8da9462-6f1a-423e-87b1-5caed9431420",
+      "dedupe_key": "2753fd08ab256c60bfef8afa",
+      "title": "Enablement Consultant",
+      "summary": "Samsara — Headquarters: Remote - Mexico Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/enablement-consultant-2753fd08.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/samsara-enablement-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "6168b7f1-2805-403d-b5fd-bb0504e79b08",
+      "dedupe_key": "afb469951fbef432ceb9ffa9",
+      "title": "Senior Client Account Manager App Dev, APAC",
+      "summary": "Reddit — Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-client-account-manager-app-dev-apac-afb46995.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "95934783-f8a8-4038-9d83-a78d5a5017e1",
+      "dedupe_key": "584de7df4ad9064291ce77b9",
+      "title": "Consultant AE",
+      "summary": "Talkspace — Our mission at Talkspace is to help people heal. To get there, we need exceptionally passionate, bright, and motivated people. Want to help over one million people receive quality mental healthcare? Come…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Worldwide",
+      "hub_url": "https://dtp-global.github.io/jobs/consultant-ae-584de7df.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-consultant-ae-talkspace-1138587",
+      "date_posted": "2026-12-06"
+    },
     {
       "id": "3676887c-0c45-4e4c-bb22-e62b262183e4",
       "dedupe_key": "1090e30bd31c1b16dd11991c",
@@ -66,28 +198,6 @@
       "location_or_type": "Asia",
       "hub_url": "https://dtp-global.github.io/jobs/senior-client-partner-app-dev-apac-fd1a6535.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-client-partner-app-dev-apac-reddit-1138589",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "6168b7f1-2805-403d-b5fd-bb0504e79b08",
-      "dedupe_key": "afb469951fbef432ceb9ffa9",
-      "title": "Senior Client Account Manager App Dev, APAC",
-      "summary": "Reddit — Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-client-account-manager-app-dev-apac-afb46995.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "95934783-f8a8-4038-9d83-a78d5a5017e1",
-      "dedupe_key": "584de7df4ad9064291ce77b9",
-      "title": "Consultant AE",
-      "summary": "Talkspace — Our mission at Talkspace is to help people heal. To get there, we need exceptionally passionate, bright, and motivated people. Want to help over one million people receive quality mental healthcare? Come…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Worldwide",
-      "hub_url": "https://dtp-global.github.io/jobs/consultant-ae-584de7df.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-consultant-ae-talkspace-1138587",
       "date_posted": "2026-12-06"
     },
     {
@@ -220,116 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/membership-content-producer-c8efee39.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "667e65e7-7832-4d83-bd0e-20d03ae51d76",
-      "dedupe_key": "a778138613c413807c8251e1",
-      "title": "LATAM- Virtual Events Coordinator (Argentina Listed for Platform Purposes)",
-      "summary": "Ruvixx — Virtual Events Coordinator - Remote (LATAM) Location: Remote (Latin America) Type: Full-Time Contractor (2-year renewable contract; starts with a 3-month trial period) Pay: $800 USD/month during the 3-month…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Latin America",
-      "hub_url": "https://dtp-global.github.io/jobs/latam-virtual-events-coordinator-argentina-listed-for-platform-pu-a7781386.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-latam-virtual-events-coordinator-argentina-listed-for-platform-purposes-ruvixx-1138577",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "d49b5b1a-e694-411e-a865-fb886d06d7da",
-      "dedupe_key": "6826aa4edc03cedd52b0f1a0",
-      "title": "Senior Staff Engineer",
-      "summary": "Nagarro — Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-staff-engineer-6826aa4e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "5cd463e1-dc25-45c5-a76d-6a056e79cdff",
-      "dedupe_key": "8a2e720b07365490c903f944",
-      "title": "Sr. Strategic Account Manager - Intelligent Labels (RFID) NA",
-      "summary": "Avery Dennison — Company Description Why join Avery Dennison: We are a global materials science and digital identification solutions company with locations in over 50 countries, and approximately 35,000 employees…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-strategic-account-manager-intelligent-labels-rfid-na-8a2e720b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-strategic-account-manager-intelligent-labels-rfid-na-avery-dennison-1138571",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "e6444533-6ec0-4bd6-9e53-6dc8154209e7",
-      "dedupe_key": "9fc9c21bfbd8fd7f3ab3ee03",
-      "title": "Product Designer - Remote",
-      "summary": "TermGrid — Termgrid is rewriting the rules of private capital markets. We built the category-defining operating system for deal professionals â the platform where the world's most sophisticated private equity sponsors…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/product-designer-remote-9fc9c21b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "7ee5ee5c-7a1a-42dd-893d-78bc80fe0999",
-      "dedupe_key": "7e54027364a348cff9590700",
-      "title": "Growth Marketing Director",
-      "summary": "Miratech — Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/growth-marketing-director-7e540273.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-growth-marketing-director-miratech-1138568",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "a3118958-1781-4960-bd93-d1367e72414b",
-      "dedupe_key": "7adfb68ff60a0454a980ef9d",
-      "title": "Client Executive, Healthcare SaaS Sales (US NE Region - DE, MD, PA)",
-      "summary": "Experian — Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/client-executive-healthcare-saas-sales-us-ne-region-de-md-pa-7adfb68f.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-client-executive-healthcare-saas-sales-us-ne-region-de-md-pa-experian-1138566",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "bead91d4-54d7-43bf-9736-1d1288d72b7b",
-      "dedupe_key": "a42e168e8f3306d3641b59c4",
-      "title": "Senior HR Business Partner",
-      "summary": "Lyra Health — About Lyra Lyra Health is the leading provider of mental health solutions for employers supporting more than 20 million people globally. The company has delivered 13 million sessions of mental health care…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-hr-business-partner-a42e168e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-hr-business-partner-lyra-health-1138572",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "6dc957fc-fd84-4cbf-95ab-aeef219e9019",
-      "dedupe_key": "853350eb880ccf97e2f031ed",
-      "title": "Senior Software Engineer, Verticals (AI Native)",
-      "summary": "Life360 — Headquarters: Canada URL: About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-verticals-ai-native-853350eb.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "f2d564ce-de7f-4421-a280-caa88fbef99b",
-      "dedupe_key": "e711cd508ab47ad80964ed10",
-      "title": "Technical Product Manager",
-      "summary": "Miratech — Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/technical-product-manager-e711cd50.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-product-manager-miratech-1138573",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "480004a1-ba86-4ce2-8dac-712f3d71be7d",
-      "dedupe_key": "41da3148b25cc807c5024931",
-      "title": "Associate Product Manager, Media Solutions",
-      "summary": "Avery Dennison — Company Description Why join Avery Dennison: We are a global materials science and digital identification solutions company with locations in over 50 countries, and approximately 35,000 employees…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/associate-product-manager-media-solutions-41da3148.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-product-manager-media-solutions-avery-dennison-1138565",
       "date_posted": "2026-12-05"
     }
   ]
