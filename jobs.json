@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-06T10:09:33Z",
+  "updated_at": "2026-12-06T13:19:08Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "b4a594d8-2805-4893-9211-d7393daf91eb",
+      "dedupe_key": "75885c4ca5af0cf53909a5cd",
+      "title": "LATAM - Jr Solutions Developer",
+      "summary": "Ruvixx — Jr Solutions Developer - Remote (LATAM) Location: Remote (LATAM), with daily overlap with the team's working hours Type: Full-Time Contractor (starts with a 3-month trial period) Pay: $600 USD/month during the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Latin America",
+      "hub_url": "https://dtp-global.github.io/jobs/latam-jr-solutions-developer-75885c4c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "965e634b-4bce-4846-b0c8-2e8b0bc87eb9",
+      "dedupe_key": "26bd124c89f839bb659b70f6",
+      "title": "Amazon PPC & Brand Manager",
+      "summary": "GNO Partners — Senior Amazon Brand Manager (FullâTime, Remote) GNO Partners is hiring experienced Amazon Brand Managers to own endâtoâend growth for 7â and 8âfigure Amazon brands. About GNO Partners Founded by…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/amazon-ppc-brand-manager-26bd124c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-amazon-ppc-brand-manager-gno-partners-1138620",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "8c0e9e1a-5db8-475c-8e6a-e4fc117c776b",
+      "dedupe_key": "cff08b64599b53f86c7872ff",
+      "title": "Senior Back-End Java Engineer (CX domain)",
+      "summary": "Miratech — Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-back-end-java-engineer-cx-domain-cff08b64.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "7df9772b-8db6-43cc-87bc-7712a40e470f",
+      "dedupe_key": "fb5d1b7affbcceadf473abbf",
+      "title": "Site Reliability Engineer (AWS & GCP)",
+      "summary": "Miratech — Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/site-reliability-engineer-aws-gcp-fb5d1b7a.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "898df217-48ae-49f5-829f-c00c10d40dc3",
+      "dedupe_key": "57b29e425c34426d1d6c6a18",
+      "title": "Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations)",
+      "summary": "Nagarro — Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/associate-distinguished-engineer-sap-architect-s-4hana-transforma-57b29e42.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616",
+      "date_posted": "2026-12-06"
+    },
     {
       "id": "b9fe3efb-e34f-4af9-9980-abb118db5480",
       "dedupe_key": "17db0d284f6b4929bcf532fe",
@@ -25,17 +80,6 @@
       "date_posted": "2026-12-06"
     },
     {
-      "id": "14d53cc8-980a-4a8f-8e13-9f524110c4d5",
-      "dedupe_key": "2337bd502810433e242ec292",
-      "title": "Manager, Solution Engineering (Acquisition)",
-      "summary": "Snowflake — At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/manager-solution-engineering-acquisition-2337bd50.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
-      "date_posted": "2026-12-06"
-    },
-    {
       "id": "c303acf5-3bae-456b-9b43-604231407859",
       "dedupe_key": "2e58ef4b5b38c50427fd8ed4",
       "title": "Security Lead (Remote - Europe)",
@@ -44,6 +88,17 @@
       "location_or_type": "Europe",
       "hub_url": "https://dtp-global.github.io/jobs/security-lead-remote-europe-2e58ef4b.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "14d53cc8-980a-4a8f-8e13-9f524110c4d5",
+      "dedupe_key": "2337bd502810433e242ec292",
+      "title": "Manager, Solution Engineering (Acquisition)",
+      "summary": "Snowflake — At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/manager-solution-engineering-acquisition-2337bd50.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
       "date_posted": "2026-12-06"
     },
     {
@@ -66,6 +121,39 @@
       "location_or_type": "Asia",
       "hub_url": "https://dtp-global.github.io/jobs/recruiter-india-00f96e44.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-recruiter-india-oscilar-1138603",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "945cdeb2-4101-4b8b-9c4c-0d25760bbadd",
+      "dedupe_key": "1bfd1ee719eb0e54cc1ffab9",
+      "title": "Account Executive, Expansion Brazil",
+      "summary": "Snowflake — At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Latin America",
+      "hub_url": "https://dtp-global.github.io/jobs/account-executive-expansion-brazil-1bfd1ee7.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "05862912-54a7-4314-8e66-0409a6df9fa4",
+      "dedupe_key": "a72d9c0b180cede7cdba084a",
+      "title": "Threat Intelligence Analyst, All Source",
+      "summary": "TRM Labs — Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/threat-intelligence-analyst-all-source-a72d9c0b.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "a9969264-2f9f-46fc-a4bc-d08a8bf83ded",
+      "dedupe_key": "9a6573b4608d04663bcc0933",
+      "title": "Senior GRC & Customer Trust Engineer",
+      "summary": "Lattice — Location Requirement: This role is open to candidates located in British Columbia or Ontario, Canada. At this time, we are only able to hire employees residing in these provinces. This is Security at Lattice…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-grc-customer-trust-engineer-9a6573b4.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
       "date_posted": "2026-12-06"
     },
     {
@@ -121,39 +209,6 @@
       "location_or_type": "Latin America",
       "hub_url": "https://dtp-global.github.io/jobs/account-executive-brazil-mid-market-11aef33f.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-brazil-mid-market-elevenlabs-1138598",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "945cdeb2-4101-4b8b-9c4c-0d25760bbadd",
-      "dedupe_key": "1bfd1ee719eb0e54cc1ffab9",
-      "title": "Account Executive, Expansion Brazil",
-      "summary": "Snowflake — At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Latin America",
-      "hub_url": "https://dtp-global.github.io/jobs/account-executive-expansion-brazil-1bfd1ee7.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "05862912-54a7-4314-8e66-0409a6df9fa4",
-      "dedupe_key": "a72d9c0b180cede7cdba084a",
-      "title": "Threat Intelligence Analyst, All Source",
-      "summary": "TRM Labs — Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/threat-intelligence-analyst-all-source-a72d9c0b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "a9969264-2f9f-46fc-a4bc-d08a8bf83ded",
-      "dedupe_key": "9a6573b4608d04663bcc0933",
-      "title": "Senior GRC & Customer Trust Engineer",
-      "summary": "Lattice — Location Requirement: This role is open to candidates located in British Columbia or Ontario, Canada. At this time, we are only able to hire employees residing in these provinces. This is Security at Lattice…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-grc-customer-trust-engineer-9a6573b4.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
       "date_posted": "2026-12-06"
     },
     {
@@ -276,61 +331,6 @@
       "hub_url": "https://dtp-global.github.io/jobs/senior-account-executive-app-dev-apac-b59b9bf4.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585",
       "date_posted": "2026-12-06"
-    },
-    {
-      "id": "759f121b-db22-4e5d-8299-224230a61a42",
-      "dedupe_key": "defa592be6111f340b5d14d4",
-      "title": "Head of Global Campaigns",
-      "summary": "Asana — We're hiring a Head of Global Campaigns to own Asana's global pipeline engine. You'll set the strategy for and run full-funnel demand programs across enterprise and commercial segments, turning Asana's agentic…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Worldwide",
-      "hub_url": "https://dtp-global.github.io/jobs/head-of-global-campaigns-defa592b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "63df7dd6-efbe-4b99-992f-e2feb419ea1f",
-      "dedupe_key": "fc75c6172bb8539054145c6c",
-      "title": "Internal Events Manager",
-      "summary": "BPM — BPM â where caring and community is in our company DNA; we are always striving to be our best selves; and weâre compelled to ask the questions that lead to innovation. â¯ Working with BPM means using your…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/internal-events-manager-fc75c617.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-internal-events-manager-bpm-1138583",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "4620b389-45c6-4f25-a465-238fe8b065a3",
-      "dedupe_key": "245c19d3538e3307b3b6ed9d",
-      "title": "Senior Recruiter, Revenue & Growth",
-      "summary": "Included Health — Weâre looking for a strategic, consultative Senior Recruiter to partner internally with Included Health leaders across Growth and other revenue-facing functions. This is not a high-volume…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-recruiter-revenue-growth-245c19d3.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-revenue-growth-included-health-1138581",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "4ac16ea9-da8b-4d6e-b14a-8e048e5b8bbf",
-      "dedupe_key": "3964a2c7c2e4528deac9cd66",
-      "title": "Collaborative Physician Mississippi",
-      "summary": "Advantmed — About Advantmed Advantmed is a leading provider of risk adjustment, quality improvement, and value-based solutions to health plans and providers. We drive market leading performance with integrated…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/collaborative-physician-mississippi-3964a2c7.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "95fd9479-6ee9-4c5b-95dc-ff0e01bf1e75",
-      "dedupe_key": "eb925d1033fe0ab02140a44b",
-      "title": "Code Reviewer - Golang",
-      "summary": "Careerflow.ai — Headquarters: United States URL: About the Role: We are looking for experienced software engineers (tech lead level) who are familiar with high-quality public GitHub repositories and can contribute to…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/code-reviewer-golang-eb925d10.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-05"
     }
   ]
 }
