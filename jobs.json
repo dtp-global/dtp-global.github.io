@@ -1,7 +1,95 @@
 {
-  "updated_at": "2026-12-06T13:19:08Z",
+  "updated_at": "2026-12-06T16:01:49Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "a4dbdcb3-4bc3-4349-860d-4f9fb05b64b1",
+      "dedupe_key": "de2e9718f7185039fbe4635b",
+      "title": "QA Lead, AI Quality Engineering",
+      "summary": "Urrly — QA Lead, AI Quality Engineering Build the test infrastructure behind complex AI-driven workflows. This full-time, hands-on lead role is for an engineering-minded SDET who can design reusable CI test harnesses…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/qa-lead-ai-quality-engineering-de2e9718.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "d15c10e5-0413-4f8a-a0e4-32cbfffc265d",
+      "dedupe_key": "357391e10d402e4b4f613b74",
+      "title": "Director, Strategy & Operations",
+      "summary": "Urrly — The opportunity Help build the hiring infrastructure that growing companies rely on for their most important hires. Youâll start by working alongside the CEO and COO to learn how the business serves clients…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/director-strategy-operations-357391e1.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "2acf2a43-ad56-44aa-a27f-b753b5e0336b",
+      "dedupe_key": "68f8d417f529f8f4c2d43496",
+      "title": "Technology Operations Specialist",
+      "summary": "How to Manage a Small Law Firm — How To Manage A Small Law Firm (HTM) | Full-Time | Remote + In-Person Executive Support Are you the person everyone calls when technology breaks, access needs to be granted, or something…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/technology-operations-specialist-68f8d417.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "603b9ad7-db50-4901-9f79-278000170c3b",
+      "dedupe_key": "d09fa670173703c66d66ec2d",
+      "title": "Product Manager",
+      "summary": "EULER — Product Manager Location: Remote (Must accommodate U.S. working hours) About Us Partnerships are the future of go-to-market. They drive 30-50% of company revenue, yet most partner teams are stuck with…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Worldwide",
+      "hub_url": "https://dtp-global.github.io/jobs/product-manager-d09fa670.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "8d2d21c2-6f48-44d4-8bb8-25982b74eb72",
+      "dedupe_key": "826c6878e49cd6fd6c617f63",
+      "title": "Training Specialist/Healthcare Education Trainer (Remote Opportunity)",
+      "summary": "Mind Computing — Mind Computing is seeking a full-time and 100% remote Trainer (Healthcare Education & Training Specialist) to support a project with the Department of Veterans Affairs (VA). The ideal candidate will…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/training-specialist-healthcare-education-trainer-remote-opportuni-826c6878.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "1c3078ea-b19a-4c34-93c2-b25d31ce0782",
+      "dedupe_key": "714f2a104190ec82e55849d1",
+      "title": "Technical Project Manager (Agile Delivery)",
+      "summary": "Urrly — Technical Project Manager (Agile Delivery) Work model: Remote Our client partners with health plans and provider groups to bring preventive care and follow-up to members at home, in clinics, and by video. Its…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/technical-project-manager-agile-delivery-714f2a10.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "d31afea0-1231-468b-9bc5-91d6340afb77",
+      "dedupe_key": "4cdb51b52fe5e74ed6098940",
+      "title": "Forward Deployed Engineer (Brisbane)",
+      "summary": "Assignar — Forward Deployed Engineer Full time Location: Brisbane, Queensland. Hybrid / remote friendly Level: Senior / Mid-level This isn't a traditional engineering role. We're looking for someone who lives at the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Oceania",
+      "hub_url": "https://dtp-global.github.io/jobs/forward-deployed-engineer-brisbane-4cdb51b5.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "5585fdb2-a860-4fcd-8100-f1aec2092586",
+      "dedupe_key": "6c793861bc3253bed0c0167c",
+      "title": "SaaS Onboarding Coordinator, North America",
+      "summary": "Machinio — (This role is for candidates based in Central or Eastern Timezones, please only apply if you reside in one of these time zones). The Position The Onboarding Coordinator role at Machinio plays a key part in…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/saas-onboarding-coordinator-north-america-6c793861.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622",
+      "date_posted": "2026-12-06"
+    },
     {
       "id": "b4a594d8-2805-4893-9211-d7393daf91eb",
       "dedupe_key": "75885c4ca5af0cf53909a5cd",
@@ -242,94 +330,6 @@
       "location_or_type": "Worldwide",
       "hub_url": "https://dtp-global.github.io/jobs/consultant-ae-584de7df.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-consultant-ae-talkspace-1138587",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "94667e1b-abe1-4362-9bb8-81f70d78eee5",
-      "dedupe_key": "c62253171210f070150da389",
-      "title": "Account Executive, China",
-      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/account-executive-china-c6225317.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-china-everpure-1138593",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "e1cc1a21-d09d-416f-9d41-35f2a8dbc62a",
-      "dedupe_key": "2b6473c04132754e487f7ad8",
-      "title": "Senior Solutions Architect",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-solutions-architect-2b6473c0.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-solutions-architect-gitlab-1138592",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "1717ed54-8711-4bb5-9bdd-55fbec83ff25",
-      "dedupe_key": "df07dda7d1ab649d14d4dbb0",
-      "title": "Regional Sales Director, Growth (Germany)",
-      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/regional-sales-director-growth-germany-df07dda7.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-growth-germany-grafana-labs-1138591",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "9d4cc799-751d-4fad-b7f0-ea6efc83a31f",
-      "dedupe_key": "d86d8c4dbc95296b395726e3",
-      "title": "Strategic Account Executive, Financial Services - US West",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/strategic-account-executive-financial-services-us-west-d86d8c4d.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-financial-services-us-west-gitlab-1138590",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "72ece529-195b-4fff-88d3-21de1070523b",
-      "dedupe_key": "fd1a65358680c7b2df95f634",
-      "title": "Senior Client Partner App Dev, APAC",
-      "summary": "Reddit — Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-client-partner-app-dev-apac-fd1a6535.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-client-partner-app-dev-apac-reddit-1138589",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "3676887c-0c45-4e4c-bb22-e62b262183e4",
-      "dedupe_key": "1090e30bd31c1b16dd11991c",
-      "title": "Member Experience, Senior Operations Specialist (12-month Fixed-Term)",
-      "summary": "ÅURA — Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/member-experience-senior-operations-specialist-12-month-fixed-ter-1090e30b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "9ff659fa-cc41-4d48-b233-36e4961ff6fb",
-      "dedupe_key": "f3ef0e3cec08b580699ed877",
-      "title": "Consultant Engagement Manager",
-      "summary": "Talkspace — Our mission at Talkspace is to help people heal. To get there, we need exceptionally passionate, bright, and motivated people. Want to help over one million people receive quality mental healthcare? Come…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Worldwide",
-      "hub_url": "https://dtp-global.github.io/jobs/consultant-engagement-manager-f3ef0e3c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-consultant-engagement-manager-talkspace-1138586",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "bc168e25-bd95-4690-9d7e-bc944d8f564b",
-      "dedupe_key": "b59b9bf41363195c0ce2c3e0",
-      "title": "Senior Account Executive App Dev, APAC",
-      "summary": "Reddit — Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-account-executive-app-dev-apac-b59b9bf4.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585",
       "date_posted": "2026-12-06"
     }
   ]
