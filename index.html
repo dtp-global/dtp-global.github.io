@@ -204,12 +204,12 @@
 
     .quick-jump-row {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 8px;
       margin-bottom: 10px;
     }
 
-    @media (max-width: 520px) {
+    @media (max-width: 380px) {
       .quick-jump-row {
         grid-template-columns: 1fr;
       }
@@ -261,6 +261,29 @@
       background: rgba(88, 166, 255, 0.32);
     }
 
+    .rate-rain-nav-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      min-height: 42px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(210, 168, 255, 0.55);
+      background: linear-gradient(90deg, rgba(210, 168, 255, 0.16) 0%, rgba(88, 166, 255, 0.24) 100%);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .rate-rain-nav-btn:hover {
+      border-color: var(--sponsor-accent);
+      background: rgba(210, 168, 255, 0.28);
+    }
+
     .market-nav-btn {
       display: flex;
       align-items: center;
@@ -282,6 +305,13 @@
     .market-nav-btn:hover {
       border-color: var(--trending);
       background: rgba(240, 136, 62, 0.32);
+    }
+
+    #dtpIndicatorSection,
+    #dtpRateRainSection,
+    #bet9jaSlipSection,
+    #dtp-marketplace {
+      scroll-margin-top: 255px;
     }
 
     /* Editorial Lane Tabs */
@@ -1813,6 +1843,10 @@
         <a class="indicator-nav-btn" href="#dtpIndicatorSection">
           <span>📡</span>
           <span>DTP Indicator</span>
+        </a>
+        <a class="rate-rain-nav-btn" href="#dtpRateRainSection">
+          <span>🌦️💱</span>
+          <span>Rate &amp; Rain</span>
         </a>
         <a class="bet9ja-nav-btn" href="#bet9jaSlipSection">
           <span>⚽🔥</span>
