@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-06T07:31:49Z",
+  "updated_at": "2026-12-06T10:09:33Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "b9fe3efb-e34f-4af9-9980-abb118db5480",
+      "dedupe_key": "17db0d284f6b4929bcf532fe",
+      "title": "Managed Enterprise Account Executive - US (Remote)",
+      "summary": "AireSpring — Company Description Spectrotel and AireSpring have joined forces to create a leading managed network services platform, combining complementary expertise in connectivity, networking, security, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/managed-enterprise-account-executive-us-remote-17db0d28.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "52ae0bdb-dca3-4ba6-8f2b-a4ac6e494422",
+      "dedupe_key": "aec8a41dcd6adf680f0c30a5",
+      "title": "Account Executive, Enterprise and Direct Sales Development - US (Remote)",
+      "summary": "AireSpring — Company Description Spectrotel and AireSpring have joined forces to create a leading managed network services platform, combining complementary expertise in connectivity, networking, security, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/account-executive-enterprise-and-direct-sales-development-us-remo-aec8a41d.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "14d53cc8-980a-4a8f-8e13-9f524110c4d5",
+      "dedupe_key": "2337bd502810433e242ec292",
+      "title": "Manager, Solution Engineering (Acquisition)",
+      "summary": "Snowflake — At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/manager-solution-engineering-acquisition-2337bd50.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "c303acf5-3bae-456b-9b43-604231407859",
+      "dedupe_key": "2e58ef4b5b38c50427fd8ed4",
+      "title": "Security Lead (Remote - Europe)",
+      "summary": "EverAI — Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/security-lead-remote-europe-2e58ef4b.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "3445d900-57a8-430b-aefa-d028f9bfb57c",
+      "dedupe_key": "3e2dfb672df73c3baf922e56",
+      "title": "Head of Solutions Architecture - APJ",
+      "summary": "ClickHouse — ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company. We are seeking an experienced Solutions Architect Leader to continue to build, lead, and scale…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/head-of-solutions-architecture-apj-3e2dfb67.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-solutions-architecture-apj-clickhouse-1138605",
+      "date_posted": "2026-12-06"
+    },
     {
       "id": "815fe96a-2d98-4e00-9477-38da58bea156",
       "dedupe_key": "00f96e44bbfbf892bee04773",
@@ -135,17 +190,6 @@
       "date_posted": "2026-12-06"
     },
     {
-      "id": "3676887c-0c45-4e4c-bb22-e62b262183e4",
-      "dedupe_key": "1090e30bd31c1b16dd11991c",
-      "title": "Member Experience, Senior Operations Specialist (12-month Fixed-Term)",
-      "summary": "ÅURA — Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/member-experience-senior-operations-specialist-12-month-fixed-ter-1090e30b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
-      "date_posted": "2026-12-06"
-    },
-    {
       "id": "94667e1b-abe1-4362-9bb8-81f70d78eee5",
       "dedupe_key": "c62253171210f070150da389",
       "title": "Account Executive, China",
@@ -198,6 +242,17 @@
       "location_or_type": "Asia",
       "hub_url": "https://dtp-global.github.io/jobs/senior-client-partner-app-dev-apac-fd1a6535.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-client-partner-app-dev-apac-reddit-1138589",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "3676887c-0c45-4e4c-bb22-e62b262183e4",
+      "dedupe_key": "1090e30bd31c1b16dd11991c",
+      "title": "Member Experience, Senior Operations Specialist (12-month Fixed-Term)",
+      "summary": "ÅURA — Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/member-experience-senior-operations-specialist-12-month-fixed-ter-1090e30b.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
       "date_posted": "2026-12-06"
     },
     {
@@ -275,61 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/code-reviewer-golang-eb925d10.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "3bb14cd6-8a74-4426-93e3-69b15700068b",
-      "dedupe_key": "2c4a746b108b5abcffcbfb86",
-      "title": "Director of Content Strategy",
-      "summary": "WeVote — Headquarters: Remote URL: Help Shape How Millions of Voters Engage with Reliable Civic Information WeVote is a nonpartisan civic technology nonprofit dedicated to increasing voter participation through…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/director-of-content-strategy-2c4a746b.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/wevote-director-of-content-strategy?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "6ab855d4-e64d-4743-b5a7-b195247a1354",
-      "dedupe_key": "908684c621b5c3619851f320",
-      "title": "Director, GTM AI Engineering",
-      "summary": "Samsara — Headquarters: Remote - US Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/director-gtm-ai-engineering-908684c6.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/samsara-director-gtm-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "24db34f1-2e10-4c8a-b7eb-68431f56187b",
-      "dedupe_key": "4fff870f7a369ba911f8fb4e",
-      "title": "Head of Technology",
-      "summary": "Sanctuary Computer — Headquarters: New York City URL: We are hiring a Head of Technology for the garden3d creative collective, to lead engineering at Sanctuary Computer and garden3d in the era of agentic computer code…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/head-of-technology-4fff870f.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "8034d441-27f7-457e-9d7a-de13e0cf22bb",
-      "dedupe_key": "097ef696c4dbad10cf51591c",
-      "title": "Senior Data Engineers",
-      "summary": "Movement Labs — Headquarters: United States URL: Movement Labs is an incubator and consulting firm that uses technology, data, and experimentation to stop fascism and build progressive power. We help progressives win…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-data-engineers-097ef696.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-05"
-    },
-    {
-      "id": "576786f5-8803-442b-9a91-e58b5a968218",
-      "dedupe_key": "c8efee39b4151d39b9740ba8",
-      "title": "Membership Content Producer",
-      "summary": "Healthy Gamer — About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/membership-content-producer-c8efee39.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
       "date_posted": "2026-12-05"
     }
   ]
