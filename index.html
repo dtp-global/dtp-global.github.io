@@ -11,13 +11,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0b0f14" />
-  <meta name="description" content="DTP Global — Divine Thanksgiving and Praising. Real-time breaking news, live traffic & exact location sharing, live football scores across Nigeria, UK, US, Europe, Australia, and Global feeds, plus remote jobs, marketplace deals, and creator tools." />
+  <meta name="description" content="DTP Global — Divine Thanksgiving and Praising. Real-time breaking news, live traffic & exact location sharing, daily fuel/diesel & power/USSD quick-check, live football scores across Nigeria, UK, US, Europe, Australia, and Global feeds." />
   <link rel="canonical" href="https://dtp-global.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DTP Global" />
   <meta property="og:locale" content="en_NG" />
-  <meta property="og:title" content="DTP Global — Breaking News, Live Traffic &amp; Football" />
-  <meta property="og:description" content="DTP Global — Real-time regional and global breaking news, live road traffic & exact location sharing, live football scores, remote jobs, marketplace deals, and creator tools." />
+  <meta property="og:title" content="DTP Global — Breaking News, Live Traffic, Fuel &amp; Football" />
+  <meta property="og:description" content="DTP Global — Real-time regional and global breaking news, live road traffic & exact location sharing, daily fuel & power quick-check, live football scores, remote jobs, and marketplace deals." />
   <meta property="og:url" content="https://dtp-global.github.io/" />
   <meta property="og:image" content="https://dtp-global.github.io/logo.jpg" />
   <meta property="og:image:secure_url" content="https://dtp-global.github.io/logo.jpg" />
@@ -25,15 +25,15 @@
   <meta property="og:image:alt" content="DTP Global Breaking News, Live Scores &amp; Football" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://dtp-global.github.io/" />
-  <meta name="twitter:title" content="DTP Global — Breaking News, Live Traffic &amp; Football" />
-  <meta name="twitter:description" content="DTP Global — Real-time regional and global breaking news, live road traffic & exact location sharing, live football scores, remote jobs, marketplace deals, and creator tools." />
+  <meta name="twitter:title" content="DTP Global — Breaking News, Live Traffic, Fuel &amp; Football" />
+  <meta name="twitter:description" content="DTP Global — Real-time regional and global breaking news, live road traffic & exact location sharing, daily fuel & power quick-check, live football scores, remote jobs, and marketplace deals." />
   <meta name="twitter:image" content="https://dtp-global.github.io/logo.jpg" />
   <meta name="twitter:image:alt" content="DTP Global Breaking News, Live Scores &amp; Football" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/jpeg" href="./logo.jpg" />
   <link rel="apple-touch-icon" href="./logo.jpg" />
   <link rel="alternate" type="application/rss+xml" title="DTP Global RSS" href="./feed.xml" />
-  <title>DTP Global — Breaking News, Live Traffic &amp; Football</title>
+  <title>DTP Global — Breaking News, Live Traffic, Fuel &amp; Football</title>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -45,7 +45,7 @@
       "@type": "Organization",
       "name": "Divine Thanksgiving and Praising"
     },
-    "description": "Real-time breaking news, live road traffic & exact location sharing, trending topics, live football scores, remote jobs, marketplace deals, and creator tools."
+    "description": "Real-time breaking news, live road traffic & exact location sharing, daily fuel, power & carrier quick-check, live football scores, remote jobs, and marketplace deals."
   }
   </script>
   <style>
@@ -284,6 +284,29 @@
       background: rgba(248, 81, 73, 0.3);
     }
 
+    .utility-nav-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      min-height: 40px;
+      padding: 7px 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(253, 224, 71, 0.55);
+      background: linear-gradient(90deg, rgba(253, 224, 71, 0.16) 0%, rgba(240, 136, 62, 0.24) 100%);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .utility-nav-btn:hover {
+      border-color: var(--gold);
+      background: rgba(253, 224, 71, 0.28);
+    }
+
     .rate-rain-nav-btn {
       display: flex;
       align-items: center;
@@ -308,7 +331,6 @@
     }
 
     .market-nav-btn {
-      grid-column: 1 / -1;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -332,6 +354,7 @@
     }
 
     #dtpTrafficSection,
+    #dtpFuelPowerSection,
     #dtpIndicatorSection,
     #dtpRateRainSection,
     #bet9jaSlipSection,
@@ -625,6 +648,99 @@
       font-size: 0.74rem;
       font-weight: 800;
       white-space: nowrap;
+    }
+
+    /* DTP Fuel, Power & Carrier Quick-Check Card */
+    .dtp-fuel-card {
+      background: linear-gradient(180deg, #1d1a11 0%, var(--surface) 100%);
+      border: 1px solid rgba(253, 224, 71, 0.42);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.26);
+    }
+
+    .dtp-fuel-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .dtp-fuel-box {
+      background: var(--card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 9px 10px;
+    }
+
+    .dtp-fuel-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .dtp-fuel-input-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .dtp-fuel-input {
+      width: 100%;
+      min-height: 36px;
+      padding: 6px 9px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 800;
+    }
+
+    .dtp-fuel-unit {
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--gold);
+      white-space: nowrap;
+    }
+
+    .dtp-ussd-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 7px;
+      margin-top: 8px;
+    }
+
+    .dtp-ussd-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      min-height: 38px;
+      padding: 7px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .dtp-ussd-btn:hover {
+      border-color: var(--gold);
+      background: var(--card-elevated);
+    }
+
+    .dtp-ussd-code {
+      font-weight: 900;
+      color: var(--gold);
+      font-size: 0.76rem;
     }
 
     /* DTP Indicator Card */
@@ -2073,6 +2189,10 @@
           <span>🚦📍</span>
           <span>Live Traffic</span>
         </a>
+        <a class="utility-nav-btn" href="#dtpFuelPowerSection">
+          <span>⛽⚡</span>
+          <span>Fuel &amp; Power</span>
+        </a>
         <a class="indicator-nav-btn" href="#dtpIndicatorSection">
           <span>📡</span>
           <span>DTP Indicator</span>
@@ -2183,6 +2303,88 @@
 
       <div class="dtp-ind-note" style="margin-top:8px;margin-bottom:0;">
         Tap <strong>Pin My Exact GPS Location</strong> to lock your live coordinates on the map, then tap <strong>Share Exact Location</strong> to send a direct Google Maps + DTP live pin link to anyone.
+      </div>
+    </section>
+
+    <!-- DTP Daily Fuel, Diesel, Power & Carrier Quick-Check (All Regions) -->
+    <section id="dtpFuelPowerSection" class="dtp-fuel-card" aria-label="DTP Fuel, Diesel, Power and Carrier Quick-Check">
+      <div class="dtp-ind-head">
+        <span class="dtp-ind-title">⛽⚡📱 DTP FUEL, POWER &amp; CARRIER QUICK-CHECK</span>
+        <span id="dtpPowerStatusPill" class="dtp-ind-clock">Checking Grid / TOU…</span>
+      </div>
+      <div class="dtp-ind-sub">
+        Daily fuel &amp; diesel trip calculator, electricity unit/peak estimator, and one-tap carrier codes for your region.
+      </div>
+
+      <div style="margin-bottom:10px;">
+        <select id="dtpUtilityRegionSelect" class="dtp-ind-select" style="width:100%;" aria-label="Select Country or Region for Fuel and Power">
+          <option value="NG">🇳🇬 Nigeria (₦/L • Band A–E Prepaid • MTN/Airtel/Glo)</option>
+          <option value="UK">🇬🇧 United Kingdom (p/L • Off-Peak TOU • EE/Vodafone/O2/Three)</option>
+          <option value="US">🇺🇸 United States ($/gal • TOU Peak • AT&amp;T/T-Mobile/Verizon)</option>
+          <option value="EU">🇪🇺 Europe (€/L • Eco-Tariff • Telekom/Vodafone/Orange)</option>
+          <option value="AU">🇦🇺 Australia (¢/L • Solar/Off-Peak • Telstra/Optus/Vodafone)</option>
+        </select>
+      </div>
+
+      <!-- Fuel Type & Custom Pump Price + Distance/Volume -->
+      <div class="dtp-fuel-grid">
+        <div class="dtp-fuel-box">
+          <label for="dtpFuelTypeSelect" class="dtp-fuel-label">Fuel Grade &amp; Pump Price</label>
+          <div class="dtp-fuel-input-row" style="margin-bottom:6px;">
+            <select id="dtpFuelTypeSelect" class="dtp-ind-select" style="width:100%;min-height:34px;padding:4px 8px;">
+              <option value="petrol">Petrol / Unleaded</option>
+              <option value="diesel">Diesel / AGO</option>
+            </select>
+          </div>
+          <div class="dtp-fuel-input-row">
+            <input id="dtpFuelPriceInput" type="number" inputmode="decimal" step="any" min="0" class="dtp-fuel-input" />
+            <span id="dtpFuelPriceUnit" class="dtp-fuel-unit">₦/L</span>
+          </div>
+        </div>
+
+        <div class="dtp-fuel-box">
+          <label for="dtpTripDistInput" id="dtpTripDistLabel" class="dtp-fuel-label">Trip Distance (km)</label>
+          <div class="dtp-fuel-input-row" style="margin-bottom:6px;">
+            <input id="dtpTripDistInput" type="number" inputmode="decimal" step="any" min="0" value="40" class="dtp-fuel-input" />
+            <span id="dtpTripDistUnit" class="dtp-fuel-unit">km</span>
+          </div>
+          <div style="font-size:0.74rem;color:var(--secondary);">
+            Est. Trip Cost: <strong id="dtpTripCostResult" style="color:var(--accent);font-size:0.88rem;">--</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Power / Electricity Unit & Tariff Estimator -->
+      <div class="dtp-fuel-grid">
+        <div class="dtp-fuel-box">
+          <label for="dtpPowerSpendInput" id="dtpPowerSpendLabel" class="dtp-fuel-label">Electricity Top-Up / Spend</label>
+          <div class="dtp-fuel-input-row">
+            <input id="dtpPowerSpendInput" type="number" inputmode="decimal" step="any" min="0" value="5000" class="dtp-fuel-input" />
+            <span id="dtpPowerCurrencyUnit" class="dtp-fuel-unit">₦</span>
+          </div>
+        </div>
+
+        <div class="dtp-fuel-box">
+          <label for="dtpPowerTierSelect" id="dtpPowerTierLabel" class="dtp-fuel-label">Tariff Band / Rate Tier</label>
+          <select id="dtpPowerTierSelect" class="dtp-ind-select" style="width:100%;min-height:36px;padding:5px 8px;margin-bottom:4px;"></select>
+          <div style="font-size:0.74rem;color:var(--secondary);">
+            Est. Power: <strong id="dtpPowerKwhResult" style="color:var(--gold);font-size:0.88rem;">-- kWh</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- One-Tap Carrier USSD / Shortcode Quick-Actions -->
+      <div style="margin-top:8px;">
+        <div id="dtpCarrierHeading" style="font-size:0.74rem;font-weight:800;color:var(--secondary);margin-bottom:4px;">
+          📱 One-Tap Mobile Carrier &amp; USSD Quick-Codes
+        </div>
+        <div id="dtpUssdGrid" class="dtp-ussd-grid"></div>
+      </div>
+
+      <div style="display:flex;gap:8px;margin-top:10px;">
+        <button id="dtpShareUtilityBtn" type="button" class="dtp-share-app-btn" style="width:100%;">
+          📤 Share Today's Fuel &amp; Power Summary
+        </button>
       </div>
     </section>
 
@@ -2400,7 +2602,7 @@
         <div class="pwa-install-meta">
           <span class="pwa-install-badge">Official Web App • Free</span>
           <div class="pwa-install-title">DTP Global — Live Scores &amp; News</div>
-          <div class="pwa-install-sub">Instant goal alerts, live traffic &amp; location sharing, breaking news &amp; jobs on your home screen.</div>
+          <div class="pwa-install-sub">Instant goal alerts, live traffic &amp; location sharing, fuel &amp; power quick-check, breaking news &amp; jobs.</div>
         </div>
         <button id="pwaDismissBtn" type="button" aria-label="Close" class="pwa-dismiss-btn">✕</button>
       </div>
@@ -2523,7 +2725,7 @@
   </div>
 
   <script>
-    const SW_VERSION = "v6";
+    const SW_VERSION = "v7";
     const SITE_BASE_URL = "https://dtp-global.github.io";
 
     const CONFIG = {
@@ -3182,8 +3384,337 @@
         renderTrafficHub();
       });
 
+      window.__syncTrafficRegion = function(regCode) {
+        const mapReg = { NG: "lagos", UK: "london", US: "nyc", EU: "berlin", AU: "sydney" };
+        if (mapReg[regCode] && !pinnedLocation) {
+          hubSelect.value = mapReg[regCode];
+          renderTrafficHub();
+        }
+      };
+
       renderTrafficHub();
       setInterval(renderTrafficHub, 60000);
+    })();
+
+    /* DTP Fuel, Diesel, Power & Carrier Quick-Check Engine (All Regions) */
+    (function initDtpFuelPowerUtility() {
+      const regionSelect = document.getElementById("dtpUtilityRegionSelect");
+      const fuelTypeSelect = document.getElementById("dtpFuelTypeSelect");
+      const fuelPriceInput = document.getElementById("dtpFuelPriceInput");
+      const fuelPriceUnit = document.getElementById("dtpFuelPriceUnit");
+      const tripDistLabel = document.getElementById("dtpTripDistLabel");
+      const tripDistInput = document.getElementById("dtpTripDistInput");
+      const tripDistUnit = document.getElementById("dtpTripDistUnit");
+      const tripCostResult = document.getElementById("dtpTripCostResult");
+      const powerSpendLabel = document.getElementById("dtpPowerSpendLabel");
+      const powerSpendInput = document.getElementById("dtpPowerSpendInput");
+      const powerCurrencyUnit = document.getElementById("dtpPowerCurrencyUnit");
+      const powerTierSelect = document.getElementById("dtpPowerTierSelect");
+      const powerKwhResult = document.getElementById("dtpPowerKwhResult");
+      const powerStatusPill = document.getElementById("dtpPowerStatusPill");
+      const carrierHeading = document.getElementById("dtpCarrierHeading");
+      const ussdGrid = document.getElementById("dtpUssdGrid");
+      const shareUtilityBtn = document.getElementById("dtpShareUtilityBtn");
+
+      if (!regionSelect || !fuelPriceInput || !tripDistInput || !powerSpendInput || !ussdGrid) return;
+
+      const UTILITY_PROFILES = {
+        NG: {
+          label: "Nigeria",
+          tz: "Africa/Lagos",
+          currency: "₦",
+          petrolDefault: 920,
+          dieselDefault: 1180,
+          priceUnit: "₦/L",
+          priceDivisor: 1,
+          distUnit: "km",
+          distDefault: 40,
+          efficiency: 11.5, // km per liter
+          powerDefault: 5000,
+          offPeakHours: [23, 0, 1, 2, 3, 4, 5],
+          tiers: [
+            { label: "Band A (20h+ • ~₦209.5/kWh)", rate: 209.5 },
+            { label: "Band B (16–20h • ~₦68/kWh)", rate: 68.0 },
+            { label: "Band C (12–16h • ~₦56/kWh)", rate: 56.0 },
+            { label: "Band D/E (~₦42/kWh)", rate: 42.0 }
+          ],
+          carrierTitle: "📱 Nigeria One-Tap USSD & Carrier Codes",
+          codes: [
+            { name: "Buy Data Plans", code: "*312#", dial: "tel:*312%23" },
+            { name: "Check Data Balance", code: "*323#", dial: "tel:*323%23" },
+            { name: "Airtime Balance", code: "*310#", dial: "tel:*310%23" },
+            { name: "Phone IMEI Check", code: "*#06#", dial: "tel:*%2306%23" }
+          ]
+        },
+        UK: {
+          label: "United Kingdom",
+          tz: "Europe/London",
+          currency: "£",
+          petrolDefault: 138.5,
+          dieselDefault: 145.0,
+          priceUnit: "p/L",
+          priceDivisor: 100, // pence to £
+          distUnit: "miles",
+          distDefault: 30,
+          efficiency: 8.8, // miles per liter (~40 MPG UK)
+          powerDefault: 20,
+          offPeakHours: [0, 1, 2, 3, 4, 5, 6],
+          tiers: [
+            { label: "Standard Cap (~24.5p/kWh)", rate: 0.245 },
+            { label: "Off-Peak / EV Night (~8.5p/kWh)", rate: 0.085 },
+            { label: "Peak Evening Rate (~34.0p/kWh)", rate: 0.34 }
+          ],
+          carrierTitle: "📱 UK Carrier Switching & Quick Codes",
+          codes: [
+            { name: "Get PAC Code (Switch)", code: "65075", dial: "sms:65075?body=PAC" },
+            { name: "Get STAC Code (Cancel)", code: "75075", dial: "sms:75075?body=STAC" },
+            { name: "Bill / Plan Info", code: "85075", dial: "sms:85075?body=INFO" },
+            { name: "Phone IMEI Check", code: "*#06#", dial: "tel:*%2306%23" }
+          ]
+        },
+        US: {
+          label: "United States",
+          tz: "America/New_York",
+          currency: "$",
+          petrolDefault: 3.18,
+          dieselDefault: 3.65,
+          priceUnit: "$/gal",
+          priceDivisor: 1,
+          distUnit: "miles",
+          distDefault: 35,
+          efficiency: 26.0, // miles per gallon
+          powerDefault: 25,
+          offPeakHours: [21, 22, 23, 0, 1, 2, 3, 4, 5, 6],
+          tiers: [
+            { label: "US Avg Residential (~$0.17/kWh)", rate: 0.17 },
+            { label: "Off-Peak TOU Night (~$0.11/kWh)", rate: 0.11 },
+            { label: "Peak Afternoon TOU (~$0.32/kWh)", rate: 0.32 }
+          ],
+          carrierTitle: "📱 US Carrier Balance & Dial Shortcuts",
+          codes: [
+            { name: "Check Data Usage", code: "*DATA#", dial: "tel:*3282%23" },
+            { name: "Account Balance", code: "*BAL#", dial: "tel:*225%23" },
+            { name: "Call Forwarding Check", code: "*#21#", dial: "tel:*%2321%23" },
+            { name: "Phone IMEI Check", code: "*#06#", dial: "tel:*%2306%23" }
+          ]
+        },
+        EU: {
+          label: "Europe",
+          tz: "Europe/Berlin",
+          currency: "€",
+          petrolDefault: 1.72,
+          dieselDefault: 1.61,
+          priceUnit: "€/L",
+          priceDivisor: 1,
+          distUnit: "km",
+          distDefault: 45,
+          efficiency: 15.5, // km per liter
+          powerDefault: 20,
+          offPeakHours: [22, 23, 0, 1, 2, 3, 4, 5, 6],
+          tiers: [
+            { label: "EU Avg Household (~€0.29/kWh)", rate: 0.29 },
+            { label: "Night Eco-Tariff (~€0.18/kWh)", rate: 0.18 },
+            { label: "Peak Daytime (~€0.38/kWh)", rate: 0.38 }
+          ],
+          carrierTitle: "📱 Europe Carrier & Roaming Quick Codes",
+          codes: [
+            { name: "Prepaid Balance", code: "*100#", dial: "tel:*100%23" },
+            { name: "Top-Up / Data Status", code: "*101#", dial: "tel:*101%23" },
+            { name: "EU Emergency Line", code: "112", dial: "tel:112" },
+            { name: "Phone IMEI Check", code: "*#06#", dial: "tel:*%2306%23" }
+          ]
+        },
+        AU: {
+          label: "Australia",
+          tz: "Australia/Sydney",
+          currency: "A$",
+          petrolDefault: 184.5,
+          dieselDefault: 188.0,
+          priceUnit: "¢/L",
+          priceDivisor: 100, // cents to A$
+          distUnit: "km",
+          distDefault: 45,
+          efficiency: 13.5, // km per liter
+          powerDefault: 25,
+          offPeakHours: [22, 23, 0, 1, 2, 3, 4, 5, 6, 11, 12, 13, 14],
+          tiers: [
+            { label: "Standard Flat Rate (~31¢/kWh)", rate: 0.31 },
+            { label: "Solar Sponge / Off-Peak (~15¢/kWh)", rate: 0.15 },
+            { label: "Evening Peak TOU (~48¢/kWh)", rate: 0.48 }
+          ],
+          carrierTitle: "📱 Australia Carrier & Balance Shortcuts",
+          codes: [
+            { name: "Telstra / Carrier Self-Care", code: "#100#", dial: "tel:%23100%23" },
+            { name: "Check Own Number", code: "*#100#", dial: "tel:*%23100%23" },
+            { name: "AU Emergency Triple Zero", code: "000", dial: "tel:000" },
+            { name: "Phone IMEI Check", code: "*#06#", dial: "tel:*%2306%23" }
+          ]
+        }
+      };
+
+      const STORAGE_KEY = "dtp_utility_custom_prices_v1";
+      let savedOverrides = {};
+      try {
+        savedOverrides = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      } catch {}
+
+      function saveOverrides() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(savedOverrides));
+        } catch {}
+      }
+
+      function getRegionHour(tz) {
+        try {
+          const parts = new Intl.DateTimeFormat("en-US", {
+            timeZone: tz,
+            hour: "2-digit",
+            hour12: false
+          }).formatToParts(new Date());
+          return Number(parts.find((p) => p.type === "hour")?.value || "12") % 24;
+        } catch {
+          return new Date().getHours();
+        }
+      }
+
+      function applyProfileDefaults(regCode) {
+        const prof = UTILITY_PROFILES[regCode] || UTILITY_PROFILES.NG;
+        const fuelGrade = fuelTypeSelect.value || "petrol";
+        const overrideKey = `${regCode}_${fuelGrade}`;
+        const defaultPump = fuelGrade === "diesel" ? prof.dieselDefault : prof.petrolDefault;
+
+        fuelPriceInput.value = savedOverrides[overrideKey] !== undefined ? savedOverrides[overrideKey] : defaultPump;
+        fuelPriceUnit.textContent = prof.priceUnit;
+        tripDistLabel.textContent = `Trip Distance (${prof.distUnit})`;
+        tripDistInput.value = prof.distDefault;
+        tripDistUnit.textContent = prof.distUnit;
+
+        powerSpendLabel.textContent = `Electricity Top-Up (${prof.currency})`;
+        powerSpendInput.value = prof.powerDefault;
+        powerCurrencyUnit.textContent = prof.currency;
+
+        powerTierSelect.innerHTML = prof.tiers
+          .map((t, idx) => `<option value="${idx}">${escapeHtml(t.label)}</option>`)
+          .join("");
+
+        carrierHeading.textContent = prof.carrierTitle;
+        ussdGrid.innerHTML = prof.codes
+          .map((item) => `
+            <a class="dtp-ussd-btn" href="${escapeHtml(item.dial)}" onclick="trackEvent('dtp_ussd_tap', { code: '${escapeJs(item.code)}', region: '${escapeJs(regCode)}' })">
+              <span>${escapeHtml(item.name)}</span>
+              <span class="dtp-ussd-code">${escapeHtml(item.code)}</span>
+            </a>
+          `)
+          .join("");
+      }
+
+      function recalculateUtility() {
+        const regCode = regionSelect.value || "NG";
+        const prof = UTILITY_PROFILES[regCode] || UTILITY_PROFILES.NG;
+
+        const rawPrice = parseFloat(fuelPriceInput.value);
+        const rawDist = parseFloat(tripDistInput.value);
+        const price = Number.isFinite(rawPrice) && rawPrice >= 0 ? rawPrice : 0;
+        const dist = Number.isFinite(rawDist) && rawDist >= 0 ? rawDist : 0;
+
+        const volumeNeeded = dist / prof.efficiency;
+        const totalFuelCost = (volumeNeeded * price) / prof.priceDivisor;
+        const volUnit = prof.distUnit === "miles" && regCode === "US" ? "gal" : "L";
+
+        tripCostResult.textContent = `${prof.currency}${totalFuelCost.toLocaleString(undefined, {
+          minimumFractionDigits: 2,
+          maximumFractionDigits: 2
+        })} (~${volumeNeeded.toFixed(1)} ${volUnit})`;
+
+        const rawSpend = parseFloat(powerSpendInput.value);
+        const spend = Number.isFinite(rawSpend) && rawSpend >= 0 ? rawSpend : 0;
+        const tierIdx = Number(powerTierSelect.value) || 0;
+        const tierObj = prof.tiers[tierIdx] || prof.tiers[0];
+        const kwh = tierObj.rate > 0 ? spend / tierObj.rate : 0;
+
+        powerKwhResult.textContent = `${kwh.toLocaleString(undefined, {
+          minimumFractionDigits: 1,
+          maximumFractionDigits: 1
+        })} kWh`;
+
+        const localHr = getRegionHour(prof.tz);
+        const isOffPeak = prof.offPeakHours.includes(localHr);
+        if (powerStatusPill) {
+          powerStatusPill.textContent = isOffPeak
+            ? `⚡ Off-Peak Window (${String(localHr).padStart(2, "0")}:00)`
+            : `⚡ Peak Grid Hours (${String(localHr).padStart(2, "0")}:00)`;
+          powerStatusPill.style.color = isOffPeak ? "var(--accent)" : "var(--gold)";
+        }
+      }
+
+      if (UTILITY_PROFILES[activeRegion]) {
+        regionSelect.value = activeRegion;
+      }
+
+      regionSelect.addEventListener("change", () => {
+        applyProfileDefaults(regionSelect.value);
+        recalculateUtility();
+      });
+
+      fuelTypeSelect.addEventListener("change", () => {
+        applyProfileDefaults(regionSelect.value);
+        recalculateUtility();
+      });
+
+      fuelPriceInput.addEventListener("input", () => {
+        const regCode = regionSelect.value || "NG";
+        const fuelGrade = fuelTypeSelect.value || "petrol";
+        const val = parseFloat(fuelPriceInput.value);
+        if (Number.isFinite(val) && val > 0) {
+          savedOverrides[`${regCode}_${fuelGrade}`] = val;
+          saveOverrides();
+        }
+        recalculateUtility();
+      });
+
+      tripDistInput.addEventListener("input", recalculateUtility);
+      powerSpendInput.addEventListener("input", recalculateUtility);
+      powerTierSelect.addEventListener("change", recalculateUtility);
+
+      if (shareUtilityBtn) {
+        shareUtilityBtn.addEventListener("click", async () => {
+          const regCode = regionSelect.value || "NG";
+          const prof = UTILITY_PROFILES[regCode] || UTILITY_PROFILES.NG;
+          const gradeLabel = fuelTypeSelect.value === "diesel" ? "Diesel" : "Petrol";
+          const summaryText = `⛽⚡ DTP ${prof.label} Daily Check:\n• ${gradeLabel}: ${fuelPriceInput.value} ${prof.priceUnit}\n• ${tripDistInput.value} ${prof.distUnit} Trip Est: ${tripCostResult.textContent}\n• ${prof.currency}${powerSpendInput.value} Power Est: ${powerKwhResult.textContent}\nCheck yours live on DTP Global: ${SITE_BASE_URL}/#dtpFuelPowerSection`;
+
+          if (navigator.share) {
+            try {
+              await navigator.share({
+                title: `DTP ${prof.label} Fuel & Power Check`,
+                text: summaryText,
+                url: `${SITE_BASE_URL}/#dtpFuelPowerSection`
+              });
+              return;
+            } catch (err) {
+              if (err && err.name === "AbortError") return;
+            }
+          }
+
+          try {
+            await navigator.clipboard.writeText(summaryText);
+            showToast("Fuel & Power summary copied!");
+          } catch {
+            alert(summaryText);
+          }
+        });
+      }
+
+      window.__syncUtilityRegion = function(regCode) {
+        if (UTILITY_PROFILES[regCode]) {
+          regionSelect.value = regCode;
+          applyProfileDefaults(regCode);
+          recalculateUtility();
+        }
+      };
+
+      applyProfileDefaults(regionSelect.value);
+      recalculateUtility();
     })();
 
     /* DTP Indicator Engine (X, Facebook, LinkedIn & WhatsApp — Global Timezone + Day/Hour) */
@@ -4881,6 +5412,8 @@
         localStorage.setItem(CONFIG.REGION_STORAGE_KEY, activeRegion);
         if (activeRegion !== "ALL" && REGION_BADGE_MAP[activeRegion]) {
           composerRegion.value = activeRegion;
+          if (typeof window.__syncTrafficRegion === "function") window.__syncTrafficRegion(activeRegion);
+          if (typeof window.__syncUtilityRegion === "function") window.__syncUtilityRegion(activeRegion);
         }
         syncRegionPills();
         renderTimeline();
