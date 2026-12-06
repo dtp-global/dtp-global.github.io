@@ -1,0 +1,32 @@
+name: Sync DTP Fuel & Power Rates
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-fuel-power:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Fuel & Power Rate Updater
+        run: python scripts/update_fuel_power.py
+
+      - name: Commit updated JSON if changed
+        run: |
+          git config user.name "dtp-energy-bot"
+          git config user.email "bot@dtp-global.github.io"
+          git add data/fuel_power_rates.json
+          git diff --staged --quiet || git commit -m "chore: auto-sync daily fuel & power rates"
+          git push
