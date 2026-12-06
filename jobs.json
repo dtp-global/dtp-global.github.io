@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-06T19:13:42Z",
+  "updated_at": "2026-12-06T22:03:23Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "db344983-a203-43ad-87d7-e7389b907c29",
+      "dedupe_key": "fc49514da5a4f9b325a74f03",
+      "title": "AI Creative Engineer (Social Media)",
+      "summary": "Elvoro — Headquarters: Elvoro URL: Python AI Creative Engineer (Social Media) – Elvoro Ltd Engagement: Project-based contract with planned expansion to Full-time Location: Remote, Worldwide Compensation: To be agreed…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/ai-creative-engineer-social-media-fc49514d.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "date_posted": "2026-12-06"
+    },
     {
       "id": "0088f99b-48e3-4ff6-8051-3a5a4be3dd6a",
       "dedupe_key": "be611c8d67c998187469c736",
@@ -22,6 +33,17 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/engagement-services-manager-e741de65.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/samsara-engagement-services-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "8d2d21c2-6f48-44d4-8bb8-25982b74eb72",
+      "dedupe_key": "826c6878e49cd6fd6c617f63",
+      "title": "Training Specialist/Healthcare Education Trainer (Remote Opportunity)",
+      "summary": "Mind Computing — Mind Computing is seeking a full-time and 100% remote Trainer (Healthcare Education & Training Specialist) to support a project with the Department of Veterans Affairs (VA). The ideal candidate will…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/training-specialist-healthcare-education-trainer-remote-opportuni-826c6878.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625",
       "date_posted": "2026-12-06"
     },
     {
@@ -58,14 +80,14 @@
       "date_posted": "2026-12-06"
     },
     {
-      "id": "8d2d21c2-6f48-44d4-8bb8-25982b74eb72",
-      "dedupe_key": "826c6878e49cd6fd6c617f63",
-      "title": "Training Specialist/Healthcare Education Trainer (Remote Opportunity)",
-      "summary": "Mind Computing — Mind Computing is seeking a full-time and 100% remote Trainer (Healthcare Education & Training Specialist) to support a project with the Department of Veterans Affairs (VA). The ideal candidate will…",
+      "id": "a4dbdcb3-4bc3-4349-860d-4f9fb05b64b1",
+      "dedupe_key": "de2e9718f7185039fbe4635b",
+      "title": "QA Lead, AI Quality Engineering",
+      "summary": "Urrly — QA Lead, AI Quality Engineering Build the test infrastructure behind complex AI-driven workflows. This full-time, hands-on lead role is for an engineering-minded SDET who can design reusable CI test harnesses…",
       "source_name": "RemoteOK",
       "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/training-specialist-healthcare-education-trainer-remote-opportuni-826c6878.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625",
+      "hub_url": "https://dtp-global.github.io/jobs/qa-lead-ai-quality-engineering-de2e9718.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
       "date_posted": "2026-12-06"
     },
     {
@@ -99,17 +121,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/saas-onboarding-coordinator-north-america-6c793861.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "a4dbdcb3-4bc3-4349-860d-4f9fb05b64b1",
-      "dedupe_key": "de2e9718f7185039fbe4635b",
-      "title": "QA Lead, AI Quality Engineering",
-      "summary": "Urrly — QA Lead, AI Quality Engineering Build the test infrastructure behind complex AI-driven workflows. This full-time, hands-on lead role is for an engineering-minded SDET who can design reusable CI test harnesses…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/qa-lead-ai-quality-engineering-de2e9718.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
       "date_posted": "2026-12-06"
     },
     {
@@ -179,17 +190,6 @@
       "date_posted": "2026-12-06"
     },
     {
-      "id": "52ae0bdb-dca3-4ba6-8f2b-a4ac6e494422",
-      "dedupe_key": "aec8a41dcd6adf680f0c30a5",
-      "title": "Account Executive, Enterprise and Direct Sales Development - US (Remote)",
-      "summary": "AireSpring — Company Description Spectrotel and AireSpring have joined forces to create a leading managed network services platform, combining complementary expertise in connectivity, networking, security, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/account-executive-enterprise-and-direct-sales-development-us-remo-aec8a41d.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610",
-      "date_posted": "2026-12-06"
-    },
-    {
       "id": "c303acf5-3bae-456b-9b43-604231407859",
       "dedupe_key": "2e58ef4b5b38c50427fd8ed4",
       "title": "Security Lead (Remote - Europe)",
@@ -198,6 +198,17 @@
       "location_or_type": "Europe",
       "hub_url": "https://dtp-global.github.io/jobs/security-lead-remote-europe-2e58ef4b.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "52ae0bdb-dca3-4ba6-8f2b-a4ac6e494422",
+      "dedupe_key": "aec8a41dcd6adf680f0c30a5",
+      "title": "Account Executive, Enterprise and Direct Sales Development - US (Remote)",
+      "summary": "AireSpring — Company Description Spectrotel and AireSpring have joined forces to create a leading managed network services platform, combining complementary expertise in connectivity, networking, security, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/account-executive-enterprise-and-direct-sales-development-us-remo-aec8a41d.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610",
       "date_posted": "2026-12-06"
     },
     {
@@ -319,17 +330,6 @@
       "location_or_type": "Latin America",
       "hub_url": "https://dtp-global.github.io/jobs/account-executive-brazil-mid-market-11aef33f.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-brazil-mid-market-elevenlabs-1138598",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "b8da9462-6f1a-423e-87b1-5caed9431420",
-      "dedupe_key": "2753fd08ab256c60bfef8afa",
-      "title": "Enablement Consultant",
-      "summary": "Samsara — Headquarters: Remote - Mexico Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/enablement-consultant-2753fd08.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/samsara-enablement-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "date_posted": "2026-12-06"
     }
   ]
