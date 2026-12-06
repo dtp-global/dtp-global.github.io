@@ -2732,6 +2732,7 @@
       LOGO_URL: "./logo.jpg",
       SMART_SLIP_JSON_URL: "./data/smart_combo_slip.json",
       TEMU_PRODUCTS_JSON_URL: "./data/temu_products.json",
+      FUEL_POWER_JSON_URL: "./data/fuel_power_rates.json",
       TEMU_DEFAULT_LINK: "https://temu.to/k/earc11ebo1j",
       TEMU_DEFAULT_CODE: "alf241562",
       SUPABASE_URL: "https://pzaavnfswisvosgdfbgl.supabase.co",
@@ -3423,13 +3424,13 @@
           label: "Nigeria",
           tz: "Africa/Lagos",
           currency: "₦",
-          petrolDefault: 920,
-          dieselDefault: 1180,
+          petrolDefault: 1350,
+          dieselDefault: 1650,
           priceUnit: "₦/L",
           priceDivisor: 1,
           distUnit: "km",
           distDefault: 40,
-          efficiency: 11.5, // km per liter
+          efficiency: 11.5,
           powerDefault: 5000,
           offPeakHours: [23, 0, 1, 2, 3, 4, 5],
           tiers: [
@@ -3450,13 +3451,13 @@
           label: "United Kingdom",
           tz: "Europe/London",
           currency: "£",
-          petrolDefault: 138.5,
-          dieselDefault: 145.0,
+          petrolDefault: 149.5,
+          dieselDefault: 178.0,
           priceUnit: "p/L",
-          priceDivisor: 100, // pence to £
+          priceDivisor: 100,
           distUnit: "miles",
           distDefault: 30,
-          efficiency: 8.8, // miles per liter (~40 MPG UK)
+          efficiency: 8.8,
           powerDefault: 20,
           offPeakHours: [0, 1, 2, 3, 4, 5, 6],
           tiers: [
@@ -3476,19 +3477,19 @@
           label: "United States",
           tz: "America/New_York",
           currency: "$",
-          petrolDefault: 3.18,
-          dieselDefault: 3.65,
+          petrolDefault: 3.82,
+          dieselDefault: 5.49,
           priceUnit: "$/gal",
           priceDivisor: 1,
           distUnit: "miles",
           distDefault: 35,
-          efficiency: 26.0, // miles per gallon
+          efficiency: 26.0,
           powerDefault: 25,
           offPeakHours: [21, 22, 23, 0, 1, 2, 3, 4, 5, 6],
           tiers: [
-            { label: "US Avg Residential (~$0.17/kWh)", rate: 0.17 },
-            { label: "Off-Peak TOU Night (~$0.11/kWh)", rate: 0.11 },
-            { label: "Peak Afternoon TOU (~$0.32/kWh)", rate: 0.32 }
+            { label: "US Avg Residential (~$0.20/kWh)", rate: 0.203 },
+            { label: "Off-Peak TOU Night (~$0.12/kWh)", rate: 0.12 },
+            { label: "Peak Afternoon TOU (~$0.34/kWh)", rate: 0.34 }
           ],
           carrierTitle: "📱 US Carrier Balance & Dial Shortcuts",
           codes: [
@@ -3502,13 +3503,13 @@
           label: "Europe",
           tz: "Europe/Berlin",
           currency: "€",
-          petrolDefault: 1.72,
-          dieselDefault: 1.61,
+          petrolDefault: 1.82,
+          dieselDefault: 1.95,
           priceUnit: "€/L",
           priceDivisor: 1,
           distUnit: "km",
           distDefault: 45,
-          efficiency: 15.5, // km per liter
+          efficiency: 15.5,
           powerDefault: 20,
           offPeakHours: [22, 23, 0, 1, 2, 3, 4, 5, 6],
           tiers: [
@@ -3528,13 +3529,13 @@
           label: "Australia",
           tz: "Australia/Sydney",
           currency: "A$",
-          petrolDefault: 184.5,
-          dieselDefault: 188.0,
+          petrolDefault: 192.0,
+          dieselDefault: 205.0,
           priceUnit: "¢/L",
-          priceDivisor: 100, // cents to A$
+          priceDivisor: 100,
           distUnit: "km",
           distDefault: 45,
-          efficiency: 13.5, // km per liter
+          efficiency: 13.5,
           powerDefault: 25,
           offPeakHours: [22, 23, 0, 1, 2, 3, 4, 5, 6, 11, 12, 13, 14],
           tiers: [
@@ -3715,6 +3716,28 @@
 
       applyProfileDefaults(regionSelect.value);
       recalculateUtility();
+
+      (async function syncAutomatedFuelRates() {
+        try {
+          const res = await fetch(`${CONFIG.FUEL_POWER_JSON_URL}?t=${Date.now()}`, { cache: "no-store" });
+          if (!res.ok) return;
+          const data = await res.json();
+          if (!data || !data.regions) return;
+
+          Object.keys(data.regions).forEach((code) => {
+            if (UTILITY_PROFILES[code]) {
+              const incoming = data.regions[code];
+              if (typeof incoming.petrolDefault === "number") UTILITY_PROFILES[code].petrolDefault = incoming.petrolDefault;
+              if (typeof incoming.dieselDefault === "number") UTILITY_PROFILES[code].dieselDefault = incoming.dieselDefault;
+              if (Array.isArray(incoming.presets) && incoming.presets.length) UTILITY_PROFILES[code].presets = incoming.presets;
+              if (Array.isArray(incoming.tiers) && incoming.tiers.length) UTILITY_PROFILES[code].tiers = incoming.tiers;
+            }
+          });
+
+          applyProfileDefaults(regionSelect.value);
+          recalculateUtility();
+        } catch {}
+      })();
     })();
 
     /* DTP Indicator Engine (X, Facebook, LinkedIn & WhatsApp — Global Timezone + Day/Hour) */
