@@ -1,0 +1,78 @@
+{
+  "updated_at": "2026-12-06 18:00 WAT",
+  "source": "DTP Automated Daily Energy & Pump Sync",
+  "regions": {
+    "NG": {
+      "petrolDefault": 1350,
+      "dieselDefault": 1650,
+      "presets": [
+        { "label": "NNPC ~₦1,190", "grade": "petrol", "price": 1190 },
+        { "label": "Lagos Pump ₦1,350", "grade": "petrol", "price": 1350 },
+        { "label": "Independent ₦1,380", "grade": "petrol", "price": 1380 },
+        { "label": "Diesel AGO ₦1,650", "grade": "diesel", "price": 1650 }
+      ],
+      "tiers": [
+        { "label": "Band A (₦209.5/kWh)", "rate": 209.5 },
+        { "label": "Band B (₦68.0/kWh)", "rate": 68.0 },
+        { "label": "Band C (₦56.0/kWh)", "rate": 56.0 },
+        { "label": "Band D/E (₦42.0/kWh)", "rate": 42.0 }
+      ]
+    },
+    "UK": {
+      "petrolDefault": 149.5,
+      "dieselDefault": 178.0,
+      "presets": [
+        { "label": "Supermarket 145p", "grade": "petrol", "price": 145.0 },
+        { "label": "UK Avg Petrol 149.5p", "grade": "petrol", "price": 149.5 },
+        { "label": "UK Diesel 178p", "grade": "diesel", "price": 178.0 }
+      ],
+      "tiers": [
+        { "label": "Standard Cap (24.5p/kWh)", "rate": 0.245 },
+        { "label": "Off-Peak Night (8.5p/kWh)", "rate": 0.085 },
+        { "label": "Peak Evening (34.0p/kWh)", "rate": 0.34 }
+      ]
+    },
+    "US": {
+      "petrolDefault": 3.82,
+      "dieselDefault": 5.49,
+      "presets": [
+        { "label": "Regular $3.82/gal", "grade": "petrol", "price": 3.82 },
+        { "label": "Premium $4.45/gal", "grade": "petrol", "price": 4.45 },
+        { "label": "Diesel $5.49/gal", "grade": "diesel", "price": 5.49 }
+      ],
+      "tiers": [
+        { "label": "US Avg ($0.20/kWh)", "rate": 0.203 },
+        { "label": "Off-Peak Night ($0.12/kWh)", "rate": 0.12 },
+        { "label": "Peak TOU ($0.34/kWh)", "rate": 0.34 }
+      ]
+    },
+    "EU": {
+      "petrolDefault": 1.82,
+      "dieselDefault": 1.95,
+      "presets": [
+        { "label": "Euro 95 €1.82/L", "grade": "petrol", "price": 1.82 },
+        { "label": "Super Plus €1.96/L", "grade": "petrol", "price": 1.96 },
+        { "label": "Diesel €1.95/L", "grade": "diesel", "price": 1.95 }
+      ],
+      "tiers": [
+        { "label": "EU Avg (€0.29/kWh)", "rate": 0.29 },
+        { "label": "Night Eco (€0.18/kWh)", "rate": 0.18 },
+        { "label": "Peak Day (€0.38/kWh)", "rate": 0.38 }
+      ]
+    },
+    "AU": {
+      "petrolDefault": 192.0,
+      "dieselDefault": 205.0,
+      "presets": [
+        { "label": "U91 192¢/L", "grade": "petrol", "price": 192.0 },
+        { "label": "U98 214¢/L", "grade": "petrol", "price": 214.0 },
+        { "label": "Diesel 205¢/L", "grade": "diesel", "price": 205.0 }
+      ],
+      "tiers": [
+        { "label": "Standard (31¢/kWh)", "rate": 0.31 },
+        { "label": "Solar / Off-Peak (15¢/kWh)", "rate": 0.15 },
+        { "label": "Evening Peak (48¢/kWh)", "rate": 0.48 }
+      ]
+    }
+  }
+}
