@@ -1,7 +1,84 @@
 {
-  "updated_at": "2026-12-07T04:35:12Z",
+  "updated_at": "2026-12-07T07:55:29Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "7f394c56-10cb-4eb2-96ca-b3a8f38f29e1",
+      "dedupe_key": "9d917b0f9ec150267f1f4e78",
+      "title": "Staff Accountant",
+      "summary": "Juniper Square — About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. Weâre the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-accountant-9d917b0f.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-accountant-juniper-square-1138646",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "4d50cc94-30e8-43fc-ba0f-35b79aafc693",
+      "dedupe_key": "c89373b2823961ff5b797a09",
+      "title": "Country Manager, Brazil",
+      "summary": "ClickHouse — The Role We're hiring a Country Manager to lead and grow our Brazil business. You'll own the country sales strategy and execution, building and developing a high-performing enterprise sales team and turning…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Latin America",
+      "hub_url": "https://dtp-global.github.io/jobs/country-manager-brazil-c89373b2.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "5d71eb16-1097-43bf-88df-2b305023ff7d",
+      "dedupe_key": "0c77ee442f4c29765a82423c",
+      "title": "Director, Credit Service Operations",
+      "summary": "Altisource — Company Description Lenders One is a leading national mortgage cooperative serving independent mortgage bankers, banks, credit unions, and financial institutions across the United States. Through an…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/director-credit-service-operations-0c77ee44.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "9bc0e877-8ff0-4142-bdc2-afbdfb12c7b9",
+      "dedupe_key": "75d20ec720d6d8bdb5d4e4d8",
+      "title": "Specifications Writer - EV Construction (Anticipated Opening)",
+      "summary": "Turner & Townsend — Company Description Turner & Townsend is a global professional services company with over 22,000 people in more than 60 countries. Working with our clients across real estate, infrastructure, energy…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/specifications-writer-ev-construction-anticipated-opening-75d20ec7.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-specifications-writer-ev-construction-anticipated-opening-turner-townsend-1138652",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "cf29eea0-117e-44f5-a4f9-6596fa396830",
+      "dedupe_key": "bb5d3f16b9b63ce7b9c99779",
+      "title": "Manager / Senior Manager - Advisory Services - Government Pricing",
+      "summary": "IntegriChain — Company Description IntegriChain is the data and application backbone for market access departments of Life Sciences manufacturers. We deliver the data, the applications, and the business process…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/manager-senior-manager-advisory-services-government-pricing-bb5d3f16.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-advisory-services-government-pricing-integrichain-1138651",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "c77fb46d-f80e-41a6-920a-fb15f4aa9295",
+      "dedupe_key": "555d42cbc294633be6638c59",
+      "title": "Senior Power Delivery Project Manager",
+      "summary": "AECOM — Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-power-delivery-project-manager-555d42cb.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-power-delivery-project-manager-aecom-1138649",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "88299692-7ecf-4bad-b1b4-448ccf355aa3",
+      "dedupe_key": "276df94ee0162701a7e6089b",
+      "title": "Solutions Architect, Onchain Compliance - EMEA",
+      "summary": "TRM Labs — Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/solutions-architect-onchain-compliance-emea-276df94e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647",
+      "date_posted": "2026-12-07"
+    },
     {
       "id": "aae809de-446a-4f92-a4c3-559ca3ff22f5",
       "dedupe_key": "1276498b613d053cce99a031",
@@ -36,17 +113,6 @@
       "date_posted": "2026-12-07"
     },
     {
-      "id": "209fa09d-df4e-454d-b689-1aef6b200ebb",
-      "dedupe_key": "8aeab4fae3cb838c33dcbc60",
-      "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/site-reliability-engineer-infrastructure-platforms-intermediate-t-8aeab4fa.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
-      "date_posted": "2026-12-07"
-    },
-    {
       "id": "157b3274-1f13-4be4-8c8b-8f6f9f58b88c",
       "dedupe_key": "64af483e6138aa0c8d098fe6",
       "title": "Staff Product Designer, Equities & Options",
@@ -55,6 +121,17 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/staff-product-designer-equities-options-64af483e.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-equities-options-coinbase-1138640",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "209fa09d-df4e-454d-b689-1aef6b200ebb",
+      "dedupe_key": "8aeab4fae3cb838c33dcbc60",
+      "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/site-reliability-engineer-infrastructure-platforms-intermediate-t-8aeab4fa.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
       "date_posted": "2026-12-07"
     },
     {
@@ -253,83 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/technology-operations-specialist-68f8d417.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "603b9ad7-db50-4901-9f79-278000170c3b",
-      "dedupe_key": "d09fa670173703c66d66ec2d",
-      "title": "Product Manager",
-      "summary": "EULER — Product Manager Location: Remote (Must accommodate U.S. working hours) About Us Partnerships are the future of go-to-market. They drive 30-50% of company revenue, yet most partner teams are stuck with…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Worldwide",
-      "hub_url": "https://dtp-global.github.io/jobs/product-manager-d09fa670.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "1c3078ea-b19a-4c34-93c2-b25d31ce0782",
-      "dedupe_key": "714f2a104190ec82e55849d1",
-      "title": "Technical Project Manager (Agile Delivery)",
-      "summary": "Urrly — Technical Project Manager (Agile Delivery) Work model: Remote Our client partners with health plans and provider groups to bring preventive care and follow-up to members at home, in clinics, and by video. Its…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/technical-project-manager-agile-delivery-714f2a10.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "d31afea0-1231-468b-9bc5-91d6340afb77",
-      "dedupe_key": "4cdb51b52fe5e74ed6098940",
-      "title": "Forward Deployed Engineer (Brisbane)",
-      "summary": "Assignar — Forward Deployed Engineer Full time Location: Brisbane, Queensland. Hybrid / remote friendly Level: Senior / Mid-level This isn't a traditional engineering role. We're looking for someone who lives at the…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Oceania",
-      "hub_url": "https://dtp-global.github.io/jobs/forward-deployed-engineer-brisbane-4cdb51b5.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "5585fdb2-a860-4fcd-8100-f1aec2092586",
-      "dedupe_key": "6c793861bc3253bed0c0167c",
-      "title": "SaaS Onboarding Coordinator, North America",
-      "summary": "Machinio — (This role is for candidates based in Central or Eastern Timezones, please only apply if you reside in one of these time zones). The Position The Onboarding Coordinator role at Machinio plays a key part in…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/saas-onboarding-coordinator-north-america-6c793861.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "965e634b-4bce-4846-b0c8-2e8b0bc87eb9",
-      "dedupe_key": "26bd124c89f839bb659b70f6",
-      "title": "Amazon PPC & Brand Manager",
-      "summary": "GNO Partners — Senior Amazon Brand Manager (FullâTime, Remote) GNO Partners is hiring experienced Amazon Brand Managers to own endâtoâend growth for 7â and 8âfigure Amazon brands. About GNO Partners Founded by…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/amazon-ppc-brand-manager-26bd124c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-amazon-ppc-brand-manager-gno-partners-1138620",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "8c0e9e1a-5db8-475c-8e6a-e4fc117c776b",
-      "dedupe_key": "cff08b64599b53f86c7872ff",
-      "title": "Senior Back-End Java Engineer (CX domain)",
-      "summary": "Miratech — Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-back-end-java-engineer-cx-domain-cff08b64.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "7df9772b-8db6-43cc-87bc-7712a40e470f",
-      "dedupe_key": "fb5d1b7affbcceadf473abbf",
-      "title": "Site Reliability Engineer (AWS & GCP)",
-      "summary": "Miratech — Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/site-reliability-engineer-aws-gcp-fb5d1b7a.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
       "date_posted": "2026-12-06"
     }
   ]
