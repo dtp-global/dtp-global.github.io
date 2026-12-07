@@ -1,7 +1,117 @@
 {
-  "updated_at": "2026-12-07T01:38:15Z",
+  "updated_at": "2026-12-07T04:35:12Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "aae809de-446a-4f92-a4c3-559ca3ff22f5",
+      "dedupe_key": "1276498b613d053cce99a031",
+      "title": "Regional Vice President, Spanish-Speaking Latin America",
+      "summary": "ClickHouse — The Role Weâre hiring a Regional Vice President to lead and scale our Spanish-speaking Latin America business. Youâll own the regional sales strategy and execution, building and leading a…",
+      "source_name": "RemoteOK",
+      "location_or_type": "North America",
+      "hub_url": "https://dtp-global.github.io/jobs/regional-vice-president-spanish-speaking-latin-america-1276498b.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "a190c5d4-5ef3-4868-aab2-885bc74e9710",
+      "dedupe_key": "993af4297551ff5f3d00634b",
+      "title": "Senior GTM Recruiter, APJ",
+      "summary": "ClickHouse — The role You will run full-cycle GTM hiring across APJ from Singapore, with Japan as a primary market. The hiring is technical and customer-facing: Solutions Architects and Sales Engineers, technical…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-gtm-recruiter-apj-993af429.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-gtm-recruiter-apj-clickhouse-1138643",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "ea4de60d-d9ec-4fcf-b58f-d8d87b972826",
+      "dedupe_key": "ce7ca601eb2c424315f0f24f",
+      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-staff-sre-architecture-engineering-hosted-runners-ce7ca601.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "209fa09d-df4e-454d-b689-1aef6b200ebb",
+      "dedupe_key": "8aeab4fae3cb838c33dcbc60",
+      "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/site-reliability-engineer-infrastructure-platforms-intermediate-t-8aeab4fa.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "157b3274-1f13-4be4-8c8b-8f6f9f58b88c",
+      "dedupe_key": "64af483e6138aa0c8d098fe6",
+      "title": "Staff Product Designer, Equities & Options",
+      "summary": "Coinbase — Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-product-designer-equities-options-64af483e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-equities-options-coinbase-1138640",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "a928f794-89d3-436a-96d2-b33224c1a5d0",
+      "dedupe_key": "c43048fce4703c1fb13ebd15",
+      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-ai-engineer-grafana-ai-ml-germany-remote-c43048fc.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "d59ea25c-3c38-420b-bbc1-9e1486bdade1",
+      "dedupe_key": "2c5ef85a9d4ec4a8c93347b7",
+      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-ai-engineer-grafana-ai-ml-spain-remote-2c5ef85a.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "dcc067e3-5116-4253-bfd9-f823a334add2",
+      "dedupe_key": "dde4205e6d724eb8a4e2d8c9",
+      "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-dde4205e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "ffb3705b-bc50-44d4-85cb-ea995a4fbe3e",
+      "dedupe_key": "46c030e06b9529fc51d3d48f",
+      "title": "Mainframe Systems Programmer - IMS Physical",
+      "summary": "Ensono — Position Summary Provide premium software support and services to Ensono mainframe clients as they relate to Mainframe IMS systems. Position reports to Senior Manager - Mainframe Systems Programming Key Areas…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/mainframe-systems-programmer-ims-physical-46c030e0.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "55b0a181-5f30-4470-afc2-81b5d3efb487",
+      "dedupe_key": "053c302471ef28776d1310c4",
+      "title": "Customer Onboarding Consultant",
+      "summary": "GovWorx — Headquarters: Denver, Colorado, United States URL: Location: Remote - U.S. Only Overview The Onboarding Consultant serves as a trusted advisor to new GovWorx customers, guiding Emergency Communications Centers…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/customer-onboarding-consultant-053c3024.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/govworx-customer-onboarding-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-07"
+    },
     {
       "id": "71cad8ab-40b6-4615-aba8-8f02bd6fafbf",
       "dedupe_key": "15c5c426a931d39f984b62d0",
@@ -220,116 +330,6 @@
       "location_or_type": "Canada Only",
       "hub_url": "https://dtp-global.github.io/jobs/site-reliability-engineer-aws-gcp-fb5d1b7a.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "b4a594d8-2805-4893-9211-d7393daf91eb",
-      "dedupe_key": "75885c4ca5af0cf53909a5cd",
-      "title": "LATAM - Jr Solutions Developer",
-      "summary": "Ruvixx — Jr Solutions Developer - Remote (LATAM) Location: Remote (LATAM), with daily overlap with the team's working hours Type: Full-Time Contractor (starts with a 3-month trial period) Pay: $600 USD/month during the…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Latin America",
-      "hub_url": "https://dtp-global.github.io/jobs/latam-jr-solutions-developer-75885c4c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "898df217-48ae-49f5-829f-c00c10d40dc3",
-      "dedupe_key": "57b29e425c34426d1d6c6a18",
-      "title": "Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations)",
-      "summary": "Nagarro — Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/associate-distinguished-engineer-sap-architect-s-4hana-transforma-57b29e42.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "b9fe3efb-e34f-4af9-9980-abb118db5480",
-      "dedupe_key": "17db0d284f6b4929bcf532fe",
-      "title": "Managed Enterprise Account Executive - US (Remote)",
-      "summary": "AireSpring — Company Description Spectrotel and AireSpring have joined forces to create a leading managed network services platform, combining complementary expertise in connectivity, networking, security, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/managed-enterprise-account-executive-us-remote-17db0d28.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "c303acf5-3bae-456b-9b43-604231407859",
-      "dedupe_key": "2e58ef4b5b38c50427fd8ed4",
-      "title": "Security Lead (Remote - Europe)",
-      "summary": "EverAI — Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/security-lead-remote-europe-2e58ef4b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "52ae0bdb-dca3-4ba6-8f2b-a4ac6e494422",
-      "dedupe_key": "aec8a41dcd6adf680f0c30a5",
-      "title": "Account Executive, Enterprise and Direct Sales Development - US (Remote)",
-      "summary": "AireSpring — Company Description Spectrotel and AireSpring have joined forces to create a leading managed network services platform, combining complementary expertise in connectivity, networking, security, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/account-executive-enterprise-and-direct-sales-development-us-remo-aec8a41d.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "14d53cc8-980a-4a8f-8e13-9f524110c4d5",
-      "dedupe_key": "2337bd502810433e242ec292",
-      "title": "Manager, Solution Engineering (Acquisition)",
-      "summary": "Snowflake — At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/manager-solution-engineering-acquisition-2337bd50.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "3445d900-57a8-430b-aefa-d028f9bfb57c",
-      "dedupe_key": "3e2dfb672df73c3baf922e56",
-      "title": "Head of Solutions Architecture - APJ",
-      "summary": "ClickHouse — ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company. We are seeking an experienced Solutions Architect Leader to continue to build, lead, and scale…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/head-of-solutions-architecture-apj-3e2dfb67.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-solutions-architecture-apj-clickhouse-1138605",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "815fe96a-2d98-4e00-9477-38da58bea156",
-      "dedupe_key": "00f96e44bbfbf892bee04773",
-      "title": "Recruiter - India",
-      "summary": "Oscilar — Shape the future of trust in the age of AI About Oscilar At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/recruiter-india-00f96e44.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-recruiter-india-oscilar-1138603",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "945cdeb2-4101-4b8b-9c4c-0d25760bbadd",
-      "dedupe_key": "1bfd1ee719eb0e54cc1ffab9",
-      "title": "Account Executive, Expansion Brazil",
-      "summary": "Snowflake — At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Latin America",
-      "hub_url": "https://dtp-global.github.io/jobs/account-executive-expansion-brazil-1bfd1ee7.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "05862912-54a7-4314-8e66-0409a6df9fa4",
-      "dedupe_key": "a72d9c0b180cede7cdba084a",
-      "title": "Threat Intelligence Analyst, All Source",
-      "summary": "TRM Labs — Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/threat-intelligence-analyst-all-source-a72d9c0b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596",
       "date_posted": "2026-12-06"
     }
   ]
