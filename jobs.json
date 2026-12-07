@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-07T16:25:56Z",
+  "updated_at": "2026-12-07T19:43:22Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "e4b352bf-158d-49d5-b023-e1417db5855b",
+      "dedupe_key": "f1b6d741d1523fb5958c7b2d",
+      "title": "Render Wrangler",
+      "summary": "Lightbox Animation — Headquarters: Córdoba, Andalusia, Spain URL: Your mission Knock, knock...Any Lightboxer in the room? If you are passionate about 3D animated films and want to create magic cinematographic, you can´t…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/render-wrangler-f1b6d741.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "fd530ac1-beb1-49c2-87b7-8a07daff21ad",
+      "dedupe_key": "3685eb9367ac72beb41f332d",
+      "title": "Enablement Consultant",
+      "summary": "Ottimate — Headquarters: United States Location : Remote (USA). Travel up to 25%. Reports To: Team Lead, Enablement About the Role As an Enablement Consultant, you will teach client teams to work in the Ottimate…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/enablement-consultant-3685eb93.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/ottimate-enablement-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-07"
+    },
     {
       "id": "f2043f60-049a-4536-b187-af509b50aff5",
       "dedupe_key": "501fc3d496315f9398abc02b",
@@ -308,28 +330,6 @@
       "location_or_type": "Europe",
       "hub_url": "https://dtp-global.github.io/jobs/staff-ai-engineer-grafana-ai-ml-germany-remote-c43048fc.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "d59ea25c-3c38-420b-bbc1-9e1486bdade1",
-      "dedupe_key": "2c5ef85a9d4ec4a8c93347b7",
-      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
-      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-ai-engineer-grafana-ai-ml-spain-remote-2c5ef85a.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "dcc067e3-5116-4253-bfd9-f823a334add2",
-      "dedupe_key": "dde4205e6d724eb8a4e2d8c9",
-      "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
-      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-dde4205e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
       "date_posted": "2026-12-07"
     }
   ]
