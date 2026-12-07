@@ -32,6 +32,10 @@ def sb_get(path_and_query):
         raise RuntimeError(
             f"404 from Supabase at {url} — verify SUPABASE_URL secret and confirm the table exists in the public schema. Response: {res.text}"
         )
+    if res.status_code == 401:
+        raise RuntimeError(
+            f"401 Unauthorized from Supabase at {url} — check SUPABASE_SERVICE_ROLE_KEY / SUPABASE_KEY in GitHub Secrets and workflow env. Response: {res.text}"
+        )
     res.raise_for_status()
     return res.json()
 
