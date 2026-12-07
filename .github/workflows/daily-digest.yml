@@ -8,6 +8,7 @@ on:
 jobs:
   send-digest:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -16,9 +17,10 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: 'pip'
 
       - name: Install dependencies
-        run: pip install --upgrade pip && pip install requests
+        run: python -m pip install --upgrade pip && pip install --no-cache-dir requests
 
       - name: Run Daily Digest
         env:
@@ -27,4 +29,5 @@ jobs:
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
-        run: python digest.py
+          TZ: Africa/Lagos
+        run: python -u digest.py
