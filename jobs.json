@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-07T10:38:10Z",
+  "updated_at": "2026-12-07T13:40:51Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "eb2e7e6a-1609-4b7e-ab5a-d264a6d09438",
+      "dedupe_key": "1e961011ccc6f5f2f97b86aa",
+      "title": "Implementation Engineer - Contract",
+      "summary": "Intermedia — Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/implementation-engineer-contract-1e961011.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "fa759bc7-4cfb-4885-85d9-c4e2229bd454",
+      "dedupe_key": "36d2e6d5194964dae80810e6",
+      "title": "Associate Attorney",
+      "summary": "Meltzer Hellrung LLC — Associate Attorney About Meltzer Hellrung We strive to be the ânew generation immigration solutionsâ provider with an innovative spirit to disrupt and constantly improve the immigration…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/associate-attorney-36d2e6d5.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "6ca09714-4fb0-4e2a-abbc-10c2302c270f",
+      "dedupe_key": "678bd1bbe23c731777611a0e",
+      "title": "Billing Specialist",
+      "summary": "Meltzer Hellrung LLC — About Meltzer Hellrung We strive to be the ânew generation immigration solutionsâ provider with an innovative spirit to disrupt and constantly improve the immigration process for companies…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/billing-specialist-678bd1bb.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
+      "date_posted": "2026-12-07"
+    },
     {
       "id": "43c8b77c-b6ca-413d-b7d0-7267b5d13489",
       "dedupe_key": "5a6c9be66233b1b260b23156",
@@ -124,6 +157,17 @@
       "date_posted": "2026-12-07"
     },
     {
+      "id": "55b0a181-5f30-4470-afc2-81b5d3efb487",
+      "dedupe_key": "053c302471ef28776d1310c4",
+      "title": "Customer Onboarding Consultant",
+      "summary": "GovWorx — Headquarters: Denver, Colorado, United States URL: Location: Remote - U.S. Only Overview The Onboarding Consultant serves as a trusted advisor to new GovWorx customers, guiding Emergency Communications Centers…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/customer-onboarding-consultant-053c3024.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/govworx-customer-onboarding-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-07"
+    },
+    {
       "id": "aae809de-446a-4f92-a4c3-559ca3ff22f5",
       "dedupe_key": "1276498b613d053cce99a031",
       "title": "Regional Vice President, Spanish-Speaking Latin America",
@@ -223,17 +267,6 @@
       "date_posted": "2026-12-07"
     },
     {
-      "id": "55b0a181-5f30-4470-afc2-81b5d3efb487",
-      "dedupe_key": "053c302471ef28776d1310c4",
-      "title": "Customer Onboarding Consultant",
-      "summary": "GovWorx — Headquarters: Denver, Colorado, United States URL: Location: Remote - U.S. Only Overview The Onboarding Consultant serves as a trusted advisor to new GovWorx customers, guiding Emergency Communications Centers…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/customer-onboarding-consultant-053c3024.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/govworx-customer-onboarding-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-07"
-    },
-    {
       "id": "71cad8ab-40b6-4615-aba8-8f02bd6fafbf",
       "dedupe_key": "15c5c426a931d39f984b62d0",
       "title": "Software Engineer",
@@ -298,39 +331,6 @@
       "hub_url": "https://dtp-global.github.io/jobs/senior-manager-growth-marketing-strategy-analytics-7a28f319.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-manager-growth-marketing-strategy-analytics-reddit-1138630",
       "date_posted": "2026-12-07"
-    },
-    {
-      "id": "db344983-a203-43ad-87d7-e7389b907c29",
-      "dedupe_key": "fc49514da5a4f9b325a74f03",
-      "title": "AI Creative Engineer (Social Media)",
-      "summary": "Elvoro — Headquarters: Elvoro URL: Python AI Creative Engineer (Social Media) – Elvoro Ltd Engagement: Project-based contract with planned expansion to Full-time Location: Remote, Worldwide Compensation: To be agreed…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/ai-creative-engineer-social-media-fc49514d.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "0088f99b-48e3-4ff6-8051-3a5a4be3dd6a",
-      "dedupe_key": "be611c8d67c998187469c736",
-      "title": "Code Reviewer - C++/C# (LATAM)",
-      "summary": "Careerflow.ai — Headquarters: United States URL: About the Role: We are looking for experienced software engineers (tech lead level) who are familiar with high-quality public GitHub repositories and can contribute to…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/code-reviewer-c-c-latam-be611c8d.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "248421e6-94ca-4cfa-9a59-bf09cf9c3aeb",
-      "dedupe_key": "e741de65324cbf6a47f97138",
-      "title": "Engagement Services Manager",
-      "summary": "Samsara — Headquarters: Remote - US; USA Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/engagement-services-manager-e741de65.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/samsara-engagement-services-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-06"
     }
   ]
 }
