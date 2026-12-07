@@ -1,7 +1,73 @@
 {
-  "updated_at": "2026-12-06T22:03:23Z",
+  "updated_at": "2026-12-07T01:38:15Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "71cad8ab-40b6-4615-aba8-8f02bd6fafbf",
+      "dedupe_key": "15c5c426a931d39f984b62d0",
+      "title": "Software Engineer",
+      "summary": "Coinbase — Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/software-engineer-15c5c426.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-software-engineer-coinbase-1138635",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "749590f4-6777-40a1-b31a-b32396276838",
+      "dedupe_key": "2626dca6242fc7e7d4e58954",
+      "title": "Senior z/OS Systems Programmer",
+      "summary": "Ensono — At Ensono, our Purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things ! We enable our clients to achieve key business outcomes that reshape how our world…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-z-os-systems-programmer-2626dca6.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-z-os-systems-programmer-ensono-1138634",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "96f89bf8-bac4-4f5c-84de-a4ae84711da8",
+      "dedupe_key": "90545ab41b825678b19cdb9c",
+      "title": "Senior Staff Technical Program Manager, Observability",
+      "summary": "Cribl — Join the company thatâs building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the worldâs biggest enterprises, including half of the Fortune 100, to…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-staff-technical-program-manager-observability-90545ab4.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-staff-technical-program-manager-observability-cribl-1138633",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "9c54bcae-ecfa-4df2-ae0e-040bf3709a34",
+      "dedupe_key": "f4a3119723042762b6da8ddf",
+      "title": "Staff Software Engineer, Developer Success",
+      "summary": "Twilio — Who we are At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-developer-success-f4a31197.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "960a644d-0173-4619-b6bb-56802d51fa00",
+      "dedupe_key": "7b1a7076bd8d1422a9f63ba0",
+      "title": "Developer Relations",
+      "summary": "Clera — About the Role Build and nurture a developer community around an AI infrastructure platform. This role combines technical content, developer education, community programs, and events to help developers discover…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Palo Alto",
+      "hub_url": "https://dtp-global.github.io/jobs/developer-relations-7b1a7076.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "dde64e61-d0eb-4995-b117-215d3988908f",
+      "dedupe_key": "7a28f319cd4d8ae0e19b3fe6",
+      "title": "Senior Manager, Growth Marketing Strategy & Analytics",
+      "summary": "Reddit — Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-manager-growth-marketing-strategy-analytics-7a28f319.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-manager-growth-marketing-strategy-analytics-reddit-1138630",
+      "date_posted": "2026-12-07"
+    },
     {
       "id": "db344983-a203-43ad-87d7-e7389b907c29",
       "dedupe_key": "fc49514da5a4f9b325a74f03",
@@ -58,6 +124,17 @@
       "date_posted": "2026-12-06"
     },
     {
+      "id": "a4dbdcb3-4bc3-4349-860d-4f9fb05b64b1",
+      "dedupe_key": "de2e9718f7185039fbe4635b",
+      "title": "QA Lead, AI Quality Engineering",
+      "summary": "Urrly — QA Lead, AI Quality Engineering Build the test infrastructure behind complex AI-driven workflows. This full-time, hands-on lead role is for an engineering-minded SDET who can design reusable CI test harnesses…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/qa-lead-ai-quality-engineering-de2e9718.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+      "date_posted": "2026-12-06"
+    },
+    {
       "id": "2acf2a43-ad56-44aa-a27f-b753b5e0336b",
       "dedupe_key": "68f8d417f529f8f4c2d43496",
       "title": "Technology Operations Specialist",
@@ -77,17 +154,6 @@
       "location_or_type": "Worldwide",
       "hub_url": "https://dtp-global.github.io/jobs/product-manager-d09fa670.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "a4dbdcb3-4bc3-4349-860d-4f9fb05b64b1",
-      "dedupe_key": "de2e9718f7185039fbe4635b",
-      "title": "QA Lead, AI Quality Engineering",
-      "summary": "Urrly — QA Lead, AI Quality Engineering Build the test infrastructure behind complex AI-driven workflows. This full-time, hands-on lead role is for an engineering-minded SDET who can design reusable CI test harnesses…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/qa-lead-ai-quality-engineering-de2e9718.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
       "date_posted": "2026-12-06"
     },
     {
@@ -124,17 +190,6 @@
       "date_posted": "2026-12-06"
     },
     {
-      "id": "b4a594d8-2805-4893-9211-d7393daf91eb",
-      "dedupe_key": "75885c4ca5af0cf53909a5cd",
-      "title": "LATAM - Jr Solutions Developer",
-      "summary": "Ruvixx — Jr Solutions Developer - Remote (LATAM) Location: Remote (LATAM), with daily overlap with the team's working hours Type: Full-Time Contractor (starts with a 3-month trial period) Pay: $600 USD/month during the…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Latin America",
-      "hub_url": "https://dtp-global.github.io/jobs/latam-jr-solutions-developer-75885c4c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
-      "date_posted": "2026-12-06"
-    },
-    {
       "id": "965e634b-4bce-4846-b0c8-2e8b0bc87eb9",
       "dedupe_key": "26bd124c89f839bb659b70f6",
       "title": "Amazon PPC & Brand Manager",
@@ -165,6 +220,17 @@
       "location_or_type": "Canada Only",
       "hub_url": "https://dtp-global.github.io/jobs/site-reliability-engineer-aws-gcp-fb5d1b7a.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+      "date_posted": "2026-12-06"
+    },
+    {
+      "id": "b4a594d8-2805-4893-9211-d7393daf91eb",
+      "dedupe_key": "75885c4ca5af0cf53909a5cd",
+      "title": "LATAM - Jr Solutions Developer",
+      "summary": "Ruvixx — Jr Solutions Developer - Remote (LATAM) Location: Remote (LATAM), with daily overlap with the team's working hours Type: Full-Time Contractor (starts with a 3-month trial period) Pay: $600 USD/month during the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Latin America",
+      "hub_url": "https://dtp-global.github.io/jobs/latam-jr-solutions-developer-75885c4c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
       "date_posted": "2026-12-06"
     },
     {
@@ -264,72 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/threat-intelligence-analyst-all-source-a72d9c0b.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "a9969264-2f9f-46fc-a4bc-d08a8bf83ded",
-      "dedupe_key": "9a6573b4608d04663bcc0933",
-      "title": "Senior GRC & Customer Trust Engineer",
-      "summary": "Lattice — Location Requirement: This role is open to candidates located in British Columbia or Ontario, Canada. At this time, we are only able to hire employees residing in these provinces. This is Security at Lattice…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-grc-customer-trust-engineer-9a6573b4.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "73c2ed09-d4ba-484f-88ed-cf67863fac51",
-      "dedupe_key": "85386f22826f0ffff9d34f9b",
-      "title": "Threat Intelligence Analyst, Asset Tracer",
-      "summary": "TRM Labs — Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/threat-intelligence-analyst-asset-tracer-85386f22.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "5855d106-9c83-413c-a86b-5b6b8d2e99bb",
-      "dedupe_key": "dcaa8906fe61f0305fda8abb",
-      "title": "Talent Operations",
-      "summary": "ONE — About OnePay OnePay is the consumer fintech trusted by millions of Americans to make money better. Our financial system is broken. High fees, low rates, and too few ways to actually grow your money. Weâre fixing…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/talent-operations-dcaa8906.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "8770ae70-5c10-4c01-b524-3b62b3a2ada2",
-      "dedupe_key": "ea214053b7f93be352557b3f",
-      "title": "Senior Commercial Counsel",
-      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-commercial-counsel-ea214053.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-commercial-counsel-sentilink-1138600",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "f85341c2-f646-494a-84db-9d1c37f75e53",
-      "dedupe_key": "72a52c9a16ecfda5dd37f37c",
-      "title": "Principal Product Manager - ClickStack",
-      "summary": "ClickHouse — ClickHouse is looking for a Principal Product Manager to join the ClickStack team and own major parts of the product end to end. This is a hands-on product role. Youâll work directly with customers, use…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-product-manager-clickstack-72a52c9a.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "da91d87a-6c99-4d47-9dec-1ef878b25610",
-      "dedupe_key": "11aef33fc7f73ac2c6302fb9",
-      "title": "Account Executive - Brazil - Mid Market",
-      "summary": "ElevenLabs — About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Latin America",
-      "hub_url": "https://dtp-global.github.io/jobs/account-executive-brazil-mid-market-11aef33f.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-brazil-mid-market-elevenlabs-1138598",
       "date_posted": "2026-12-06"
     }
   ]
