@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-07T07:55:29Z",
+  "updated_at": "2026-12-07T10:38:10Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "43c8b77c-b6ca-413d-b7d0-7267b5d13489",
+      "dedupe_key": "5a6c9be66233b1b260b23156",
+      "title": "Full-Cycle Marketing Recruiter (Agency | Remote)",
+      "summary": "ProperExpression — Overview Do you love talking to people all day? Do you get a little thrill when the right person says yes? Have you spent 3+ years finding great marketers on LinkedIn, then getting them on the phone?…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/full-cycle-marketing-recruiter-agency-remote-5a6c9be6.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-cycle-marketing-recruiter-agency-remote-properexpression-1138663",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "b52ee7e1-0724-4260-90c5-843ee9f405aa",
+      "dedupe_key": "3b3a1da284f2b94b9d30befa",
+      "title": "Director - Product Management",
+      "summary": "WNS Global Services — Company Description WNS, part of Capgemini, is an Agentic AI-powered leader in intelligent operations and transformation, serving more than 700 clients across 10 industries, including Banking and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/director-product-management-3b3a1da2.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-product-management-wns-global-services-1138657",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "c509614a-f66d-48cb-ae13-82ed3bc33c0e",
+      "dedupe_key": "0818e1cb54fc20c3e1f2be39",
+      "title": "Staff Software Engineer",
+      "summary": "AECOM — Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-0818e1cb.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "25b52da6-f3cb-40b4-bcee-d2f33ff78d77",
+      "dedupe_key": "66814c793080d22f1150023e",
+      "title": "VP of Business Development and Admissions",
+      "summary": "MeBe — MeBe provides ABA, speech, and occupational therapy to children with autism and developmental differences, in learning centers and homes across several states. Our clinical work is strong. Our growth is limited…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Fresno",
+      "hub_url": "https://dtp-global.github.io/jobs/vp-of-business-development-and-admissions-66814c79.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-vp-of-business-development-and-admissions-mebe-1138656",
+      "date_posted": "2026-12-07"
+    },
     {
       "id": "7f394c56-10cb-4eb2-96ca-b3a8f38f29e1",
       "dedupe_key": "9d917b0f9ec150267f1f4e78",
@@ -11,17 +55,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/staff-accountant-9d917b0f.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-accountant-juniper-square-1138646",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "4d50cc94-30e8-43fc-ba0f-35b79aafc693",
-      "dedupe_key": "c89373b2823961ff5b797a09",
-      "title": "Country Manager, Brazil",
-      "summary": "ClickHouse — The Role We're hiring a Country Manager to lead and grow our Brazil business. You'll own the country sales strategy and execution, building and developing a high-performing enterprise sales team and turning…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Latin America",
-      "hub_url": "https://dtp-global.github.io/jobs/country-manager-brazil-c89373b2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645",
       "date_posted": "2026-12-07"
     },
     {
@@ -80,6 +113,17 @@
       "date_posted": "2026-12-07"
     },
     {
+      "id": "4d50cc94-30e8-43fc-ba0f-35b79aafc693",
+      "dedupe_key": "c89373b2823961ff5b797a09",
+      "title": "Country Manager, Brazil",
+      "summary": "ClickHouse — The Role We're hiring a Country Manager to lead and grow our Brazil business. You'll own the country sales strategy and execution, building and developing a high-performing enterprise sales team and turning…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Latin America",
+      "hub_url": "https://dtp-global.github.io/jobs/country-manager-brazil-c89373b2.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645",
+      "date_posted": "2026-12-07"
+    },
+    {
       "id": "aae809de-446a-4f92-a4c3-559ca3ff22f5",
       "dedupe_key": "1276498b613d053cce99a031",
       "title": "Regional Vice President, Spanish-Speaking Latin America",
@@ -124,17 +168,6 @@
       "date_posted": "2026-12-07"
     },
     {
-      "id": "209fa09d-df4e-454d-b689-1aef6b200ebb",
-      "dedupe_key": "8aeab4fae3cb838c33dcbc60",
-      "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/site-reliability-engineer-infrastructure-platforms-intermediate-t-8aeab4fa.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
-      "date_posted": "2026-12-07"
-    },
-    {
       "id": "a928f794-89d3-436a-96d2-b33224c1a5d0",
       "dedupe_key": "c43048fce4703c1fb13ebd15",
       "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
@@ -176,6 +209,17 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/mainframe-systems-programmer-ims-physical-46c030e0.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "209fa09d-df4e-454d-b689-1aef6b200ebb",
+      "dedupe_key": "8aeab4fae3cb838c33dcbc60",
+      "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/site-reliability-engineer-infrastructure-platforms-intermediate-t-8aeab4fa.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
       "date_posted": "2026-12-07"
     },
     {
@@ -286,50 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/engagement-services-manager-e741de65.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/samsara-engagement-services-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "8d2d21c2-6f48-44d4-8bb8-25982b74eb72",
-      "dedupe_key": "826c6878e49cd6fd6c617f63",
-      "title": "Training Specialist/Healthcare Education Trainer (Remote Opportunity)",
-      "summary": "Mind Computing — Mind Computing is seeking a full-time and 100% remote Trainer (Healthcare Education & Training Specialist) to support a project with the Department of Veterans Affairs (VA). The ideal candidate will…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/training-specialist-healthcare-education-trainer-remote-opportuni-826c6878.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "d15c10e5-0413-4f8a-a0e4-32cbfffc265d",
-      "dedupe_key": "357391e10d402e4b4f613b74",
-      "title": "Director, Strategy & Operations",
-      "summary": "Urrly — The opportunity Help build the hiring infrastructure that growing companies rely on for their most important hires. Youâll start by working alongside the CEO and COO to learn how the business serves clients…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/director-strategy-operations-357391e1.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "a4dbdcb3-4bc3-4349-860d-4f9fb05b64b1",
-      "dedupe_key": "de2e9718f7185039fbe4635b",
-      "title": "QA Lead, AI Quality Engineering",
-      "summary": "Urrly — QA Lead, AI Quality Engineering Build the test infrastructure behind complex AI-driven workflows. This full-time, hands-on lead role is for an engineering-minded SDET who can design reusable CI test harnesses…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/qa-lead-ai-quality-engineering-de2e9718.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
-      "date_posted": "2026-12-06"
-    },
-    {
-      "id": "2acf2a43-ad56-44aa-a27f-b753b5e0336b",
-      "dedupe_key": "68f8d417f529f8f4c2d43496",
-      "title": "Technology Operations Specialist",
-      "summary": "How to Manage a Small Law Firm — How To Manage A Small Law Firm (HTM) | Full-Time | Remote + In-Person Executive Support Are you the person everyone calls when technology breaks, access needs to be granted, or something…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/technology-operations-specialist-68f8d417.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
       "date_posted": "2026-12-06"
     }
   ]
