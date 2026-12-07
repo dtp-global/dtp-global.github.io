@@ -1,20 +1,20 @@
 {
   "title": "DTP GLOBAL SMART COMBO SLIP",
-  "slip_date": "2026-12-07",
-  "combined_odds": "1.69x",
-  "combined_odds_value": 1.69,
+  "slip_date": "2026-12-08",
+  "combined_odds": "6.43x",
+  "combined_odds_value": 6.43,
   "mode_label": "Safe Bankers + Big Value",
   "bookmaker_label": "DTP Global",
   "self_book_note": "Self-Book • Pick these selections on your slip",
   "status": "active",
   "won_count": null,
-  "total_legs": 2,
-  "updated_at": "2026-12-07T20:58:03.067314+01:00",
+  "total_legs": 4,
+  "updated_at": "2026-12-08T00:54:12.340562+01:00",
   "legs": [
     {
-      "match": "Sevilla vs Málaga",
-      "league": "La Liga",
-      "kickoff_wat": "21:00 WAT",
+      "match": "Viking FK vs Feyenoord",
+      "league": "Champions League",
+      "kickoff_wat": "18:45 WAT",
       "tier": "SAFE BANKER",
       "pick_label": "Over 1.5 Goals",
       "odds": "1.30",
@@ -22,12 +22,32 @@
       "final_score": ""
     },
     {
-      "match": "Alverca vs Moreirense",
-      "league": "Primeira Liga",
-      "kickoff_wat": "21:15 WAT",
+      "match": "Villarreal vs Sabah",
+      "league": "Champions League",
+      "kickoff_wat": "18:45 WAT",
       "tier": "SAFE BANKER",
       "pick_label": "Over 1.5 Goals",
       "odds": "1.30",
+      "result": "pending",
+      "final_score": ""
+    },
+    {
+      "match": "AEK Athens vs Galatasaray",
+      "league": "Champions League",
+      "kickoff_wat": "21:00 WAT",
+      "tier": "BIG VALUE",
+      "pick_label": "Over 2.5 Goals",
+      "odds": "1.95",
+      "result": "pending",
+      "final_score": ""
+    },
+    {
+      "match": "AS Roma vs Sporting",
+      "league": "Champions League",
+      "kickoff_wat": "21:00 WAT",
+      "tier": "BIG VALUE",
+      "pick_label": "Over 2.5 Goals",
+      "odds": "1.95",
       "result": "pending",
       "final_score": ""
     }
