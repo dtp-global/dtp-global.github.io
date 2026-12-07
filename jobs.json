@@ -1,18 +1,7 @@
 {
-  "updated_at": "2026-12-07T19:43:22Z",
+  "updated_at": "2026-12-07T22:20:33Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
-    {
-      "id": "e4b352bf-158d-49d5-b023-e1417db5855b",
-      "dedupe_key": "f1b6d741d1523fb5958c7b2d",
-      "title": "Render Wrangler",
-      "summary": "Lightbox Animation — Headquarters: Córdoba, Andalusia, Spain URL: Your mission Knock, knock...Any Lightboxer in the room? If you are passionate about 3D animated films and want to create magic cinematographic, you can´t…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/render-wrangler-f1b6d741.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-07"
-    },
     {
       "id": "fd530ac1-beb1-49c2-87b7-8a07daff21ad",
       "dedupe_key": "3685eb9367ac72beb41f332d",
@@ -22,6 +11,17 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/enablement-consultant-3685eb93.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/ottimate-enablement-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "e4b352bf-158d-49d5-b023-e1417db5855b",
+      "dedupe_key": "f1b6d741d1523fb5958c7b2d",
+      "title": "Render Wrangler",
+      "summary": "Lightbox Animation — Headquarters: Córdoba, Andalusia, Spain URL: Your mission Knock, knock...Any Lightboxer in the room? If you are passionate about 3D animated films and want to create magic cinematographic, you can´t…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/render-wrangler-f1b6d741.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-07"
     },
     {
