@@ -1,15 +1,15 @@
 {
   "title": "DTP GLOBAL SMART COMBO SLIP",
   "slip_date": "2026-12-07",
-  "combined_odds": "6.43x",
-  "combined_odds_value": 6.43,
+  "combined_odds": "3.30x",
+  "combined_odds_value": 3.3,
   "mode_label": "Safe Bankers + Big Value",
   "bookmaker_label": "DTP Global",
   "self_book_note": "Self-Book • Pick these selections on your slip",
   "status": "active",
   "won_count": null,
-  "total_legs": 4,
-  "updated_at": "2026-12-07T18:03:56.859640+01:00",
+  "total_legs": 3,
+  "updated_at": "2026-12-07T19:24:25.086731+01:00",
   "legs": [
     {
       "match": "Sevilla vs Málaga",
@@ -22,22 +22,12 @@
       "final_score": ""
     },
     {
-      "match": "Venezia vs Sassuolo",
-      "league": "Serie A",
-      "kickoff_wat": "18:30 WAT",
-      "tier": "SAFE BANKER",
-      "pick_label": "Over 1.5 Goals",
-      "odds": "1.30",
-      "result": "pending",
-      "final_score": ""
-    },
-    {
       "match": "Fiorentina vs Cagliari",
       "league": "Serie A",
       "kickoff_wat": "20:45 WAT",
-      "tier": "BIG VALUE",
-      "pick_label": "Over 2.5 Goals",
-      "odds": "1.95",
+      "tier": "SAFE BANKER",
+      "pick_label": "Over 1.5 Goals",
+      "odds": "1.30",
       "result": "pending",
       "final_score": ""
     },
