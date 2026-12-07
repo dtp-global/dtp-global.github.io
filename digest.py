@@ -2,14 +2,21 @@ import os
 import requests
 from datetime import datetime, timezone
 
-SUPABASE_URL = os.environ["SUPABASE_URL"].rstrip("/")
+SUPABASE_URL = os.environ["SUPABASE_URL"].strip().rstrip("/")
 SUPABASE_KEY = (
     os.environ.get("SUPABASE_SERVICE_ROLE_KEY")
     or os.environ.get("SUPABASE_KEY")
+    or os.environ.get("SUPABASE_ANON_KEY")
     or ""
-)
-BREVO_API_KEY = os.environ["BREVO_API_KEY"]
-SENDER_EMAIL = os.environ["SENDER_EMAIL"]
+).strip()
+BREVO_API_KEY = os.environ["BREVO_API_KEY"].strip()
+SENDER_EMAIL = os.environ["SENDER_EMAIL"].strip()
+
+if not SUPABASE_URL.startswith("https://") or ".supabase.co" not in SUPABASE_URL:
+    raise ValueError(f"Invalid SUPABASE_URL format: {SUPABASE_URL!r}")
+
+if not SUPABASE_KEY:
+    raise ValueError("Missing Supabase API key in environment variables.")
 
 SB_HEADERS = {
     "apikey": SUPABASE_KEY,
@@ -17,17 +24,25 @@ SB_HEADERS = {
     "Content-Type": "application/json",
 }
 
-def get_top_posts(limit=5):
-    url = f"{SUPABASE_URL}/rest/v1/feed_posts?status=eq.published&order=created_at.desc&limit={limit}"
+
+def sb_get(path_and_query):
+    url = f"{SUPABASE_URL}/rest/v1/{path_and_query.lstrip('/')}"
     res = requests.get(url, headers=SB_HEADERS, timeout=20)
+    if res.status_code == 404:
+        raise RuntimeError(
+            f"404 from Supabase at {url} — verify SUPABASE_URL secret and confirm the table exists in the public schema. Response: {res.text}"
+        )
     res.raise_for_status()
     return res.json()
 
+
+def get_top_posts(limit=5):
+    return sb_get(f"feed_posts?status=eq.published&order=created_at.desc&limit={limit}")
+
+
 def get_subscribers():
-    url = f"{SUPABASE_URL}/rest/v1/subscribers?status=eq.active&select=email,region"
-    res = requests.get(url, headers=SB_HEADERS, timeout=20)
-    res.raise_for_status()
-    return res.json()
+    return sb_get("subscribers?status=eq.active&select=email,region")
+
 
 def build_html(posts):
     items_html = ""
@@ -61,6 +76,7 @@ def build_html(posts):
     </div>
     """
 
+
 def send_digest():
     posts = get_top_posts(5)
     subscribers = get_subscribers()
@@ -72,9 +88,12 @@ def send_digest():
     subject = f"DTP Global Brief: {posts[0].get('title', 'Top Stories Today')[:55]}"
 
     for sub in subscribers:
+        email = (sub.get("email") or "").strip()
+        if not email:
+            continue
         payload = {
             "sender": {"name": "DTP Global", "email": SENDER_EMAIL},
-            "to": [{"email": sub["email"]}],
+            "to": [{"email": email}],
             "subject": subject,
             "htmlContent": html_body,
         }
@@ -88,7 +107,8 @@ def send_digest():
             json=payload,
             timeout=20,
         )
-        print(f"Sent to {sub['email']}: {r.status_code}")
+        print(f"Sent to {email}: {r.status_code}")
+
 
 if __name__ == "__main__":
     send_digest()
