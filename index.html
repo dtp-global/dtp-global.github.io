@@ -1648,15 +1648,17 @@
 
     .dtp-product-img-wrap {
       position: relative;
-      height: 138px;
-      background: var(--bg);
+      height: 146px;
+      background: #0d1218;
       overflow: hidden;
+      padding: 6px;
     }
 
     .dtp-product-img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
+      border-radius: 7px;
       display: block;
     }
 
@@ -2896,6 +2898,14 @@
       return fallback;
     }
 
+    window.handleProductImageError = function(imgEl, fallbackSrc) {
+      if (!imgEl) return;
+      const targetFallback = fallbackSrc || CONFIG.FALLBACK_PROMO_IMG;
+      if (imgEl.dataset.fallbackApplied === "1") return;
+      imgEl.dataset.fallbackApplied = "1";
+      imgEl.src = targetFallback;
+    };
+
     function buildXIntentUrl(text, url) {
       const tweetText = String(text || "").trim().slice(0, 240);
       const targetUrl = safeHttpsUrl(url, `${SITE_BASE_URL}/`);
@@ -3284,7 +3294,6 @@
         }
       }
 
-      /* Check if opened via shared ?loc=lat,lng URL */
       try {
         const params = new URLSearchParams(window.location.search);
         const sharedLoc = params.get("loc");
@@ -4321,12 +4330,14 @@
 
         grid.innerHTML = list.map((item) => {
           const safeUrl = safeHttpsUrl(item.affiliate_url, CONFIG.TEMU_DEFAULT_LINK);
-          const safeImg = safeHttpsUrl(item.image, CONFIG.FALLBACK_PROMO_IMG);
+          const rawImg = String(item.image || item.image_url || item.img || "").trim();
+          const safeImg = safeHttpsUrl(rawImg, CONFIG.FALLBACK_PROMO_IMG);
+          const fallbackImg = safeHttpsUrl(CONFIG.FALLBACK_PROMO_IMG, "./logo.jpg");
           return `
             <div class="dtp-product-card">
               <div>
                 <div class="dtp-product-img-wrap">
-                  <img class="dtp-product-img" src="${escapeHtml(safeImg)}" alt="${escapeHtml(item.title)}" loading="lazy" onerror="this.onerror=null;this.src='${escapeJs(CONFIG.FALLBACK_PROMO_IMG)}'" />
+                  <img class="dtp-product-img" src="${escapeHtml(safeImg)}" alt="${escapeHtml(item.title)}" loading="lazy" onerror="window.handleProductImageError(this, '${escapeJs(fallbackImg)}')" />
                   ${item.badge ? `<span class="dtp-product-badge">${escapeHtml(item.badge)}</span>` : ""}
                 </div>
                 <div class="dtp-product-body">
@@ -5180,7 +5191,7 @@
       if (isVid) {
         return `<video class="post-media" src="${escapeHtml(url)}" controls playsinline preload="metadata"></video>`;
       }
-      return `<img class="post-media" src="${escapeHtml(url)}" alt="${escapeHtml(post.title)}" loading="lazy" onerror="this.onerror=null;this.src='${escapeJs(CONFIG.FALLBACK_PROMO_IMG)}'" />`;
+      return `<img class="post-media" src="${escapeHtml(url)}" alt="${escapeHtml(post.title)}" loading="lazy" onerror="window.handleProductImageError(this, '${escapeJs(CONFIG.FALLBACK_PROMO_IMG)}')" />`;
     }
 
     function renderNativeOfferCard(offer) {
@@ -5205,7 +5216,7 @@
           </div>
           <div class="post-title">${escapeHtml(cleanTitle)}</div>
           <div class="post-body">${escapeHtml(cleanDesc)}</div>
-          <img class="post-media" src="${escapeHtml(promoImg)}" alt="${escapeHtml(cleanTitle)}" loading="lazy" onerror="this.onerror=null;this.src='${escapeJs(CONFIG.FALLBACK_PROMO_IMG)}'" />
+          <img class="post-media" src="${escapeHtml(promoImg)}" alt="${escapeHtml(cleanTitle)}" loading="lazy" onerror="window.handleProductImageError(this, '${escapeJs(CONFIG.FALLBACK_PROMO_IMG)}')" />
           <div class="post-actions">
             <a class="btn btn-sponsor" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">View Offer ↗</a>
             <a class="action-btn" href="${escapeHtml(xIntentUrl)}" target="_blank" rel="noopener noreferrer">Share on X</a>
