@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-08T19:21:26Z",
+  "updated_at": "2026-12-08T22:12:35Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "d74e3b63-79ca-4105-9a35-7b14298c2a47",
+      "dedupe_key": "0940516c1e9ffd00a5293eeb",
+      "title": "APAC Sales & Partnerships Manager",
+      "summary": "Pulse iD — About Pulse Pulse is a global technology business delivering innovative loyalty, rewards and commerce solutions that help businesses strengthen customer engagement, unlock new revenue opportunities and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/apac-sales-partnerships-manager-0940516c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "59244d15-8271-48af-97e4-447be8e39312",
+      "dedupe_key": "cc07900216df73784c879648",
+      "title": "Sales Development Representative",
+      "summary": "ECP — ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities. We're looking to further expand by increasing the number of…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sales-development-representative-cc079002.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-ecp-1138730",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "6e8c05e3-9020-42d9-b706-4677b285df81",
+      "dedupe_key": "51b83afa9ee848fecf53af72",
+      "title": "Sales and Marketing Manager",
+      "summary": "Valsoft Corporation — Sales and Marketing Manager Reports To: President Direct Reports: None (individual contributor) Key Partners: President, Product, Integrations, Customer Support Location: Remote Employment Type…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sales-and-marketing-manager-51b83afa.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-and-marketing-manager-valsoft-corporation-1138729",
+      "date_posted": "2026-12-08"
+    },
     {
       "id": "c5bae58d-6374-4a9b-9535-ab87b3935041",
       "dedupe_key": "58ac2cb1e9ad85c8e39505da",
@@ -297,39 +330,6 @@
       "location_or_type": "Europe",
       "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-databases-sre-gemany-remote-6d739703.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "11e239a9-1394-4723-a777-6d4920106bfc",
-      "dedupe_key": "2c13fcc1f09aec548b364d4d",
-      "title": "Specialist, Customer Experience",
-      "summary": "Zocdoc — Our Mission You call. You wait. You call again. In every other part of your life, you book in seconds. In healthcare, youâre blocked. Weâre here to give power to the patient. For nearly 20 years, weâve…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/specialist-customer-experience-2c13fcc1.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "c7956fb4-f005-4a00-b06b-d7eadcd2e37b",
-      "dedupe_key": "8143cb20ae6733683725a9fe",
-      "title": "Director of Sales (EMEA)",
-      "summary": "Coder Technologies Inc. — Headquarters: United Kingdom As the Director of Sales (EMEA), you lead a team focused on winning and expanding Coder’s highest-priority accounts. You are accountable for meeting or exceeding…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/director-of-sales-emea-8143cb20.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-director-of-sales-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "db0d9857-ab10-4217-82a5-0b03215a9868",
-      "dedupe_key": "d5b76c9182a21a0d5b6d6793",
-      "title": "Staff Integration Engineer",
-      "summary": "ÅURA — Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-integration-engineer-d5b76c91.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
       "date_posted": "2026-12-08"
     }
   ]
