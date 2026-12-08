@@ -83,7 +83,7 @@ def build_html(posts):
     items_html = ""
     for p in posts:
         title = p.get("title", "Breaking Update")
-        summary = (p.get("summary") or p.get("content") or "")[:160]
+        raw_summary = (p.get("summary") or p.get("content") or "")[:160].strip().rstrip(".")
         link = p.get("url") or "https://dtp-global.github.io/"
         category = (p.get("category") or "News").upper()
         items_html += f"""
@@ -92,7 +92,7 @@ def build_html(posts):
           <h3 style="margin:4px 0 6px;font-size:16px;">
             <a href="{link}" style="color:#111827;text-decoration:none;">{title}</a>
           </h3>
-          <p style="margin:0 0 8px;font-size:14px;color:#4b5563;line-height:1.45;">{summary}...</p>
+          <p style="margin:0 0 8px;font-size:14px;color:#4b5563;line-height:1.45;">{raw_summary}...</p>
           <a href="{link}" style="font-size:13px;font-weight:600;color:#2563eb;text-decoration:none;">Read full story →</a>
         </div>
         """
@@ -100,13 +100,22 @@ def build_html(posts):
     today = datetime.now(timezone.utc).strftime("%B %d, %Y")
     return f"""
     <div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto;background:#ffffff;padding:24px;border:1px solid #e5e7eb;border-radius:12px;">
-      <h2 style="margin:0 0 4px;color:#0f172a;">DTP Global Daily Briefing</h2>
-      <p style="margin:0 0 18px;font-size:13px;color:#64748b;">{today} • Breaking News, Live Traffic, Fuel &amp; Football</p>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin-bottom:16px;border-bottom:1px solid #e5e7eb;padding-bottom:14px;">
+        <tr>
+          <td style="width:52px;vertical-align:middle;">
+            <img src="https://dtp-global.github.io/logo.jpg" alt="DTP Global" width="44" height="44" style="border-radius:10px;display:block;object-fit:cover;" />
+          </td>
+          <td style="vertical-align:middle;padding-left:10px;">
+            <h2 style="margin:0 0 2px;color:#0f172a;font-size:19px;line-height:1.2;">DTP Global Daily Briefing</h2>
+            <p style="margin:0;font-size:12px;color:#64748b;">{today} • Breaking News, Live Traffic, Fuel &amp; Football</p>
+          </td>
+        </tr>
+      </table>
       {items_html}
       <div style="margin-top:22px;padding:16px;background:#f8fafc;border-radius:10px;text-align:center;">
         <p style="margin:0 0 10px;font-size:14px;color:#334155;">Enjoying free daily news &amp; live tools?</p>
-        <a href="https://selar.com/showlove/dtpglobal" style="display:inline-block;padding:10px 18px;background:#e11d48;color:#ffffff;font-weight:700;border-radius:8px;text-decoration:none;margin-right:8px;">❤️ Support DTP Global</a>
-        <a href="https://dtp-global.github.io/" style="display:inline-block;padding:10px 18px;background:#0f172a;color:#ffffff;font-weight:700;border-radius:8px;text-decoration:none;">Open Live Feed</a>
+        <a href="https://selar.com/showlove/dtpglobal" style="display:inline-block;padding:10px 18px;background:#e11d48;color:#ffffff;font-weight:700;border-radius:8px;text-decoration:none;margin:4px;">❤️ Support DTP Global</a>
+        <a href="https://dtp-global.github.io/" style="display:inline-block;padding:10px 18px;background:#0f172a;color:#ffffff;font-weight:700;border-radius:8px;text-decoration:none;margin:4px;">Open Live Feed</a>
       </div>
     </div>
     """
