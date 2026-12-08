@@ -386,9 +386,8 @@
     #dtpIndicatorSection,
     #dtpRateRainSection,
     #bet9jaSlipSection,
-    #dtp-marketplace,
-    #dtp-subscribe-box {
-      scroll-margin-top: 320px;
+    #dtp-marketplace {
+      scroll-margin-top: 280px;
     }
 
     /* Editorial Lane Tabs */
@@ -473,113 +472,6 @@
       background: rgba(88, 166, 255, 0.16);
       color: #ffffff;
       border-color: rgba(88, 166, 255, 0.6);
-    }
-
-    /* Free Automated Digest Card */
-    .dtp-digest-card {
-      background: linear-gradient(135deg, #111b29 0%, var(--surface) 100%);
-      border: 1px solid rgba(88, 166, 255, 0.42);
-      border-radius: 14px;
-      padding: 14px;
-      margin-bottom: 14px;
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
-    }
-
-    .dtp-digest-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 6px;
-    }
-
-    .dtp-digest-title {
-      font-size: 0.95rem;
-      font-weight: 800;
-      color: #ffffff;
-    }
-
-    .dtp-digest-badge {
-      font-size: 0.68rem;
-      font-weight: 800;
-      background: rgba(63, 185, 80, 0.18);
-      color: #86efac;
-      border: 1px solid rgba(63, 185, 80, 0.4);
-      padding: 2px 9px;
-      border-radius: 999px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .dtp-digest-sub {
-      font-size: 0.8rem;
-      color: var(--secondary);
-      margin-bottom: 10px;
-    }
-
-    .dtp-digest-form {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .dtp-digest-email {
-      flex: 1 1 180px;
-      min-height: 40px;
-      padding: 8px 12px;
-      border-radius: 9px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: #ffffff;
-      font-size: 0.88rem;
-    }
-
-    .dtp-digest-email::placeholder { color: var(--muted); }
-    .dtp-digest-email:focus { outline: none; border-color: var(--blue); }
-
-    .dtp-digest-region {
-      min-height: 40px;
-      padding: 8px 10px;
-      border-radius: 9px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: #ffffff;
-      font-size: 0.82rem;
-      font-weight: 700;
-    }
-
-    .dtp-digest-submit {
-      min-height: 40px;
-      padding: 8px 16px;
-      border-radius: 9px;
-      border: none;
-      background: var(--blue);
-      color: #071320;
-      font-size: 0.86rem;
-      font-weight: 800;
-      cursor: pointer;
-    }
-
-    .dtp-digest-foot {
-      margin-top: 9px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      font-size: 0.76rem;
-    }
-
-    .dtp-digest-status {
-      color: var(--blue);
-      font-weight: 600;
-    }
-
-    .dtp-digest-donate {
-      color: #fda4af;
-      font-weight: 800;
-      text-decoration: none;
     }
 
     /* DTP Real-Time Traffic & Live Location Share Card */
@@ -2350,84 +2242,87 @@
           <span>Temu Deals</span>
         </a>
       </div>
+
       <!-- Compact DTP Daily Digest Bar -->
-<div id="dtpSubscribeCard" style="margin:8px 0;padding:8px 10px;border-radius:12px;background:#0f172a;border:1px solid rgba(59,130,246,0.35);">
-  <form id="dtpSubscribeForm" style="display:flex;align-items:center;gap:6px;">
-    <input id="dtpSubEmail" type="email" required placeholder="📩 Daily brief email..." style="flex:1;min-width:0;padding:7px 9px;border-radius:8px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12.5px;" />
-    <select id="dtpSubRegion" style="padding:7px 4px;border-radius:8px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;">
-      <option value="Nigeria" selected>🇳🇬</option>
-      <option value="UK">🇬🇧</option>
-      <option value="US">🇺🇸</option>
-      <option value="All">🌍</option>
-    </select>
-    <button type="submit" id="dtpSubBtn" style="padding:7px 11px;border:none;border-radius:8px;background:#2563eb;color:#fff;font-weight:700;font-size:12.5px;white-space:nowrap;cursor:pointer;">
-      Subscribe
-    </button>
-  </form>
-  <div id="dtpSubMsg" style="margin-top:5px;font-size:11.5px;display:none;"></div>
-</div>
-</div>
+      <div id="dtpSubscribeCard" style="margin:8px 0;padding:8px 10px;border-radius:12px;background:#0f172a;border:1px solid rgba(59,130,246,0.35);">
+        <form id="dtpSubscribeForm" style="display:flex;align-items:center;gap:6px;">
+          <input id="dtpSubEmail" type="email" required placeholder="📩 Daily brief email..." style="flex:1;min-width:0;padding:7px 9px;border-radius:8px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12.5px;" />
+          <select id="dtpSubRegion" style="padding:7px 4px;border-radius:8px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;">
+            <option value="Nigeria" selected>🇳🇬</option>
+            <option value="UK">🇬🇧</option>
+            <option value="US">🇺🇸</option>
+            <option value="All">🌍</option>
+          </select>
+          <button type="submit" id="dtpSubBtn" style="padding:7px 11px;border:none;border-radius:8px;background:#2563eb;color:#fff;font-weight:700;font-size:12.5px;white-space:nowrap;cursor:pointer;">
+            Subscribe
+          </button>
+        </form>
+        <div id="dtpSubMsg" style="margin-top:5px;font-size:11.5px;display:none;"></div>
+      </div>
 
-<script>
-(function () {
-  const SUPABASE_URL = "https://pzaavnfswisvosgdfbgl.supabase.co";
-  const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY"; sb_publishable_He61GsY9EO5I6Pf8D8pUZw_jgscYPNp
+      <script>
+      (function () {
+        const SUPABASE_URL = "https://pzaavnfswisvosgdfbgl.supabase.co";
+        const SUPABASE_ANON_KEY = "sb_publishable_He61GsY9EO5I6Pf8D8pUZw_jgscYPNp";
 
-  const form = document.getElementById("dtpSubscribeForm");
-  const emailEl = document.getElementById("dtpSubEmail");
-  const regionEl = document.getElementById("dtpSubRegion");
-  const btnEl = document.getElementById("dtpSubBtn");
-  const msgEl = document.getElementById("dtpSubMsg");
+        const form = document.getElementById("dtpSubscribeForm");
+        const emailEl = document.getElementById("dtpSubEmail");
+        const regionEl = document.getElementById("dtpSubRegion");
+        const btnEl = document.getElementById("dtpSubBtn");
+        const msgEl = document.getElementById("dtpSubMsg");
 
-  if (!form) return;
+        if (!form) return;
 
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const email = emailEl.value.trim().toLowerCase();
-    const region = regionEl.value;
-    if (!email) return;
+        form.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const email = emailEl.value.trim().toLowerCase();
+          const region = regionEl.value;
+          if (!email) return;
 
-    btnEl.disabled = true;
-    btnEl.textContent = "Subscribing...";
-    msgEl.style.display = "none";
+          btnEl.disabled = true;
+          btnEl.textContent = "Subscribing...";
+          msgEl.style.display = "none";
 
-    try {
-      const res = await fetch(`${SUPABASE_URL}/rest/v1/subscribers`, {
-        method: "POST",
-        headers: {
-          "apikey": SUPABASE_ANON_KEY,
-          "Authorization": `Bearer ${SUPABASE_ANON_KEY}`,
-          "Content-Type": "application/json",
-          "Prefer": "resolution=merge-duplicates,return=minimal"
-        },
-        body: JSON.stringify({
-          email,
-          region,
-          status: "active"
-        })
-      });
+          try {
+            const res = await fetch(`${SUPABASE_URL}/rest/v1/subscribers?on_conflict=email`, {
+              method: "POST",
+              headers: {
+                "apikey": SUPABASE_ANON_KEY,
+                "Authorization": `Bearer ${SUPABASE_ANON_KEY}`,
+                "Content-Type": "application/json",
+                "Prefer": "resolution=merge-duplicates,return=minimal"
+              },
+              body: JSON.stringify({
+                email,
+                region,
+                status: "active"
+              })
+            });
 
-      if (!res.ok) {
-        const errText = await res.text();
-        throw new Error(errText || `HTTP ${res.status}`);
-      }
+            if (!res.ok) {
+              const errText = await res.text();
+              throw new Error(errText || `HTTP ${res.status}`);
+            }
 
-      msgEl.style.display = "block";
-      msgEl.style.color = "#4ade80";
-      msgEl.textContent = "✅ Subscribed! You'll receive the next DTP Global Daily Briefing.";
-      emailEl.value = "";
-    } catch (err) {
-      msgEl.style.display = "block";
-      msgEl.style.color = "#f87171";
-      msgEl.textContent = "⚠️ Could not subscribe right now. Please try again.";
-      console.error("Subscribe error:", err);
-    } finally {
-      btnEl.disabled = false;
+            msgEl.style.display = "block";
+            msgEl.style.color = "#4ade80";
+            msgEl.textContent = "✅ Subscribed! You'll receive the next DTP Global Daily Briefing.";
+            emailEl.value = "";
+            if (typeof window.gtag === "function") {
+              window.gtag("event", "newsletter_subscribe", { region });
+            }
+          } catch (err) {
+            msgEl.style.display = "block";
+            msgEl.style.color = "#f87171";
+            msgEl.textContent = "⚠️ Could not subscribe right now. Please try again.";
+            console.error("Subscribe error:", err);
+          } finally {
+            btnEl.disabled = false;
             btnEl.textContent = "Subscribe";
-    }
-  });
-)();
-</script>
+          }
+        });
+      })();
+      </script>
 
       <div class="lane-tabs" id="laneTabs">
         <button type="button" class="lane-tab active" data-lane="all">For You</button>
@@ -2895,40 +2790,6 @@
       </div>
     </section>
 
-    <!-- Free Automated Daily Briefing Subscription Box -->
-    <section id="dtp-subscribe-box" class="dtp-digest-card" aria-label="Free Daily News Digest Subscription">
-      <div class="dtp-digest-head">
-        <span class="dtp-digest-title">📩 Free Daily News &amp; Breaking Alerts</span>
-        <span class="dtp-digest-badge">100% Free</span>
-      </div>
-      <p class="dtp-digest-sub">
-        Get top breaking news, live traffic &amp; fuel updates, and football scores sent automatically to your inbox every morning.
-      </p>
-      <form id="dtpDigestForm" class="dtp-digest-form">
-        <input
-          id="dtpDigestEmail"
-          type="email"
-          required
-          placeholder="Enter your email address..."
-          class="dtp-digest-email"
-          aria-label="Email address for daily news digest"
-        />
-        <select id="dtpDigestRegion" class="dtp-digest-region" aria-label="Preferred region for daily digest">
-          <option value="NG">🇳🇬 Nigeria</option>
-          <option value="UK">🇬🇧 UK</option>
-          <option value="US">🇺🇸 US</option>
-          <option value="EU">🇪🇺 Europe</option>
-          <option value="AU">🇦🇺 Australia</option>
-          <option value="GLOBAL">🌍 Global</option>
-        </select>
-        <button id="dtpDigestBtn" type="submit" class="dtp-digest-submit">Subscribe Free</button>
-      </form>
-      <div class="dtp-digest-foot">
-        <span id="dtpDigestStatus" class="dtp-digest-status">Daily morning digest • No spam • Unsubscribe anytime</span>
-        <a href="https://selar.com/showlove/dtpglobal" target="_blank" rel="noopener noreferrer" class="dtp-digest-donate" onclick="trackEvent('donate_click', { location: 'digest_box' })">❤️ Support DTP Global →</a>
-      </div>
-    </section>
-
     <div class="utility-row">
       <input id="searchInput" class="search-input" type="search" placeholder="Search headlines, football, regions, or posts..." />
       <button id="composerToggleBtn" type="button" class="composer-toggle-btn">+ Create Post</button>
@@ -3269,61 +3130,6 @@
       if (!res.ok) throw new Error(text || `HTTP ${res.status}`);
       return text && res.status !== 204 ? JSON.parse(text) : null;
     }
-
-    /* Free Automated Daily Digest Subscriber Handler */
-    (function initDailyDigestSubscribe() {
-      const form = document.getElementById("dtpDigestForm");
-      const emailInput = document.getElementById("dtpDigestEmail");
-      const regionSelect = document.getElementById("dtpDigestRegion");
-      const submitBtn = document.getElementById("dtpDigestBtn");
-      const statusEl = document.getElementById("dtpDigestStatus");
-
-      if (!form || !emailInput || !regionSelect || !submitBtn || !statusEl) return;
-
-      if (activeRegion && activeRegion !== "ALL" && REGION_BADGE_MAP[activeRegion]) {
-        regionSelect.value = activeRegion;
-      }
-
-      form.addEventListener("submit", async (e) => {
-        e.preventDefault();
-        const email = emailInput.value.trim().toLowerCase();
-        const region = regionSelect.value || "GLOBAL";
-        if (!email) return;
-
-        submitBtn.disabled = true;
-        const prevText = submitBtn.textContent;
-        submitBtn.textContent = "Saving...";
-        statusEl.style.color = "var(--blue)";
-        statusEl.textContent = "Subscribing to free daily morning briefing...";
-
-        try {
-          await sbFetch("subscribers?on_conflict=email", {
-            method: "POST",
-            headers: {
-              Prefer: "resolution=merge-duplicates,return=minimal"
-            },
-            body: JSON.stringify({
-              email,
-              region,
-              status: "active"
-            })
-          });
-
-          emailInput.value = "";
-          statusEl.style.color = "#4ade80";
-          statusEl.textContent = "✅ Subscribed! Your free daily digest arrives every morning.";
-          showToast("Subscribed to DTP Global Daily Digest");
-          trackEvent("newsletter_subscribe", { region });
-        } catch (err) {
-          statusEl.style.color = "#f87171";
-          statusEl.textContent = "⚠️ Could not subscribe right now. Please try again.";
-          console.warn("Subscriber insert error:", err);
-        } finally {
-          submitBtn.disabled = false;
-          submitBtn.textContent = prevText;
-        }
-      });
-    })();
 
     /* VAPID Web Push Helpers & Supabase Subscription Sync */
     function urlBase64ToUint8Array(base64String) {
@@ -5759,8 +5565,6 @@
         localStorage.setItem(CONFIG.REGION_STORAGE_KEY, activeRegion);
         if (activeRegion !== "ALL" && REGION_BADGE_MAP[activeRegion]) {
           composerRegion.value = activeRegion;
-          const digestReg = document.getElementById("dtpDigestRegion");
-          if (digestReg) digestReg.value = activeRegion;
           if (typeof window.__syncTrafficRegion === "function") window.__syncTrafficRegion(activeRegion);
           if (typeof window.__syncUtilityRegion === "function") window.__syncUtilityRegion(activeRegion);
         }
@@ -5771,13 +5575,16 @@
 
     document.getElementById("searchInput").addEventListener("input", renderTimeline);
 
-    initServiceWorkerAndSync();
     updateScoreAlertsUi();
     syncRegionPills();
+    loadFeed();
+    fetchLiveMatches();
     initDtpMarketplace();
     loadSmartComboSlip();
-    fetchLiveMatches();
-    loadFeed();
+
+    setTimeout(() => {
+      initServiceWorkerAndSync();
+    }, 1500);
 
     setInterval(loadSmartComboSlip, 60 * 1000);
     setInterval(fetchLiveMatches, 45 * 1000);
