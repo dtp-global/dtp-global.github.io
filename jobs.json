@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-08T13:37:35Z",
+  "updated_at": "2026-12-08T16:24:50Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "57cd06e7-5db4-4f55-abbd-211d0abdbbfb",
+      "dedupe_key": "0826529dca76af5e25afb9d4",
+      "title": "AI Incubation & Platform Specialist",
+      "summary": "Snowflake — At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/ai-incubation-platform-specialist-0826529d.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "a540329d-4dd6-4f45-8e96-ac53993b11ab",
+      "dedupe_key": "0b82f7f5935ebc12ce9dd332",
+      "title": "Early Years Product Specialist",
+      "summary": "NECSWS — Company Description Come join us and make a difference in the world! Discover more at www.necsws.com NO AGENCIES PLEASE Role can be remote or Hybrid, Subject to Location Job Description As a Early Years Product…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/early-years-product-specialist-0b82f7f5.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-early-years-product-specialist-necsws-1138718",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "e22a5fff-32b3-4dc2-81a7-3d7c264c08c7",
+      "dedupe_key": "bf44133dd6e264d4188e5d01",
+      "title": "Client Executive",
+      "summary": "Clarium — Why Clarium? The healthcare industry overspends on its supply chain by over $25B each year, the result of fragmented data, inefficient workflows, and wasted supplies. Clarium is fixing that. Our AI-powered…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/client-executive-bf44133d.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717",
+      "date_posted": "2026-12-08"
+    },
     {
       "id": "5fcf46d0-29ee-4f71-848a-92930e0fb0e0",
       "dedupe_key": "1b468cf826f2e18558c48f2b",
@@ -11,28 +44,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/equity-research-analyst-industrials-materials-1b468cf8.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-equity-research-analyst-industrials-materials-cfra-research-1138715",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "2dce8fbe-786b-4750-ac35-edbaf23ce6df",
-      "dedupe_key": "f3ab9e7d1799f0fe7198d0d1",
-      "title": "Junior Talent Recruiter",
-      "summary": "Spiralyze — Spiralyze is a data-driven A/B testing company headquartered in the United States with clients from major brands such as Pepsi, Netflix, General Electric, Abbott, American Express, Dream Host, TechSmith…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/junior-talent-recruiter-f3ab9e7d.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "568ab54c-0814-44f4-bfa2-b08c7b3a34d2",
-      "dedupe_key": "0918d03f42dc56f884ba8e3a",
-      "title": "Head of Product",
-      "summary": "Impruvon — About Impruvon Impruvon builds software and connected hardware that makes medication management safer for vulnerable populations in group homes, supported living, assisted living, behavioral health, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/head-of-product-0918d03f.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
       "date_posted": "2026-12-08"
     },
     {
@@ -58,25 +69,25 @@
       "date_posted": "2026-12-08"
     },
     {
-      "id": "7c45657b-b4d0-4825-8527-e33e0629608d",
-      "dedupe_key": "76ecc7be711d7ec4b0fcc592",
-      "title": "Product Designer - Integrations & Flow Studios",
-      "summary": "Intermedia — About the Role We are looking for a Proudct Designerâ Integrations Flow Studio to help define the next generation of intelligent experiences across Intermedia's products. In this role, you will design…",
+      "id": "2dce8fbe-786b-4750-ac35-edbaf23ce6df",
+      "dedupe_key": "f3ab9e7d1799f0fe7198d0d1",
+      "title": "Junior Talent Recruiter",
+      "summary": "Spiralyze — Spiralyze is a data-driven A/B testing company headquartered in the United States with clients from major brands such as Pepsi, Netflix, General Electric, Abbott, American Express, Dream Host, TechSmith…",
       "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/product-designer-integrations-flow-studios-76ecc7be.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/junior-talent-recruiter-f3ab9e7d.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
       "date_posted": "2026-12-08"
     },
     {
-      "id": "1449c0eb-77ff-429c-a8f8-0e88be3aa656",
-      "dedupe_key": "cacb5a0ea5d6079fe371fd53",
-      "title": "Senior Product Manager",
-      "summary": "Intermedia — Are you passionate about using the power of communication data to build intelligent, intuitive AI experiences? Do you thrive on owning a product area â from discovering what customers need to shipping it…",
+      "id": "568ab54c-0814-44f4-bfa2-b08c7b3a34d2",
+      "dedupe_key": "0918d03f42dc56f884ba8e3a",
+      "title": "Head of Product",
+      "summary": "Impruvon — About Impruvon Impruvon builds software and connected hardware that makes medication management safer for vulnerable populations in group homes, supported living, assisted living, behavioral health, and…",
       "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-manager-cacb5a0e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/head-of-product-0918d03f.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
       "date_posted": "2026-12-08"
     },
     {
@@ -88,6 +99,17 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/mineral-economist-31d619f0.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-mineral-economist-aecom-1138701",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "7c45657b-b4d0-4825-8527-e33e0629608d",
+      "dedupe_key": "76ecc7be711d7ec4b0fcc592",
+      "title": "Product Designer - Integrations & Flow Studios",
+      "summary": "Intermedia — About the Role We are looking for a Proudct Designerâ Integrations Flow Studio to help define the next generation of intelligent experiences across Intermedia's products. In this role, you will design…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/product-designer-integrations-flow-studios-76ecc7be.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
       "date_posted": "2026-12-08"
     },
     {
@@ -113,17 +135,6 @@
       "date_posted": "2026-12-08"
     },
     {
-      "id": "58805475-c787-473a-b27d-3cc102ca10c2",
-      "dedupe_key": "5460b941f2f7f06a8d0a272b",
-      "title": "Applied AI Architect, Public Sector (State & Local Government)",
-      "summary": "Anthropic — Headquarters: Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC About Anthropic Anthropic’s mission is to create reliable…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/applied-ai-architect-public-sector-state-local-government-5460b941.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-state-local-government?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-08"
-    },
-    {
       "id": "b3de803f-7199-4210-965c-678129af5740",
       "dedupe_key": "82e0f4629854bc9456e903fa",
       "title": "Sr. Product Manager - AI Builder",
@@ -132,6 +143,28 @@
       "location_or_type": "Europe",
       "hub_url": "https://dtp-global.github.io/jobs/sr-product-manager-ai-builder-82e0f462.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "1449c0eb-77ff-429c-a8f8-0e88be3aa656",
+      "dedupe_key": "cacb5a0ea5d6079fe371fd53",
+      "title": "Senior Product Manager",
+      "summary": "Intermedia — Are you passionate about using the power of communication data to build intelligent, intuitive AI experiences? Do you thrive on owning a product area â from discovering what customers need to shipping it…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-product-manager-cacb5a0e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "58805475-c787-473a-b27d-3cc102ca10c2",
+      "dedupe_key": "5460b941f2f7f06a8d0a272b",
+      "title": "Applied AI Architect, Public Sector (State & Local Government)",
+      "summary": "Anthropic — Headquarters: Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC About Anthropic Anthropic’s mission is to create reliable…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/applied-ai-architect-public-sector-state-local-government-5460b941.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-state-local-government?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "date_posted": "2026-12-08"
     },
     {
@@ -297,39 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/sr-product-designer-000edfa1.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "65d22e85-df57-4660-ac5e-e4006a5db3c8",
-      "dedupe_key": "4f1019e670fb480214005b44",
-      "title": "Data Scientist, Equity Research",
-      "summary": "CFRA Research — CFRA is looking for a Data Scientist to join our equity research technology team in India. This role sits at the intersection of quantitative finance and data science, applying statistical modeling…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/data-scientist-equity-research-4f1019e6.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "aa380ba3-5178-4839-932b-96df565d75f1",
-      "dedupe_key": "68bc47e1487e0f263198ec01",
-      "title": "Staff DevOps Engineer",
-      "summary": "ProphetX — Role Overview Weâre looking for a Staff DevOps Engineer to own the infrastructure, delivery pipelines, and reliability tooling behind our exchange and trading platform. Youâll build and run the cloud…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-devops-engineer-68bc47e1.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "1dce2d68-b92a-44d2-b100-7b7742c2b1ea",
-      "dedupe_key": "468fe6d269865b9e1470da5e",
-      "title": "Account Director",
-      "summary": "Gravity Global — ð Join Our Global Team Gravity Global is the worldâs most awarded marketing consultancy specialising in brands operating in complex markets. Led by strategy, innovation, technology, data, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/account-director-468fe6d2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
       "date_posted": "2026-12-07"
     }
   ]
