@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-07T22:20:33Z",
+  "updated_at": "2026-12-08T01:38:04Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "db0d9857-ab10-4217-82a5-0b03215a9868",
+      "dedupe_key": "d5b76c9182a21a0d5b6d6793",
+      "title": "Staff Integration Engineer",
+      "summary": "ÅURA — Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-integration-engineer-d5b76c91.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "eb7be234-0ea4-46f3-af1a-92d0ba0ce648",
+      "dedupe_key": "666ccb668c2724e981194c18",
+      "title": "Senior Integration Engineer",
+      "summary": "ÅURA — Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-integration-engineer-666ccb66.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "8d5ee0c5-f413-443b-bb8d-1a1ad8ea60ff",
+      "dedupe_key": "55c617d2c585613ac3eb9204",
+      "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
+      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-ai-engineer-grafana-ai-ml-sweden-remote-55c617d2.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "c7956fb4-f005-4a00-b06b-d7eadcd2e37b",
+      "dedupe_key": "8143cb20ae6733683725a9fe",
+      "title": "Director of Sales (EMEA)",
+      "summary": "Coder Technologies Inc. — Headquarters: United Kingdom As the Director of Sales (EMEA), you lead a team focused on winning and expanding Coder’s highest-priority accounts. You are accountable for meeting or exceeding…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/director-of-sales-emea-8143cb20.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-director-of-sales-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-08"
+    },
     {
       "id": "fd530ac1-beb1-49c2-87b7-8a07daff21ad",
       "dedupe_key": "3685eb9367ac72beb41f332d",
@@ -47,6 +91,17 @@
       "date_posted": "2026-12-07"
     },
     {
+      "id": "b87448c5-1bf4-4d61-b879-2faef48478f5",
+      "dedupe_key": "58b52a94f5a3aa1122d480ba",
+      "title": "Client Success Manager, Partnerships",
+      "summary": "CFRA Research — The Client Success Manager, Partnerships supports our network of distribution partners within the financial services sector, including resellers, data vendors, and platform providers. Rather than working…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/client-success-manager-partnerships-58b52a94.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-client-success-manager-partnerships-cfra-research-1138677",
+      "date_posted": "2026-12-07"
+    },
+    {
       "id": "bf64cd15-6665-4134-b733-762568e786dd",
       "dedupe_key": "6ae1e2777b8f244e55c791a7",
       "title": "Quality Assurance Engineer (Enterprise Solutions)",
@@ -66,17 +121,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/sr-product-designer-000edfa1.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "b87448c5-1bf4-4d61-b879-2faef48478f5",
-      "dedupe_key": "58b52a94f5a3aa1122d480ba",
-      "title": "Client Success Manager, Partnerships",
-      "summary": "CFRA Research — The Client Success Manager, Partnerships supports our network of distribution partners within the financial services sector, including resellers, data vendors, and platform providers. Rather than working…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/client-success-manager-partnerships-58b52a94.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-client-success-manager-partnerships-cfra-research-1138677",
       "date_posted": "2026-12-07"
     },
     {
@@ -286,50 +330,6 @@
       "location_or_type": "North America",
       "hub_url": "https://dtp-global.github.io/jobs/regional-vice-president-spanish-speaking-latin-america-1276498b.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "a190c5d4-5ef3-4868-aab2-885bc74e9710",
-      "dedupe_key": "993af4297551ff5f3d00634b",
-      "title": "Senior GTM Recruiter, APJ",
-      "summary": "ClickHouse — The role You will run full-cycle GTM hiring across APJ from Singapore, with Japan as a primary market. The hiring is technical and customer-facing: Solutions Architects and Sales Engineers, technical…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-gtm-recruiter-apj-993af429.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-gtm-recruiter-apj-clickhouse-1138643",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "ea4de60d-d9ec-4fcf-b58f-d8d87b972826",
-      "dedupe_key": "ce7ca601eb2c424315f0f24f",
-      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-staff-sre-architecture-engineering-hosted-runners-ce7ca601.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "157b3274-1f13-4be4-8c8b-8f6f9f58b88c",
-      "dedupe_key": "64af483e6138aa0c8d098fe6",
-      "title": "Staff Product Designer, Equities & Options",
-      "summary": "Coinbase — Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-product-designer-equities-options-64af483e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-equities-options-coinbase-1138640",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "a928f794-89d3-436a-96d2-b33224c1a5d0",
-      "dedupe_key": "c43048fce4703c1fb13ebd15",
-      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
-      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-ai-engineer-grafana-ai-ml-germany-remote-c43048fc.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
       "date_posted": "2026-12-07"
     }
   ]
