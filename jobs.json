@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-08T01:38:04Z",
+  "updated_at": "2026-12-08T04:26:08Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "aea8fe65-b641-4932-ace8-c368873edba3",
+      "dedupe_key": "6d73970359673ab35c0d6a7c",
+      "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
+      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-databases-sre-gemany-remote-6d739703.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "faba41e7-cbea-4654-84e0-1eb7a13773b1",
+      "dedupe_key": "9d92c67362837168301acd8f",
+      "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
+      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-databases-sre-sweden-remote-9d92c673.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "f36349ff-f428-4b6c-9de5-3e31847888c0",
+      "dedupe_key": "c0486c6615a62ee7518c78cc",
+      "title": "Professional Services Technical Architect, EMEA",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/professional-services-technical-architect-emea-c0486c66.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "11e239a9-1394-4723-a777-6d4920106bfc",
+      "dedupe_key": "2c13fcc1f09aec548b364d4d",
+      "title": "Specialist, Customer Experience",
+      "summary": "Zocdoc — Our Mission You call. You wait. You call again. In every other part of your life, you book in seconds. In healthcare, youâre blocked. Weâre here to give power to the patient. For nearly 20 years, weâve…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/specialist-customer-experience-2c13fcc1.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "c7956fb4-f005-4a00-b06b-d7eadcd2e37b",
+      "dedupe_key": "8143cb20ae6733683725a9fe",
+      "title": "Director of Sales (EMEA)",
+      "summary": "Coder Technologies Inc. — Headquarters: United Kingdom As the Director of Sales (EMEA), you lead a team focused on winning and expanding Coder’s highest-priority accounts. You are accountable for meeting or exceeding…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/director-of-sales-emea-8143cb20.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-director-of-sales-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-08"
+    },
     {
       "id": "db0d9857-ab10-4217-82a5-0b03215a9868",
       "dedupe_key": "d5b76c9182a21a0d5b6d6793",
@@ -33,17 +88,6 @@
       "location_or_type": "Europe",
       "hub_url": "https://dtp-global.github.io/jobs/staff-ai-engineer-grafana-ai-ml-sweden-remote-55c617d2.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "c7956fb4-f005-4a00-b06b-d7eadcd2e37b",
-      "dedupe_key": "8143cb20ae6733683725a9fe",
-      "title": "Director of Sales (EMEA)",
-      "summary": "Coder Technologies Inc. — Headquarters: United Kingdom As the Director of Sales (EMEA), you lead a team focused on winning and expanding Coder’s highest-priority accounts. You are accountable for meeting or exceeding…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/director-of-sales-emea-8143cb20.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-director-of-sales-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "date_posted": "2026-12-08"
     },
     {
@@ -157,17 +201,6 @@
       "date_posted": "2026-12-07"
     },
     {
-      "id": "eb2e7e6a-1609-4b7e-ab5a-d264a6d09438",
-      "dedupe_key": "1e961011ccc6f5f2f97b86aa",
-      "title": "Implementation Engineer - Contract",
-      "summary": "Intermedia — Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/implementation-engineer-contract-1e961011.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
-      "date_posted": "2026-12-07"
-    },
-    {
       "id": "fa759bc7-4cfb-4885-85d9-c4e2229bd454",
       "dedupe_key": "36d2e6d5194964dae80810e6",
       "title": "Associate Attorney",
@@ -187,6 +220,17 @@
       "location_or_type": "Asia",
       "hub_url": "https://dtp-global.github.io/jobs/billing-specialist-678bd1bb.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
+      "date_posted": "2026-12-07"
+    },
+    {
+      "id": "eb2e7e6a-1609-4b7e-ab5a-d264a6d09438",
+      "dedupe_key": "1e961011ccc6f5f2f97b86aa",
+      "title": "Implementation Engineer - Contract",
+      "summary": "Intermedia — Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/implementation-engineer-contract-1e961011.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
       "date_posted": "2026-12-07"
     },
     {
@@ -286,50 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-power-delivery-project-manager-555d42cb.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-power-delivery-project-manager-aecom-1138649",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "88299692-7ecf-4bad-b1b4-448ccf355aa3",
-      "dedupe_key": "276df94ee0162701a7e6089b",
-      "title": "Solutions Architect, Onchain Compliance - EMEA",
-      "summary": "TRM Labs — Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/solutions-architect-onchain-compliance-emea-276df94e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "4d50cc94-30e8-43fc-ba0f-35b79aafc693",
-      "dedupe_key": "c89373b2823961ff5b797a09",
-      "title": "Country Manager, Brazil",
-      "summary": "ClickHouse — The Role We're hiring a Country Manager to lead and grow our Brazil business. You'll own the country sales strategy and execution, building and developing a high-performing enterprise sales team and turning…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Latin America",
-      "hub_url": "https://dtp-global.github.io/jobs/country-manager-brazil-c89373b2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "55b0a181-5f30-4470-afc2-81b5d3efb487",
-      "dedupe_key": "053c302471ef28776d1310c4",
-      "title": "Customer Onboarding Consultant",
-      "summary": "GovWorx — Headquarters: Denver, Colorado, United States URL: Location: Remote - U.S. Only Overview The Onboarding Consultant serves as a trusted advisor to new GovWorx customers, guiding Emergency Communications Centers…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/customer-onboarding-consultant-053c3024.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/govworx-customer-onboarding-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "aae809de-446a-4f92-a4c3-559ca3ff22f5",
-      "dedupe_key": "1276498b613d053cce99a031",
-      "title": "Regional Vice President, Spanish-Speaking Latin America",
-      "summary": "ClickHouse — The Role Weâre hiring a Regional Vice President to lead and scale our Spanish-speaking Latin America business. Youâll own the regional sales strategy and execution, building and leading a…",
-      "source_name": "RemoteOK",
-      "location_or_type": "North America",
-      "hub_url": "https://dtp-global.github.io/jobs/regional-vice-president-spanish-speaking-latin-america-1276498b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644",
       "date_posted": "2026-12-07"
     }
   ]
