@@ -2040,11 +2040,11 @@
         <a class="nav-chip nav-chip-market" href="#dtp-marketplace">🛍️ Temu Deals</a>
       </nav>
 
-      <!-- Compact DTP Daily Digest Bar -->
+      <!-- Compact DTP Daily Digest Bar (Connected to Brevo) -->
       <div id="dtpSubscribeCard" style="margin:6px 0;padding:7px 9px;border-radius:10px;background:#0f172a;border:1px solid rgba(59,130,246,0.35);">
         <form id="dtpSubscribeForm" style="display:flex;align-items:center;gap:6px;">
           <input id="dtpSubEmail" type="email" required placeholder="📩 Daily brief email..." style="flex:1;min-width:0;padding:6px 9px;border-radius:8px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12.5px;" />
-          <select id="dtpSubRegion" style="padding:6px 4px;border-radius:8px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;">
+          <select id="dtpSubRegion" aria-label="Subscriber Region" style="padding:6px 4px;border-radius:8px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;">
             <option value="Nigeria" selected>🇳🇬</option>
             <option value="UK">🇬🇧</option>
             <option value="US">🇺🇸</option>
@@ -2059,8 +2059,7 @@
 
       <script>
       (function () {
-        const SUPABASE_URL = "https://pzaavnfswisvosgdfbgl.supabase.co";
-        const SUPABASE_ANON_KEY = "sb_publishable_He61GsY9EO5I6Pf8D8pUZw_jgscYPNp";
+        const BREVO_FORM_URL = "https://32e95f0c.sibforms.com/serve/MUIFAJw0qE8b8EornHW3HGWzphKFWDnLo-o9Z7-uGkNymUe_ZyCgFhXaS3V19qgxsmv3fRdEhShRJb4Et54DjuTLnKqDp4KMQpOFIupFMr1pazkcd9Too7zoROfEpB1_n8Rvy0fH_MDSTZojUBilGmX5QiQqmHe_Gp-foPfRhgsdCmLFx75CmOOGP0entkhhXSKSw2SRGpTpQwImxA==";
 
         const form = document.getElementById("dtpSubscribeForm");
         const emailEl = document.getElementById("dtpSubEmail");
@@ -2073,40 +2072,41 @@
         form.addEventListener("submit", async (e) => {
           e.preventDefault();
           const email = emailEl.value.trim().toLowerCase();
-          const region = regionEl.value;
-          if (!email) return;
+          const region = regionEl ? regionEl.value : "Nigeria";
+
+          const emailPattern = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
+          if (!emailPattern.test(email)) {
+            msgEl.style.display = "block";
+            msgEl.style.color = "#facc15";
+            msgEl.textContent = "⚠️ Please enter a valid email address (e.g. name@gmail.com).";
+            return;
+          }
 
           btnEl.disabled = true;
           btnEl.textContent = "Subscribing...";
           msgEl.style.display = "none";
 
           try {
-            const res = await fetch(`${SUPABASE_URL}/rest/v1/subscribers?on_conflict=email`, {
-              method: "POST",
-              headers: {
-                "apikey": SUPABASE_ANON_KEY,
-                "Authorization": `Bearer ${SUPABASE_ANON_KEY}`,
-                "Content-Type": "application/json",
-                "Prefer": "resolution=merge-duplicates,return=minimal"
-              },
-              body: JSON.stringify({
-                email,
-                region,
-                status: "active"
-              })
-            });
-
-            if (!res.ok) {
-              const errText = await res.text();
-              throw new Error(errText || `HTTP ${res.status}`);
+            const formData = new FormData();
+            formData.append("EMAIL", email);
+            formData.append("email_address_check", "");
+            formData.append("locale", "en");
+            if (region) {
+              formData.append("REGION", region);
             }
+
+            await fetch(BREVO_FORM_URL, {
+              method: "POST",
+              mode: "no-cors",
+              body: formData
+            });
 
             msgEl.style.display = "block";
             msgEl.style.color = "#4ade80";
             msgEl.textContent = "✅ Subscribed! You'll receive the next DTP Global Daily Briefing.";
             emailEl.value = "";
             if (typeof window.gtag === "function") {
-              window.gtag("event", "newsletter_subscribe", { region });
+              window.gtag("event", "newsletter_subscribe", { region, provider: "brevo" });
             }
           } catch (err) {
             msgEl.style.display = "block";
