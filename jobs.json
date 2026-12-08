@@ -1,7 +1,106 @@
 {
-  "updated_at": "2026-12-08T16:24:50Z",
+  "updated_at": "2026-12-08T19:21:26Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "c5bae58d-6374-4a9b-9535-ab87b3935041",
+      "dedupe_key": "58ac2cb1e9ad85c8e39505da",
+      "title": "Full Stack Java Engineer",
+      "summary": "Miratech — Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/full-stack-java-engineer-58ac2cb1.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "62edf26f-0eb3-497f-9e87-983f360f6319",
+      "dedupe_key": "24ea6575c42bb3d978de5fa7",
+      "title": "Software and Analytics Solution Specialist",
+      "summary": "Experian — Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We help to redefine lending practices, uncover and prevent fraud…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/software-and-analytics-solution-specialist-24ea6575.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-software-and-analytics-solution-specialist-experian-1138727",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "2476016a-8724-43a9-ac8f-9586a96eebb0",
+      "dedupe_key": "a5707c10272de9ed0c17d04d",
+      "title": "Senior Solution Engineer, Healthcare & Life Science",
+      "summary": "Snowflake — At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-solution-engineer-healthcare-life-science-a5707c10.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-healthcare-life-science-snowflake-1138726",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "271546ca-660b-4a43-9bd0-fbf6ae21c87f",
+      "dedupe_key": "94a73dd31f4a8d05b8d71548",
+      "title": "Customer Success Manager",
+      "summary": "Esendex — At Esendex, we're not just a company, we're a globally connected team of innovators who love what we do. As a CPaaS leader with 25 years of groundbreaking experience, we're the force behind over 7 billion…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/customer-success-manager-94a73dd3.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-esendex-1138725",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "331f2e38-3cb0-4d18-a7e9-a964244fb0fa",
+      "dedupe_key": "f77e6947e8baa645877fda4b",
+      "title": "Customer Success Manager, Strategic Accounts",
+      "summary": "ECP — ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,500 communities around the world. We're looking to further expand by…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/customer-success-manager-strategic-accounts-f77e6947.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "cde5fc54-4dd0-4212-9f69-606bde2aa3f3",
+      "dedupe_key": "924da90ae035813b7c16153f",
+      "title": "Ellucian Banner Managed Services - Project Manager",
+      "summary": "Kastech Software Solutions Group — Project Manager â Ellucian Banner Managed Services Engagement Type: Ellucian Banner 9x Administration, Delivery & Governance Location: Canada Role Summary Kastech is seeking a…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/ellucian-banner-managed-services-project-manager-924da90a.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-ellucian-banner-managed-services-project-manager-kastech-software-solutions-group-1138723",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "8b6a1279-1b71-4342-bc31-e0a2b6c64e65",
+      "dedupe_key": "a8b6784956628c0fb1b58283",
+      "title": "Implementation Specialist",
+      "summary": "BusRight — About the role BusRight is building the modern operating system for Kâ12 student transportation, and we're building the team to support it. As an Implementation Specialist, you'll guide our SMB and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/implementation-specialist-a8b67849.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-implementation-specialist-busright-1138720",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "67a99992-c108-459b-8e2f-2b0239df7554",
+      "dedupe_key": "39cdb3cc21ae65150f6c3490",
+      "title": "Software Engineer II",
+      "summary": "G-P — Headquarters: India URL: About Us Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/software-engineer-ii-39cdb3cc.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "ba428f30-0498-4951-ba98-21a667e8a3d1",
+      "dedupe_key": "111e16efcf22826b33560af9",
+      "title": "Senior Developer Support Engineer, Object Storage",
+      "summary": "Dropbox — Headquarters: Remote - Canada: Select locations Role Description As a Senior Developer Support Engineer within Dropbox’s CXS Support & Enablement Engineering organization, you will help developers and…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-developer-support-engineer-object-storage-111e16ef.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/dropbox-senior-developer-support-engineer-object-storage-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-08"
+    },
     {
       "id": "57cd06e7-5db4-4f55-abbd-211d0abdbbfb",
       "dedupe_key": "0826529dca76af5e25afb9d4",
@@ -232,105 +331,6 @@
       "hub_url": "https://dtp-global.github.io/jobs/staff-integration-engineer-d5b76c91.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
       "date_posted": "2026-12-08"
-    },
-    {
-      "id": "eb7be234-0ea4-46f3-af1a-92d0ba0ce648",
-      "dedupe_key": "666ccb668c2724e981194c18",
-      "title": "Senior Integration Engineer",
-      "summary": "ÅURA — Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-integration-engineer-666ccb66.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "8d5ee0c5-f413-443b-bb8d-1a1ad8ea60ff",
-      "dedupe_key": "55c617d2c585613ac3eb9204",
-      "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
-      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-ai-engineer-grafana-ai-ml-sweden-remote-55c617d2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "fd530ac1-beb1-49c2-87b7-8a07daff21ad",
-      "dedupe_key": "3685eb9367ac72beb41f332d",
-      "title": "Enablement Consultant",
-      "summary": "Ottimate — Headquarters: United States Location : Remote (USA). Travel up to 25%. Reports To: Team Lead, Enablement About the Role As an Enablement Consultant, you will teach client teams to work in the Ottimate…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/enablement-consultant-3685eb93.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/ottimate-enablement-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "e4b352bf-158d-49d5-b023-e1417db5855b",
-      "dedupe_key": "f1b6d741d1523fb5958c7b2d",
-      "title": "Render Wrangler",
-      "summary": "Lightbox Animation — Headquarters: Córdoba, Andalusia, Spain URL: Your mission Knock, knock...Any Lightboxer in the room? If you are passionate about 3D animated films and want to create magic cinematographic, you can´t…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/render-wrangler-f1b6d741.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "f2043f60-049a-4536-b187-af509b50aff5",
-      "dedupe_key": "501fc3d496315f9398abc02b",
-      "title": "Senior Security Engineer AI and Cloud",
-      "summary": "SimSpace Corporation — The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security: clients must now invest more intelligence and effort in understanding…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-security-engineer-ai-and-cloud-501fc3d4.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "8efc3093-7e1e-4411-9977-efe13510be33",
-      "dedupe_key": "8b0b9b5313d82d2fc4a04bb7",
-      "title": "Software Engineer",
-      "summary": "BHG Financial — Are you ready to join a growing team that puts a premium on productivity and has an award-winning culture centered around transforming talented employees into effective business leaders? Then BHG…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote, Florida",
-      "hub_url": "https://dtp-global.github.io/jobs/software-engineer-8b0b9b53.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "b87448c5-1bf4-4d61-b879-2faef48478f5",
-      "dedupe_key": "58b52a94f5a3aa1122d480ba",
-      "title": "Client Success Manager, Partnerships",
-      "summary": "CFRA Research — The Client Success Manager, Partnerships supports our network of distribution partners within the financial services sector, including resellers, data vendors, and platform providers. Rather than working…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/client-success-manager-partnerships-58b52a94.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-client-success-manager-partnerships-cfra-research-1138677",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "bf64cd15-6665-4134-b733-762568e786dd",
-      "dedupe_key": "6ae1e2777b8f244e55c791a7",
-      "title": "Quality Assurance Engineer (Enterprise Solutions)",
-      "summary": "CFRA Research — Quality Assurance Engineer will be responsible for planning, developing, and executing tests for CFRAâs enterprise solutions software. The responsibilities include designing and implementing tests…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/quality-assurance-engineer-enterprise-solutions-6ae1e277.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "13edd7da-d187-434d-9dc6-c712545f9446",
-      "dedupe_key": "000edfa16d81f9b6eb213eb7",
-      "title": "Sr. Product Designer",
-      "summary": "Tithely — As a Senior Product Designer , youâll lead design from research through launch, helping turn complex church workflows into clear, connected experiences. Youâll partner with product managers and engineers…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-product-designer-000edfa1.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
-      "date_posted": "2026-12-07"
     }
   ]
 }
