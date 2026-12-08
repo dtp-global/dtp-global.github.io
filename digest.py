@@ -10,6 +10,7 @@ SUPABASE_KEY = (
     or ""
 ).strip()
 BREVO_API_KEY = os.environ["BREVO_API_KEY"].strip()
+BREVO_LIST_ID = int(os.environ.get("BREVO_LIST_ID", "2").strip() or "2")
 SENDER_EMAIL = os.environ["SENDER_EMAIL"].strip()
 
 if not SUPABASE_URL.startswith("https://") or ".supabase.co" not in SUPABASE_URL:
@@ -22,6 +23,12 @@ SB_HEADERS = {
     "apikey": SUPABASE_KEY,
     "Authorization": f"Bearer {SUPABASE_KEY}",
     "Content-Type": "application/json",
+}
+
+BREVO_HEADERS = {
+    "api-key": BREVO_API_KEY,
+    "Content-Type": "application/json",
+    "Accept": "application/json",
 }
 
 
@@ -45,7 +52,31 @@ def get_top_posts(limit=5):
 
 
 def get_subscribers():
-    return sb_get("subscribers?status=eq.active&select=email,region")
+    subscribers = []
+    seen = set()
+
+    # 1. Fetch active (non-blacklisted) contacts from Brevo List #2
+    url = f"https://api.brevo.com/v3/contacts/lists/{BREVO_LIST_ID}/contacts?limit=500"
+    res = requests.get(url, headers=BREVO_HEADERS, timeout=20)
+    res.raise_for_status()
+    for contact in res.json().get("contacts", []):
+        email = (contact.get("email") or "").strip().lower()
+        if email and not contact.get("emailBlacklisted", False) and email not in seen:
+            seen.add(email)
+            subscribers.append({"email": email})
+
+    # 2. Also include any active rows in Supabase subscribers table (deduplicated)
+    try:
+        sb_rows = sb_get("subscribers?status=eq.active&select=email,region")
+        for row in sb_rows:
+            email = (row.get("email") or "").strip().lower()
+            if email and email not in seen:
+                seen.add(email)
+                subscribers.append({"email": email, "region": row.get("region")})
+    except Exception as e:
+        print(f"Supabase subscribers check skipped: {e}")
+
+    return subscribers
 
 
 def build_html(posts):
@@ -70,10 +101,10 @@ def build_html(posts):
     return f"""
     <div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto;background:#ffffff;padding:24px;border:1px solid #e5e7eb;border-radius:12px;">
       <h2 style="margin:0 0 4px;color:#0f172a;">DTP Global Daily Briefing</h2>
-      <p style="margin:0 0 18px;font-size:13px;color:#64748b;">{today} • Breaking News, Live Traffic, Fuel & Football</p>
+      <p style="margin:0 0 18px;font-size:13px;color:#64748b;">{today} • Breaking News, Live Traffic, Fuel &amp; Football</p>
       {items_html}
       <div style="margin-top:22px;padding:16px;background:#f8fafc;border-radius:10px;text-align:center;">
-        <p style="margin:0 0 10px;font-size:14px;color:#334155;">Enjoying free daily news & live tools?</p>
+        <p style="margin:0 0 10px;font-size:14px;color:#334155;">Enjoying free daily news &amp; live tools?</p>
         <a href="https://selar.com/showlove/dtpglobal" style="display:inline-block;padding:10px 18px;background:#e11d48;color:#ffffff;font-weight:700;border-radius:8px;text-decoration:none;margin-right:8px;">❤️ Support DTP Global</a>
         <a href="https://dtp-global.github.io/" style="display:inline-block;padding:10px 18px;background:#0f172a;color:#ffffff;font-weight:700;border-radius:8px;text-decoration:none;">Open Live Feed</a>
       </div>
@@ -103,15 +134,11 @@ def send_digest():
         }
         r = requests.post(
             "https://api.brevo.com/v3/smtp/email",
-            headers={
-                "api-key": BREVO_API_KEY,
-                "Content-Type": "application/json",
-                "Accept": "application/json",
-            },
+            headers=BREVO_HEADERS,
             json=payload,
             timeout=20,
         )
-        print(f"Sent to {email}: {r.status_code}")
+        print(f"Sent to {email}: {r.status_code} {r.text}")
 
 
 if __name__ == "__main__":
