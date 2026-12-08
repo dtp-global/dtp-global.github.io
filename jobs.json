@@ -1,27 +1,16 @@
 {
-  "updated_at": "2026-12-08T10:25:05Z",
+  "updated_at": "2026-12-08T13:37:35Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
     {
-      "id": "34d10a98-a5f3-4481-89e7-27868d400823",
-      "dedupe_key": "559a8bfc63c8d2099b6ab0f4",
-      "title": "Project Manager, Curriculum Adoption",
-      "summary": "CommonLit — CommonLit is a nonprofit education technology organization dedicated to ensuring that all students, especially students in Title I schools, graduate with the reading, writing, communication, and…",
+      "id": "5fcf46d0-29ee-4f71-848a-92930e0fb0e0",
+      "dedupe_key": "1b468cf826f2e18558c48f2b",
+      "title": "Equity Research Analyst, Industrials & Materials",
+      "summary": "CFRA Research — CFRA's global fundamental equity research team produces independent, actionable research trusted by institutional investors, wealth advisors, and regulators worldwide. We're growing that team and looking…",
       "source_name": "RemoteOK",
       "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/project-manager-curriculum-adoption-559a8bfc.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-project-manager-curriculum-adoption-commonlit-1138713",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "ba416b0a-55ae-462e-b7ef-3c7e7ffc0dbb",
-      "dedupe_key": "66df76856f01be412a758688",
-      "title": "Junior Analytics Specialist",
-      "summary": "Spiralyze — You are a detective investigating client web analytics data to shape our understanding of what is happening on their website. This is a great opportunity for someone early in their analytics career whoâs…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/junior-analytics-specialist-66df7685.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711",
+      "hub_url": "https://dtp-global.github.io/jobs/equity-research-analyst-industrials-materials-1b468cf8.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-equity-research-analyst-industrials-materials-cfra-research-1138715",
       "date_posted": "2026-12-08"
     },
     {
@@ -47,6 +36,28 @@
       "date_posted": "2026-12-08"
     },
     {
+      "id": "34d10a98-a5f3-4481-89e7-27868d400823",
+      "dedupe_key": "559a8bfc63c8d2099b6ab0f4",
+      "title": "Project Manager, Curriculum Adoption",
+      "summary": "CommonLit — CommonLit is a nonprofit education technology organization dedicated to ensuring that all students, especially students in Title I schools, graduate with the reading, writing, communication, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/project-manager-curriculum-adoption-559a8bfc.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-project-manager-curriculum-adoption-commonlit-1138713",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "ba416b0a-55ae-462e-b7ef-3c7e7ffc0dbb",
+      "dedupe_key": "66df76856f01be412a758688",
+      "title": "Junior Analytics Specialist",
+      "summary": "Spiralyze — You are a detective investigating client web analytics data to shape our understanding of what is happening on their website. This is a great opportunity for someone early in their analytics career whoâs…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/junior-analytics-specialist-66df7685.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711",
+      "date_posted": "2026-12-08"
+    },
+    {
       "id": "7c45657b-b4d0-4825-8527-e33e0629608d",
       "dedupe_key": "76ecc7be711d7ec4b0fcc592",
       "title": "Product Designer - Integrations & Flow Studios",
@@ -66,17 +77,6 @@
       "location_or_type": "Europe",
       "hub_url": "https://dtp-global.github.io/jobs/senior-product-manager-cacb5a0e.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "b3de803f-7199-4210-965c-678129af5740",
-      "dedupe_key": "82e0f4629854bc9456e903fa",
-      "title": "Sr. Product Manager - AI Builder",
-      "summary": "Intermedia — Are you passionate about using the power of communication data to build intelligent, intuitive AI experiences? Do you thrive on owning a product area â from discovering what customers need to shipping it…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-product-manager-ai-builder-82e0f462.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
       "date_posted": "2026-12-08"
     },
     {
@@ -124,14 +124,14 @@
       "date_posted": "2026-12-08"
     },
     {
-      "id": "aea8fe65-b641-4932-ace8-c368873edba3",
-      "dedupe_key": "6d73970359673ab35c0d6a7c",
-      "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
-      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
+      "id": "b3de803f-7199-4210-965c-678129af5740",
+      "dedupe_key": "82e0f4629854bc9456e903fa",
+      "title": "Sr. Product Manager - AI Builder",
+      "summary": "Intermedia — Are you passionate about using the power of communication data to build intelligent, intuitive AI experiences? Do you thrive on owning a product area â from discovering what customers need to shipping it…",
       "source_name": "RemoteOK",
       "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-databases-sre-gemany-remote-6d739703.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-product-manager-ai-builder-82e0f462.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
       "date_posted": "2026-12-08"
     },
     {
@@ -154,6 +154,17 @@
       "location_or_type": "Europe",
       "hub_url": "https://dtp-global.github.io/jobs/professional-services-technical-architect-emea-c0486c66.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689",
+      "date_posted": "2026-12-08"
+    },
+    {
+      "id": "aea8fe65-b641-4932-ace8-c368873edba3",
+      "dedupe_key": "6d73970359673ab35c0d6a7c",
+      "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
+      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-databases-sre-gemany-remote-6d739703.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
       "date_posted": "2026-12-08"
     },
     {
@@ -319,17 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/account-director-468fe6d2.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
-      "date_posted": "2026-12-07"
-    },
-    {
-      "id": "fa759bc7-4cfb-4885-85d9-c4e2229bd454",
-      "dedupe_key": "36d2e6d5194964dae80810e6",
-      "title": "Associate Attorney",
-      "summary": "Meltzer Hellrung LLC — Associate Attorney About Meltzer Hellrung We strive to be the ânew generation immigration solutionsâ provider with an innovative spirit to disrupt and constantly improve the immigration…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/associate-attorney-36d2e6d5.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668",
       "date_posted": "2026-12-07"
     }
   ]
