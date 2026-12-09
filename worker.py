@@ -223,6 +223,12 @@ BAD_MEDIA_TOKENS = (
     "lh3.googleusercontent.com",
 )
 
+HOTLINK_PROXY_HOSTS = (
+    ".ir/",
+    "tehrantimes.com",
+    "mehrnews.com",
+)
+
 HEADERS_SB = {
     "apikey": SUPABASE_KEY,
     "Authorization": f"Bearer {SUPABASE_KEY}",
@@ -250,12 +256,23 @@ def sb_rest_url(path_and_query: str) -> str:
 
 def is_usable_media_url(url: str) -> bool:
     u = (url or "").strip()
-    if not u.startswith("https://"):
+    if not u.startswith(("https://", "http://")):
         return False
     low = u.lower()
     if any(token in low for token in BAD_MEDIA_TOKENS):
         return False
     return True
+
+
+def proxy_if_hotlink_restricted(url: str) -> str:
+    u = (url or "").strip()
+    if not u.startswith(("https://", "http://")):
+        return u
+    low = u.lower()
+    if u.startswith("http://") or any(host in low for host in HOTLINK_PROXY_HOSTS):
+        stripped = re.sub(r"^https?://", "", u)
+        return f"https://wsrv.nl/?url={urllib.parse.quote(stripped, safe='/:?&=%')}&w=800&output=webp"
+    return u
 
 
 def clean_text(raw: str, max_len: int = 320) -> str:
@@ -332,7 +349,7 @@ def pick_best_image_url(media_url: str, media_type: str, lane: str, region: str,
         and (media_type or "").lower() != "video"
         and not re.search(r"\.(mp4|webm|mov)(\?|$)", u, re.I)
     ):
-        return u
+        return proxy_if_hotlink_restricted(u)
     return get_fallback_banner(lane, region, seed_text=seed_text)
 
 
@@ -759,26 +776,43 @@ def export_static_post_page(post: dict, posts_dir: str = "posts") -> str:
     return share_url
 
 
+def _is_valid_real_image(content: bytes) -> bool:
+    # Hotlink-blocked responses from news sites often return tiny 1x1 pixels or HTML
+    if not content or len(content) < 1500:
+        return False
+    head_lower = content[:256].lower()
+    if b"<html" in head_lower or b"<!doctype" in head_lower:
+        return False
+    return True
+
+
 def _download_photo_bytes(url: str) -> tuple[bytes | None, str, str]:
     u = (url or "").strip()
-    if not u.startswith("https://"):
+    if not u.startswith(("https://", "http://")):
         return None, "photo.jpg", "image/jpeg"
-    try:
-        resp = requests.get(u, headers=MEDIA_FETCH_HEADERS, timeout=15, allow_redirects=True)
-        if not resp.ok or not resp.content:
-            return None, "photo.jpg", "image/jpeg"
-        if len(resp.content) > 9_500_000:
-            return None, "photo.jpg", "image/jpeg"
 
-        ctype = (resp.headers.get("Content-Type") or "").split(";")[0].strip().lower()
-        if "png" in ctype or u.lower().endswith(".png"):
-            return resp.content, "photo.png", "image/png"
-        if "webp" in ctype or u.lower().endswith(".webp"):
-            return resp.content, "photo.webp", "image/webp"
-        if ctype.startswith("image/") or resp.content[:2] == b"\xff\xd8" or resp.content[:8] == b"\x89PNG\r\n\x1a\n":
-            return resp.content, "photo.jpg", "image/jpeg"
-    except Exception as e:
-        print(f"[TG] Photo download error ({u[:80]}): {e}")
+    candidates = [u]
+    proxied = proxy_if_hotlink_restricted(u)
+    if proxied != u:
+        candidates = [proxied, u]
+
+    for target in candidates:
+        try:
+            resp = requests.get(target, headers=MEDIA_FETCH_HEADERS, timeout=15, allow_redirects=True)
+            if not resp.ok or not _is_valid_real_image(resp.content):
+                continue
+            if len(resp.content) > 9_500_000:
+                continue
+
+            ctype = (resp.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+            if "png" in ctype or target.lower().endswith(".png"):
+                return resp.content, "photo.png", "image/png"
+            if "webp" in ctype or "output=webp" in target.lower() or target.lower().endswith(".webp"):
+                return resp.content, "photo.webp", "image/webp"
+            if ctype.startswith("image/") or resp.content[:2] == b"\xff\xd8" or resp.content[:8] == b"\x89PNG\r\n\x1a\n":
+                return resp.content, "photo.jpg", "image/jpeg"
+        except Exception as e:
+            print(f"[TG] Photo download error ({target[:80]}): {e}")
     return None, "photo.jpg", "image/jpeg"
 
 
@@ -833,17 +867,19 @@ def _send_tg_photo_with_upload(
             return True, _extract_tg_message_id(r)
         print(f"[TG] multipart sendPhoto failed ({r.status_code}): {r.text[:220]}")
 
-    data_url = {"chat_id": TELEGRAM_CHANNEL_ID, "photo": photo_url, "caption": caption[:1020]}
-    if parse_mode:
-        data_url["parse_mode"] = parse_mode
-    r_url = requests.post(
-        f"{base_tg}/sendPhoto",
-        data=data_url,
-        timeout=20,
-    )
-    if r_url.ok:
-        return True, _extract_tg_message_id(r_url)
-    print(f"[TG] url sendPhoto failed ({r_url.status_code}): {r_url.text[:220]}")
+    safe_url = proxy_if_hotlink_restricted(photo_url)
+    if safe_url.startswith("https://"):
+        data_url = {"chat_id": TELEGRAM_CHANNEL_ID, "photo": safe_url, "caption": caption[:1020]}
+        if parse_mode:
+            data_url["parse_mode"] = parse_mode
+        r_url = requests.post(
+            f"{base_tg}/sendPhoto",
+            data=data_url,
+            timeout=20,
+        )
+        if r_url.ok:
+            return True, _extract_tg_message_id(r_url)
+        print(f"[TG] url sendPhoto failed ({r_url.status_code}): {r_url.text[:220]}")
     return False, None
 
 
@@ -854,7 +890,7 @@ def send_telegram_raw(caption: str, photo_url: str = "", parse_mode: str = "") -
 
     base_tg = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}"
     try:
-        if photo_url.startswith("https://") and len(caption) <= 1020:
+        if photo_url.startswith(("https://", "http://")) and len(caption) <= 1020:
             sent_photo, msg_id = _send_tg_photo_with_upload(base_tg, caption, photo_url, parse_mode=parse_mode)
             if sent_photo:
                 return True, msg_id
@@ -885,7 +921,8 @@ def post_to_facebook(caption: str, image_url: str = "", link_url: str = "") -> b
         return False
 
     clean_caption = plain_social_text(caption, max_len=2000)
-    photo_target = image_url.strip() if is_usable_media_url(image_url) else get_fallback_banner("trending", "GLOBAL", clean_caption)
+    raw_photo = proxy_if_hotlink_restricted(image_url) if is_usable_media_url(image_url) else ""
+    photo_target = raw_photo if raw_photo.startswith("https://") else get_fallback_banner("trending", "GLOBAL", clean_caption)
     try:
         photo_resp = requests.post(
             f"https://graph.facebook.com/v21.0/{FB_PAGE_ID}/photos",
@@ -1630,7 +1667,7 @@ def process_daily_betting_slips():
 
 
 def extract_og_from_article(article_url: str) -> tuple[str, str]:
-    if not article_url.startswith("https://"):
+    if not article_url.startswith(("https://", "http://")):
         return "", ""
     try:
         resp = requests.get(article_url, headers=HEADERS_HTTP, timeout=10, allow_redirects=True)
@@ -1639,12 +1676,14 @@ def extract_og_from_article(article_url: str) -> tuple[str, str]:
         page = resp.text[:140000]
 
         og_vid = re.search(
-            r'<meta[^>]+(?:property|name)=["\']og:video(?::secure_url)?["\'][^>]+content=["\'](https://[^"\']+)["\']',
+            r'<meta[^>]+(?:property|name)=["\']og:video(?::secure_url)?["\'][^>]+content=["\'](https?://[^"\']+)["\']',
             page,
             re.I,
         )
         if og_vid:
             v_url = html.unescape(og_vid.group(1).strip())
+            if v_url.startswith("http://"):
+                v_url = "https://" + v_url[7:]
             if is_usable_media_url(v_url) and re.search(r"\.(mp4|webm)(\?|$)", v_url, re.I):
                 return v_url, "video"
 
@@ -1686,11 +1725,11 @@ def extract_media_from_entry(entry, article_url: str, lane: str, region: str, ti
     raw_html = entry.get("summary", "") or ""
     if entry.get("content"):
         raw_html += " " + " ".join(c.get("value", "") for c in entry["content"])
-    vid_match = re.search(r'src=["\'](https://[^"\']+\.(?:mp4|webm))["\']', raw_html, re.I)
+    vid_match = re.search(r'src=["\'](https?://[^"\']+\.(?:mp4|webm))["\']', raw_html, re.I)
     if vid_match and is_usable_media_url(vid_match.group(1)):
         return html.unescape(vid_match.group(1)), "video"
 
-    for img_match in re.finditer(r'<img[^>]+src=["\'](https://[^"\']+)["\']', raw_html, re.I):
+    for img_match in re.finditer(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', raw_html, re.I):
         candidate = html.unescape(img_match.group(1).strip())
         if is_usable_media_url(candidate):
             return candidate, "image"
@@ -1729,7 +1768,7 @@ def ingest_feeds(max_per_feed: int = 2):
         for entry in entries[:max_per_feed]:
             title = clean_text(entry.get("title", ""), max_len=160)
             link = (entry.get("link") or "").strip()
-            if not title or not link.startswith("https://"):
+            if not title or not link.startswith(("https://", "http://")):
                 continue
 
             raw_summary = entry.get("summary") or entry.get("description") or title
@@ -1738,7 +1777,8 @@ def ingest_feeds(max_per_feed: int = 2):
                 summary = f"{title} — Read full update and join the live discussion."
 
             lane = detect_lane(title, summary, feed_cfg["lane"])
-            media_url, media_type = extract_media_from_entry(entry, link, lane, region, title=title)
+            raw_media_url, media_type = extract_media_from_entry(entry, link, lane, region, title=title)
+            media_url = pick_best_image_url(raw_media_url, media_type, lane, region, seed_text=title)
 
             payload = {
                 "title": title,
@@ -1827,7 +1867,7 @@ def send_telegram_post(post: dict) -> bool:
             print(f"[TG] sendVideo failed ({r.status_code}): {r.text[:220]}")
 
         for candidate_url in (media_url, fallback_url):
-            if candidate_url.startswith("https://") and len(caption) <= 1020:
+            if candidate_url.startswith(("https://", "http://")) and len(caption) <= 1020:
                 sent_photo, _ = _send_tg_photo_with_upload(base_tg, caption, candidate_url)
                 if sent_photo:
                     return True
