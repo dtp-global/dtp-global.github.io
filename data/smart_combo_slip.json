@@ -1,6 +1,6 @@
 {
   "title": "DTP GLOBAL SMART COMBO SLIP",
-  "slip_date": "2026-12-09",
+  "slip_date": "2026-12-10",
   "combined_odds": "6.43x",
   "combined_odds_value": 6.43,
   "mode_label": "Safe Bankers + Big Value",
@@ -9,12 +9,12 @@
   "status": "active",
   "won_count": null,
   "total_legs": 4,
-  "updated_at": "2026-12-09T19:57:42.837801+01:00",
+  "updated_at": "2026-12-10T00:05:48.525070+01:00",
   "legs": [
     {
-      "match": "Arsenal vs Real Madrid",
-      "league": "Champions League",
-      "kickoff_wat": "21:00 WAT",
+      "match": "Anderlecht vs Hoffenheim",
+      "league": "Europa League",
+      "kickoff_wat": "18:45 WAT",
       "tier": "SAFE BANKER",
       "pick_label": "Over 1.5 Goals",
       "odds": "1.30",
@@ -22,9 +22,9 @@
       "final_score": ""
     },
     {
-      "match": "Dortmund vs Inter Milan",
-      "league": "Champions League",
-      "kickoff_wat": "21:00 WAT",
+      "match": "Ararat-Armenia vs NEC",
+      "league": "Europa League",
+      "kickoff_wat": "18:45 WAT",
       "tier": "SAFE BANKER",
       "pick_label": "Over 1.5 Goals",
       "odds": "1.30",
@@ -32,9 +32,9 @@
       "final_score": ""
     },
     {
-      "match": "LASK Linz vs Fenerbahce",
-      "league": "Champions League",
-      "kickoff_wat": "21:00 WAT",
+      "match": "AZ Alkmaar vs Sturm Graz",
+      "league": "Europa League",
+      "kickoff_wat": "18:45 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
@@ -42,9 +42,9 @@
       "final_score": ""
     },
     {
-      "match": "Lens vs Bodo/Glimt",
-      "league": "Champions League",
-      "kickoff_wat": "21:00 WAT",
+      "match": "Hapoel Be'er vs Juventus",
+      "league": "Europa League",
+      "kickoff_wat": "18:45 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
