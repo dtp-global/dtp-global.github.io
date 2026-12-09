@@ -1,7 +1,84 @@
 {
-  "updated_at": "2026-12-09T14:00:26Z",
+  "updated_at": "2026-12-09T16:57:31Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "5e3153d7-a7c4-4faf-b036-1c971064a0eb",
+      "dedupe_key": "24560aa937ecdf88dcf3af79",
+      "title": "Account Manager, Local Lead Generation",
+      "summary": "BAD Marketing — Account Manager, Local Lead Generation (Remote) Job Description We're hiring an Account Manager to help local businesses grow with lead generation through Meta, Google, and local SEO. This is a chance to…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/account-manager-local-lead-generation-24560aa9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "b27ebb0b-8e03-476f-8e97-232d7f03194e",
+      "dedupe_key": "0fbafe89c2bc727a0f3273a1",
+      "title": "Telugu Localization Translator (Localization)",
+      "summary": "Duolingo — Our mission at Duolingo is to develop the best education in the world and make it universally available. But weâve got more left to do â and that's where you come in! Come join our Localization team and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Worldwide",
+      "hub_url": "https://dtp-global.github.io/jobs/telugu-localization-translator-localization-0fbafe89.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "2c9843a7-553c-4139-b1c5-544987db9c0b",
+      "dedupe_key": "8cd876d21aca18f250b7d430",
+      "title": "FX Artist",
+      "summary": "Pitch Black Creative — Company Description We donât just build worlds. We build the teams that build better worlds. From Montreal to Mumbai, London to Los Angeles, we unite diverse talent and experience across 10…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/fx-artist-8cd876d2.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-fx-artist-pitch-black-creative-1138773",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "a6381e5c-0682-4548-8e53-1bb834de2670",
+      "dedupe_key": "c5dd5cc978836f3133bc42e0",
+      "title": "Associate Director of Clinical Product Strategy",
+      "summary": "Ro — Ro is a direct-to-patient healthcare company with a mission of helping patients achieve their health goals by delivering the easiest, most effective care possible. Ro is the only company to offer nationwide…",
+      "source_name": "RemoteOK",
+      "location_or_type": "New York, NY or Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/associate-director-of-clinical-product-strategy-c5dd5cc9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "bcfcda90-49b7-4754-b66e-3a15f9095acc",
+      "dedupe_key": "e5af2ad6df6713929436689b",
+      "title": "Entry Level Market Specialist ( Full Training Provide",
+      "summary": "HILLSIDE ASSETS LIMITED — Apply URL* HILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/entry-level-market-specialist-full-training-provide-e5af2ad6.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "6cffdc49-ee6a-45f6-a602-853db1353964",
+      "dedupe_key": "4ac15eb5df71000163f7e427",
+      "title": "Content Operations - Audiobooks",
+      "summary": "ElevenLabs — About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/content-operations-audiobooks-4ac15eb5.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "0dc6c3fd-3665-4f12-aae9-f26c2a010c15",
+      "dedupe_key": "66f3791ce85ba93c792dc77d",
+      "title": "NOC Engineer",
+      "summary": "Cato Networks — Headquarters: Manila, Metro Manila, Philippines URL: Cato Networks is the converged network and security cloud for the AI era. As AI reshapes cybersecurity, enterprises face a dual challenge: unlocking…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/noc-engineer-66f3791c.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-09"
+    },
     {
       "id": "24e2ef63-981f-4e1e-a8e5-026bbe9e73ef",
       "dedupe_key": "a9593c67bc3fbbe15bbfbdea",
@@ -25,17 +102,6 @@
       "date_posted": "2026-12-09"
     },
     {
-      "id": "58d85001-e70e-4a20-88d7-268ae5d9c85b",
-      "dedupe_key": "5f2ee7d9ad8b42f16c25c285",
-      "title": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
-      "summary": "M-Files — APPLICATION DEADLINE: This opportunity will be taken offline based on applicant volume. We encourage you to apply today if interested. We know the job search process can feel uncertain and want to be…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/organizational-change-management-consultant-remote-usa-ct-et-pref-5f2ee7d9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766",
-      "date_posted": "2026-12-09"
-    },
-    {
       "id": "2de523e4-a8c8-49d0-9739-1bba25087e37",
       "dedupe_key": "9802e7d5f177a6ebcaaa1fb8",
       "title": "Cloud Engineer - Remote - US",
@@ -44,6 +110,17 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/cloud-engineer-remote-us-9802e7d5.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-cloud-engineer-remote-us-valsoft-corporation-1138763",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "58d85001-e70e-4a20-88d7-268ae5d9c85b",
+      "dedupe_key": "5f2ee7d9ad8b42f16c25c285",
+      "title": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
+      "summary": "M-Files — APPLICATION DEADLINE: This opportunity will be taken offline based on applicant volume. We encourage you to apply today if interested. We know the job search process can feel uncertain and want to be…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/organizational-change-management-consultant-remote-usa-ct-et-pref-5f2ee7d9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766",
       "date_posted": "2026-12-09"
     },
     {
@@ -102,28 +179,6 @@
       "date_posted": "2026-12-09"
     },
     {
-      "id": "f9657358-d610-400d-bb03-4ecf732ab955",
-      "dedupe_key": "eb39dead06f69f08efd5bc9d",
-      "title": "Team Lead, DevOps Engineer (Unite Services)",
-      "summary": "Intermedia — *ALL CANDIDATES MUST BE LOCATED IN PORTUGAL* About Intermedia: Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/team-lead-devops-engineer-unite-services-eb39dead.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "1780c290-3b79-45d9-adc3-c81c2c2cf5b7",
-      "dedupe_key": "730703abeeac9e74dbedac67",
-      "title": "Commercial Account Executive",
-      "summary": "UiPath — Life at UiPath The people at UiPath believe in the transformative power of automation to change how the world works. Weâre committed to creating category-leading enterprise software that unleashes that power…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Taipei",
-      "hub_url": "https://dtp-global.github.io/jobs/commercial-account-executive-730703ab.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-uipath-1138757",
-      "date_posted": "2026-12-09"
-    },
-    {
       "id": "498da5bd-7c2a-452c-aee2-22666ce601f1",
       "dedupe_key": "174b3b47a85829a905ab5dda",
       "title": "DevOps Engineer (Deployment)",
@@ -176,6 +231,28 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/supervisor-project-coordination-team-pacific-time-zone-e4455baa.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-supervisor-project-coordination-team-pacific-time-zone-j-s-held-llc-1138751",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "f9657358-d610-400d-bb03-4ecf732ab955",
+      "dedupe_key": "eb39dead06f69f08efd5bc9d",
+      "title": "Team Lead, DevOps Engineer (Unite Services)",
+      "summary": "Intermedia — *ALL CANDIDATES MUST BE LOCATED IN PORTUGAL* About Intermedia: Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/team-lead-devops-engineer-unite-services-eb39dead.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "1780c290-3b79-45d9-adc3-c81c2c2cf5b7",
+      "dedupe_key": "730703abeeac9e74dbedac67",
+      "title": "Commercial Account Executive",
+      "summary": "UiPath — Life at UiPath The people at UiPath believe in the transformative power of automation to change how the world works. Weâre committed to creating category-leading enterprise software that unleashes that power…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Taipei",
+      "hub_url": "https://dtp-global.github.io/jobs/commercial-account-executive-730703ab.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-uipath-1138757",
       "date_posted": "2026-12-09"
     },
     {
@@ -253,83 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-solutions-engineer-acquisition-west-coast-remote-d156884e.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-solutions-engineer-acquisition-west-coast-remote-grafana-labs-1138739",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "24306598-8362-4028-89a8-aeffd5352aa9",
-      "dedupe_key": "84f824b150bfc0355acc5943",
-      "title": "Senior Program Manager, Enterprise Technology & AI",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-program-manager-enterprise-technology-ai-84f824b1.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-program-manager-enterprise-technology-ai-gitlab-1138738",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "0a1894f9-8638-472d-95fa-2dd8ab8664bd",
-      "dedupe_key": "82c08dcea25833c5bc4f67db",
-      "title": "GTM Program Manager, Pricing & Product Changes",
-      "summary": "Stripe — Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the worldâs largest enterprises to the most ambitious startups - use Stripe to accept…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/gtm-program-manager-pricing-product-changes-82c08dce.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-gtm-program-manager-pricing-product-changes-stripe-1138741",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "0b3a5fa1-90d2-44aa-89c5-404f5d3f3ac5",
-      "dedupe_key": "d44934f9cbad6a17fd7132c8",
-      "title": "Staff, Software Engineer (L4)",
-      "summary": "Twilio — Who we are At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-l4-d44934f9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "694005ef-88cf-4398-8f2b-f1858cb03dbe",
-      "dedupe_key": "c41f29604566d46dea4e7eb6",
-      "title": "Regional Partner Manager â Reseller, AMER",
-      "summary": "LastPass — About LastPass LastPass delivers Secure Access Essentials, helping individuals and organizations manage and protect access to AI, applications, and credentials straight from the browser. Trusted by more than…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/regional-partner-manager-reseller-amer-c41f2960.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-partner-manager-reseller-amer-lastpass-1138737",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "cec2f31d-cf2a-4e3e-ae61-d3f9a5471420",
-      "dedupe_key": "877186d68b5c98ae1c24d92a",
-      "title": "System Engineering Manager, Commercial",
-      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/system-engineering-manager-commercial-877186d6.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-commercial-everpure-1138736",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "df48e326-6007-4f20-aa6a-f287e0465fd7",
-      "dedupe_key": "753c1a8ccae88815dc0c71e1",
-      "title": "Sr. Financial Analyst",
-      "summary": "Lyra Health — About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-financial-analyst-753c1a8c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-lyra-health-1138734",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "f1991fc9-ea42-41ed-a5a6-7894c4681be1",
-      "dedupe_key": "11210b992818d05fa0f2c373",
-      "title": "Technical Support Expert 2",
-      "summary": "Twilio — Who we are At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Latin America",
-      "hub_url": "https://dtp-global.github.io/jobs/technical-support-expert-2-11210b99.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
       "date_posted": "2026-12-09"
     }
   ]
