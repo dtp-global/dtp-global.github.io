@@ -1,7 +1,106 @@
 {
-  "updated_at": "2026-12-09T04:50:50Z",
+  "updated_at": "2026-12-09T08:10:01Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "f9657358-d610-400d-bb03-4ecf732ab955",
+      "dedupe_key": "eb39dead06f69f08efd5bc9d",
+      "title": "Team Lead, DevOps Engineer (Unite Services)",
+      "summary": "Intermedia — *ALL CANDIDATES MUST BE LOCATED IN PORTUGAL* About Intermedia: Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/team-lead-devops-engineer-unite-services-eb39dead.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "1780c290-3b79-45d9-adc3-c81c2c2cf5b7",
+      "dedupe_key": "730703abeeac9e74dbedac67",
+      "title": "Commercial Account Executive",
+      "summary": "UiPath — Life at UiPath The people at UiPath believe in the transformative power of automation to change how the world works. Weâre committed to creating category-leading enterprise software that unleashes that power…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Taipei",
+      "hub_url": "https://dtp-global.github.io/jobs/commercial-account-executive-730703ab.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-uipath-1138757",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "498da5bd-7c2a-452c-aee2-22666ce601f1",
+      "dedupe_key": "174b3b47a85829a905ab5dda",
+      "title": "DevOps Engineer (Deployment)",
+      "summary": "Intermedia — About Intermedia Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE ? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/devops-engineer-deployment-174b3b47.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-deployment-intermedia-1138756",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "b7d02ab7-e1ce-48ff-8471-7954b26ce319",
+      "dedupe_key": "14ea462762ebba936e91e310",
+      "title": "Senior FIPS Security Evaluator",
+      "summary": "SGS — Company Description SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-fips-security-evaluator-14ea4627.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-fips-security-evaluator-sgs-1138754",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "c3eef7b8-95ff-4abe-ae14-c276ef1ff5e5",
+      "dedupe_key": "8af504e607a4c382a809c165",
+      "title": "Rail Systems Design Manager, Southern California",
+      "summary": "AECOM — Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/rail-systems-design-manager-southern-california-8af504e6.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-rail-systems-design-manager-southern-california-aecom-1138753",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "188ac51d-95c0-4725-95d2-7ce85671ad08",
+      "dedupe_key": "466eeaaa20f3e262124c449a",
+      "title": "Labor Compliance Specialist - Construction",
+      "summary": "AECOM — Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/labor-compliance-specialist-construction-466eeaaa.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-labor-compliance-specialist-construction-aecom-1138752",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "68957e9b-05b0-431d-a128-bc089c5532b8",
+      "dedupe_key": "e4455baa44daa20199d1b5a2",
+      "title": "Supervisor, Project Coordination Team (Pacific Time Zone)",
+      "summary": "J.S. Held LLC — Company Description Are you looking to join an organization that is growing and dynamic? What about a high-energy, collaborative environment that rewards hard work? J.S. Held is a global consulting firm…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/supervisor-project-coordination-team-pacific-time-zone-e4455baa.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-supervisor-project-coordination-team-pacific-time-zone-j-s-held-llc-1138751",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "19fb6a1a-a834-4260-b22c-b5617ae29596",
+      "dedupe_key": "904d7b4352fb75909e93e415",
+      "title": "Engineering Manager â Backend",
+      "summary": "Jitterbit — Company Description Jitterbit is a leading data, application, and process workflow automation solution. Rooted in iPaaS and fueled by an ambitious vision, we integrate critical business processes to deliver…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-backend-904d7b43.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "03104a1b-9f65-452e-ad5c-7ec9498f1657",
+      "dedupe_key": "c31b34ca340becc0d63a513f",
+      "title": "Vice President, Professional Services",
+      "summary": "Rubrik Job Board — Headquarters: USA - Remote Vice President, Professional Services Location: Remote, USA About Rubrik Rubrik is the world's leading data security company, pioneering \"Zero Trust Data Security\" to help…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/vice-president-professional-services-c31b34ca.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-vice-president-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-09"
+    },
     {
       "id": "36fff31c-5931-4969-87c1-7e67ae5bdefb",
       "dedupe_key": "8ea326e0a1aeef6d02ad92c1",
@@ -58,28 +157,6 @@
       "date_posted": "2026-12-09"
     },
     {
-      "id": "0a1894f9-8638-472d-95fa-2dd8ab8664bd",
-      "dedupe_key": "82c08dcea25833c5bc4f67db",
-      "title": "GTM Program Manager, Pricing & Product Changes",
-      "summary": "Stripe — Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the worldâs largest enterprises to the most ambitious startups - use Stripe to accept…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/gtm-program-manager-pricing-product-changes-82c08dce.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-gtm-program-manager-pricing-product-changes-stripe-1138741",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "0b3a5fa1-90d2-44aa-89c5-404f5d3f3ac5",
-      "dedupe_key": "d44934f9cbad6a17fd7132c8",
-      "title": "Staff, Software Engineer (L4)",
-      "summary": "Twilio — Who we are At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-l4-d44934f9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740",
-      "date_posted": "2026-12-09"
-    },
-    {
       "id": "f60990ca-c0cb-49e4-a94c-0e5b5d2d0420",
       "dedupe_key": "d156884efebbdebaa2c0f16b",
       "title": "Senior Solutions Engineer, Acquisition | West Coast | Remote",
@@ -99,6 +176,28 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-program-manager-enterprise-technology-ai-84f824b1.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-program-manager-enterprise-technology-ai-gitlab-1138738",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "0a1894f9-8638-472d-95fa-2dd8ab8664bd",
+      "dedupe_key": "82c08dcea25833c5bc4f67db",
+      "title": "GTM Program Manager, Pricing & Product Changes",
+      "summary": "Stripe — Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the worldâs largest enterprises to the most ambitious startups - use Stripe to accept…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/gtm-program-manager-pricing-product-changes-82c08dce.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-gtm-program-manager-pricing-product-changes-stripe-1138741",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "0b3a5fa1-90d2-44aa-89c5-404f5d3f3ac5",
+      "dedupe_key": "d44934f9cbad6a17fd7132c8",
+      "title": "Staff, Software Engineer (L4)",
+      "summary": "Twilio — Who we are At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-l4-d44934f9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740",
       "date_posted": "2026-12-09"
     },
     {
@@ -231,105 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/customer-success-manager-94a73dd3.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-esendex-1138725",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "331f2e38-3cb0-4d18-a7e9-a964244fb0fa",
-      "dedupe_key": "f77e6947e8baa645877fda4b",
-      "title": "Customer Success Manager, Strategic Accounts",
-      "summary": "ECP — ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,500 communities around the world. We're looking to further expand by…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/customer-success-manager-strategic-accounts-f77e6947.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "cde5fc54-4dd0-4212-9f69-606bde2aa3f3",
-      "dedupe_key": "924da90ae035813b7c16153f",
-      "title": "Ellucian Banner Managed Services - Project Manager",
-      "summary": "Kastech Software Solutions Group — Project Manager â Ellucian Banner Managed Services Engagement Type: Ellucian Banner 9x Administration, Delivery & Governance Location: Canada Role Summary Kastech is seeking a…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/ellucian-banner-managed-services-project-manager-924da90a.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-ellucian-banner-managed-services-project-manager-kastech-software-solutions-group-1138723",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "8b6a1279-1b71-4342-bc31-e0a2b6c64e65",
-      "dedupe_key": "a8b6784956628c0fb1b58283",
-      "title": "Implementation Specialist",
-      "summary": "BusRight — About the role BusRight is building the modern operating system for Kâ12 student transportation, and we're building the team to support it. As an Implementation Specialist, you'll guide our SMB and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/implementation-specialist-a8b67849.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-implementation-specialist-busright-1138720",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "67a99992-c108-459b-8e2f-2b0239df7554",
-      "dedupe_key": "39cdb3cc21ae65150f6c3490",
-      "title": "Software Engineer II",
-      "summary": "G-P — Headquarters: India URL: About Us Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/software-engineer-ii-39cdb3cc.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "ba428f30-0498-4951-ba98-21a667e8a3d1",
-      "dedupe_key": "111e16efcf22826b33560af9",
-      "title": "Senior Developer Support Engineer, Object Storage",
-      "summary": "Dropbox — Headquarters: Remote - Canada: Select locations Role Description As a Senior Developer Support Engineer within Dropbox’s CXS Support & Enablement Engineering organization, you will help developers and…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-developer-support-engineer-object-storage-111e16ef.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/dropbox-senior-developer-support-engineer-object-storage-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "57cd06e7-5db4-4f55-abbd-211d0abdbbfb",
-      "dedupe_key": "0826529dca76af5e25afb9d4",
-      "title": "AI Incubation & Platform Specialist",
-      "summary": "Snowflake — At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/ai-incubation-platform-specialist-0826529d.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "a540329d-4dd6-4f45-8e96-ac53993b11ab",
-      "dedupe_key": "0b82f7f5935ebc12ce9dd332",
-      "title": "Early Years Product Specialist",
-      "summary": "NECSWS — Company Description Come join us and make a difference in the world! Discover more at www.necsws.com NO AGENCIES PLEASE Role can be remote or Hybrid, Subject to Location Job Description As a Early Years Product…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/early-years-product-specialist-0b82f7f5.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-early-years-product-specialist-necsws-1138718",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "e22a5fff-32b3-4dc2-81a7-3d7c264c08c7",
-      "dedupe_key": "bf44133dd6e264d4188e5d01",
-      "title": "Client Executive",
-      "summary": "Clarium — Why Clarium? The healthcare industry overspends on its supply chain by over $25B each year, the result of fragmented data, inefficient workflows, and wasted supplies. Clarium is fixing that. Our AI-powered…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/client-executive-bf44133d.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "5fcf46d0-29ee-4f71-848a-92930e0fb0e0",
-      "dedupe_key": "1b468cf826f2e18558c48f2b",
-      "title": "Equity Research Analyst, Industrials & Materials",
-      "summary": "CFRA Research — CFRA's global fundamental equity research team produces independent, actionable research trusted by institutional investors, wealth advisors, and regulators worldwide. We're growing that team and looking…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/equity-research-analyst-industrials-materials-1b468cf8.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-equity-research-analyst-industrials-materials-cfra-research-1138715",
       "date_posted": "2026-12-08"
     }
   ]
