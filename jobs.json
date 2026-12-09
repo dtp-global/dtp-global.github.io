@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-09T11:02:15Z",
+  "updated_at": "2026-12-09T14:00:26Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "24e2ef63-981f-4e1e-a8e5-026bbe9e73ef",
+      "dedupe_key": "a9593c67bc3fbbe15bbfbdea",
+      "title": "Marketing Demand Generation Manager, Europe",
+      "summary": "Loadsmart — ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/marketing-demand-generation-manager-europe-a9593c67.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-europe-loadsmart-1138768",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "e91467af-09b3-469a-b64c-4ebe41ec845c",
+      "dedupe_key": "605c07fa4b7c9d27a40de6c7",
+      "title": "Product Manager, Healthcare Platforms & Integrations",
+      "summary": "Experian — Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/product-manager-healthcare-platforms-integrations-605c07fa.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
+      "date_posted": "2026-12-09"
+    },
     {
       "id": "58d85001-e70e-4a20-88d7-268ae5d9c85b",
       "dedupe_key": "5f2ee7d9ad8b42f16c25c285",
@@ -66,6 +88,17 @@
       "location_or_type": "UK Only",
       "hub_url": "https://dtp-global.github.io/jobs/devops-engineer-voice-31ecd6c6.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "19fb6a1a-a834-4260-b22c-b5617ae29596",
+      "dedupe_key": "904d7b4352fb75909e93e415",
+      "title": "Engineering Manager â Backend",
+      "summary": "Jitterbit — Company Description Jitterbit is a leading data, application, and process workflow automation solution. Rooted in iPaaS and fueled by an ambitious vision, we integrate critical business processes to deliver…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-backend-904d7b43.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
       "date_posted": "2026-12-09"
     },
     {
@@ -143,17 +176,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/supervisor-project-coordination-team-pacific-time-zone-e4455baa.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-supervisor-project-coordination-team-pacific-time-zone-j-s-held-llc-1138751",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "19fb6a1a-a834-4260-b22c-b5617ae29596",
-      "dedupe_key": "904d7b4352fb75909e93e415",
-      "title": "Engineering Manager â Backend",
-      "summary": "Jitterbit — Company Description Jitterbit is a leading data, application, and process workflow automation solution. Rooted in iPaaS and fueled by an ambitious vision, we integrate critical business processes to deliver…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-backend-904d7b43.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
       "date_posted": "2026-12-09"
     },
     {
@@ -309,28 +331,6 @@
       "hub_url": "https://dtp-global.github.io/jobs/technical-support-expert-2-11210b99.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
       "date_posted": "2026-12-09"
-    },
-    {
-      "id": "dfd304ad-6092-48e2-8791-5a587fa2ff07",
-      "dedupe_key": "cb87af86d71e9765eac88939",
-      "title": "Partner Account Executive SMB North America Region India",
-      "summary": "JumpCloud — All roles at JumpCloud ® are Remote unless otherwise specified in the Job Description. About JumpCloud ® JumpCloud ® is the AI-powered unified IT management platform designed to secure the modern workforce…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Bangalore, India - Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/partner-account-executive-smb-north-america-region-india-cb87af86.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "d74e3b63-79ca-4105-9a35-7b14298c2a47",
-      "dedupe_key": "0940516c1e9ffd00a5293eeb",
-      "title": "APAC Sales & Partnerships Manager",
-      "summary": "Pulse iD — About Pulse Pulse is a global technology business delivering innovative loyalty, rewards and commerce solutions that help businesses strengthen customer engagement, unlock new revenue opportunities and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/apac-sales-partnerships-manager-0940516c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731",
-      "date_posted": "2026-12-08"
     }
   ]
 }
