@@ -12,7 +12,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0b0f14" />
-  <meta name="description" content="DTP Global — Divine Thanksgiving and Praising. Real-time breaking news and trending updates across Nigeria, UK, US, Europe, Australia, and Global feeds." />
+  <meta name="description" content="DTP Global — Divine Thanksgiving and Praising. Real-time breaking news and trending updates across Nigeria, UK, US, Europe, Russia, Iran, Israel, Australia, and Global feeds." />
   <link rel="canonical" href="https://dtp-global.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DTP Global" />
@@ -636,6 +636,9 @@
             <option value="Nigeria" selected>🇳🇬</option>
             <option value="UK">🇬🇧</option>
             <option value="US">🇺🇸</option>
+            <option value="Russia">🇷🇺</option>
+            <option value="Iran">🇮🇷</option>
+            <option value="Israel">🇮🇱</option>
             <option value="All">🌍</option>
           </select>
           <button type="submit" id="dtpSubBtn" style="padding:6px 11px;border:none;border-radius:8px;background:#2563eb;color:#fff;font-weight:700;font-size:12.5px;white-space:nowrap;cursor:pointer;">
@@ -724,6 +727,9 @@
         <button type="button" class="region-pill" data-region="UK">🇬🇧 UK</button>
         <button type="button" class="region-pill" data-region="US">🇺🇸 US</button>
         <button type="button" class="region-pill" data-region="EU">🇪🇺 Europe</button>
+        <button type="button" class="region-pill" data-region="RU">🇷🇺 Russia</button>
+        <button type="button" class="region-pill" data-region="IR">🇮🇷 Iran</button>
+        <button type="button" class="region-pill" data-region="IL">🇮🇱 Israel</button>
         <button type="button" class="region-pill" data-region="AU">🇦🇺 Australia</button>
         <button type="button" class="region-pill" data-region="GLOBAL">Global</button>
       </div>
@@ -761,6 +767,9 @@
       UK: "🇬🇧 UK",
       US: "🇺🇸 US",
       EU: "🇪🇺 Europe",
+      RU: "🇷🇺 Russia",
+      IR: "🇮🇷 Iran",
+      IL: "🇮🇱 Israel",
       AU: "🇦🇺 Australia",
       GLOBAL: "🌍 Global"
     };
@@ -796,6 +805,9 @@
       if (tz === "Africa/Lagos") return "NG";
       if (tz === "Europe/London") return "UK";
       if (tz.startsWith("America/")) return "US";
+      if (tz === "Europe/Moscow" || tz.startsWith("Asia/Yekaterinburg") || tz.startsWith("Asia/Novosibirsk")) return "RU";
+      if (tz === "Asia/Tehran") return "IR";
+      if (tz === "Asia/Jerusalem" || tz === "Asia/Tel_Aviv") return "IL";
       if (tz.startsWith("Australia/")) return "AU";
       if (tz.startsWith("Europe/")) return "EU";
       return "ALL";
