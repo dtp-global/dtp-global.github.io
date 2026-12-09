@@ -1,8 +1,12 @@
-const CACHE_NAME = "dtp-global-cache-v6";
+const CACHE_NAME = "dtp-global-cache-v7";
 const STATIC_ASSETS = [
   "./",
   "./index.html",
   "./jobs.html",
+  "./scores.html",
+  "./indicator.html",
+  "./traffic.html",
+  "./style.css",
   "./manifest.json",
   "./logo.jpg"
 ];
@@ -73,7 +77,7 @@ self.addEventListener("push", (event) => {
     title: "⚽ LIVE SCOREBOX • DTP GLOBAL",
     body: "PREMIER LEAGUE • LIVE\nHome: 0\nAway: 0",
     url: "./?install=1&source=push",
-    scoresUrl: "./?install=1&source=push",
+    scoresUrl: "./scores.html?install=1&source=push",
     tag: "dtp-live-scorebox"
   };
 
@@ -94,7 +98,7 @@ self.addEventListener("push", (event) => {
     vibrate: [120, 60, 120],
     data: {
       url: payload.url || "./?install=1",
-      scoresUrl: payload.scoresUrl || payload.url || "./?install=1"
+      scoresUrl: payload.scoresUrl || payload.url || "./scores.html?install=1"
     },
     actions: [
       { action: "open_scores", title: "⚽ Live Scoreboard" },
@@ -113,7 +117,7 @@ self.addEventListener("notificationclick", (event) => {
   let targetUrl = data.url || "./index.html?install=1";
 
   if (event.action === "open_scores") {
-    targetUrl = data.scoresUrl || "./index.html?install=1";
+    targetUrl = data.scoresUrl || "./scores.html?install=1";
   } else if (event.action === "open_jobs") {
     targetUrl = "./jobs.html?install=1";
   }
