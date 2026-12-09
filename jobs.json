@@ -1,7 +1,73 @@
 {
-  "updated_at": "2026-12-09T08:10:01Z",
+  "updated_at": "2026-12-09T11:02:15Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "58d85001-e70e-4a20-88d7-268ae5d9c85b",
+      "dedupe_key": "5f2ee7d9ad8b42f16c25c285",
+      "title": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
+      "summary": "M-Files — APPLICATION DEADLINE: This opportunity will be taken offline based on applicant volume. We encourage you to apply today if interested. We know the job search process can feel uncertain and want to be…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/organizational-change-management-consultant-remote-usa-ct-et-pref-5f2ee7d9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "2de523e4-a8c8-49d0-9739-1bba25087e37",
+      "dedupe_key": "9802e7d5f177a6ebcaaa1fb8",
+      "title": "Cloud Engineer - Remote - US",
+      "summary": "Valsoft Corporation — Alliance Enterprises is hiring a Cloud Engineer to build and operate the Microsoft Azure Government environments where we host Aware for state vocational rehabilitation agencies. Youâll keep…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/cloud-engineer-remote-us-9802e7d5.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-cloud-engineer-remote-us-valsoft-corporation-1138763",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "a45b135d-2c61-4b36-9a10-7a046282242a",
+      "dedupe_key": "17f0737ce04dde03bbd24e0a",
+      "title": "Platform Software Engineer - Staff/Principal",
+      "summary": "Seeq — At Seeq, we develop advanced analytics solutions for industrial process data, enabling companies in pharmaceuticals, energy, and manufacturing to derive actionable insights. Our innovative products integrate…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/platform-software-engineer-staff-principal-17f0737c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "472dd16d-003a-4354-9d67-652bc2c9e72b",
+      "dedupe_key": "318c23c0066fcde9e2aaf55d",
+      "title": "Sales Executive",
+      "summary": "Valsoft Corporation — If youâre a SaaS seller who likes owning a deal from first call to signed contract, Countfire could be a great fit. We have steady inbound demand from North America and Australia, and our…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sales-executive-318c23c0.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-executive-valsoft-corporation-1138761",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "757caefe-bb88-4654-9fff-879abc97c773",
+      "dedupe_key": "1735baa97f439c40a487c011",
+      "title": "Business Development Manager (Account Executive) - East Coast",
+      "summary": "Valsoft Corporation — About Sadie Hotels Sadie is building voice AI for hotels. Sadie Voice AI answers guest calls 24/7, handles routine inquiries and takes bookings through integrations with hotel systems. We're…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/business-development-manager-account-executive-east-coast-1735baa9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-business-development-manager-account-executive-east-coast-valsoft-corporation-1138760",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "711a9574-12c7-4db0-b674-d6f0714815f1",
+      "dedupe_key": "31ecd6c6349b1f44cff08aab",
+      "title": "DevOps Engineer - Voice",
+      "summary": "Intermedia — About Intermedia: Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/devops-engineer-voice-31ecd6c6.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759",
+      "date_posted": "2026-12-09"
+    },
     {
       "id": "f9657358-d610-400d-bb03-4ecf732ab955",
       "dedupe_key": "eb39dead06f69f08efd5bc9d",
@@ -264,72 +330,6 @@
       "location_or_type": "Asia",
       "hub_url": "https://dtp-global.github.io/jobs/apac-sales-partnerships-manager-0940516c.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "59244d15-8271-48af-97e4-447be8e39312",
-      "dedupe_key": "cc07900216df73784c879648",
-      "title": "Sales Development Representative",
-      "summary": "ECP — ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities. We're looking to further expand by increasing the number of…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sales-development-representative-cc079002.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-ecp-1138730",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "6e8c05e3-9020-42d9-b706-4677b285df81",
-      "dedupe_key": "51b83afa9ee848fecf53af72",
-      "title": "Sales and Marketing Manager",
-      "summary": "Valsoft Corporation — Sales and Marketing Manager Reports To: President Direct Reports: None (individual contributor) Key Partners: President, Product, Integrations, Customer Support Location: Remote Employment Type…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sales-and-marketing-manager-51b83afa.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-and-marketing-manager-valsoft-corporation-1138729",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "c5bae58d-6374-4a9b-9535-ab87b3935041",
-      "dedupe_key": "58ac2cb1e9ad85c8e39505da",
-      "title": "Full Stack Java Engineer",
-      "summary": "Miratech — Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/full-stack-java-engineer-58ac2cb1.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "62edf26f-0eb3-497f-9e87-983f360f6319",
-      "dedupe_key": "24ea6575c42bb3d978de5fa7",
-      "title": "Software and Analytics Solution Specialist",
-      "summary": "Experian — Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We help to redefine lending practices, uncover and prevent fraud…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/software-and-analytics-solution-specialist-24ea6575.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-software-and-analytics-solution-specialist-experian-1138727",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "2476016a-8724-43a9-ac8f-9586a96eebb0",
-      "dedupe_key": "a5707c10272de9ed0c17d04d",
-      "title": "Senior Solution Engineer, Healthcare & Life Science",
-      "summary": "Snowflake — At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-solution-engineer-healthcare-life-science-a5707c10.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-healthcare-life-science-snowflake-1138726",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "271546ca-660b-4a43-9bd0-fbf6ae21c87f",
-      "dedupe_key": "94a73dd31f4a8d05b8d71548",
-      "title": "Customer Success Manager",
-      "summary": "Esendex — At Esendex, we're not just a company, we're a globally connected team of innovators who love what we do. As a CPaaS leader with 25 years of groundbreaking experience, we're the force behind over 7 billion…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/customer-success-manager-94a73dd3.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-esendex-1138725",
       "date_posted": "2026-12-08"
     }
   ]
