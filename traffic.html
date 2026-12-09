@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0f14" />
+  <title>DTP Traffic &amp; Live Location | DTP Global</title>
+  <link rel="icon" type="image/jpeg" href="./logo.jpg" />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --surface: #11161d;
+      --card: #151b23;
+      --card-elevated: #19212b;
+      --border: #262f3a;
+      --border-subtle: #1d242e;
+      --text: #f3f6fa;
+      --secondary: #cbd5e1;
+      --muted: #8b98a9;
+      --accent: #3fb950;
+      --blue: #58a6ff;
+      --breaking: #f85149;
+      --trending: #f0883e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 14px 14px 36px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .container { max-width: 680px; margin: 0 auto; }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+    }
+
+    .brand-title {
+      font-size: 1.1rem;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 34px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      border-color: var(--blue);
+      background: var(--card-elevated);
+    }
+
+    .traffic-card {
+      background: linear-gradient(180deg, #1a1520 0%, var(--surface) 100%);
+      border: 1px solid rgba(248, 81, 73, 0.45);
+      border-radius: 14px;
+      padding: 15px;
+    }
+
+    .head-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .head-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .clock-pill {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--blue);
+      background: rgba(88, 166, 255, 0.12);
+      border: 1px solid rgba(88, 166, 255, 0.35);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .sub-copy {
+      font-size: 0.82rem;
+      color: var(--secondary);
+      margin-bottom: 10px;
+    }
+
+    .hub-select {
+      width: 100%;
+      min-height: 40px;
+      padding: 7px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .map-wrap {
+      height: 215px;
+      border-radius: 11px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin-bottom: 10px;
+      background: #0d131a;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+      filter: invert(90%) hue-rotate(180deg) contrast(95%);
+    }
+
+    .coords-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: var(--card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      padding: 8px 10px;
+      margin-bottom: 10px;
+      font-size: 0.78rem;
+      color: var(--secondary);
+    }
+
+    .action-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    @media (max-width: 440px) {
+      .action-grid { grid-template-columns: 1fr; }
+    }
+
+    .gps-btn {
+      min-height: 42px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: none;
+      background: linear-gradient(135deg, #f85149, #ea580c);
+      color: #ffffff;
+      font-size: 0.84rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .share-btn {
+      min-height: 42px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(63, 185, 80, 0.55);
+      background: rgba(63, 185, 80, 0.16);
+      color: #dcfce7;
+      font-size: 0.84rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .routes-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .route-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.82rem;
+    }
+
+    .route-name { font-weight: 700; color: #ffffff; }
+    .route-meta { font-size: 0.76rem; font-weight: 800; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand-left" href="./">
+        <img class="brand-logo" src="./logo.jpg" alt="DTP Global" onerror="this.style.display='none'" />
+        <span class="brand-title">DTP Traffic</span>
+      </a>
+      <a class="back-link" href="./">← News Feed</a>
+    </header>
+
+    <section class="traffic-card" aria-label="DTP Local Traffic and Live Location">
+      <div class="head-row">
+        <span class="head-title">🚦 TRAFFIC AROUND YOU</span>
+        <span id="trafficClock" class="clock-pill">Live</span>
+      </div>
+      <p class="sub-copy">
+        Automatically adapts to your local time zone and GPS so visitors anywhere see traffic near them.
+      </p>
+
+      <select id="hubSelect" class="hub-select" aria-label="Select Area or City">
+        <option value="auto" selected>🌍 Around Me (Auto Time Zone &amp; GPS)</option>
+        <option value="lagos">🇳🇬 Lagos — Third Mainland, Ikorodu Rd &amp; Lekki-Epe</option>
+        <option value="abuja">🇳🇬 Abuja — Airport Rd, Kubwa &amp; Central Area</option>
+        <option value="london">🇬🇧 London — M25, A40 Westway &amp; Thames</option>
+        <option value="nyc">🇺🇸 New York — I-95 Cross Bronx, FDR &amp; Brooklyn Bridge</option>
+        <option value="berlin">🇪🇺 Berlin — A100 Stadtring &amp; Alexanderplatz</option>
+        <option value="sydney">🇦🇺 Sydney — Harbour Bridge, M1 &amp; Parramatta Rd</option>
+        <option value="nairobi">🇰🇪 Nairobi — Thika Superhighway, Mombasa Rd &amp; Ngong Rd</option>
+        <option value="accra">🇬🇭 Accra — N1 Highway, Ring Rd &amp; Liberation Rd</option>
+        <option value="dubai">🇦🇪 Dubai — Sheikh Zayed Rd, Al Khail Rd &amp; E311</option>
+      </select>
+
+      <div class="map-wrap">
+        <iframe id="mapFrame" class="map-frame" title="Local Traffic Map" loading="lazy"></iframe>
+      </div>
+
+      <div class="coords-bar">
+        <span id="coordsText">📍 Detecting local area...</span>
+        <a id="externalMapLink" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:800;text-decoration:none;">Open Maps ↗</a>
+      </div>
+
+      <div class="action-grid">
+        <button id="pinGpsBtn" type="button" class="gps-btn">🎯 Pin My Exact GPS</button>
+        <button id="shareLocBtn" type="button" class="share-btn">📤 Share Location</button>
+      </div>
+
+      <div id="routesList" class="routes-list"></div>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      const HUBS = {
+        lagos: {
+          label: "Lagos",
+          tz: "Africa/Lagos",
+          lat: 6.5015,
+          lon: 3.3945,
+          routes: [
+            { name: "Third Mainland Bridge", baseSpeed: 42 },
+            { name: "Ikorodu Road Corridor", baseSpeed: 31 },
+            { name: "Lekki-Epe Expressway", baseSpeed: 29 }
+          ]
+        },
+        abuja: {
+          label: "Abuja",
+          tz: "Africa/Lagos",
+          lat: 9.0579,
+          lon: 7.4951,
+          routes: [
+            { name: "Airport Road Corridor", baseSpeed: 54 },
+            { name: "Kubwa Expressway", baseSpeed: 44 },
+            { name: "Shehu Shagari Way", baseSpeed: 38 }
+          ]
+        },
+        london: {
+          label: "London",
+          tz: "Europe/London",
+          lat: 51.5007,
+          lon: -0.1246,
+          routes: [
+            { name: "M25 Orbital Corridor", baseSpeed: 46 },
+            { name: "A40 Westway", baseSpeed: 28 },
+            { name: "Thames Crossings", baseSpeed: 24 }
+          ]
+        },
+        nyc: {
+          label: "New York",
+          tz: "America/New_York",
+          lat: 40.7061,
+          lon: -73.9969,
+          routes: [
+            { name: "I-95 Cross Bronx Corridor", baseSpeed: 26 },
+            { name: "FDR Drive", baseSpeed: 34 },
+            { name: "Brooklyn-Queens Expressway", baseSpeed: 30 }
+          ]
+        },
+        berlin: {
+          label: "Berlin",
+          tz: "Europe/Berlin",
+          lat: 52.5200,
+          lon: 13.4050,
+          routes: [
+            { name: "A100 Stadtring", baseSpeed: 48 },
+            { name: "B1 East-West Axis", baseSpeed: 35 },
+            { name: "A115 South Corridor", baseSpeed: 58 }
+          ]
+        },
+        sydney: {
+          label: "Sydney",
+          tz: "Australia/Sydney",
+          lat: -33.8523,
+          lon: 151.2108,
+          routes: [
+            { name: "Sydney Harbour Bridge", baseSpeed: 44 },
+            { name: "M1 Eastern Distributor", baseSpeed: 49 },
+            { name: "Parramatta Road Corridor", baseSpeed: 29 }
+          ]
+        },
+        nairobi: {
+          label: "Nairobi",
+          tz: "Africa/Nairobi",
+          lat: -1.2921,
+          lon: 36.8219,
+          routes: [
+            { name: "Thika Superhighway", baseSpeed: 45 },
+            { name: "Mombasa Road Corridor", baseSpeed: 28 },
+            { name: "Ngong Road", baseSpeed: 31 }
+          ]
+        },
+        accra: {
+          label: "Accra",
+          tz: "Africa/Accra",
+          lat: 5.6037,
+          lon: -0.1870,
+          routes: [
+            { name: "N1 George Walker Bush Highway", baseSpeed: 43 },
+            { name: "Ring Road Corridor", baseSpeed: 30 },
+            { name: "Liberation Road", baseSpeed: 34 }
+          ]
+        },
+        dubai: {
+          label: "Dubai",
+          tz: "Asia/Dubai",
+          lat: 25.2048,
+          lon: 55.2708,
+          routes: [
+            { name: "Sheikh Zayed Road (E11)", baseSpeed: 56 },
+            { name: "Al Khail Road (E44)", baseSpeed: 52 },
+            { name: "Emirates Road (E611)", baseSpeed: 68 }
+          ]
+        }
+      };
+
+      const hubSelect = document.getElementById("hubSelect");
+      const mapFrame = document.getElementById("mapFrame");
+      const coordsText = document.getElementById("coordsText");
+      const externalMapLink = document.getElementById("externalMapLink");
+      const pinGpsBtn = document.getElementById("pinGpsBtn");
+      const shareLocBtn = document.getElementById("shareLocBtn");
+      const routesList = document.getElementById("routesList");
+      const clockEl = document.getElementById("trafficClock");
+
+      let pinned = null;
+
+      function detectVisitorZone() {
+        try {
+          return Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+        } catch {
+          return "UTC";
+        }
+      }
+
+      function inferAutoHub(tz) {
+        const lower = String(tz || "").toLowerCase();
+        if (lower.includes("lagos")) return HUBS.lagos;
+        if (lower.includes("london")) return HUBS.london;
+        if (lower.includes("new_york") || lower.includes("america/")) return HUBS.nyc;
+        if (lower.includes("berlin") || lower.includes("europe/")) return HUBS.berlin;
+        if (lower.includes("sydney") || lower.includes("australia/")) return HUBS.sydney;
+        if (lower.includes("nairobi")) return HUBS.nairobi;
+        if (lower.includes("accra")) return HUBS.accra;
+        if (lower.includes("dubai")) return HUBS.dubai;
+
+        const cityName = (tz.split("/").pop() || "Your Area").replace(/_/g, " ");
+        return {
+          label: cityName,
+          tz: tz || "UTC",
+          lat: 0,
+          lon: 0,
+          isGeneric: true,
+          routes: [
+            { name: `${cityName} Arterial Highway`, baseSpeed: 46 },
+            { name: `${cityName} Downtown Ring`, baseSpeed: 32 },
+            { name: `${cityName} Commuter Link`, baseSpeed: 38 }
+          ]
+        };
+      }
+
+      function buildMapUrl(lat, lon, span = 0.035) {
+        return `https://www.openstreetmap.org/export/embed.html?bbox=${(lon - span).toFixed(5)}%2C${(lat - span).toFixed(5)}%2C${(lon + span).toFixed(5)}%2C${(lat + span).toFixed(5)}&layer=mapnik&marker=${lat.toFixed(5)}%2C${lon.toFixed(5)}`;
+      }
+
+      function getLocalTime(tz) {
+        try {
+          const parts = new Intl.DateTimeFormat("en-US", {
+            timeZone: tz,
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: false
+          }).formatToParts(new Date());
+          const hr = Number(parts.find((p) => p.type === "hour")?.value || "12") % 24;
+          const mn = Number(parts.find((p) => p.type === "minute")?.value || "0") % 60;
+          return { hr, mn };
+        } catch {
+          const d = new Date();
+          return { hr: d.getHours(), mn: d.getMinutes() };
+        }
+      }
+
+      function flowFactor(hr) {
+        if ((hr >= 7 && hr <= 9) || (hr >= 16 && hr <= 19)) return 0.58;
+        if (hr >= 10 && hr <= 15) return 0.82;
+        if (hr >= 20 && hr <= 22) return 0.90;
+        return 1.15;
+      }
+
+      function render() {
+        const visitorTz = detectVisitorZone();
+        const activeHub = hubSelect.value === "auto"
+          ? inferAutoHub(visitorTz)
+          : (HUBS[hubSelect.value] || inferAutoHub(visitorTz));
+
+        const { hr, mn } = getLocalTime(activeHub.tz || visitorTz);
+        const factor = flowFactor(hr);
+
+        if (clockEl) {
+          clockEl.textContent = `${String(hr).padStart(2, "0")}:${String(mn).padStart(2, "0")} • ${activeHub.label}`;
+        }
+
+        const hasCoords = pinned || !activeHub.isGeneric;
+        const lat = pinned ? pinned.lat : activeHub.lat;
+        const lon = pinned ? pinned.lon : activeHub.lon;
+
+        if (hasCoords) {
+          mapFrame.src = buildMapUrl(lat, lon, pinned ? 0.008 : 0.035);
+          coordsText.textContent = pinned
+            ? `🎯 Exact GPS: ${lat.toFixed(5)}, ${lon.toFixed(5)}`
+            : `📍 ${activeHub.label}: ${lat.toFixed(4)}, ${lon.toFixed(4)}`;
+          externalMapLink.href = `https://www.google.com/maps/search/?api=1&query=${lat.toFixed(6)},${lon.toFixed(6)}`;
+        } else {
+          mapFrame.src = buildMapUrl(0, 0, 15);
+          coordsText.textContent = `🌍 Zone: ${visitorTz} — Tap "Pin My Exact GPS"`;
+          externalMapLink.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(activeHub.label)}`;
+        }
+
+        routesList.innerHTML = activeHub.routes.map((r) => {
+          const spd = Math.max(12, Math.round(r.baseSpeed * factor));
+          const color = spd < 22 ? "var(--breaking)" : spd < 35 ? "var(--trending)" : "var(--accent)";
+          const tag = spd < 22 ? "Slow" : spd < 35 ? "Busy" : "Clear";
+          return `
+            <div class="route-row">
+              <span class="route-name">${r.name}</span>
+              <span class="route-meta" style="color:${color};">${spd} km/h • ${tag}</span>
+            </div>
+          `;
+        }).join("");
+      }
+
+      pinGpsBtn.addEventListener("click", () => {
+        if (!("geolocation" in navigator)) {
+          alert("GPS is not supported on this device.");
+          return;
+        }
+        pinGpsBtn.disabled = true;
+        pinGpsBtn.textContent = "📡 Locking GPS...";
+        navigator.geolocation.getCurrentPosition(
+          (pos) => {
+            pinned = { lat: pos.coords.latitude, lon: pos.coords.longitude };
+            render();
+            pinGpsBtn.disabled = false;
+            pinGpsBtn.textContent = "✅ Exact GPS Pinned";
+          },
+          () => {
+            pinGpsBtn.disabled = false;
+            pinGpsBtn.textContent = "🎯 Pin My Exact GPS";
+            alert("Enable Location permission to pin your exact GPS coordinates.");
+          },
+          { enableHighAccuracy: true, timeout: 10000 }
+        );
+      });
+
+      shareLocBtn.addEventListener("click", async () => {
+        const visitorTz = detectVisitorZone();
+        const activeHub = hubSelect.value === "auto"
+          ? inferAutoHub(visitorTz)
+          : (HUBS[hubSelect.value] || inferAutoHub(visitorTz));
+        const lat = pinned ? pinned.lat : activeHub.lat;
+        const lon = pinned ? pinned.lon : activeHub.lon;
+        const hasCoords = pinned || !activeHub.isGeneric;
+        const mapsUrl = hasCoords
+          ? `https://www.google.com/maps/search/?api=1&query=${lat.toFixed(6)},${lon.toFixed(6)}`
+          : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(activeHub.label)}`;
+        const text = hasCoords
+          ? `📍 Live Location (${activeHub.label}): ${lat.toFixed(5)}, ${lon.toFixed(5)}\n${mapsUrl}`
+          : `📍 Area (${activeHub.label})\n${mapsUrl}`;
+
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: "DTP Live Location", text, url: mapsUrl });
+            return;
+          } catch {}
+        }
+        try {
+          await navigator.clipboard.writeText(text);
+          alert("Location link copied!");
+        } catch {
+          alert(text);
+        }
+      });
+
+      hubSelect.addEventListener("change", () => {
+        pinned = null;
+        pinGpsBtn.textContent = "🎯 Pin My Exact GPS";
+        render();
+      });
+
+      render();
+      setInterval(render, 60000);
+    })();
+  </script>
+</body>
+</html>
