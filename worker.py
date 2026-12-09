@@ -89,6 +89,18 @@ FEEDS = [
     {"url": "https://www.politico.eu/feed/", "source": "Politico Europe", "lane": "trending", "region": "EU"},
     {"url": "https://www.euronews.com/rss", "source": "Euronews", "lane": "breaking", "region": "EU"},
 
+    # Russia (RU)
+    {"url": "https://www.themoscowtimes.com/rss/news", "source": "The Moscow Times", "lane": "breaking", "region": "RU"},
+    {"url": "https://tass.com/rss/v2.xml", "source": "TASS", "lane": "breaking", "region": "RU"},
+
+    # Iran (IR)
+    {"url": "https://www.tehrantimes.com/rss", "source": "Tehran Times", "lane": "breaking", "region": "IR"},
+    {"url": "https://en.mehrnews.com/rss", "source": "Mehr News", "lane": "breaking", "region": "IR"},
+
+    # Israel (IL)
+    {"url": "https://www.timesofisrael.com/feed/", "source": "The Times of Israel", "lane": "breaking", "region": "IL"},
+    {"url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx", "source": "The Jerusalem Post", "lane": "breaking", "region": "IL"},
+
     # Australia (AU)
     {"url": "https://www.abc.net.au/news/feed/45910/rss.xml", "source": "ABC News Australia", "lane": "trending", "region": "AU"},
 
@@ -139,6 +151,21 @@ FALLBACK_BANNER_POOLS = {
         "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=1200&h=630&q=85",
         "https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=1200&h=630&q=85",
     ],
+    "RU": [
+        "https://images.unsplash.com/photo-1513326738677-b964603b136d?auto=format&fit=crop&w=1200&h=630&q=85",
+        "https://images.unsplash.com/photo-1520106212299-d99c443e4568?auto=format&fit=crop&w=1200&h=630&q=85",
+        "https://images.unsplash.com/photo-1547448415-e9f5b28e570d?auto=format&fit=crop&w=1200&h=630&q=85",
+    ],
+    "IR": [
+        "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1200&h=630&q=85",
+        "https://images.unsplash.com/photo-1578895101408-1a36b834405b?auto=format&fit=crop&w=1200&h=630&q=85",
+        "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&h=630&q=85",
+    ],
+    "IL": [
+        "https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&w=1200&h=630&q=85",
+        "https://images.unsplash.com/photo-1552423314-cf29ab68ad73?auto=format&fit=crop&w=1200&h=630&q=85",
+        "https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1200&h=630&q=85",
+    ],
     "AU": [
         "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&h=630&q=85",
         "https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?auto=format&fit=crop&w=1200&h=630&q=85",
@@ -177,6 +204,9 @@ REGION_LABELS = {
     "US": "🇺🇸 US",
     "UK": "🇬🇧 UK",
     "EU": "🇪🇺 Europe",
+    "RU": "🇷🇺 Russia",
+    "IR": "🇮🇷 Iran",
+    "IL": "🇮🇱 Israel",
     "AU": "🇦🇺 Australia",
     "GLOBAL": "🌍 Global",
 }
@@ -1980,7 +2010,7 @@ def export_ai_discovery_files(limit: int = 30):
         "> Real-time global and regional breaking news, trending stories, football updates, remote job listings, and creator monetization tools.",
         "",
         "## Core Pages",
-        f"- [DTP Global Live Timeline]({SITE_URL}): Real-time breaking news, trending updates, and football feed across Nigeria (NG), UK, US, Europe (EU), Australia (AU), and Global.",
+        f"- [DTP Global Live Timeline]({SITE_URL}): Real-time breaking news, trending updates, and football feed across Nigeria (NG), UK, US, Europe (EU), Russia (RU), Iran (IR), Israel (IL), Australia (AU), and Global.",
         f"- [Remote Jobs, Marketplace & Sponsorships]({JOBS_URL}): Curated remote work opportunities, digital offers, and sponsorship placements.",
         "",
         "## Latest Headlines",
