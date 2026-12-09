@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-09T19:25:33Z",
+  "updated_at": "2026-12-09T22:28:53Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "a823e466-5303-4cb8-9eb8-b1ffa3f7581e",
+      "dedupe_key": "88c834611210e0b60fab1253",
+      "title": "Player Experience Coordinator",
+      "summary": "TransPerfect — JOB DESCRIPTION â Own the planning, delivery, standards, and results of assigned project areas. â Coordinate work across teams and request or assign tasks through the relevant management structure…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/player-experience-coordinator-88c83461.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-player-experience-coordinator-transperfect-1138776",
+      "date_posted": "2026-12-09"
+    },
     {
       "id": "1de3cea8-3971-4382-9b58-99076ba1e403",
       "dedupe_key": "b521856efd55fae049ab8b1c",
@@ -33,17 +44,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/production-manager-english-speaking-261cd1bb.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-production-manager-english-speaking-elevenlabs-1138777",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "a823e466-5303-4cb8-9eb8-b1ffa3f7581e",
-      "dedupe_key": "88c834611210e0b60fab1253",
-      "title": "Player Experience Coordinator",
-      "summary": "TransPerfect — JOB DESCRIPTION â Own the planning, delivery, standards, and results of assigned project areas. â Coordinate work across teams and request or assign tasks through the relevant management structure…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/player-experience-coordinator-88c83461.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-player-experience-coordinator-transperfect-1138776",
       "date_posted": "2026-12-09"
     },
     {
@@ -91,6 +91,17 @@
       "date_posted": "2026-12-09"
     },
     {
+      "id": "0dc6c3fd-3665-4f12-aae9-f26c2a010c15",
+      "dedupe_key": "66f3791ce85ba93c792dc77d",
+      "title": "NOC Engineer",
+      "summary": "Cato Networks — Headquarters: Manila, Metro Manila, Philippines URL: Cato Networks is the converged network and security cloud for the AI era. As AI reshapes cybersecurity, enterprises face a dual challenge: unlocking…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/noc-engineer-66f3791c.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-09"
+    },
+    {
       "id": "a6381e5c-0682-4548-8e53-1bb834de2670",
       "dedupe_key": "c5dd5cc978836f3133bc42e0",
       "title": "Associate Director of Clinical Product Strategy",
@@ -121,17 +132,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/content-operations-audiobooks-4ac15eb5.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "0dc6c3fd-3665-4f12-aae9-f26c2a010c15",
-      "dedupe_key": "66f3791ce85ba93c792dc77d",
-      "title": "NOC Engineer",
-      "summary": "Cato Networks — Headquarters: Manila, Metro Manila, Philippines URL: Cato Networks is the converged network and security cloud for the AI era. As AI reshapes cybersecurity, enterprises face a dual challenge: unlocking…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/noc-engineer-66f3791c.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-09"
     },
     {
@@ -190,17 +190,6 @@
       "date_posted": "2026-12-09"
     },
     {
-      "id": "58d85001-e70e-4a20-88d7-268ae5d9c85b",
-      "dedupe_key": "5f2ee7d9ad8b42f16c25c285",
-      "title": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
-      "summary": "M-Files — APPLICATION DEADLINE: This opportunity will be taken offline based on applicant volume. We encourage you to apply today if interested. We know the job search process can feel uncertain and want to be…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/organizational-change-management-consultant-remote-usa-ct-et-pref-5f2ee7d9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766",
-      "date_posted": "2026-12-09"
-    },
-    {
       "id": "a45b135d-2c61-4b36-9a10-7a046282242a",
       "dedupe_key": "17f0737ce04dde03bbd24e0a",
       "title": "Platform Software Engineer - Staff/Principal",
@@ -220,6 +209,17 @@
       "location_or_type": "Canada Only",
       "hub_url": "https://dtp-global.github.io/jobs/sales-executive-318c23c0.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-executive-valsoft-corporation-1138761",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "58d85001-e70e-4a20-88d7-268ae5d9c85b",
+      "dedupe_key": "5f2ee7d9ad8b42f16c25c285",
+      "title": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
+      "summary": "M-Files — APPLICATION DEADLINE: This opportunity will be taken offline based on applicant volume. We encourage you to apply today if interested. We know the job search process can feel uncertain and want to be…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/organizational-change-management-consultant-remote-usa-ct-et-pref-5f2ee7d9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766",
       "date_posted": "2026-12-09"
     },
     {
