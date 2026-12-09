@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-09T16:57:31Z",
+  "updated_at": "2026-12-09T19:25:33Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "1de3cea8-3971-4382-9b58-99076ba1e403",
+      "dedupe_key": "b521856efd55fae049ab8b1c",
+      "title": "Paid Media Specialist",
+      "summary": "Noventra Group Europe — Drive digital growth for Europe's most iconic luxury brands through Meta Ads and Google Ads â as Noventra Group expands across Asia and the Americas. View Role Brief [Apply for this Role]…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/paid-media-specialist-b521856e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "3316ee5d-972f-44d3-8bf6-3c8a057479e1",
+      "dedupe_key": "30adad95c455a5b9d0871068",
+      "title": "Senior Sales Analyst",
+      "summary": "DeepHealth — Job Summary Supports US Markets Commercial Operations by keeping Salesforce data accurate, providing reliable reporting, and ensures quotes and deals are moving on time. You will partner directly with the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-sales-analyst-30adad95.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-sales-analyst-deephealth-1138778",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "ee2b03b4-7b5b-4896-8a37-733e9b11e775",
+      "dedupe_key": "261cd1bb91ba1f2cb40e7474",
+      "title": "Production Manager (English Speaking)",
+      "summary": "ElevenLabs — About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/production-manager-english-speaking-261cd1bb.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-production-manager-english-speaking-elevenlabs-1138777",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "a823e466-5303-4cb8-9eb8-b1ffa3f7581e",
+      "dedupe_key": "88c834611210e0b60fab1253",
+      "title": "Player Experience Coordinator",
+      "summary": "TransPerfect — JOB DESCRIPTION â Own the planning, delivery, standards, and results of assigned project areas. â Coordinate work across teams and request or assign tasks through the relevant management structure…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/player-experience-coordinator-88c83461.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-player-experience-coordinator-transperfect-1138776",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "092419b1-545f-4a9c-8050-4500b47156fc",
+      "dedupe_key": "815195089b76993da1121fcd",
+      "title": "Technical Support Specialist II (12 month FTC)",
+      "summary": "Smartsheet — Headquarters: -REMOTE, AU- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/technical-support-specialist-ii-12-month-ftc-81519508.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-09"
+    },
     {
       "id": "5e3153d7-a7c4-4faf-b036-1c971064a0eb",
       "dedupe_key": "24560aa937ecdf88dcf3af79",
@@ -113,6 +168,28 @@
       "date_posted": "2026-12-09"
     },
     {
+      "id": "757caefe-bb88-4654-9fff-879abc97c773",
+      "dedupe_key": "1735baa97f439c40a487c011",
+      "title": "Business Development Manager (Account Executive) - East Coast",
+      "summary": "Valsoft Corporation — About Sadie Hotels Sadie is building voice AI for hotels. Sadie Voice AI answers guest calls 24/7, handles routine inquiries and takes bookings through integrations with hotel systems. We're…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/business-development-manager-account-executive-east-coast-1735baa9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-business-development-manager-account-executive-east-coast-valsoft-corporation-1138760",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "711a9574-12c7-4db0-b674-d6f0714815f1",
+      "dedupe_key": "31ecd6c6349b1f44cff08aab",
+      "title": "DevOps Engineer - Voice",
+      "summary": "Intermedia — About Intermedia: Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/devops-engineer-voice-31ecd6c6.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759",
+      "date_posted": "2026-12-09"
+    },
+    {
       "id": "58d85001-e70e-4a20-88d7-268ae5d9c85b",
       "dedupe_key": "5f2ee7d9ad8b42f16c25c285",
       "title": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
@@ -143,28 +220,6 @@
       "location_or_type": "Canada Only",
       "hub_url": "https://dtp-global.github.io/jobs/sales-executive-318c23c0.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-executive-valsoft-corporation-1138761",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "757caefe-bb88-4654-9fff-879abc97c773",
-      "dedupe_key": "1735baa97f439c40a487c011",
-      "title": "Business Development Manager (Account Executive) - East Coast",
-      "summary": "Valsoft Corporation — About Sadie Hotels Sadie is building voice AI for hotels. Sadie Voice AI answers guest calls 24/7, handles routine inquiries and takes bookings through integrations with hotel systems. We're…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/business-development-manager-account-executive-east-coast-1735baa9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-business-development-manager-account-executive-east-coast-valsoft-corporation-1138760",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "711a9574-12c7-4db0-b674-d6f0714815f1",
-      "dedupe_key": "31ecd6c6349b1f44cff08aab",
-      "title": "DevOps Engineer - Voice",
-      "summary": "Intermedia — About Intermedia: Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/devops-engineer-voice-31ecd6c6.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759",
       "date_posted": "2026-12-09"
     },
     {
@@ -275,61 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/retail-business-development-manager-8ea326e0.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-retail-business-development-manager-nielseniq-1138747",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "65b5a007-ec2b-4ca2-bde6-4347eb829449",
-      "dedupe_key": "d7d0464cef96a3a8be774150",
-      "title": "Strategic Solutions Engineer, East",
-      "summary": "Glean — About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industryâs most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/strategic-solutions-engineer-east-d7d0464c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-strategic-solutions-engineer-east-glean-1138745",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "59a9ecec-b570-4ce2-8a2f-668f02b3ef29",
-      "dedupe_key": "f121cd90879a3baeeb6540d9",
-      "title": "Incident & Escalation Lead- Enterprise Customers",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Oceania",
-      "hub_url": "https://dtp-global.github.io/jobs/incident-escalation-lead-enterprise-customers-f121cd90.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-incident-escalation-lead-enterprise-customers-gitlab-1138744",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "487539fa-c81c-4925-b7d3-66369a42ff02",
-      "dedupe_key": "81363f2416c50eb69047fdad",
-      "title": "Senior Project Manager, Automation & AI Transformation",
-      "summary": "Ensono — Ensono is a fast-paced, global hybrid IT services provider whose purpose is to be a relentless ally , disrupt the status quo , and unleash clients to do great things . The Senior Project Manager, Automation &…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-project-manager-automation-ai-transformation-81363f24.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "30b29040-8b0d-42a7-b90b-e05bc9d4ffd2",
-      "dedupe_key": "8a218eda4fcf3cae815b36a3",
-      "title": "Architect, Software Engineering",
-      "summary": "Twilio — Who we are At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/architect-software-engineering-8a218eda.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-architect-software-engineering-twilio-1138742",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "f60990ca-c0cb-49e4-a94c-0e5b5d2d0420",
-      "dedupe_key": "d156884efebbdebaa2c0f16b",
-      "title": "Senior Solutions Engineer, Acquisition | West Coast | Remote",
-      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-solutions-engineer-acquisition-west-coast-remote-d156884e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-solutions-engineer-acquisition-west-coast-remote-grafana-labs-1138739",
       "date_posted": "2026-12-09"
     }
   ]
