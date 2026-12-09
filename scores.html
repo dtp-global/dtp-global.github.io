@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0f14" />
+  <title>DTP Live Scores — Football Scoreboard | DTP Global</title>
+  <link rel="icon" type="image/jpeg" href="./logo.jpg" />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --surface: #11161d;
+      --card: #151b23;
+      --card-elevated: #19212b;
+      --border: #262f3a;
+      --border-subtle: #1d242e;
+      --text: #f3f6fa;
+      --secondary: #cbd5e1;
+      --muted: #8b98a9;
+      --accent: #3fb950;
+      --blue: #58a6ff;
+      --breaking: #f85149;
+      --trending: #f0883e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 14px 14px 36px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .container { max-width: 680px; margin: 0 auto; }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+    }
+
+    .brand-title {
+      font-size: 1.1rem;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 34px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      border-color: var(--blue);
+      background: var(--card-elevated);
+    }
+
+    .scores-header {
+      background: linear-gradient(180deg, #102019 0%, var(--surface) 100%);
+      border: 1px solid rgba(63, 185, 80, 0.42);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .head-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .head-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .sync-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: rgba(63, 185, 80, 0.14);
+      border: 1px solid rgba(63, 185, 80, 0.35);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .filter-row {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+
+    .filter-row::-webkit-scrollbar { display: none; }
+
+    .league-pill {
+      flex: 0 0 auto;
+      min-height: 32px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--secondary);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .league-pill.active {
+      background: rgba(63, 185, 80, 0.2);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .status-strip {
+      display: flex;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .status-tab {
+      flex: 1;
+      min-height: 34px;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      background: var(--card);
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .status-tab.active {
+      color: #ffffff;
+      border-color: var(--blue);
+      background: rgba(88, 166, 255, 0.14);
+    }
+
+    .league-group {
+      margin-bottom: 14px;
+    }
+
+    .league-heading {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--secondary);
+      margin-bottom: 7px;
+      padding-left: 2px;
+    }
+
+    .match-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 11px 13px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .match-card.live {
+      border-color: rgba(248, 81, 73, 0.6);
+      background: linear-gradient(90deg, rgba(248, 81, 73, 0.08) 0%, var(--card) 100%);
+    }
+
+    .teams-col {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .team-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .team-info {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .team-logo {
+      width: 20px;
+      height: 20px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .team-name {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .team-score {
+      font-size: 0.96rem;
+      font-weight: 900;
+      color: #ffffff;
+      min-width: 20px;
+      text-align: right;
+    }
+
+    .match-meta {
+      min-width: 68px;
+      text-align: right;
+      border-left: 1px solid var(--border-subtle);
+      padding-left: 10px;
+      flex-shrink: 0;
+    }
+
+    .badge-live {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #ff7b72;
+      background: rgba(248, 81, 73, 0.16);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    .badge-ft {
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--muted);
+    }
+
+    .badge-pre {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--blue);
+    }
+
+    .empty-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px 14px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand-left" href="./">
+        <img class="brand-logo" src="./logo.jpg" alt="DTP Global" onerror="this.style.display='none'" />
+        <span class="brand-title">DTP Live Scores</span>
+      </a>
+      <a class="back-link" href="./">← News Feed</a>
+    </header>
+
+    <section class="scores-header">
+      <div class="head-top">
+        <span class="head-title">⚽ FOOTBALL SCOREBOARD</span>
+        <span id="syncPill" class="sync-pill">Syncing live…</span>
+      </div>
+
+      <div class="filter-row" id="leagueBar">
+        <button type="button" class="league-pill active" data-league="ALL">All Leagues</button>
+        <button type="button" class="league-pill" data-league="eng.1">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</button>
+        <button type="button" class="league-pill" data-league="uefa.champions">🏆 Champions League</button>
+        <button type="button" class="league-pill" data-league="esp.1">🇪🇸 La Liga</button>
+        <button type="button" class="league-pill" data-league="ita.1">🇮🇹 Serie A</button>
+        <button type="button" class="league-pill" data-league="ger.1">🇩🇪 Bundesliga</button>
+        <button type="button" class="league-pill" data-league="fra.1">🇫🇷 Ligue 1</button>
+        <button type="button" class="league-pill" data-league="uefa.europa">🟠 Europa League</button>
+      </div>
+
+      <div class="status-strip" id="statusBar">
+        <button type="button" class="status-tab active" data-state="ALL">All Matches</button>
+        <button type="button" class="status-tab" data-state="in">🔴 Live Now</button>
+        <button type="button" class="status-tab" data-state="post">Finished</button>
+        <button type="button" class="status-tab" data-state="pre">Upcoming</button>
+      </div>
+    </section>
+
+    <main id="scoresBoard">
+      <div class="empty-box">Loading live football matches &amp; scores...</div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const LEAGUES = [
+        { code: "eng.1", name: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League" },
+        { code: "uefa.champions", name: "🏆 UEFA Champions League" },
+        { code: "esp.1", name: "🇪🇸 La Liga" },
+        { code: "ita.1", name: "🇮🇹 Serie A" },
+        { code: "ger.1", name: "🇩🇪 Bundesliga" },
+        { code: "fra.1", name: "🇫🇷 Ligue 1" },
+        { code: "uefa.europa", name: "🟠 UEFA Europa League" }
+      ];
+
+      let allMatches = [];
+      let activeLeague = "ALL";
+      let activeState = "ALL";
+
+      const boardEl = document.getElementById("scoresBoard");
+      const syncPill = document.getElementById("syncPill");
+
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function formatKickoff(iso) {
+        try {
+          return new Date(iso).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+        } catch {
+          return "TBD";
+        }
+      }
+
+      async function fetchLeagueScores(league) {
+        const url = `https://site.api.espn.com/apis/site/v2/sports/soccer/${league.code}/scoreboard`;
+        const res = await fetch(url);
+        if (!res.ok) return [];
+        const data = await res.json();
+        const events = Array.isArray(data.events) ? data.events : [];
+
+        return events.map((ev) => {
+          const comp = (ev.competitions && ev.competitions[0]) || {};
+          const competitors = Array.isArray(comp.competitors) ? comp.competitors : [];
+          const home = competitors.find((c) => c.homeAway === "home") || competitors[0] || {};
+          const away = competitors.find((c) => c.homeAway === "away") || competitors[1] || {};
+          const statusObj = (comp.status && comp.status.type) || {};
+          const state = statusObj.state || "pre"; // pre | in | post
+          const detail = statusObj.shortDetail || statusObj.detail || "";
+
+          return {
+            id: ev.id,
+            leagueCode: league.code,
+            leagueName: league.name,
+            state,
+            detail,
+            date: ev.date,
+            homeName: (home.team && (home.team.shortDisplayName || home.team.displayName)) || "Home",
+            homeLogo: (home.team && home.team.logo) || "",
+            homeScore: home.score ?? "-",
+            awayName: (away.team && (away.team.shortDisplayName || away.team.displayName)) || "Away",
+            awayLogo: (away.team && away.team.logo) || "",
+            awayScore: away.score ?? "-"
+          };
+        });
+      }
+
+      function renderBoard() {
+        const filtered = allMatches.filter((m) => {
+          if (activeLeague !== "ALL" && m.leagueCode !== activeLeague) return false;
+          if (activeState !== "ALL" && m.state !== activeState) return false;
+          return true;
+        });
+
+        if (!filtered.length) {
+          boardEl.innerHTML = `<div class="empty-box">No matches in this filter right now. Try switching to All Matches or All Leagues.</div>`;
+          return;
+        }
+
+        const groups = {};
+        for (const m of filtered) {
+          if (!groups[m.leagueCode]) {
+            groups[m.leagueCode] = { name: m.leagueName, items: [] };
+          }
+          groups[m.leagueCode].items.push(m);
+        }
+
+        boardEl.innerHTML = Object.values(groups).map((g) => {
+          const cardsHtml = g.items.map((m) => {
+            const isLive = m.state === "in";
+            const showScore = m.state !== "pre";
+            const metaBadge = isLive
+              ? `<span class="badge-live">● ${escapeHtml(m.detail || "LIVE")}</span>`
+              : m.state === "post"
+                ? `<span class="badge-ft">${escapeHtml(m.detail || "FT")}</span>`
+                : `<span class="badge-pre">${escapeHtml(formatKickoff(m.date))}</span>`;
+
+            return `
+              <article class="match-card ${isLive ? "live" : ""}">
+                <div class="teams-col">
+                  <div class="team-row">
+                    <div class="team-info">
+                      ${m.homeLogo ? `<img class="team-logo" src="${escapeHtml(m.homeLogo)}" alt="" loading="lazy" onerror="this.style.display='none'" />` : ""}
+                      <span class="team-name">${escapeHtml(m.homeName)}</span>
+                    </div>
+                    <span class="team-score">${showScore ? escapeHtml(m.homeScore) : ""}</span>
+                  </div>
+                  <div class="team-row">
+                    <div class="team-info">
+                      ${m.awayLogo ? `<img class="team-logo" src="${escapeHtml(m.awayLogo)}" alt="" loading="lazy" onerror="this.style.display='none'" />` : ""}
+                      <span class="team-name">${escapeHtml(m.awayName)}</span>
+                    </div>
+                    <span class="team-score">${showScore ? escapeHtml(m.awayScore) : ""}</span>
+                  </div>
+                </div>
+                <div class="match-meta">${metaBadge}</div>
+              </article>
+            `;
+          }).join("");
+
+          return `
+            <section class="league-group">
+              <div class="league-heading">${escapeHtml(g.name)}</div>
+              ${cardsHtml}
+            </section>
+          `;
+        }).join("");
+      }
+
+      async function loadScores() {
+        try {
+          const results = await Promise.all(LEAGUES.map((lg) => fetchLeagueScores(lg).catch(() => [])));
+          const merged = results.flat();
+          const rank = { in: 0, pre: 1, post: 2 };
+          merged.sort((a, b) => (rank[a.state] ?? 3) - (rank[b.state] ?? 3));
+          allMatches = merged;
+
+          const liveCount = merged.filter((m) => m.state === "in").length;
+          const nowStr = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+          syncPill.textContent = liveCount > 0 ? `🔴 ${liveCount} Live • ${nowStr}` : `Updated ${nowStr}`;
+
+          renderBoard();
+        } catch (err) {
+          boardEl.innerHTML = `<div class="empty-box">Could not load live scores right now.</div>`;
+        }
+      }
+
+      document.querySelectorAll("#leagueBar .league-pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#leagueBar .league-pill").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          activeLeague = btn.dataset.league;
+          renderBoard();
+        });
+      });
+
+      document.querySelectorAll("#statusBar .status-tab").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#statusBar .status-tab").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          activeState = btn.dataset.state;
+          renderBoard();
+        });
+      });
+
+      loadScores();
+      setInterval(loadScores, 60000);
+    })();
+  </script>
+</body>
+</html>
