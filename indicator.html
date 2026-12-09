@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0f14" />
+  <title>DTP Indicator — Best Time to Post | DTP Global</title>
+  <link rel="icon" type="image/jpeg" href="./logo.jpg" />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --surface: #11161d;
+      --card: #151b23;
+      --card-elevated: #19212b;
+      --border: #262f3a;
+      --border-subtle: #1d242e;
+      --text: #f3f6fa;
+      --secondary: #cbd5e1;
+      --muted: #8b98a9;
+      --accent: #3fb950;
+      --accent-dark: #238636;
+      --blue: #58a6ff;
+      --trending: #f0883e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 14px 14px 36px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .container { max-width: 680px; margin: 0 auto; }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+    }
+
+    .brand-title {
+      font-size: 1.1rem;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 34px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      border-color: var(--blue);
+      background: var(--card-elevated);
+    }
+
+    .dtp-indicator-card {
+      background: linear-gradient(180deg, #111b29 0%, var(--surface) 100%);
+      border: 1px solid rgba(88, 166, 255, 0.42);
+      border-radius: 14px;
+      padding: 15px;
+    }
+
+    .dtp-ind-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .dtp-ind-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .dtp-ind-clock {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--blue);
+      background: rgba(88, 166, 255, 0.12);
+      border: 1px solid rgba(88, 166, 255, 0.35);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .dtp-ind-sub {
+      font-size: 0.82rem;
+      color: var(--secondary);
+      margin-bottom: 12px;
+    }
+
+    .dtp-ind-controls {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 440px) {
+      .dtp-ind-controls { grid-template-columns: 1fr; }
+    }
+
+    .dtp-ind-select {
+      min-height: 40px;
+      padding: 7px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .dtp-ind-alert-btn {
+      min-height: 40px;
+      padding: 7px 14px;
+      border-radius: 9px;
+      border: none;
+      background: linear-gradient(135deg, var(--trending), #ea580c);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .dtp-ind-alert-btn.active {
+      background: var(--accent-dark);
+    }
+
+    .dtp-ind-note {
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .dtp-ind-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .dtp-plat-tile {
+      background: var(--card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 10px 11px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .dtp-plat-tile.selected {
+      border-color: var(--blue);
+      background: var(--card-elevated);
+    }
+
+    .dtp-plat-name {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .dtp-plat-score {
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: #ffffff;
+      margin: 2px 0;
+    }
+
+    .dtp-plat-tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .dtp-plat-tag.peak { background: rgba(63, 185, 80, 0.16); color: var(--accent); }
+    .dtp-plat-tag.warm { background: rgba(240, 136, 62, 0.16); color: var(--trending); }
+    .dtp-plat-tag.low { background: rgba(139, 152, 169, 0.16); color: var(--muted); }
+
+    .dtp-heat-box {
+      background: var(--card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 11px;
+    }
+
+    .dtp-heat-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 0.78rem;
+      margin-bottom: 8px;
+    }
+
+    .dtp-heat-label { font-weight: 700; color: var(--secondary); }
+    .dtp-heat-next { font-weight: 800; color: var(--accent); }
+
+    .dtp-bars {
+      display: grid;
+      grid-template-columns: repeat(24, 1fr);
+      gap: 3px;
+      align-items: end;
+      height: 64px;
+    }
+
+    .dtp-bar {
+      border-radius: 3px 3px 0 0;
+      min-height: 7px;
+      background: #334155;
+    }
+
+    .dtp-bar.peak { background: var(--accent); }
+    .dtp-bar.warm { background: var(--trending); }
+    .dtp-bar.now { outline: 2px solid #ffffff; }
+
+    .dtp-hours-axis {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.68rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand-left" href="./">
+        <img class="brand-logo" src="./logo.jpg" alt="DTP Global" onerror="this.style.display='none'" />
+        <span class="brand-title">DTP Indicator</span>
+      </a>
+      <a class="back-link" href="./">← News Feed</a>
+    </header>
+
+    <section class="dtp-indicator-card" aria-label="DTP Indicator Best Time to Post">
+      <div class="dtp-ind-head">
+        <span class="dtp-ind-title">📡 BEST TIME TO POST CURVES</span>
+        <span id="dtpIndClock" class="dtp-ind-clock">Syncing time…</span>
+      </div>
+      <div class="dtp-ind-sub">
+        Check peak reach windows across X, Facebook, LinkedIn &amp; WhatsApp by region and hour.
+      </div>
+
+      <div class="dtp-ind-controls">
+        <select id="dtpIndRegion" class="dtp-ind-select" aria-label="Target Audience Time Zone">
+          <option value="AUTO">My Local Time (Auto)</option>
+          <option value="Africa/Lagos">Nigeria / West Africa (WAT)</option>
+          <option value="America/New_York">United States (EST/EDT)</option>
+          <option value="Europe/London">United Kingdom (GMT/BST)</option>
+          <option value="Europe/Berlin">Europe (CET/CEST)</option>
+          <option value="Australia/Sydney">Australia (AEST/AEDT)</option>
+          <option value="UTC">Global Baseline (UTC)</option>
+        </select>
+        <button id="dtpIndAlertBtn" type="button" class="dtp-ind-alert-btn">🔔 Peak Alerts</button>
+      </div>
+
+      <div class="dtp-ind-note">
+        Tap any platform tile to inspect its 24-hour reach curve. Overnight hours (00:00–05:59) are marked LOW.
+      </div>
+
+      <div id="dtpIndGrid" class="dtp-ind-grid"></div>
+
+      <div class="dtp-heat-box">
+        <div class="dtp-heat-top">
+          <span id="dtpIndHeatTitle" class="dtp-heat-label">24h Curve</span>
+          <span id="dtpIndNextPeak" class="dtp-heat-next">Calculating peak…</span>
+        </div>
+        <div id="dtpIndBars" class="dtp-bars"></div>
+        <div class="dtp-hours-axis">
+          <span>00:00</span>
+          <span>06:00</span>
+          <span>12:00</span>
+          <span>18:00</span>
+          <span>23:00</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      const PLATFORMS = [
+        { id: "x", label: "X (Twitter)", strongDays: [1, 2, 3], activeDays: [0, 1, 2, 3, 4] },
+        { id: "facebook", label: "📘 Facebook", strongDays: [1, 2, 3], activeDays: [0, 1, 2, 3, 4] },
+        { id: "linkedin", label: "💼 LinkedIn", strongDays: [1, 2, 3], activeDays: [1, 2, 3, 4] },
+        { id: "whatsapp", label: "💬 WhatsApp", strongDays: [1, 2, 3, 4], activeDays: [0, 1, 2, 3, 4, 5, 6] }
+      ];
+
+      const BASE_CURVES = {
+        x:        [14,10,8,8,10,20,45,70,86,78,68,74,88,80,72,68,74,84,92,94,84,66,42,24],
+        facebook: [12,9,8,8,10,18,36,58,74,84,80,76,85,78,70,66,72,82,91,95,86,70,48,24],
+        linkedin: [8,6,6,8,10,18,40,72,90,94,84,76,86,82,75,78,66,52,36,22,14,10,8,8],
+        whatsapp: [12,8,8,8,10,24,62,88,92,72,64,66,85,86,70,64,68,82,90,95,92,80,52,24]
+      };
+
+      const TZ_KEY = "dtp_indicator_selected_tz";
+      const ALERT_KEY = "dtp_indicator_alerts_enabled";
+
+      let selectedPlatform = "x";
+      const tzSelect = document.getElementById("dtpIndRegion");
+      const alertBtn = document.getElementById("dtpIndAlertBtn");
+      const gridEl = document.getElementById("dtpIndGrid");
+      const barsEl = document.getElementById("dtpIndBars");
+      const clockEl = document.getElementById("dtpIndClock");
+      const heatTitleEl = document.getElementById("dtpIndHeatTitle");
+      const nextPeakEl = document.getElementById("dtpIndNextPeak");
+
+      const savedTz = localStorage.getItem(TZ_KEY);
+      if (savedTz && [...tzSelect.options].some((o) => o.value === savedTz)) {
+        tzSelect.value = savedTz;
+      }
+
+      function resolveTimeZone() {
+        const chosen = tzSelect.value;
+        if (chosen && chosen !== "AUTO") return chosen;
+        try {
+          return Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+        } catch {
+          return "UTC";
+        }
+      }
+
+      function getZonedParts(timeZone, date = new Date()) {
+        try {
+          const parts = new Intl.DateTimeFormat("en-US", {
+            timeZone,
+            weekday: "short",
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: false
+          }).formatToParts(date);
+
+          const dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+          const wd = parts.find((p) => p.type === "weekday")?.value || "Mon";
+          const hr = Number(parts.find((p) => p.type === "hour")?.value || "0") % 24;
+          const mn = Number(parts.find((p) => p.type === "minute")?.value || "0") % 60;
+          return { day: dayMap[wd] ?? 1, hour: hr, minute: mn };
+        } catch {
+          return { day: date.getDay(), hour: date.getHours(), minute: date.getMinutes() };
+        }
+      }
+
+      function scoreForSlot(platformId, day, hour) {
+        if (hour < 6) return Math.min(20, BASE_CURVES[platformId][hour] ?? 12);
+        const plat = PLATFORMS.find((p) => p.id === platformId) || PLATFORMS[0];
+        let s = BASE_CURVES[platformId][hour] ?? 40;
+
+        if (!plat.activeDays.includes(day)) s = Math.round(s * 0.52);
+        else if (plat.strongDays.includes(day)) s = Math.min(99, Math.round(s * 1.04));
+
+        if (platformId === "linkedin" && (day === 0 || day === 6)) s = Math.min(s, 36);
+        return Math.min(99, Math.max(8, s));
+      }
+
+      function tierFromScore(score) {
+        if (score >= 82) return { cls: "peak", label: "PEAK NOW 🔥" };
+        if (score >= 60) return { cls: "warm", label: "GOOD 📈" };
+        return { cls: "low", label: "LOW ❄️" };
+      }
+
+      function updateAlertButton() {
+        const active = localStorage.getItem(ALERT_KEY) === "1" &&
+          ("Notification" in window) &&
+          Notification.permission === "granted";
+        alertBtn.classList.toggle("active", active);
+        alertBtn.textContent = active ? "🔔 Peak Alerts On" : "🔔 Peak Alerts";
+      }
+
+      function renderIndicator() {
+        const zone = resolveTimeZone();
+        const { day, hour, minute } = getZonedParts(zone, new Date());
+
+        if (clockEl) {
+          const shortZone = zone.split("/").pop().replace("_", " ");
+          clockEl.textContent = `${String(hour).padStart(2, "0")}:${String(minute).padStart(2, "0")} (${shortZone})`;
+        }
+
+        gridEl.innerHTML = PLATFORMS.map((p) => {
+          const sc = scoreForSlot(p.id, day, hour);
+          const tier = tierFromScore(sc);
+          const sel = p.id === selectedPlatform ? "selected" : "";
+          return `
+            <div class="dtp-plat-tile ${sel}" data-plat="${p.id}">
+              <div class="dtp-plat-name">${p.label}</div>
+              <div class="dtp-plat-score">${sc}%</div>
+              <span class="dtp-plat-tag ${tier.cls}">${tier.label}</span>
+            </div>
+          `;
+        }).join("");
+
+        gridEl.querySelectorAll(".dtp-plat-tile").forEach((tile) => {
+          tile.addEventListener("click", () => {
+            selectedPlatform = tile.dataset.plat;
+            renderIndicator();
+          });
+        });
+
+        const hourlyScores = [];
+        for (let h = 0; h < 24; h++) {
+          hourlyScores.push({ hour: h, score: scoreForSlot(selectedPlatform, day, h) });
+        }
+
+        barsEl.innerHTML = hourlyScores.map((item) => {
+          const tier = tierFromScore(item.score);
+          const nowCls = item.hour === hour ? " now" : "";
+          return `<div class="dtp-bar ${tier.cls}${nowCls}" style="height:${Math.max(12, item.score)}%;" title="${String(item.hour).padStart(2, "0")}:00 — ${item.score}%"></div>`;
+        }).join("");
+
+        const platObj = PLATFORMS.find((x) => x.id === selectedPlatform) || PLATFORMS[0];
+        if (heatTitleEl) heatTitleEl.textContent = `${platObj.label} • 24h Curve (${zone})`;
+
+        let hoursUntilPeak = null;
+        let nextPeakHour = null;
+        for (let step = 0; step < 24; step++) {
+          const checkH = (hour + step) % 24;
+          const checkDay = hour + step >= 24 ? (day + 1) % 7 : day;
+          if (scoreForSlot(selectedPlatform, checkDay, checkH) >= 82) {
+            hoursUntilPeak = step;
+            nextPeakHour = checkH;
+            break;
+          }
+        }
+
+        if (nextPeakEl) {
+          if (hoursUntilPeak === 0) {
+            nextPeakEl.textContent = "🔥 Peak window is LIVE now!";
+          } else if (hoursUntilPeak !== null) {
+            const minsLeft = Math.max(1, hoursUntilPeak * 60 - minute);
+            nextPeakEl.textContent = `Next peak ${String(nextPeakHour).padStart(2, "0")}:00 (~${minsLeft}m)`;
+          } else {
+            nextPeakEl.textContent = "Quiet day for this channel";
+          }
+        }
+      }
+
+      alertBtn.addEventListener("click", async () => {
+        if (!("Notification" in window)) {
+          alert("Browser notifications are not supported on this device.");
+          return;
+        }
+        const perm = Notification.permission === "granted"
+          ? "granted"
+          : await Notification.requestPermission();
+        if (perm === "granted") {
+          localStorage.setItem(ALERT_KEY, "1");
+          updateAlertButton();
+          try {
+            new Notification("📡 DTP Indicator", {
+              body: "Peak posting window alerts enabled.",
+              icon: "./logo.jpg"
+            });
+          } catch {}
+        }
+      });
+
+      tzSelect.addEventListener("change", () => {
+        localStorage.setItem(TZ_KEY, tzSelect.value);
+        renderIndicator();
+      });
+
+      updateAlertButton();
+      renderIndicator();
+      setInterval(renderIndicator, 30000);
+    })();
+  </script>
+</body>
+</html>
