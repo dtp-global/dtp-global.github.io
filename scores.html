@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0b0f14" />
-  <title>DTP Live Scores — Football Scoreboard | DTP Global</title>
+  <title>DTP Live Scores - Football Scoreboard | DTP Global</title>
   <link rel="icon" type="image/jpeg" href="./logo.jpg" />
   <style>
     :root {
@@ -191,12 +191,13 @@
       padding-left: 2px;
     }
 
+    /* Compact score card with no buttons */
     .match-card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 11px;
-      padding: 11px 13px;
-      margin-bottom: 8px;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 7px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -213,7 +214,7 @@
       min-width: 0;
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 5px;
     }
 
     .team-row {
@@ -231,14 +232,14 @@
     }
 
     .team-logo {
-      width: 20px;
-      height: 20px;
+      width: 19px;
+      height: 19px;
       object-fit: contain;
       flex-shrink: 0;
     }
 
     .team-name {
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 700;
       color: #ffffff;
       white-space: nowrap;
@@ -247,7 +248,7 @@
     }
 
     .team-score {
-      font-size: 0.96rem;
+      font-size: 0.94rem;
       font-weight: 900;
       color: #ffffff;
       min-width: 20px;
@@ -255,16 +256,16 @@
     }
 
     .match-meta {
-      min-width: 68px;
+      min-width: 66px;
       text-align: right;
       border-left: 1px solid var(--border-subtle);
-      padding-left: 10px;
+      padding-left: 9px;
       flex-shrink: 0;
     }
 
     .badge-live {
       display: inline-block;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 800;
       color: #ff7b72;
       background: rgba(248, 81, 73, 0.16);
@@ -273,13 +274,13 @@
     }
 
     .badge-ft {
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       font-weight: 800;
       color: var(--muted);
     }
 
     .badge-pre {
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 700;
       color: var(--blue);
     }
@@ -302,49 +303,49 @@
         <img class="brand-logo" src="./logo.jpg" alt="DTP Global" onerror="this.style.display='none'" />
         <span class="brand-title">DTP Live Scores</span>
       </a>
-      <a class="back-link" href="./">← News Feed</a>
+      <a class="back-link" href="./">&lt;- News Feed</a>
     </header>
 
     <section class="scores-header">
       <div class="head-top">
-        <span class="head-title">⚽ FOOTBALL SCOREBOARD</span>
-        <span id="syncPill" class="sync-pill">Syncing live…</span>
+        <span class="head-title">FOOTBALL SCOREBOARD</span>
+        <span id="syncPill" class="sync-pill">Syncing live...</span>
       </div>
 
       <div class="filter-row" id="leagueBar">
         <button type="button" class="league-pill active" data-league="ALL">All Leagues</button>
-        <button type="button" class="league-pill" data-league="eng.1">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</button>
-        <button type="button" class="league-pill" data-league="uefa.champions">🏆 Champions League</button>
-        <button type="button" class="league-pill" data-league="esp.1">🇪🇸 La Liga</button>
-        <button type="button" class="league-pill" data-league="ita.1">🇮🇹 Serie A</button>
-        <button type="button" class="league-pill" data-league="ger.1">🇩🇪 Bundesliga</button>
-        <button type="button" class="league-pill" data-league="fra.1">🇫🇷 Ligue 1</button>
-        <button type="button" class="league-pill" data-league="uefa.europa">🟠 Europa League</button>
+        <button type="button" class="league-pill" data-league="eng.1">Premier League</button>
+        <button type="button" class="league-pill" data-league="uefa.champions">Champions League</button>
+        <button type="button" class="league-pill" data-league="esp.1">La Liga</button>
+        <button type="button" class="league-pill" data-league="ita.1">Serie A</button>
+        <button type="button" class="league-pill" data-league="ger.1">Bundesliga</button>
+        <button type="button" class="league-pill" data-league="fra.1">Ligue 1</button>
+        <button type="button" class="league-pill" data-league="uefa.europa">Europa League</button>
       </div>
 
       <div class="status-strip" id="statusBar">
         <button type="button" class="status-tab active" data-state="ALL">All Matches</button>
-        <button type="button" class="status-tab" data-state="in">🔴 Live Now</button>
+        <button type="button" class="status-tab" data-state="in">Live Now</button>
         <button type="button" class="status-tab" data-state="post">Finished</button>
         <button type="button" class="status-tab" data-state="pre">Upcoming</button>
       </div>
     </section>
 
     <main id="scoresBoard">
-      <div class="empty-box">Loading live football matches &amp; scores...</div>
+      <div class="empty-box">Loading live football matches and scores...</div>
     </main>
   </div>
 
   <script>
     (function () {
       const LEAGUES = [
-        { code: "eng.1", name: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League" },
-        { code: "uefa.champions", name: "🏆 UEFA Champions League" },
-        { code: "esp.1", name: "🇪🇸 La Liga" },
-        { code: "ita.1", name: "🇮🇹 Serie A" },
-        { code: "ger.1", name: "🇩🇪 Bundesliga" },
-        { code: "fra.1", name: "🇫🇷 Ligue 1" },
-        { code: "uefa.europa", name: "🟠 UEFA Europa League" }
+        { code: "eng.1", name: "Premier League" },
+        { code: "uefa.champions", name: "UEFA Champions League" },
+        { code: "esp.1", name: "La Liga" },
+        { code: "ita.1", name: "Serie A" },
+        { code: "ger.1", name: "Bundesliga" },
+        { code: "fra.1", name: "Ligue 1" },
+        { code: "uefa.europa", name: "UEFA Europa League" }
       ];
 
       let allMatches = [];
@@ -383,7 +384,7 @@
           const home = competitors.find((c) => c.homeAway === "home") || competitors[0] || {};
           const away = competitors.find((c) => c.homeAway === "away") || competitors[1] || {};
           const statusObj = (comp.status && comp.status.type) || {};
-          const state = statusObj.state || "pre"; // pre | in | post
+          const state = statusObj.state || "pre";
           const detail = statusObj.shortDetail || statusObj.detail || "";
 
           return {
@@ -428,7 +429,7 @@
             const isLive = m.state === "in";
             const showScore = m.state !== "pre";
             const metaBadge = isLive
-              ? `<span class="badge-live">● ${escapeHtml(m.detail || "LIVE")}</span>`
+              ? `<span class="badge-live">LIVE ${escapeHtml(m.detail || "")}</span>`
               : m.state === "post"
                 ? `<span class="badge-ft">${escapeHtml(m.detail || "FT")}</span>`
                 : `<span class="badge-pre">${escapeHtml(formatKickoff(m.date))}</span>`;
@@ -475,7 +476,7 @@
 
           const liveCount = merged.filter((m) => m.state === "in").length;
           const nowStr = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
-          syncPill.textContent = liveCount > 0 ? `🔴 ${liveCount} Live • ${nowStr}` : `Updated ${nowStr}`;
+          syncPill.textContent = liveCount > 0 ? `${liveCount} Live - ${nowStr}` : `Updated ${nowStr}`;
 
           renderBoard();
         } catch (err) {
