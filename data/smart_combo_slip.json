@@ -9,18 +9,8 @@
   "status": "active",
   "won_count": null,
   "total_legs": 4,
-  "updated_at": "2026-12-09T15:25:30.159183+01:00",
+  "updated_at": "2026-12-09T16:55:16.881582+01:00",
   "legs": [
-    {
-      "match": "Rayo vs Athletic",
-      "league": "La Liga",
-      "kickoff_wat": "20:00 WAT",
-      "tier": "SAFE BANKER",
-      "pick_label": "Over 1.5 Goals",
-      "odds": "1.30",
-      "result": "pending",
-      "final_score": ""
-    },
     {
       "match": "Betis vs Como",
       "league": "Champions League",
@@ -35,6 +25,16 @@
       "match": "S Bratislava vs Shakhtar",
       "league": "Champions League",
       "kickoff_wat": "18:45 WAT",
+      "tier": "SAFE BANKER",
+      "pick_label": "Over 1.5 Goals",
+      "odds": "1.30",
+      "result": "pending",
+      "final_score": ""
+    },
+    {
+      "match": "Arsenal vs Real Madrid",
+      "league": "Champions League",
+      "kickoff_wat": "21:00 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
@@ -42,7 +42,7 @@
       "final_score": ""
     },
     {
-      "match": "Arsenal vs Real Madrid",
+      "match": "Dortmund vs Inter Milan",
       "league": "Champions League",
       "kickoff_wat": "21:00 WAT",
       "tier": "BIG VALUE",
