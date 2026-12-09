@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-08T22:12:35Z",
+  "updated_at": "2026-12-09T01:39:00Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "694005ef-88cf-4398-8f2b-f1858cb03dbe",
+      "dedupe_key": "c41f29604566d46dea4e7eb6",
+      "title": "Regional Partner Manager â Reseller, AMER",
+      "summary": "LastPass — About LastPass LastPass delivers Secure Access Essentials, helping individuals and organizations manage and protect access to AI, applications, and credentials straight from the browser. Trusted by more than…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/regional-partner-manager-reseller-amer-c41f2960.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-partner-manager-reseller-amer-lastpass-1138737",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "cec2f31d-cf2a-4e3e-ae61-d3f9a5471420",
+      "dedupe_key": "877186d68b5c98ae1c24d92a",
+      "title": "System Engineering Manager, Commercial",
+      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/system-engineering-manager-commercial-877186d6.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-commercial-everpure-1138736",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "df48e326-6007-4f20-aa6a-f287e0465fd7",
+      "dedupe_key": "753c1a8ccae88815dc0c71e1",
+      "title": "Sr. Financial Analyst",
+      "summary": "Lyra Health — About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-financial-analyst-753c1a8c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-lyra-health-1138734",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "f1991fc9-ea42-41ed-a5a6-7894c4681be1",
+      "dedupe_key": "11210b992818d05fa0f2c373",
+      "title": "Technical Support Expert 2",
+      "summary": "Twilio — Who we are At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Latin America",
+      "hub_url": "https://dtp-global.github.io/jobs/technical-support-expert-2-11210b99.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "dfd304ad-6092-48e2-8791-5a587fa2ff07",
+      "dedupe_key": "cb87af86d71e9765eac88939",
+      "title": "Partner Account Executive SMB North America Region India",
+      "summary": "JumpCloud — All roles at JumpCloud ® are Remote unless otherwise specified in the Job Description. About JumpCloud ® JumpCloud ® is the AI-powered unified IT management platform designed to secure the modern workforce…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Bangalore, India - Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/partner-account-executive-smb-north-america-region-india-cb87af86.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733",
+      "date_posted": "2026-12-09"
+    },
     {
       "id": "d74e3b63-79ca-4105-9a35-7b14298c2a47",
       "dedupe_key": "0940516c1e9ffd00a5293eeb",
@@ -275,61 +330,6 @@
       "location_or_type": "Europe",
       "hub_url": "https://dtp-global.github.io/jobs/sr-product-manager-ai-builder-82e0f462.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "1449c0eb-77ff-429c-a8f8-0e88be3aa656",
-      "dedupe_key": "cacb5a0ea5d6079fe371fd53",
-      "title": "Senior Product Manager",
-      "summary": "Intermedia — Are you passionate about using the power of communication data to build intelligent, intuitive AI experiences? Do you thrive on owning a product area â from discovering what customers need to shipping it…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-manager-cacb5a0e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "58805475-c787-473a-b27d-3cc102ca10c2",
-      "dedupe_key": "5460b941f2f7f06a8d0a272b",
-      "title": "Applied AI Architect, Public Sector (State & Local Government)",
-      "summary": "Anthropic — Headquarters: Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC About Anthropic Anthropic’s mission is to create reliable…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/applied-ai-architect-public-sector-state-local-government-5460b941.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-state-local-government?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "faba41e7-cbea-4654-84e0-1eb7a13773b1",
-      "dedupe_key": "9d92c67362837168301acd8f",
-      "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
-      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-databases-sre-sweden-remote-9d92c673.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "f36349ff-f428-4b6c-9de5-3e31847888c0",
-      "dedupe_key": "c0486c6615a62ee7518c78cc",
-      "title": "Professional Services Technical Architect, EMEA",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/professional-services-technical-architect-emea-c0486c66.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689",
-      "date_posted": "2026-12-08"
-    },
-    {
-      "id": "aea8fe65-b641-4932-ace8-c368873edba3",
-      "dedupe_key": "6d73970359673ab35c0d6a7c",
-      "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
-      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-databases-sre-gemany-remote-6d739703.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
       "date_posted": "2026-12-08"
     }
   ]
