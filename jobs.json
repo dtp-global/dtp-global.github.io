@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-10T08:21:55Z",
+  "updated_at": "2026-12-10T10:57:29Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "a96e2aa7-e85b-465b-852c-7a3ae21c5f44",
+      "dedupe_key": "2a28ec66ae782e64316dbcf2",
+      "title": "Technical Assistant - Food Advisory",
+      "summary": "SGS — Company Description We are SGS â the world's leading testing, inspection and certification company. We are recognized as the global benchmark for sustainability, quality and integrity. Our 100,000 employees…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/technical-assistant-food-advisory-2a28ec66.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-assistant-food-advisory-sgs-1138808",
+      "date_posted": "2026-12-10"
+    },
     {
       "id": "1c78ae3b-c7b4-47b3-bb38-6e7a7bd89bf3",
       "dedupe_key": "8c4e95cb5f0bc9d4ba84ba67",
@@ -58,17 +69,6 @@
       "date_posted": "2026-12-10"
     },
     {
-      "id": "64206a3d-25dd-445d-8085-b58b80242f50",
-      "dedupe_key": "8753c26ec796d3ec2c177d8f",
-      "title": "Staff Customer Engineer",
-      "summary": "Collibra — Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-customer-engineer-8753c26e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
-      "date_posted": "2026-12-10"
-    },
-    {
       "id": "f240cc31-62c8-433b-a76b-329d25f0d6d8",
       "dedupe_key": "8dc22af851772693af834b64",
       "title": "Senior Customer Value Architect",
@@ -91,6 +91,17 @@
       "date_posted": "2026-12-10"
     },
     {
+      "id": "64206a3d-25dd-445d-8085-b58b80242f50",
+      "dedupe_key": "8753c26ec796d3ec2c177d8f",
+      "title": "Staff Customer Engineer",
+      "summary": "Collibra — Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-customer-engineer-8753c26e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
+      "date_posted": "2026-12-10"
+    },
+    {
       "id": "64a93794-49f7-4221-b3d2-c4991c28dc1f",
       "dedupe_key": "05d056361b78612689217d8a",
       "title": "Senior Pre-Sales Systems Engineer, Commercial - Richmond",
@@ -110,39 +121,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/sr-services-solutions-consultant-advanced-services-611f69f2.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-services-solutions-consultant-advanced-services-everpure-1138795",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "a199e4ba-243d-4c01-a78a-3cfaa2954d22",
-      "dedupe_key": "d187fb910bdaae831622e7cf",
-      "title": "Marketing Demand Generation Manager, UK/Poland",
-      "summary": "Loadsmart — ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/marketing-demand-generation-manager-uk-poland-d187fb91.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-uk-poland-loadsmart-1138793",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "ceb8115b-1796-4bda-98e8-6f89d1bd6bdd",
-      "dedupe_key": "1015bb698f0b61304a04c98e",
-      "title": "Senior Product Marketing Manager",
-      "summary": "Revinate — Revinate is the hotel data activation platform for hotels, groups, resorts, and enterprise brands. Every hotel has that guest: years of stays, the same room, never skips the spa. But their story sits…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-marketing-manager-1015bb69.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "3494d4e0-bf58-4f3b-9076-8804c4d2f4e0",
-      "dedupe_key": "7f5a1f8e0b7a5631771fa302",
-      "title": "Transformation Analyst",
-      "summary": "Onit — About Onit: We're redefining the future of legal operations through the power of AI. Our cutting-edge platform streamlines enterprise legal management, matter management, spend management and contract lifecycle…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/transformation-analyst-7f5a1f8e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
       "date_posted": "2026-12-10"
     },
     {
@@ -220,6 +198,39 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/principal-revenue-enablement-manager-3531d19c.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "a199e4ba-243d-4c01-a78a-3cfaa2954d22",
+      "dedupe_key": "d187fb910bdaae831622e7cf",
+      "title": "Marketing Demand Generation Manager, UK/Poland",
+      "summary": "Loadsmart — ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/marketing-demand-generation-manager-uk-poland-d187fb91.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-uk-poland-loadsmart-1138793",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "ceb8115b-1796-4bda-98e8-6f89d1bd6bdd",
+      "dedupe_key": "1015bb698f0b61304a04c98e",
+      "title": "Senior Product Marketing Manager",
+      "summary": "Revinate — Revinate is the hotel data activation platform for hotels, groups, resorts, and enterprise brands. Every hotel has that guest: years of stays, the same room, never skips the spa. But their story sits…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-product-marketing-manager-1015bb69.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "3494d4e0-bf58-4f3b-9076-8804c4d2f4e0",
+      "dedupe_key": "7f5a1f8e0b7a5631771fa302",
+      "title": "Transformation Analyst",
+      "summary": "Onit — About Onit: We're redefining the future of legal operations through the power of AI. Our cutting-edge platform streamlines enterprise legal management, matter management, spend management and contract lifecycle…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/transformation-analyst-7f5a1f8e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
       "date_posted": "2026-12-10"
     },
     {
@@ -319,17 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/noc-engineer-66f3791c.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "a6381e5c-0682-4548-8e53-1bb834de2670",
-      "dedupe_key": "c5dd5cc978836f3133bc42e0",
-      "title": "Associate Director of Clinical Product Strategy",
-      "summary": "Ro — Ro is a direct-to-patient healthcare company with a mission of helping patients achieve their health goals by delivering the easiest, most effective care possible. Ro is the only company to offer nationwide…",
-      "source_name": "RemoteOK",
-      "location_or_type": "New York, NY or Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/associate-director-of-clinical-product-strategy-c5dd5cc9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772",
       "date_posted": "2026-12-09"
     }
   ]
