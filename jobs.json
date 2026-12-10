@@ -1,7 +1,95 @@
 {
-  "updated_at": "2026-12-10T02:01:08Z",
+  "updated_at": "2026-12-10T05:03:03Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "ed1adf2e-95c2-4939-b637-6b0f5635c9d1",
+      "dedupe_key": "6a0a48e030475463678c258a",
+      "title": "Core Systems Automation Engineer",
+      "summary": "Intermedia — About the Job ALL CANDIDATES MUST BE LOCATED IN GEORGIA Are you looking for a company where your voice is heard? Where you can make a real impact while working with smart, motivated people on meaningful…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/core-systems-automation-engineer-6a0a48e0.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "bfdfa606-940b-4821-bf78-5874bfb5b4ee",
+      "dedupe_key": "cf338ca432eeaebb8e1134a6",
+      "title": "Solution Data Architect",
+      "summary": "Veriforce — At Veriforce, we help companies in high-risk industries keep their people, worksites, and supply chains safe and compliant. As a global leader in contractor and supply chain risk management, our SaaS…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/solution-data-architect-cf338ca4.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-solution-data-architect-veriforce-1138801",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "64206a3d-25dd-445d-8085-b58b80242f50",
+      "dedupe_key": "8753c26ec796d3ec2c177d8f",
+      "title": "Staff Customer Engineer",
+      "summary": "Collibra — Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-customer-engineer-8753c26e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "f240cc31-62c8-433b-a76b-329d25f0d6d8",
+      "dedupe_key": "8dc22af851772693af834b64",
+      "title": "Senior Customer Value Architect",
+      "summary": "Mixpanel — About Mixpanel Mixpanel is the leading product intelligence and analytics platform, trusted by more than 29,000 companies to help understand how people use the products they build. By combining powerful…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-customer-value-architect-8dc22af8.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-customer-value-architect-mixpanel-1138798",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "38cb8c2f-a0b5-4d18-92fe-1778d9086649",
+      "dedupe_key": "3fb87c94acfe5b7c98127e53",
+      "title": "System Engineering Manager, Strategics - FSI - UK",
+      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/system-engineering-manager-strategics-fsi-uk-3fb87c94.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-strategics-fsi-uk-everpure-1138797",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "64a93794-49f7-4221-b3d2-c4991c28dc1f",
+      "dedupe_key": "05d056361b78612689217d8a",
+      "title": "Senior Pre-Sales Systems Engineer, Commercial - Richmond",
+      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-pre-sales-systems-engineer-commercial-richmond-05d05636.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "2c202870-35ac-4b18-92ae-567be8cccba7",
+      "dedupe_key": "611f69f2cd481ac0c11d611d",
+      "title": "Sr. Services Solutions Consultant, Advanced Services",
+      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-services-solutions-consultant-advanced-services-611f69f2.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-services-solutions-consultant-advanced-services-everpure-1138795",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "938479d6-b191-47e2-aae4-b2c2affb580f",
+      "dedupe_key": "3b5ef30cd511f887e2e3bd6c",
+      "title": "Head of Design Growth",
+      "summary": "Owner.com — About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. Weâre building the system that replaces the many tools owners use to run their business. It powers…",
+      "source_name": "RemoteOK",
+      "location_or_type": "San Francisco",
+      "hub_url": "https://dtp-global.github.io/jobs/head-of-design-growth-3b5ef30c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785",
+      "date_posted": "2026-12-10"
+    },
     {
       "id": "ebc3421c-cbe4-45a3-b5d8-35ac6c3cb768",
       "dedupe_key": "3531d19cf9b0ba2065f4447e",
@@ -88,17 +176,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/partnerships-manager-8dce46bf.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "938479d6-b191-47e2-aae4-b2c2affb580f",
-      "dedupe_key": "3b5ef30cd511f887e2e3bd6c",
-      "title": "Head of Design Growth",
-      "summary": "Owner.com — About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. Weâre building the system that replaces the many tools owners use to run their business. It powers…",
-      "source_name": "RemoteOK",
-      "location_or_type": "San Francisco",
-      "hub_url": "https://dtp-global.github.io/jobs/head-of-design-growth-3b5ef30c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785",
       "date_posted": "2026-12-10"
     },
     {
@@ -253,83 +330,6 @@
       "location_or_type": "UK Only",
       "hub_url": "https://dtp-global.github.io/jobs/marketing-demand-generation-manager-europe-a9593c67.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-europe-loadsmart-1138768",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "e91467af-09b3-469a-b64c-4ebe41ec845c",
-      "dedupe_key": "605c07fa4b7c9d27a40de6c7",
-      "title": "Product Manager, Healthcare Platforms & Integrations",
-      "summary": "Experian — Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/product-manager-healthcare-platforms-integrations-605c07fa.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "2de523e4-a8c8-49d0-9739-1bba25087e37",
-      "dedupe_key": "9802e7d5f177a6ebcaaa1fb8",
-      "title": "Cloud Engineer - Remote - US",
-      "summary": "Valsoft Corporation — Alliance Enterprises is hiring a Cloud Engineer to build and operate the Microsoft Azure Government environments where we host Aware for state vocational rehabilitation agencies. Youâll keep…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/cloud-engineer-remote-us-9802e7d5.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-cloud-engineer-remote-us-valsoft-corporation-1138763",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "757caefe-bb88-4654-9fff-879abc97c773",
-      "dedupe_key": "1735baa97f439c40a487c011",
-      "title": "Business Development Manager (Account Executive) - East Coast",
-      "summary": "Valsoft Corporation — About Sadie Hotels Sadie is building voice AI for hotels. Sadie Voice AI answers guest calls 24/7, handles routine inquiries and takes bookings through integrations with hotel systems. We're…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/business-development-manager-account-executive-east-coast-1735baa9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-business-development-manager-account-executive-east-coast-valsoft-corporation-1138760",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "711a9574-12c7-4db0-b674-d6f0714815f1",
-      "dedupe_key": "31ecd6c6349b1f44cff08aab",
-      "title": "DevOps Engineer - Voice",
-      "summary": "Intermedia — About Intermedia: Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/devops-engineer-voice-31ecd6c6.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "a45b135d-2c61-4b36-9a10-7a046282242a",
-      "dedupe_key": "17f0737ce04dde03bbd24e0a",
-      "title": "Platform Software Engineer - Staff/Principal",
-      "summary": "Seeq — At Seeq, we develop advanced analytics solutions for industrial process data, enabling companies in pharmaceuticals, energy, and manufacturing to derive actionable insights. Our innovative products integrate…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/platform-software-engineer-staff-principal-17f0737c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "472dd16d-003a-4354-9d67-652bc2c9e72b",
-      "dedupe_key": "318c23c0066fcde9e2aaf55d",
-      "title": "Sales Executive",
-      "summary": "Valsoft Corporation — If youâre a SaaS seller who likes owning a deal from first call to signed contract, Countfire could be a great fit. We have steady inbound demand from North America and Australia, and our…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sales-executive-318c23c0.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-executive-valsoft-corporation-1138761",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "58d85001-e70e-4a20-88d7-268ae5d9c85b",
-      "dedupe_key": "5f2ee7d9ad8b42f16c25c285",
-      "title": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
-      "summary": "M-Files — APPLICATION DEADLINE: This opportunity will be taken offline based on applicant volume. We encourage you to apply today if interested. We know the job search process can feel uncertain and want to be…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/organizational-change-management-consultant-remote-usa-ct-et-pref-5f2ee7d9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766",
       "date_posted": "2026-12-09"
     }
   ]
