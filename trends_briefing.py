@@ -92,10 +92,17 @@ def main():
             print(f"Warning fetching {geo}: {e}")
             all_trends[geo] = []
 
+    page_html = build_html_page(date_str, all_trends)
+
     slug = f"posts/google-trends-briefing-{date_str}.html"
     with open(slug, "w", encoding="utf-8") as f:
-        f.write(build_html_page(date_str, all_trends))
-    print(f"Wrote {slug}")
+        f.write(page_html)
+
+    latest_path = "posts/latest-trends.html"
+    with open(latest_path, "w", encoding="utf-8") as f:
+        f.write(page_html)
+
+    print(f"Wrote {slug} and {latest_path}")
 
 if __name__ == "__main__":
     main()
