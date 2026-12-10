@@ -1,6 +1,6 @@
 {
   "title": "DTP GLOBAL SMART COMBO SLIP",
-  "slip_date": "2026-12-10",
+  "slip_date": "2026-12-11",
   "combined_odds": "6.43x",
   "combined_odds_value": 6.43,
   "mode_label": "Safe Bankers + Big Value",
@@ -9,11 +9,11 @@
   "status": "active",
   "won_count": null,
   "total_legs": 4,
-  "updated_at": "2026-12-10T19:51:52.362161+01:00",
+  "updated_at": "2026-12-11T00:09:53.855071+01:00",
   "legs": [
     {
-      "match": "Milan vs Sunderland",
-      "league": "Europa League",
+      "match": "Elche vs Sevilla",
+      "league": "La Liga",
       "kickoff_wat": "21:00 WAT",
       "tier": "SAFE BANKER",
       "pick_label": "Over 1.5 Goals",
@@ -22,9 +22,9 @@
       "final_score": ""
     },
     {
-      "match": "Bournemouth vs Viktoria Plzen",
-      "league": "Europa League",
-      "kickoff_wat": "21:00 WAT",
+      "match": "Udinese vs Frosinone",
+      "league": "Serie A",
+      "kickoff_wat": "20:45 WAT",
       "tier": "SAFE BANKER",
       "pick_label": "Over 1.5 Goals",
       "odds": "1.30",
@@ -32,9 +32,9 @@
       "final_score": ""
     },
     {
-      "match": "Leverkusen vs Besiktas",
-      "league": "Europa League",
-      "kickoff_wat": "21:00 WAT",
+      "match": "Hamburg vs Schalke",
+      "league": "Bundesliga",
+      "kickoff_wat": "20:30 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
@@ -42,9 +42,9 @@
       "final_score": ""
     },
     {
-      "match": "Benfica vs OFI Crete",
-      "league": "Europa League",
-      "kickoff_wat": "21:00 WAT",
+      "match": "Auxerre vs Toulouse",
+      "league": "Ligue 1",
+      "kickoff_wat": "20:45 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
