@@ -3,7 +3,7 @@ name: Daily Google Trends Briefing
 on:
   schedule:
     - cron: '0 7 * * *'   # Runs daily at 7:00 AM UTC (8:00 AM WAT)
-  workflow_dispatch:       # Lets you trigger a test run manually anytime
+  workflow_dispatch:
 
 permissions:
   contents: write
