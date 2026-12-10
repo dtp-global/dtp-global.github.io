@@ -1,7 +1,117 @@
 {
-  "updated_at": "2026-12-09T22:28:53Z",
+  "updated_at": "2026-12-10T02:01:08Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "ebc3421c-cbe4-45a3-b5d8-35ac6c3cb768",
+      "dedupe_key": "3531d19cf9b0ba2065f4447e",
+      "title": "Principal Revenue Enablement Manager",
+      "summary": "Salesloft — Job Title: Principal Revenue Enablement Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY: Revenue is…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-revenue-enablement-manager-3531d19c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "a199e4ba-243d-4c01-a78a-3cfaa2954d22",
+      "dedupe_key": "d187fb910bdaae831622e7cf",
+      "title": "Marketing Demand Generation Manager, UK/Poland",
+      "summary": "Loadsmart — ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/marketing-demand-generation-manager-uk-poland-d187fb91.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-uk-poland-loadsmart-1138793",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "ceb8115b-1796-4bda-98e8-6f89d1bd6bdd",
+      "dedupe_key": "1015bb698f0b61304a04c98e",
+      "title": "Senior Product Marketing Manager",
+      "summary": "Revinate — Revinate is the hotel data activation platform for hotels, groups, resorts, and enterprise brands. Every hotel has that guest: years of stays, the same room, never skips the spa. But their story sits…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-product-marketing-manager-1015bb69.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "3494d4e0-bf58-4f3b-9076-8804c4d2f4e0",
+      "dedupe_key": "7f5a1f8e0b7a5631771fa302",
+      "title": "Transformation Analyst",
+      "summary": "Onit — About Onit: We're redefining the future of legal operations through the power of AI. Our cutting-edge platform streamlines enterprise legal management, matter management, spend management and contract lifecycle…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/transformation-analyst-7f5a1f8e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "a09cbfc2-ad84-433a-8d77-05d7424fa972",
+      "dedupe_key": "8d49df4523e9af49606a44aa",
+      "title": "Director of Partner Engagement",
+      "summary": "PeopleGrove — The Director of Partner Engagement leads PeopleGroveâs team of Engagement Managers and makes sure every customer gets real value from their investment. This is a player-coach role: youâll coach and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/director-of-partner-engagement-8d49df45.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-of-partner-engagement-peoplegrove-1138789",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "32e563bf-e9cc-4f4c-996d-62569a8e8a8f",
+      "dedupe_key": "2444183b260c006286a01e54",
+      "title": "Compliance Analyst Licensing & Records",
+      "summary": "Vega — About Vega The $250B insurance claims industry runs on fax machines, phone tag, and adjusters buried in paperwork. Cycle times stretch for months. Data is locked in legacy systems. And the workforce is aging out…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Atlanta",
+      "hub_url": "https://dtp-global.github.io/jobs/compliance-analyst-licensing-records-2444183b.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-compliance-analyst-licensing-records-vega-1138788",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "63711507-995d-4e89-b160-7d857cdfbd83",
+      "dedupe_key": "ed466c4a02fb7c7667f5964b",
+      "title": "People & Organizational Researcher",
+      "summary": "Veeva Systems — Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/people-organizational-researcher-ed466c4a.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-people-organizational-researcher-veeva-systems-1138787",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "cf9ae325-e1ab-4301-9388-46f5e0889afd",
+      "dedupe_key": "8dce46bf883f283332251efe",
+      "title": "Partnerships Manager",
+      "summary": "Deblock — Deblock is the fastest growing consumer fintech in Europe and is on a mission to give everyone full control of their money. We combine banking-grade compliance with on-chain technology to build a radically…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/partnerships-manager-8dce46bf.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "938479d6-b191-47e2-aae4-b2c2affb580f",
+      "dedupe_key": "3b5ef30cd511f887e2e3bd6c",
+      "title": "Head of Design Growth",
+      "summary": "Owner.com — About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. Weâre building the system that replaces the many tools owners use to run their business. It powers…",
+      "source_name": "RemoteOK",
+      "location_or_type": "San Francisco",
+      "hub_url": "https://dtp-global.github.io/jobs/head-of-design-growth-3b5ef30c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "6e26ee9e-95f0-4ef6-8127-07da6c8905f5",
+      "dedupe_key": "84b3681ec17ce6c7939c7469",
+      "title": "Community Specialist (Support & Social Media) - Remote",
+      "summary": "Meowtel — Headquarters: Dover, DE URL: Submissions close on Monday, December 14 at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin America About Us We are Meowtel.com, the #1…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/community-specialist-support-social-media-remote-84b3681e.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-10"
+    },
     {
       "id": "a823e466-5303-4cb8-9eb8-b1ffa3f7581e",
       "dedupe_key": "88c834611210e0b60fab1253",
@@ -36,17 +146,6 @@
       "date_posted": "2026-12-09"
     },
     {
-      "id": "ee2b03b4-7b5b-4896-8a37-733e9b11e775",
-      "dedupe_key": "261cd1bb91ba1f2cb40e7474",
-      "title": "Production Manager (English Speaking)",
-      "summary": "ElevenLabs — About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/production-manager-english-speaking-261cd1bb.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-production-manager-english-speaking-elevenlabs-1138777",
-      "date_posted": "2026-12-09"
-    },
-    {
       "id": "092419b1-545f-4a9c-8050-4500b47156fc",
       "dedupe_key": "815195089b76993da1121fcd",
       "title": "Technical Support Specialist II (12 month FTC)",
@@ -55,6 +154,17 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/technical-support-specialist-ii-12-month-ftc-81519508.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-09"
+    },
+    {
+      "id": "ee2b03b4-7b5b-4896-8a37-733e9b11e775",
+      "dedupe_key": "261cd1bb91ba1f2cb40e7474",
+      "title": "Production Manager (English Speaking)",
+      "summary": "ElevenLabs — About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/production-manager-english-speaking-261cd1bb.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-production-manager-english-speaking-elevenlabs-1138777",
       "date_posted": "2026-12-09"
     },
     {
@@ -220,116 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/organizational-change-management-consultant-remote-usa-ct-et-pref-5f2ee7d9.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "19fb6a1a-a834-4260-b22c-b5617ae29596",
-      "dedupe_key": "904d7b4352fb75909e93e415",
-      "title": "Engineering Manager â Backend",
-      "summary": "Jitterbit — Company Description Jitterbit is a leading data, application, and process workflow automation solution. Rooted in iPaaS and fueled by an ambitious vision, we integrate critical business processes to deliver…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-backend-904d7b43.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "498da5bd-7c2a-452c-aee2-22666ce601f1",
-      "dedupe_key": "174b3b47a85829a905ab5dda",
-      "title": "DevOps Engineer (Deployment)",
-      "summary": "Intermedia — About Intermedia Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE ? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/devops-engineer-deployment-174b3b47.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-deployment-intermedia-1138756",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "b7d02ab7-e1ce-48ff-8471-7954b26ce319",
-      "dedupe_key": "14ea462762ebba936e91e310",
-      "title": "Senior FIPS Security Evaluator",
-      "summary": "SGS — Company Description SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-fips-security-evaluator-14ea4627.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-fips-security-evaluator-sgs-1138754",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "c3eef7b8-95ff-4abe-ae14-c276ef1ff5e5",
-      "dedupe_key": "8af504e607a4c382a809c165",
-      "title": "Rail Systems Design Manager, Southern California",
-      "summary": "AECOM — Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/rail-systems-design-manager-southern-california-8af504e6.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-rail-systems-design-manager-southern-california-aecom-1138753",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "188ac51d-95c0-4725-95d2-7ce85671ad08",
-      "dedupe_key": "466eeaaa20f3e262124c449a",
-      "title": "Labor Compliance Specialist - Construction",
-      "summary": "AECOM — Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/labor-compliance-specialist-construction-466eeaaa.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-labor-compliance-specialist-construction-aecom-1138752",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "68957e9b-05b0-431d-a128-bc089c5532b8",
-      "dedupe_key": "e4455baa44daa20199d1b5a2",
-      "title": "Supervisor, Project Coordination Team (Pacific Time Zone)",
-      "summary": "J.S. Held LLC — Company Description Are you looking to join an organization that is growing and dynamic? What about a high-energy, collaborative environment that rewards hard work? J.S. Held is a global consulting firm…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/supervisor-project-coordination-team-pacific-time-zone-e4455baa.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-supervisor-project-coordination-team-pacific-time-zone-j-s-held-llc-1138751",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "f9657358-d610-400d-bb03-4ecf732ab955",
-      "dedupe_key": "eb39dead06f69f08efd5bc9d",
-      "title": "Team Lead, DevOps Engineer (Unite Services)",
-      "summary": "Intermedia — *ALL CANDIDATES MUST BE LOCATED IN PORTUGAL* About Intermedia: Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/team-lead-devops-engineer-unite-services-eb39dead.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "1780c290-3b79-45d9-adc3-c81c2c2cf5b7",
-      "dedupe_key": "730703abeeac9e74dbedac67",
-      "title": "Commercial Account Executive",
-      "summary": "UiPath — Life at UiPath The people at UiPath believe in the transformative power of automation to change how the world works. Weâre committed to creating category-leading enterprise software that unleashes that power…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Taipei",
-      "hub_url": "https://dtp-global.github.io/jobs/commercial-account-executive-730703ab.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-uipath-1138757",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "03104a1b-9f65-452e-ad5c-7ec9498f1657",
-      "dedupe_key": "c31b34ca340becc0d63a513f",
-      "title": "Vice President, Professional Services",
-      "summary": "Rubrik Job Board — Headquarters: USA - Remote Vice President, Professional Services Location: Remote, USA About Rubrik Rubrik is the world's leading data security company, pioneering \"Zero Trust Data Security\" to help…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/vice-president-professional-services-c31b34ca.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-vice-president-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "36fff31c-5931-4969-87c1-7e67ae5bdefb",
-      "dedupe_key": "8ea326e0a1aeef6d02ad92c1",
-      "title": "Retail Business Development Manager",
-      "summary": "NielsenIQ — Company Description Location: Remote in US, must be based in US at time of application R26_0027239 #LI-Remote Job Description NIQ Product Intelligence (formerly Brandbank) helps retailers and brands deliver…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/retail-business-development-manager-8ea326e0.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-retail-business-development-manager-nielseniq-1138747",
       "date_posted": "2026-12-09"
     }
   ]
