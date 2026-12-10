@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-10T05:03:03Z",
+  "updated_at": "2026-12-10T08:21:55Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "1c78ae3b-c7b4-47b3-bb38-6e7a7bd89bf3",
+      "dedupe_key": "8c4e95cb5f0bc9d4ba84ba67",
+      "title": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
+      "summary": "Coconut — At Coconut ð¥¥, we connect founders and businesses with top-tier remote talent while prioritizing meaningful, reliable partnerships. We believe success happens when everyone wins. Clients achieve their goals…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/affiliate-manager-sales-manager-job-code-179582160868857-8c4e95cb.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "a9a6b05b-a69c-4348-b5fb-09b727e7fdea",
+      "dedupe_key": "051159a371647644c4520644",
+      "title": "Payroll Compliance Coordinator",
+      "summary": "Valsoft Corporation — Valsoft is looking for a Payroll Compliance Coordinator to join our Finance team. This is a remote position open to candidates in the United States or Canada. ABOUT VALSOFT CORP.: Established in…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/payroll-compliance-coordinator-051159a3.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-payroll-compliance-coordinator-valsoft-corporation-1138805",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "287faa3b-14b5-4fbc-a393-ce1b30daabb9",
+      "dedupe_key": "4c1a6ea8a5395160c56c4b12",
+      "title": "Senior Accountant",
+      "summary": "Valsoft Corporation — Weâre a growing software organization with businesses across Canada and the United States, delivering innovative SaaS solutions and services that help our customers run and grow their operations…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-accountant-4c1a6ea8.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-accountant-valsoft-corporation-1138804",
+      "date_posted": "2026-12-10"
+    },
     {
       "id": "ed1adf2e-95c2-4939-b637-6b0f5635c9d1",
       "dedupe_key": "6a0a48e030475463678c258a",
@@ -80,28 +113,6 @@
       "date_posted": "2026-12-10"
     },
     {
-      "id": "938479d6-b191-47e2-aae4-b2c2affb580f",
-      "dedupe_key": "3b5ef30cd511f887e2e3bd6c",
-      "title": "Head of Design Growth",
-      "summary": "Owner.com — About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. Weâre building the system that replaces the many tools owners use to run their business. It powers…",
-      "source_name": "RemoteOK",
-      "location_or_type": "San Francisco",
-      "hub_url": "https://dtp-global.github.io/jobs/head-of-design-growth-3b5ef30c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "ebc3421c-cbe4-45a3-b5d8-35ac6c3cb768",
-      "dedupe_key": "3531d19cf9b0ba2065f4447e",
-      "title": "Principal Revenue Enablement Manager",
-      "summary": "Salesloft — Job Title: Principal Revenue Enablement Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY: Revenue is…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-revenue-enablement-manager-3531d19c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794",
-      "date_posted": "2026-12-10"
-    },
-    {
       "id": "a199e4ba-243d-4c01-a78a-3cfaa2954d22",
       "dedupe_key": "d187fb910bdaae831622e7cf",
       "title": "Marketing Demand Generation Manager, UK/Poland",
@@ -146,6 +157,17 @@
       "date_posted": "2026-12-10"
     },
     {
+      "id": "938479d6-b191-47e2-aae4-b2c2affb580f",
+      "dedupe_key": "3b5ef30cd511f887e2e3bd6c",
+      "title": "Head of Design Growth",
+      "summary": "Owner.com — About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. Weâre building the system that replaces the many tools owners use to run their business. It powers…",
+      "source_name": "RemoteOK",
+      "location_or_type": "San Francisco",
+      "hub_url": "https://dtp-global.github.io/jobs/head-of-design-growth-3b5ef30c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785",
+      "date_posted": "2026-12-10"
+    },
+    {
       "id": "32e563bf-e9cc-4f4c-996d-62569a8e8a8f",
       "dedupe_key": "2444183b260c006286a01e54",
       "title": "Compliance Analyst Licensing & Records",
@@ -187,6 +209,17 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/community-specialist-support-social-media-remote-84b3681e.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "ebc3421c-cbe4-45a3-b5d8-35ac6c3cb768",
+      "dedupe_key": "3531d19cf9b0ba2065f4447e",
+      "title": "Principal Revenue Enablement Manager",
+      "summary": "Salesloft — Job Title: Principal Revenue Enablement Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY: Revenue is…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-revenue-enablement-manager-3531d19c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794",
       "date_posted": "2026-12-10"
     },
     {
@@ -297,39 +330,6 @@
       "location_or_type": "New York, NY or Remote",
       "hub_url": "https://dtp-global.github.io/jobs/associate-director-of-clinical-product-strategy-c5dd5cc9.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "bcfcda90-49b7-4754-b66e-3a15f9095acc",
-      "dedupe_key": "e5af2ad6df6713929436689b",
-      "title": "Entry Level Market Specialist ( Full Training Provide",
-      "summary": "HILLSIDE ASSETS LIMITED — Apply URL* HILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/entry-level-market-specialist-full-training-provide-e5af2ad6.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "6cffdc49-ee6a-45f6-a602-853db1353964",
-      "dedupe_key": "4ac15eb5df71000163f7e427",
-      "title": "Content Operations - Audiobooks",
-      "summary": "ElevenLabs — About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/content-operations-audiobooks-4ac15eb5.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "24e2ef63-981f-4e1e-a8e5-026bbe9e73ef",
-      "dedupe_key": "a9593c67bc3fbbe15bbfbdea",
-      "title": "Marketing Demand Generation Manager, Europe",
-      "summary": "Loadsmart — ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/marketing-demand-generation-manager-europe-a9593c67.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-europe-loadsmart-1138768",
       "date_posted": "2026-12-09"
     }
   ]
