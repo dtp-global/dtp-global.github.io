@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-10T10:57:29Z",
+  "updated_at": "2026-12-10T14:08:15Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "c4efb7fd-4679-4a99-8c07-cb654dffef7f",
+      "dedupe_key": "29bf61246ae4c3d35b236a17",
+      "title": "Mid Lever User Researcher - 12 week contract",
+      "summary": "NECSWS — Company Description Come join us and make a difference in the world! NO AGENCIES PLEASE Job Description We are looking for an experienced Mid Level User Researcher with strong GDS experience to join the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/mid-lever-user-researcher-12-week-contract-29bf6124.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-mid-lever-user-researcher-12-week-contract-necsws-1138813",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "880675cc-e141-4f85-8287-908a70d6d716",
+      "dedupe_key": "c0c85019e1943d43b20cd58d",
+      "title": "QA Analyst - Sportsbook",
+      "summary": "Hard Rock Digital — What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/qa-analyst-sportsbook-c0c85019.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-qa-analyst-sportsbook-hard-rock-digital-1138811",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "9772cb36-fe99-4996-964c-30cc65a2ddb2",
+      "dedupe_key": "dbd75d1f05e2b3604b8be3eb",
+      "title": "AI Research Engineer (Multi-Modal Agents)",
+      "summary": "Tether Operations Limited — Join Tether and Shape the Future of Digital Finance At Tether, weâre not just building products, weâre pioneering a global financial revolution. Our cutting-edge solutions empower…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/ai-research-engineer-multi-modal-agents-dbd75d1f.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810",
+      "date_posted": "2026-12-10"
+    },
     {
       "id": "a96e2aa7-e85b-465b-852c-7a3ae21c5f44",
       "dedupe_key": "2a28ec66ae782e64316dbcf2",
@@ -47,17 +80,6 @@
       "date_posted": "2026-12-10"
     },
     {
-      "id": "ed1adf2e-95c2-4939-b637-6b0f5635c9d1",
-      "dedupe_key": "6a0a48e030475463678c258a",
-      "title": "Core Systems Automation Engineer",
-      "summary": "Intermedia — About the Job ALL CANDIDATES MUST BE LOCATED IN GEORGIA Are you looking for a company where your voice is heard? Where you can make a real impact while working with smart, motivated people on meaningful…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/core-systems-automation-engineer-6a0a48e0.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
-      "date_posted": "2026-12-10"
-    },
-    {
       "id": "bfdfa606-940b-4821-bf78-5874bfb5b4ee",
       "dedupe_key": "cf338ca432eeaebb8e1134a6",
       "title": "Solution Data Architect",
@@ -91,17 +113,6 @@
       "date_posted": "2026-12-10"
     },
     {
-      "id": "64206a3d-25dd-445d-8085-b58b80242f50",
-      "dedupe_key": "8753c26ec796d3ec2c177d8f",
-      "title": "Staff Customer Engineer",
-      "summary": "Collibra — Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-customer-engineer-8753c26e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
-      "date_posted": "2026-12-10"
-    },
-    {
       "id": "64a93794-49f7-4221-b3d2-c4991c28dc1f",
       "dedupe_key": "05d056361b78612689217d8a",
       "title": "Senior Pre-Sales Systems Engineer, Commercial - Richmond",
@@ -110,6 +121,28 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-pre-sales-systems-engineer-commercial-richmond-05d05636.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "ed1adf2e-95c2-4939-b637-6b0f5635c9d1",
+      "dedupe_key": "6a0a48e030475463678c258a",
+      "title": "Core Systems Automation Engineer",
+      "summary": "Intermedia — About the Job ALL CANDIDATES MUST BE LOCATED IN GEORGIA Are you looking for a company where your voice is heard? Where you can make a real impact while working with smart, motivated people on meaningful…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/core-systems-automation-engineer-6a0a48e0.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "64206a3d-25dd-445d-8085-b58b80242f50",
+      "dedupe_key": "8753c26ec796d3ec2c177d8f",
+      "title": "Staff Customer Engineer",
+      "summary": "Collibra — Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-customer-engineer-8753c26e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
       "date_posted": "2026-12-10"
     },
     {
@@ -190,17 +223,6 @@
       "date_posted": "2026-12-10"
     },
     {
-      "id": "ebc3421c-cbe4-45a3-b5d8-35ac6c3cb768",
-      "dedupe_key": "3531d19cf9b0ba2065f4447e",
-      "title": "Principal Revenue Enablement Manager",
-      "summary": "Salesloft — Job Title: Principal Revenue Enablement Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY: Revenue is…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-revenue-enablement-manager-3531d19c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794",
-      "date_posted": "2026-12-10"
-    },
-    {
       "id": "a199e4ba-243d-4c01-a78a-3cfaa2954d22",
       "dedupe_key": "d187fb910bdaae831622e7cf",
       "title": "Marketing Demand Generation Manager, UK/Poland",
@@ -231,6 +253,17 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/transformation-analyst-7f5a1f8e.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "ebc3421c-cbe4-45a3-b5d8-35ac6c3cb768",
+      "dedupe_key": "3531d19cf9b0ba2065f4447e",
+      "title": "Principal Revenue Enablement Manager",
+      "summary": "Salesloft — Job Title: Principal Revenue Enablement Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY: Revenue is…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-revenue-enablement-manager-3531d19c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794",
       "date_posted": "2026-12-10"
     },
     {
@@ -297,39 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/account-manager-local-lead-generation-24560aa9.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "b27ebb0b-8e03-476f-8e97-232d7f03194e",
-      "dedupe_key": "0fbafe89c2bc727a0f3273a1",
-      "title": "Telugu Localization Translator (Localization)",
-      "summary": "Duolingo — Our mission at Duolingo is to develop the best education in the world and make it universally available. But weâve got more left to do â and that's where you come in! Come join our Localization team and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Worldwide",
-      "hub_url": "https://dtp-global.github.io/jobs/telugu-localization-translator-localization-0fbafe89.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "2c9843a7-553c-4139-b1c5-544987db9c0b",
-      "dedupe_key": "8cd876d21aca18f250b7d430",
-      "title": "FX Artist",
-      "summary": "Pitch Black Creative — Company Description We donât just build worlds. We build the teams that build better worlds. From Montreal to Mumbai, London to Los Angeles, we unite diverse talent and experience across 10…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/fx-artist-8cd876d2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-fx-artist-pitch-black-creative-1138773",
-      "date_posted": "2026-12-09"
-    },
-    {
-      "id": "0dc6c3fd-3665-4f12-aae9-f26c2a010c15",
-      "dedupe_key": "66f3791ce85ba93c792dc77d",
-      "title": "NOC Engineer",
-      "summary": "Cato Networks — Headquarters: Manila, Metro Manila, Philippines URL: Cato Networks is the converged network and security cloud for the AI era. As AI reshapes cybersecurity, enterprises face a dual challenge: unlocking…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/noc-engineer-66f3791c.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-09"
     }
   ]
