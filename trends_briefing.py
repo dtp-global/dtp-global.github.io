@@ -5,12 +5,12 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 REGIONS = {
-    "NG": "Nigeria",
     "US": "United States",
+    "NG": "Nigeria",
     "GB": "United Kingdom",
 }
 
-def fetch_trends(geo="NG", limit=8):
+def fetch_trends(geo="US", limit=8):
     url = f"https://trends.google.com/trending/rss?geo={geo}"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=20) as resp:
@@ -69,7 +69,7 @@ def build_html_page(date_str, all_trends):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Daily Google Trends Briefing ({date_str}) | DTP Global</title>
-  <meta name="description" content="Top surging Google search trends across Nigeria, US, and UK for {date_str} with live news context.">
+  <meta name="description" content="Top surging Google search trends across the US, Nigeria, and UK for {date_str} with live news context.">
   <link rel="stylesheet" href="/style.css">
   <style>
     .jump-bar {{ display:flex; gap:8px; flex-wrap:wrap; margin:14px 0 20px; }}
@@ -86,7 +86,7 @@ def build_html_page(date_str, all_trends):
   <main style="max-width:760px;margin:1.5rem auto;padding:0 1rem;">
     <p><a href="/">← Back to DTP Global Live Feed</a></p>
     <h1>Daily Google Trends Briefing — {date_str}</h1>
-    <p>Automated search intelligence tracking the fastest-rising queries across Nigeria, the US, and the UK.</p>
+    <p>Automated search intelligence tracking the fastest-rising queries across the US, Nigeria, and the UK.</p>
     <nav class="jump-bar" aria-label="Jump to region">{''.join(nav_pills)}</nav>
     {''.join(sections)}
   </main>
