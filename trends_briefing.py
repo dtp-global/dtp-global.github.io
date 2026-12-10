@@ -42,11 +42,14 @@ def fetch_trends(geo="NG", limit=8):
     return items
 
 def build_html_page(date_str, all_trends):
+    nav_pills = []
     sections = []
     for geo, label in REGIONS.items():
         rows = all_trends.get(geo, [])
         if not rows:
             continue
+        sec_id = f"region-{geo.lower()}"
+        nav_pills.append(f'<a class="jump-pill" href="#{sec_id}">{html.escape(label)}</a>')
         cards = []
         for idx, t in enumerate(rows, 1):
             links_html = "".join(
@@ -58,7 +61,7 @@ def build_html_page(date_str, all_trends):
               <h3>#{idx} {html.escape(t['topic'])} <span class="badge">{html.escape(t['traffic'])}</span></h3>
               <ul>{links_html}</ul>
             </article>""")
-        sections.append(f"<section><h2>{html.escape(label)} Top Search Trends</h2>{''.join(cards)}</section>")
+        sections.append(f'<section id="{sec_id}"><h2>{html.escape(label)} Top Search Trends</h2>{"".join(cards)}</section>')
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -68,12 +71,23 @@ def build_html_page(date_str, all_trends):
   <title>Daily Google Trends Briefing ({date_str}) | DTP Global</title>
   <meta name="description" content="Top surging Google search trends across Nigeria, US, and UK for {date_str} with live news context.">
   <link rel="stylesheet" href="/style.css">
+  <style>
+    .jump-bar {{ display:flex; gap:8px; flex-wrap:wrap; margin:14px 0 20px; }}
+    .jump-pill {{ padding:6px 12px; border-radius:999px; background:#151b23; border:1px solid #262f3a; color:#f3f6fa; font-size:0.82rem; font-weight:700; text-decoration:none; }}
+    .jump-pill:hover {{ border-color:#58a6ff; }}
+    .trend-card {{ background:#151b23; border:1px solid #262f3a; border-radius:12px; padding:14px; margin-bottom:12px; }}
+    .trend-card h3 {{ display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:8px; font-size:1rem; }}
+    .badge {{ display:inline-block; padding:2px 9px; border-radius:999px; font-size:0.75rem; font-weight:800; background:rgba(240,136,62,0.16); color:#ffa657; border:1px solid rgba(240,136,62,0.4); }}
+    .trend-card ul {{ padding-left:18px; margin:0; }}
+    .trend-card li {{ margin-bottom:5px; line-height:1.45; }}
+  </style>
 </head>
 <body>
-  <main style="max-width:860px;margin:2rem auto;padding:0 1rem;">
+  <main style="max-width:760px;margin:1.5rem auto;padding:0 1rem;">
     <p><a href="/">← Back to DTP Global Live Feed</a></p>
     <h1>Daily Google Trends Briefing — {date_str}</h1>
     <p>Automated search intelligence tracking the fastest-rising queries across Nigeria, the US, and the UK.</p>
+    <nav class="jump-bar" aria-label="Jump to region">{''.join(nav_pills)}</nav>
     {''.join(sections)}
   </main>
 </body>
