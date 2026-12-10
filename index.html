@@ -79,7 +79,7 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.55;
-      padding: 0 14px 36px;
+      padding: 0 14px 84px;
       font-variant-numeric: tabular-nums;
     }
 
@@ -586,6 +586,105 @@
       color: var(--muted);
       font-size: 0.92rem;
     }
+
+    /* DTP AI Floating Assistant */
+    .dtp-ai-fab {
+      position: fixed;
+      right: 16px;
+      bottom: 18px;
+      z-index: 999;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 11px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(88, 166, 255, 0.55);
+      background: linear-gradient(135deg, #1d4ed8, #0f172a);
+      color: #ffffff;
+      font-size: 0.85rem;
+      font-weight: 800;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+      cursor: pointer;
+    }
+
+    .dtp-ai-drawer {
+      position: fixed;
+      right: 14px;
+      bottom: 72px;
+      width: min(400px, calc(100vw - 28px));
+      max-height: 72vh;
+      z-index: 1000;
+      display: none;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65);
+      overflow: hidden;
+    }
+
+    .dtp-ai-drawer.open { display: flex; }
+
+    .dtp-ai-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 14px;
+      background: var(--card-elevated);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.88rem;
+      font-weight: 800;
+    }
+
+    .dtp-ai-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 0.85rem;
+    }
+
+    .dtp-ai-msg {
+      padding: 9px 12px;
+      border-radius: 10px;
+      line-height: 1.45;
+      white-space: pre-wrap;
+    }
+
+    .dtp-ai-msg.bot {
+      background: var(--card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text);
+      align-self: flex-start;
+    }
+
+    .dtp-ai-msg.user {
+      background: rgba(88, 166, 255, 0.18);
+      border: 1px solid rgba(88, 166, 255, 0.4);
+      color: #ffffff;
+      align-self: flex-end;
+    }
+
+    .dtp-ai-form {
+      display: flex;
+      gap: 6px;
+      padding: 10px;
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .dtp-ai-form input {
+      flex: 1;
+      min-width: 0;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.85rem;
+    }
   </style>
 </head>
 <body>
@@ -742,6 +841,22 @@
       <div class="status-box">Loading live breaking news &amp; trending feed...</div>
     </main>
   </div>
+
+  <button type="button" class="dtp-ai-fab" id="dtpAiToggleBtn">✨ DTP AI</button>
+
+  <section class="dtp-ai-drawer" id="dtpAiDrawer" aria-label="DTP AI Assistant">
+    <div class="dtp-ai-head">
+      <span>✨ DTP AI · Screen &amp; Feed Copilot</span>
+      <button type="button" class="reply-link" id="dtpAiCloseBtn">✕</button>
+    </div>
+    <div class="dtp-ai-messages" id="dtpAiMessages">
+      <div class="dtp-ai-msg bot">Hi! I can read the stories currently on your screen, summarize headlines, open replies, or switch your region/category. Try: "Show Iran breaking", "Open first replies", or "Read my screen".</div>
+    </div>
+    <form class="dtp-ai-form" id="dtpAiForm">
+      <input type="text" id="dtpAiInput" placeholder="Ask about screen news or give a command..." required />
+      <button type="submit" class="btn btn-primary" style="min-height:36px;padding:6px 12px;">Send</button>
+    </form>
+  </section>
 
   <script>
     const SITE_BASE_URL = "https://dtp-global.github.io";
@@ -1350,6 +1465,184 @@
     syncRegionPills();
     loadFeed();
     setInterval(loadFeed, 2 * 60 * 1000);
+  </script>
+
+  <script>
+    (function () {
+      // Optional: point this to your Railway / Cloudflare Worker AI endpoint for full LLM chat
+      const DTP_AI_ENDPOINT = ""; // e.g. "https://your-worker.up.railway.app/chat"
+
+      const drawer = document.getElementById("dtpAiDrawer");
+      const toggleBtn = document.getElementById("dtpAiToggleBtn");
+      const closeBtn = document.getElementById("dtpAiCloseBtn");
+      const form = document.getElementById("dtpAiForm");
+      const input = document.getElementById("dtpAiInput");
+      const messagesEl = document.getElementById("dtpAiMessages");
+      const chatHistory = [];
+
+      function appendMessage(role, text) {
+        const div = document.createElement("div");
+        div.className = `dtp-ai-msg ${role}`;
+        div.textContent = text;
+        messagesEl.appendChild(div);
+        messagesEl.scrollTop = messagesEl.scrollHeight;
+      }
+
+      function captureScreenContext() {
+        const visibleCards = Array.from(document.querySelectorAll("#timeline .post-card")).slice(0, 12);
+        const visibleStories = visibleCards.map((card, idx) => {
+          const source = card.querySelector(".author-name")?.textContent?.trim() || "";
+          const meta = card.querySelector(".author-sub")?.textContent?.trim() || "";
+          const title = card.querySelector(".post-title")?.textContent?.trim() || "";
+          const summary = card.querySelector(".post-body")?.textContent?.trim() || "";
+          return `${idx + 1}. [${source} | ${meta}] ${title} — ${summary}`;
+        });
+
+        return {
+          active_lane: activeLane,
+          active_region: activeRegion,
+          total_loaded_posts: allPosts.length,
+          visible_stories: visibleStories
+        };
+      }
+
+      function executeLocalTask(promptText) {
+        const q = promptText.toLowerCase();
+
+        const regionMap = {
+          nigeria: "NG", ng: "NG",
+          uk: "UK", britain: "UK",
+          us: "US", usa: "US", america: "US",
+          europe: "EU", eu: "EU",
+          russia: "RU", ru: "RU",
+          iran: "IR", ir: "IR",
+          israel: "IL", il: "IL",
+          australia: "AU", au: "AU",
+          global: "GLOBAL", all: "ALL"
+        };
+
+        const laneMap = {
+          breaking: "breaking",
+          trending: "trending",
+          football: "football",
+          soccer: "football",
+          community: "community",
+          "for you": "all"
+        };
+
+        let acted = [];
+
+        if (/\b(open|show|toggle)\b.*\b(repl(y|ies)|comment|comments)\b/.test(q)) {
+          const firstCard = document.querySelector("#timeline .post-card");
+          const replyBtn = firstCard?.querySelector(".post-actions button:nth-child(2)");
+          if (replyBtn) {
+            replyBtn.click();
+            firstCard.scrollIntoView({ behavior: "smooth", block: "center" });
+            acted.push("opened top story replies");
+          }
+        }
+
+        if (/\b(top|first)\b.*\b(story|headline|news|card)\b/.test(q) || /\bscroll to top\b/.test(q)) {
+          const firstCard = document.querySelector("#timeline .post-card");
+          if (firstCard) {
+            firstCard.scrollIntoView({ behavior: "smooth", block: "center" });
+            acted.push("scrolled to top story");
+          }
+        }
+
+        if (/\b(show|switch|filter|open|go to)\b/.test(q)) {
+          for (const [word, code] of Object.entries(regionMap)) {
+            if (new RegExp(`\\b${word}\\b`, "i").test(q)) {
+              const pill = document.querySelector(`#regionBar .region-pill[data-region="${code}"]`);
+              if (pill) {
+                pill.click();
+                acted.push(`region set to ${code}`);
+              }
+              break;
+            }
+          }
+          for (const [word, lane] of Object.entries(laneMap)) {
+            if (new RegExp(`\\b${word}\\b`, "i").test(q)) {
+              const tab = document.querySelector(`#laneTabs .lane-tab[data-lane="${lane}"]`);
+              if (tab) {
+                tab.click();
+                acted.push(`tab switched to ${lane}`);
+              }
+              break;
+            }
+          }
+        }
+
+        if (acted.length) {
+          const ctx = captureScreenContext();
+          const topHeadlines = ctx.visible_stories.slice(0, 3).join("\n");
+          return `Done (${acted.join(", ")}). Here are the top stories now on your screen:\n\n${topHeadlines || "No stories in this filter yet."}`;
+        }
+
+        if (/\b(read|screen|summarize|summary|what is on|headlines|news)\b/.test(q)) {
+          const ctx = captureScreenContext();
+          if (!ctx.visible_stories.length) {
+            return "I checked your screen, and there are currently no visible stories under this filter.";
+          }
+          return `Here is what's currently on your screen (${ctx.active_region} · ${ctx.active_lane}):\n\n${ctx.visible_stories.slice(0, 5).join("\n\n")}`;
+        }
+
+        return null;
+      }
+
+      toggleBtn.addEventListener("click", () => {
+        drawer.classList.toggle("open");
+        if (drawer.classList.contains("open")) input.focus();
+      });
+
+      closeBtn.addEventListener("click", () => drawer.classList.remove("open"));
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const userText = input.value.trim();
+        if (!userText) return;
+        input.value = "";
+        appendMessage("user", userText);
+        chatHistory.push({ role: "user", content: userText });
+
+        const localReply = executeLocalTask(userText);
+        if (localReply) {
+          appendMessage("bot", localReply);
+          chatHistory.push({ role: "assistant", content: localReply });
+          return;
+        }
+
+        if (!DTP_AI_ENDPOINT) {
+          const ctx = captureScreenContext();
+          const fallbackMsg =
+            `I can read your live feed (${ctx.visible_stories.length} visible stories) and control filters right now.\n` +
+            `• Try "Show Iran breaking", "Open first replies", or "Read my screen"\n` +
+            `• To enable full free-flowing AI conversation, connect your Railway/Cloudflare LLM endpoint to DTP_AI_ENDPOINT.`;
+          appendMessage("bot", fallbackMsg);
+          return;
+        }
+
+        appendMessage("bot", "Thinking...");
+        const thinkingEl = messagesEl.lastElementChild;
+
+        try {
+          const res = await fetch(DTP_AI_ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              messages: chatHistory.slice(-10),
+              screen_context: captureScreenContext()
+            })
+          });
+          const data = await res.json();
+          const reply = data.reply || "No response received.";
+          thinkingEl.textContent = reply;
+          chatHistory.push({ role: "assistant", content: reply });
+        } catch (err) {
+          thinkingEl.textContent = "Could not reach DTP AI backend: " + err.message;
+        }
+      });
+    })();
   </script>
 </body>
 </html>
