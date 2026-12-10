@@ -1,5 +1,4 @@
 import os
-import re
 import html
 import urllib.request
 import xml.etree.ElementTree as ET
