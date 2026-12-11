@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-11T13:58:54Z",
+  "updated_at": "2026-12-11T16:49:18Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "bee27f9d-5b4c-484c-a1d5-f43a4131bc1d",
+      "dedupe_key": "e97a975f403908d567e812b7",
+      "title": "Senior Product Marketing Manager",
+      "summary": "Coder Technologies Inc. — The role Enterprises are under pressure to put AI coding agents to work across every team. Their security and platform leaders are under just as much pressure to keep code, data, and models…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-product-marketing-manager-e97a975f.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "3ea9beee-b9c0-4fcc-b7fb-29e38c0dbbcb",
+      "dedupe_key": "78a7c2157ef010d7775dda90",
+      "title": "Enterprise Account Executive - Midwest",
+      "summary": "ClickHouse — The Role You'll own a mostly greenfield enterprise territory across the Midwest. The balance varies by territory and shifts over time. You're accountable for the full commercial relationship in those…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/enterprise-account-executive-midwest-78a7c215.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-midwest-clickhouse-1138852",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "cbe508d0-ecdc-4401-83e2-b2df4aed6432",
+      "dedupe_key": "c622b5b0159503802649b4a8",
+      "title": "Senior Design Engineer",
+      "summary": "Coder Technologies Inc. — What you'll do here Make our design system legible to AI: tokens, component docs and context that agents actually use Build and maintain the skills, rules and context files that make…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-design-engineer-c622b5b0.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "f6ed5925-91a6-4b2e-82be-46dd78972574",
+      "dedupe_key": "1240dff5ca091d02b40d6b00",
+      "title": "Growth Marketing Engineer",
+      "summary": "Pipe17 — Headquarters: URL: Our Commitment to Our Team At Pipe17, our values aren’t just words on a wall. They’re how we operate every day. We are a high-performance team built around ownership , urgency , curiosity…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/growth-marketing-engineer-1240dff5.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/pipe17-growth-marketing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-11"
+    },
     {
       "id": "83ed9d07-bcd1-401f-84c0-19ba2ed364bb",
       "dedupe_key": "0112ad6b7322737c58391681",
@@ -286,50 +330,6 @@
       "location_or_type": "UK Only",
       "hub_url": "https://dtp-global.github.io/jobs/mid-lever-user-researcher-12-week-contract-29bf6124.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-mid-lever-user-researcher-12-week-contract-necsws-1138813",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "880675cc-e141-4f85-8287-908a70d6d716",
-      "dedupe_key": "c0c85019e1943d43b20cd58d",
-      "title": "QA Analyst - Sportsbook",
-      "summary": "Hard Rock Digital — What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/qa-analyst-sportsbook-c0c85019.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-qa-analyst-sportsbook-hard-rock-digital-1138811",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "9772cb36-fe99-4996-964c-30cc65a2ddb2",
-      "dedupe_key": "dbd75d1f05e2b3604b8be3eb",
-      "title": "AI Research Engineer (Multi-Modal Agents)",
-      "summary": "Tether Operations Limited — Join Tether and Shape the Future of Digital Finance At Tether, weâre not just building products, weâre pioneering a global financial revolution. Our cutting-edge solutions empower…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/ai-research-engineer-multi-modal-agents-dbd75d1f.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "a96e2aa7-e85b-465b-852c-7a3ae21c5f44",
-      "dedupe_key": "2a28ec66ae782e64316dbcf2",
-      "title": "Technical Assistant - Food Advisory",
-      "summary": "SGS — Company Description We are SGS â the world's leading testing, inspection and certification company. We are recognized as the global benchmark for sustainability, quality and integrity. Our 100,000 employees…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/technical-assistant-food-advisory-2a28ec66.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-assistant-food-advisory-sgs-1138808",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "1c78ae3b-c7b4-47b3-bb38-6e7a7bd89bf3",
-      "dedupe_key": "8c4e95cb5f0bc9d4ba84ba67",
-      "title": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
-      "summary": "Coconut — At Coconut ð¥¥, we connect founders and businesses with top-tier remote talent while prioritizing meaningful, reliable partnerships. We believe success happens when everyone wins. Clients achieve their goals…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/affiliate-manager-sales-manager-job-code-179582160868857-8c4e95cb.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
       "date_posted": "2026-12-10"
     }
   ]
