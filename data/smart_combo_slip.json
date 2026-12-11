@@ -9,7 +9,7 @@
   "status": "active",
   "won_count": null,
   "total_legs": 4,
-  "updated_at": "2026-12-11T11:37:37.946380+01:00",
+  "updated_at": "2026-12-11T13:19:54.034881+01:00",
   "legs": [
     {
       "match": "Elche vs Sevilla",
@@ -22,9 +22,9 @@
       "final_score": ""
     },
     {
-      "match": "Hamburg vs Schalke",
-      "league": "Bundesliga",
-      "kickoff_wat": "20:30 WAT",
+      "match": "Udinese vs Frosinone",
+      "league": "Serie A",
+      "kickoff_wat": "20:45 WAT",
       "tier": "SAFE BANKER",
       "pick_label": "Over 1.5 Goals",
       "odds": "1.30",
@@ -32,9 +32,9 @@
       "final_score": ""
     },
     {
-      "match": "Auxerre vs Toulouse",
-      "league": "Ligue 1",
-      "kickoff_wat": "20:45 WAT",
+      "match": "Hamburg vs Schalke",
+      "league": "Bundesliga",
+      "kickoff_wat": "20:30 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
@@ -42,9 +42,9 @@
       "final_score": ""
     },
     {
-      "match": "Bolton vs Wrexham",
-      "league": "Championship",
-      "kickoff_wat": "21:00 WAT",
+      "match": "Auxerre vs Toulouse",
+      "league": "Ligue 1",
+      "kickoff_wat": "20:45 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
