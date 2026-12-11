@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-11T01:59:43Z",
+  "updated_at": "2026-12-11T04:56:05Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "3636c667-022d-4f09-b709-b5e5909437df",
+      "dedupe_key": "3770d81abce054ccb3940431",
+      "title": "Sr. Financial Analyst",
+      "summary": "EVERSANA — Company Description At EVERSANA ®, we are proud to be a Great Place to Work across the globe. Weâre fueled by our vision to create a healthier world. How? Our global team of more than 6,000 employees is…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-financial-analyst-3770d81a.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-eversana-1138843",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "9f4299a1-b7b7-4bf5-879f-771b3c3d919b",
+      "dedupe_key": "08c8b54c78c7d521d8682933",
+      "title": "Staff Software Engineer - Data Platform & Entity Resolution",
+      "summary": "6sense — Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-data-platform-entity-resolution-08c8b54c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "5ab0b28e-d46b-4042-a752-88fec41f9f23",
+      "dedupe_key": "17300e6065a7dd2e33acf4d1",
+      "title": "Enterprise Sales Engineer",
+      "summary": "Rubrik Job Board — Rubrik â Sales Engineer, Enterprise (UK) Rubrik's Sales and Sales Engineering organization is a united team of elite, cross-functional professionals helping companies build resilience against…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/enterprise-sales-engineer-17300e60.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "d0072721-dafd-4a72-b4dd-af76786dda6c",
+      "dedupe_key": "18f48ec5c052d3e1d82e5c0e",
+      "title": "Sales Development Representative | NYC or Boston | Remote",
+      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sales-development-representative-nyc-or-boston-remote-18f48ec5.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836",
+      "date_posted": "2026-12-11"
+    },
     {
       "id": "98668b44-f212-47b2-be3e-bb2a7a1ebc74",
       "dedupe_key": "6801926b39876252b3a34d48",
@@ -113,17 +157,6 @@
       "date_posted": "2026-12-10"
     },
     {
-      "id": "384bb7e7-bdd5-4f8a-992c-1b19c15b5d70",
-      "dedupe_key": "bfe00fa1759654c636ebe609",
-      "title": "Senior Product Engineer",
-      "summary": "Shortcut — Senior Product Engineer Remote · Full-time About Shortcut Shortcut is the project management platform engineering teams actually like using. It's fast, opinionated, and free of the admin sprawl that slows…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-engineer-bfe00fa1.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819",
-      "date_posted": "2026-12-10"
-    },
-    {
       "id": "13e8bbef-3513-42d3-b27d-f63a8dc87648",
       "dedupe_key": "f14ccf60e8d14c5df77b3f18",
       "title": "SEO Content Manager (Contract)",
@@ -132,6 +165,17 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/seo-content-manager-contract-f14ccf60.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818",
+      "date_posted": "2026-12-10"
+    },
+    {
+      "id": "384bb7e7-bdd5-4f8a-992c-1b19c15b5d70",
+      "dedupe_key": "bfe00fa1759654c636ebe609",
+      "title": "Senior Product Engineer",
+      "summary": "Shortcut — Senior Product Engineer Remote · Full-time About Shortcut Shortcut is the project management platform engineering teams actually like using. It's fast, opinionated, and free of the admin sprawl that slows…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-product-engineer-bfe00fa1.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819",
       "date_posted": "2026-12-10"
     },
     {
@@ -286,50 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/core-systems-automation-engineer-6a0a48e0.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "64206a3d-25dd-445d-8085-b58b80242f50",
-      "dedupe_key": "8753c26ec796d3ec2c177d8f",
-      "title": "Staff Customer Engineer",
-      "summary": "Collibra — Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-customer-engineer-8753c26e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "2c202870-35ac-4b18-92ae-567be8cccba7",
-      "dedupe_key": "611f69f2cd481ac0c11d611d",
-      "title": "Sr. Services Solutions Consultant, Advanced Services",
-      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-services-solutions-consultant-advanced-services-611f69f2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-services-solutions-consultant-advanced-services-everpure-1138795",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "38cb8c2f-a0b5-4d18-92fe-1778d9086649",
-      "dedupe_key": "3fb87c94acfe5b7c98127e53",
-      "title": "System Engineering Manager, Strategics - FSI - UK",
-      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/system-engineering-manager-strategics-fsi-uk-3fb87c94.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-strategics-fsi-uk-everpure-1138797",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "a09cbfc2-ad84-433a-8d77-05d7424fa972",
-      "dedupe_key": "8d49df4523e9af49606a44aa",
-      "title": "Director of Partner Engagement",
-      "summary": "PeopleGrove — The Director of Partner Engagement leads PeopleGroveâs team of Engagement Managers and makes sure every customer gets real value from their investment. This is a player-coach role: youâll coach and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/director-of-partner-engagement-8d49df45.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-of-partner-engagement-peoplegrove-1138789",
       "date_posted": "2026-12-10"
     }
   ]
