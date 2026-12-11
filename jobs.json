@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-11T04:56:05Z",
+  "updated_at": "2026-12-11T08:09:30Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "7867dbbb-68d3-4883-aa23-46d32dffac46",
+      "dedupe_key": "adfb6a3fabfb58d8d49c428c",
+      "title": "Business Operations & Admin Coordinator",
+      "summary": "D2B — Position : Business Operations & Admin Coordinator Salary : PHP 65,000 - PHP 75,000 Working Hours & Conditions: Observing AU business hours Holidays : Observing AU holidays ROLE OVERVIEW: Our Client is a…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/business-operations-admin-coordinator-adfb6a3f.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "65382887-450f-4bda-802c-ec72c5e44ac1",
+      "dedupe_key": "2e61109d726141d640575a94",
+      "title": "Financial Analyst",
+      "summary": "Transfr — We are seeking a detail-oriented, analytically minded Financial Analyst to join our FP&A and Commissions team at Transfr! This is a unique opportunity to be part of a fast-growing team and have a direct impact…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/financial-analyst-2e61109d.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-financial-analyst-transfr-1138847",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "a027029f-2c7e-417a-ad08-9b546d497e6c",
+      "dedupe_key": "24ab8b21e5b019a63fe0a405",
+      "title": "Real Estate & Property Law Specialist",
+      "summary": "Turing Enterprise Inc. — About Turing: Based in San Francisco, California, Turing is the worldâs leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/real-estate-property-law-specialist-24ab8b21.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-real-estate-property-law-specialist-turing-enterprise-inc-1138846",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "860f2577-777d-47a9-996a-2c64b9a11214",
+      "dedupe_key": "990aca5dd34c8b881a6171d9",
+      "title": "Senior Security AI Solutions Engineer",
+      "summary": "The Nielsen Company — Company Description At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-security-ai-solutions-engineer-990aca5d.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
+      "date_posted": "2026-12-11"
+    },
     {
       "id": "3636c667-022d-4f09-b709-b5e5909437df",
       "dedupe_key": "3770d81abce054ccb3940431",
@@ -91,6 +135,17 @@
       "date_posted": "2026-12-11"
     },
     {
+      "id": "0c887a2f-81b9-4a59-90b6-2e9b35d8ccf4",
+      "dedupe_key": "ee16dd434e14e2d580b069ea",
+      "title": "Business Development Representative (Remote, United States EST/CST)",
+      "summary": "M-Files — APPLICATION DEADLINE: We encourage you to apply soon if interested, this role will be taken offline based on applicant volume. Who we are: M-Files is the leading platform for knowledge work automation. With…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/business-development-representative-remote-united-states-est-cst-ee16dd43.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824",
+      "date_posted": "2026-12-11"
+    },
+    {
       "id": "8d9c9382-448a-4fe4-b92a-df5fcfb1d4c9",
       "dedupe_key": "ea99f887e7a4a837bad8f8d4",
       "title": "Amazon Marketplace Manager",
@@ -121,17 +176,6 @@
       "location_or_type": "Latin America",
       "hub_url": "https://dtp-global.github.io/jobs/product-solutions-engineer-c03dd9bd.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "0c887a2f-81b9-4a59-90b6-2e9b35d8ccf4",
-      "dedupe_key": "ee16dd434e14e2d580b069ea",
-      "title": "Business Development Representative (Remote, United States EST/CST)",
-      "summary": "M-Files — APPLICATION DEADLINE: We encourage you to apply soon if interested, this role will be taken offline based on applicant volume. Who we are: M-Files is the leading platform for knowledge work automation. With…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/business-development-representative-remote-united-states-est-cst-ee16dd43.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824",
       "date_posted": "2026-12-11"
     },
     {
@@ -286,50 +330,6 @@
       "location_or_type": "Canada Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-accountant-4c1a6ea8.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-accountant-valsoft-corporation-1138804",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "bfdfa606-940b-4821-bf78-5874bfb5b4ee",
-      "dedupe_key": "cf338ca432eeaebb8e1134a6",
-      "title": "Solution Data Architect",
-      "summary": "Veriforce — At Veriforce, we help companies in high-risk industries keep their people, worksites, and supply chains safe and compliant. As a global leader in contractor and supply chain risk management, our SaaS…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/solution-data-architect-cf338ca4.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-solution-data-architect-veriforce-1138801",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "f240cc31-62c8-433b-a76b-329d25f0d6d8",
-      "dedupe_key": "8dc22af851772693af834b64",
-      "title": "Senior Customer Value Architect",
-      "summary": "Mixpanel — About Mixpanel Mixpanel is the leading product intelligence and analytics platform, trusted by more than 29,000 companies to help understand how people use the products they build. By combining powerful…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-customer-value-architect-8dc22af8.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-customer-value-architect-mixpanel-1138798",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "64a93794-49f7-4221-b3d2-c4991c28dc1f",
-      "dedupe_key": "05d056361b78612689217d8a",
-      "title": "Senior Pre-Sales Systems Engineer, Commercial - Richmond",
-      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-pre-sales-systems-engineer-commercial-richmond-05d05636.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "ed1adf2e-95c2-4939-b637-6b0f5635c9d1",
-      "dedupe_key": "6a0a48e030475463678c258a",
-      "title": "Core Systems Automation Engineer",
-      "summary": "Intermedia — About the Job ALL CANDIDATES MUST BE LOCATED IN GEORGIA Are you looking for a company where your voice is heard? Where you can make a real impact while working with smart, motivated people on meaningful…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/core-systems-automation-engineer-6a0a48e0.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
       "date_posted": "2026-12-10"
     }
   ]
