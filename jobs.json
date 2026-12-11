@@ -1,7 +1,95 @@
 {
-  "updated_at": "2026-12-10T22:33:09Z",
+  "updated_at": "2026-12-11T01:59:43Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "98668b44-f212-47b2-be3e-bb2a7a1ebc74",
+      "dedupe_key": "6801926b39876252b3a34d48",
+      "title": "Enterprise Architect - Cloud Solutions",
+      "summary": "Coalfire — About Coalfire Coalfire is on a mission to make the world a safer place by solving our clientsâ hardest cybersecurity challenges. We work at the cutting edge of technology to advise, assess, automate, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/enterprise-architect-cloud-solutions-6801926b.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "3a9ae872-dbd4-4d7a-9c7a-db500d826ce7",
+      "dedupe_key": "eeb222ab5528c0ed5dbd5e03",
+      "title": "Virtual Care Advocate, Tier 1 (February Cohort)",
+      "summary": "Included Health — As a Virtual Care Advocate, you are the front door to virtual care at Included Health functioning much like the front desk of a medical office. You will be the first point of contact for members across…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/virtual-care-advocate-tier-1-february-cohort-eeb222ab.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-virtual-care-advocate-tier-1-february-cohort-included-health-1138830",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "bfd9c7c0-e337-44e1-b695-16c81ca5c736",
+      "dedupe_key": "ab41be2db1d546cc8de3302f",
+      "title": "Technical Support Engineer Contract",
+      "summary": "CertifyOS — About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Bengaluru",
+      "hub_url": "https://dtp-global.github.io/jobs/technical-support-engineer-contract-ab41be2d.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "e1cf2766-1712-4f89-aa5c-70b1a232b689",
+      "dedupe_key": "83001bbe86359f2ed6c64487",
+      "title": "Marketing Lead - US",
+      "summary": "Airalo — Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/marketing-lead-us-83001bbe.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-marketing-lead-us-airalo-1138827",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "8d9c9382-448a-4fe4-b92a-df5fcfb1d4c9",
+      "dedupe_key": "ea99f887e7a4a837bad8f8d4",
+      "title": "Amazon Marketplace Manager",
+      "summary": "Hadley Designs — Urgent Hiring. Applications are reviewed on a rolling basis. The selection process may take up to 4 weeks, but early applicants are strongly encouraged. Own Your Catalog Like a Business, and Win on…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/amazon-marketplace-manager-ea99f887.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "62c560d5-43d0-48bd-a535-c590101341cf",
+      "dedupe_key": "6f4c67a95851c7477691d370",
+      "title": "Forward Deployed Product Manager New Verticals",
+      "summary": "Midstream Health — Opportunity We're looking for a Forward Deployed Product Manager to help define what's next for Midstream, identifying and building new product opportunities that expand the value we deliver to health…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/forward-deployed-product-manager-new-verticals-6f4c67a9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "dff4d9b1-3ade-4493-a613-5b96e21c1499",
+      "dedupe_key": "c03dd9bd08493bd43881b129",
+      "title": "Product Solutions Engineer",
+      "summary": "Oscilar — Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Latin America",
+      "hub_url": "https://dtp-global.github.io/jobs/product-solutions-engineer-c03dd9bd.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "0c887a2f-81b9-4a59-90b6-2e9b35d8ccf4",
+      "dedupe_key": "ee16dd434e14e2d580b069ea",
+      "title": "Business Development Representative (Remote, United States EST/CST)",
+      "summary": "M-Files — APPLICATION DEADLINE: We encourage you to apply soon if interested, this role will be taken offline based on applicant volume. Who we are: M-Files is the leading platform for knowledge work automation. With…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/business-development-representative-remote-united-states-est-cst-ee16dd43.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824",
+      "date_posted": "2026-12-11"
+    },
     {
       "id": "57afaa07-ee40-4aa7-8ea2-cd30d5d8e8e0",
       "dedupe_key": "b45f70d241ec491b7221996b",
@@ -242,94 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/director-of-partner-engagement-8d49df45.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-director-of-partner-engagement-peoplegrove-1138789",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "938479d6-b191-47e2-aae4-b2c2affb580f",
-      "dedupe_key": "3b5ef30cd511f887e2e3bd6c",
-      "title": "Head of Design Growth",
-      "summary": "Owner.com — About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. Weâre building the system that replaces the many tools owners use to run their business. It powers…",
-      "source_name": "RemoteOK",
-      "location_or_type": "San Francisco",
-      "hub_url": "https://dtp-global.github.io/jobs/head-of-design-growth-3b5ef30c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "32e563bf-e9cc-4f4c-996d-62569a8e8a8f",
-      "dedupe_key": "2444183b260c006286a01e54",
-      "title": "Compliance Analyst Licensing & Records",
-      "summary": "Vega — About Vega The $250B insurance claims industry runs on fax machines, phone tag, and adjusters buried in paperwork. Cycle times stretch for months. Data is locked in legacy systems. And the workforce is aging out…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Atlanta",
-      "hub_url": "https://dtp-global.github.io/jobs/compliance-analyst-licensing-records-2444183b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-compliance-analyst-licensing-records-vega-1138788",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "63711507-995d-4e89-b160-7d857cdfbd83",
-      "dedupe_key": "ed466c4a02fb7c7667f5964b",
-      "title": "People & Organizational Researcher",
-      "summary": "Veeva Systems — Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/people-organizational-researcher-ed466c4a.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-people-organizational-researcher-veeva-systems-1138787",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "cf9ae325-e1ab-4301-9388-46f5e0889afd",
-      "dedupe_key": "8dce46bf883f283332251efe",
-      "title": "Partnerships Manager",
-      "summary": "Deblock — Deblock is the fastest growing consumer fintech in Europe and is on a mission to give everyone full control of their money. We combine banking-grade compliance with on-chain technology to build a radically…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/partnerships-manager-8dce46bf.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "6e26ee9e-95f0-4ef6-8127-07da6c8905f5",
-      "dedupe_key": "84b3681ec17ce6c7939c7469",
-      "title": "Community Specialist (Support & Social Media) - Remote",
-      "summary": "Meowtel — Headquarters: Dover, DE URL: Submissions close on Monday, December 14 at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin America About Us We are Meowtel.com, the #1…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/community-specialist-support-social-media-remote-84b3681e.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "a199e4ba-243d-4c01-a78a-3cfaa2954d22",
-      "dedupe_key": "d187fb910bdaae831622e7cf",
-      "title": "Marketing Demand Generation Manager, UK/Poland",
-      "summary": "Loadsmart — ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/marketing-demand-generation-manager-uk-poland-d187fb91.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-uk-poland-loadsmart-1138793",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "ceb8115b-1796-4bda-98e8-6f89d1bd6bdd",
-      "dedupe_key": "1015bb698f0b61304a04c98e",
-      "title": "Senior Product Marketing Manager",
-      "summary": "Revinate — Revinate is the hotel data activation platform for hotels, groups, resorts, and enterprise brands. Every hotel has that guest: years of stays, the same room, never skips the spa. But their story sits…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-marketing-manager-1015bb69.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "3494d4e0-bf58-4f3b-9076-8804c4d2f4e0",
-      "dedupe_key": "7f5a1f8e0b7a5631771fa302",
-      "title": "Transformation Analyst",
-      "summary": "Onit — About Onit: We're redefining the future of legal operations through the power of AI. Our cutting-edge platform streamlines enterprise legal management, matter management, spend management and contract lifecycle…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/transformation-analyst-7f5a1f8e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
       "date_posted": "2026-12-10"
     }
   ]
