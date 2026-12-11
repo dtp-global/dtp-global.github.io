@@ -1,7 +1,84 @@
 {
-  "updated_at": "2026-12-11T16:49:18Z",
+  "updated_at": "2026-12-11T19:44:14Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "16082b66-0d63-47c3-a3da-855c8bea25b4",
+      "dedupe_key": "8401d6ad8cacf4ef51d62d37",
+      "title": "Study Start Up and Regulatory Affairs Specialist/Senior SSU & RA Specialist role- Europe",
+      "summary": "Ergomed — Company Description Medicine moves forward here. So will you. Ergomed is a specialist clinical research organization focused on rare disease and select oncology indications. We focus on the most complex…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-sp-8401d6ad.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-specialist-role-europe-ergomed-1138855",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "2e740c93-77fa-41bc-9f2f-8838880f8210",
+      "dedupe_key": "dbfbd670706932aa06c36768",
+      "title": "Engineering Manager, Marketing Technology",
+      "summary": "Airbnb — Headquarters: United States - Remote Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-marketing-technology-dbfbd670.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "3b4c3942-42cb-441e-bf49-764fdfda2573",
+      "dedupe_key": "a255ed8d05956fce3d88709b",
+      "title": "Engineering Manager, External Search & AI Optimization",
+      "summary": "Airbnb — Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-external-search-ai-optimization-a255ed8d.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "ac87b542-7bf7-4fbc-8b8f-57daca123e3c",
+      "dedupe_key": "78f22961706a7f80b5ce9333",
+      "title": "Network Administrator (Remote)",
+      "summary": "Intelligent Technical Solutions — Headquarters: International Falls, Minnesota, United States URL: Job Description: The Proactive Team Network Administrator serves as a senior technical resource, responsible for…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/network-administrator-remote-78f22961.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/intelligent-technical-solutions-network-administrator-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "5b220c7b-abd7-4692-b7f9-23f56c8f8eab",
+      "dedupe_key": "91912c9b5bb4e6316f1264bf",
+      "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
+      "summary": "Volga Partners — Headquarters: India URL: AI Engineer | India Department: Engineering Reports To: Product & Engineering Leadership Location: India - Fully Remote Employment Type: Full-Time Experience Level: Mid-Level…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/ai-ml-engineer-production-ai-llm-systems-india-91912c9b.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "45f625d0-6dc6-423a-a07f-929e85a60625",
+      "dedupe_key": "fd2c6f3c6904d4831f27c8e1",
+      "title": "Senior Power Systems Consultant",
+      "summary": "Siemens — Headquarters: Berlin, Germany URL: Who are we? Here at Siemens Grid Software, our mission is to accelerate and secure the energy transition in a sustainable and profitable way. And for that we need you! We are…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-power-systems-consultant-fd2c6f3c.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/siemens-senior-power-systems-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "18246899-ceee-4d2c-a86c-16d33de52aba",
+      "dedupe_key": "5d0543f749be4c7bb74346f1",
+      "title": "Senior ServiceNow Developer",
+      "summary": "ProArch — Headquarters: Pune, Maharashtra, India URL: Overview: We are seeking an experienced ServiceNow Developer with strong expertise in Strategic Portfolio Management (SPM) to design, configure, develop, and support…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-servicenow-developer-5d0543f7.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-11"
+    },
     {
       "id": "bee27f9d-5b4c-484c-a1d5-f43a4131bc1d",
       "dedupe_key": "e97a975f403908d567e812b7",
@@ -253,83 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-platform-engineer-postgres-branching-b45f70d2.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "7dd5c94f-2c0d-4257-b494-76fb57f7d441",
-      "dedupe_key": "47481831302c97990e53a77c",
-      "title": "Senior Detection Engineer",
-      "summary": "Graylog — Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-detection-engineer-47481831.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "13e8bbef-3513-42d3-b27d-f63a8dc87648",
-      "dedupe_key": "f14ccf60e8d14c5df77b3f18",
-      "title": "SEO Content Manager (Contract)",
-      "summary": "Healthy Gamer — About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/seo-content-manager-contract-f14ccf60.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "384bb7e7-bdd5-4f8a-992c-1b19c15b5d70",
-      "dedupe_key": "bfe00fa1759654c636ebe609",
-      "title": "Senior Product Engineer",
-      "summary": "Shortcut — Senior Product Engineer Remote · Full-time About Shortcut Shortcut is the project management platform engineering teams actually like using. It's fast, opinionated, and free of the admin sprawl that slows…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-engineer-bfe00fa1.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "488796bd-d401-4a81-af03-b9f9a3db6fc1",
-      "dedupe_key": "758df0f8154870c84a399dc7",
-      "title": "Field Marketing Associate",
-      "summary": "Skydio — Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/field-marketing-associate-758df0f8.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "7bf3c4bb-4eec-44a1-b883-ab09cd1c7253",
-      "dedupe_key": "a2255070d2de07ac095b2434",
-      "title": "Burmese speaking Interpreter",
-      "summary": "Expansion International — About the Opportunity Expansion International is partnering with our client, a healthcare interpreting and language services provider, to build out a team of Medical Video Remote Interpreters…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/burmese-speaking-interpreter-a2255070.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-burmese-speaking-interpreter-expansion-international-1138816",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "602e2d14-8a84-4c28-b9a1-a3c6bdf29d82",
-      "dedupe_key": "4e5845c4d1b9abdd9ade9931",
-      "title": "Program Specialist II",
-      "summary": "EVERSANA — Company Description At EVERSANA, we are proud to be certified as a Great Place to Work across the globe. Weâre fueled by our vision to create a healthier world. How? Our global team of more than 7,000…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/program-specialist-ii-4e5845c4.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-program-specialist-ii-eversana-1138814",
-      "date_posted": "2026-12-10"
-    },
-    {
-      "id": "c4efb7fd-4679-4a99-8c07-cb654dffef7f",
-      "dedupe_key": "29bf61246ae4c3d35b236a17",
-      "title": "Mid Lever User Researcher - 12 week contract",
-      "summary": "NECSWS — Company Description Come join us and make a difference in the world! NO AGENCIES PLEASE Job Description We are looking for an experienced Mid Level User Researcher with strong GDS experience to join the…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/mid-lever-user-researcher-12-week-contract-29bf6124.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-mid-lever-user-researcher-12-week-contract-necsws-1138813",
       "date_posted": "2026-12-10"
     }
   ]
