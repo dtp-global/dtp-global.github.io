@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:48:11Z",
+  "updated_at": "2026-12-12T07:56:53Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
     {
@@ -47,6 +47,17 @@
       "date_posted": "2026-12-12"
     },
     {
+      "id": "55160fb9-28f1-4efc-a0ca-e3bf83313028",
+      "dedupe_key": "7c94502ac8b1be593def1f92",
+      "title": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
+      "summary": "Flag Theory — Headquarters: Remote URL: Job Responsibilities Own the post-sale customer journey for company incorporation services across multiple jurisdictions. Guide clients through KYC and jurisdiction-specific…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/customer-onboarding-specialist-for-company-incorporations-full-ti-7c94502a.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-12"
+    },
+    {
       "id": "57e5de43-f603-4a54-b155-7b74fae1fc91",
       "dedupe_key": "b269adbd6f1544de9d95ef1e",
       "title": "Director, Production Engineering",
@@ -91,17 +102,6 @@
       "date_posted": "2026-12-12"
     },
     {
-      "id": "55160fb9-28f1-4efc-a0ca-e3bf83313028",
-      "dedupe_key": "7c94502ac8b1be593def1f92",
-      "title": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
-      "summary": "Flag Theory — Headquarters: Remote URL: Job Responsibilities Own the post-sale customer journey for company incorporation services across multiple jurisdictions. Guide clients through KYC and jurisdiction-specific…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/customer-onboarding-specialist-for-company-incorporations-full-ti-7c94502a.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-12"
-    },
-    {
       "id": "01472176-b12a-48d7-ae02-5533e9b18eda",
       "dedupe_key": "16ab5e48a811214a7b77c072",
       "title": "Copywriter",
@@ -132,28 +132,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/senior-power-systems-consultant-fd2c6f3c.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/siemens-senior-power-systems-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "2e740c93-77fa-41bc-9f2f-8838880f8210",
-      "dedupe_key": "dbfbd670706932aa06c36768",
-      "title": "Engineering Manager, Marketing Technology",
-      "summary": "Airbnb — Headquarters: United States - Remote Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-marketing-technology-dbfbd670.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "3b4c3942-42cb-441e-bf49-764fdfda2573",
-      "dedupe_key": "a255ed8d05956fce3d88709b",
-      "title": "Engineering Manager, External Search & AI Optimization",
-      "summary": "Airbnb — Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-external-search-ai-optimization-a255ed8d.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-11"
     },
     {
@@ -190,6 +168,28 @@
       "date_posted": "2026-12-11"
     },
     {
+      "id": "2e740c93-77fa-41bc-9f2f-8838880f8210",
+      "dedupe_key": "dbfbd670706932aa06c36768",
+      "title": "Engineering Manager, Marketing Technology",
+      "summary": "Airbnb — Headquarters: United States - Remote Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-marketing-technology-dbfbd670.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "3b4c3942-42cb-441e-bf49-764fdfda2573",
+      "dedupe_key": "a255ed8d05956fce3d88709b",
+      "title": "Engineering Manager, External Search & AI Optimization",
+      "summary": "Airbnb — Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-external-search-ai-optimization-a255ed8d.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-11"
+    },
+    {
       "id": "bee27f9d-5b4c-484c-a1d5-f43a4131bc1d",
       "dedupe_key": "e97a975f403908d567e812b7",
       "title": "Senior Product Marketing Manager",
@@ -198,6 +198,17 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-product-marketing-manager-e97a975f.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "f6ed5925-91a6-4b2e-82be-46dd78972574",
+      "dedupe_key": "1240dff5ca091d02b40d6b00",
+      "title": "Growth Marketing Engineer",
+      "summary": "Pipe17 — Headquarters: URL: Our Commitment to Our Team At Pipe17, our values aren’t just words on a wall. They’re how we operate every day. We are a high-performance team built around ownership , urgency , curiosity…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/growth-marketing-engineer-1240dff5.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/pipe17-growth-marketing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-11"
     },
     {
@@ -220,17 +231,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-design-engineer-c622b5b0.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "f6ed5925-91a6-4b2e-82be-46dd78972574",
-      "dedupe_key": "1240dff5ca091d02b40d6b00",
-      "title": "Growth Marketing Engineer",
-      "summary": "Pipe17 — Headquarters: URL: Our Commitment to Our Team At Pipe17, our values aren’t just words on a wall. They’re how we operate every day. We are a high-performance team built around ownership , urgency , curiosity…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/growth-marketing-engineer-1240dff5.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/pipe17-growth-marketing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-11"
     },
     {
