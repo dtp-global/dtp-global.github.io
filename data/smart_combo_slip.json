@@ -9,12 +9,12 @@
   "status": "active",
   "won_count": null,
   "total_legs": 4,
-  "updated_at": "2026-12-12T15:44:34.680571+01:00",
+  "updated_at": "2026-12-12T16:56:33.022569+01:00",
   "legs": [
     {
-      "match": "Fulham vs Brentford",
+      "match": "Man City vs Chelsea",
       "league": "Premier League",
-      "kickoff_wat": "16:00 WAT",
+      "kickoff_wat": "18:30 WAT",
       "tier": "SAFE BANKER",
       "pick_label": "Over 1.5 Goals",
       "odds": "1.30",
@@ -22,9 +22,9 @@
       "final_score": ""
     },
     {
-      "match": "Ipswich vs Newcastle",
-      "league": "Premier League",
-      "kickoff_wat": "16:00 WAT",
+      "match": "Gladbach vs Frankfurt",
+      "league": "Bundesliga",
+      "kickoff_wat": "18:30 WAT",
       "tier": "SAFE BANKER",
       "pick_label": "Over 1.5 Goals",
       "odds": "1.30",
@@ -32,9 +32,9 @@
       "final_score": ""
     },
     {
-      "match": "Liverpool vs Leeds",
-      "league": "Premier League",
-      "kickoff_wat": "16:00 WAT",
+      "match": "PSG vs Paris FC",
+      "league": "Ligue 1",
+      "kickoff_wat": "17:15 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
@@ -42,9 +42,9 @@
       "final_score": ""
     },
     {
-      "match": "Man City vs Chelsea",
-      "league": "Premier League",
-      "kickoff_wat": "18:30 WAT",
+      "match": "Angers vs Strasbourg",
+      "league": "Ligue 1",
+      "kickoff_wat": "20:45 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
