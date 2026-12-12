@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-12T01:57:32Z",
+  "updated_at": "2026-12-12T04:48:11Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "79ca865a-2952-4d6a-b306-4412a95dee16",
+      "dedupe_key": "822d8d19448d28480a70ebf1",
+      "title": "Account Executive, Gig Economy",
+      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/account-executive-gig-economy-822d8d19.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-gig-economy-sentilink-1138867",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "4ae9d424-3cbc-43e4-8bc2-b86e3f53d374",
+      "dedupe_key": "72ff7ee2998170d13e9d45ad",
+      "title": "Account Executive, Retail",
+      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/account-executive-retail-72ff7ee2.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-retail-sentilink-1138866",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "c002c0cc-a7ec-48f7-91f3-67b39394452c",
+      "dedupe_key": "59602d450f3188fc6af28a18",
+      "title": "Account Executive, Insurance",
+      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/account-executive-insurance-59602d45.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-insurance-sentilink-1138865",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "78ba268a-6374-45bb-afa7-ada851585e4f",
+      "dedupe_key": "3ca2264a352d484660715010",
+      "title": "Senior Internal Wholesaler- Protection & Retirement (Remote)",
+      "summary": "Protective Life — The work we do has an impact on millions of lives, and you can be a part of it. We help protect our customers against lifeâs uncertainties. Regardless of where you work within the company, youâll…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-internal-wholesaler-protection-retirement-remote-3ca2264a.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-internal-wholesaler-protection-retirement-remote-protective-life-1138863",
+      "date_posted": "2026-12-12"
+    },
     {
       "id": "57e5de43-f603-4a54-b155-7b74fae1fc91",
       "dedupe_key": "b269adbd6f1544de9d95ef1e",
@@ -286,50 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/sr-financial-analyst-3770d81a.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-eversana-1138843",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "9f4299a1-b7b7-4bf5-879f-771b3c3d919b",
-      "dedupe_key": "08c8b54c78c7d521d8682933",
-      "title": "Staff Software Engineer - Data Platform & Entity Resolution",
-      "summary": "6sense — Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-data-platform-entity-resolution-08c8b54c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "98668b44-f212-47b2-be3e-bb2a7a1ebc74",
-      "dedupe_key": "6801926b39876252b3a34d48",
-      "title": "Enterprise Architect - Cloud Solutions",
-      "summary": "Coalfire — About Coalfire Coalfire is on a mission to make the world a safer place by solving our clientsâ hardest cybersecurity challenges. We work at the cutting edge of technology to advise, assess, automate, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/enterprise-architect-cloud-solutions-6801926b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "3a9ae872-dbd4-4d7a-9c7a-db500d826ce7",
-      "dedupe_key": "eeb222ab5528c0ed5dbd5e03",
-      "title": "Virtual Care Advocate, Tier 1 (February Cohort)",
-      "summary": "Included Health — As a Virtual Care Advocate, you are the front door to virtual care at Included Health functioning much like the front desk of a medical office. You will be the first point of contact for members across…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/virtual-care-advocate-tier-1-february-cohort-eeb222ab.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-virtual-care-advocate-tier-1-february-cohort-included-health-1138830",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "bfd9c7c0-e337-44e1-b695-16c81ca5c736",
-      "dedupe_key": "ab41be2db1d546cc8de3302f",
-      "title": "Technical Support Engineer Contract",
-      "summary": "CertifyOS — About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Bengaluru",
-      "hub_url": "https://dtp-global.github.io/jobs/technical-support-engineer-contract-ab41be2d.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
       "date_posted": "2026-12-11"
     }
   ]
