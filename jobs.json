@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-12T19:31:39Z",
+  "updated_at": "2026-12-12T22:29:34Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "d9c96d3e-aeb4-49ca-bbcf-c1da0df99af9",
+      "dedupe_key": "6a13c16263b0ad730ae3c8d9",
+      "title": "Senior Mechanical Engineer - US Remote",
+      "summary": "AECOM — Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-mechanical-engineer-us-remote-6a13c162.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "fabc322a-3d5f-46fe-8b5f-42579e4d062c",
+      "dedupe_key": "ed7bfa1472c53587945b874c",
+      "title": "PV Project Director",
+      "summary": "Ergomed — Company Description Medicine moves forward here. So will you. At PrimeVigilance, patient safety is not one part of the job. It is why we exist. We are a global pharmacovigilance specialist. Our teams help…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/pv-project-director-ed7bfa14.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-pv-project-director-ergomed-1138884",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "094d3f7b-6f15-4609-b082-099d23750dc1",
+      "dedupe_key": "026266ddeea0bb510cabdfe2",
+      "title": "Executive Business Partner (Executive Assistant)",
+      "summary": "The Nielsen Company — Company Description At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/executive-business-partner-executive-assistant-026266dd.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "8395fb21-3c75-4113-8b1b-fb9965709a4e",
+      "dedupe_key": "89bf1225632b491cfdbf321e",
+      "title": "Advertising Content Intern",
+      "summary": "Benzinga — Overview The Advertising Content Intern will support the day-to-day execution and optimization of Benzinga's advertising content portfolio, partner landing pages, editorial syndication and performance…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/advertising-content-intern-89bf1225.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
+      "date_posted": "2026-12-12"
+    },
     {
       "id": "6a3332b6-d5ce-4e74-b67f-deb6cd65cacc",
       "dedupe_key": "a19bc59203eff48d60135241",
@@ -11,17 +55,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/staff-engineer-contact-center-call-routing-engineer-a19bc592.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "7b20b343-13b4-4b8c-8ea6-757e91812936",
-      "dedupe_key": "0d9cb8e999b415259daf7621",
-      "title": "Senior Software Engineer (Backend, C#/.NET)",
-      "summary": "Climavision — Senior Software Engineer (Backend, C#/.NET) Remote | United States About Climavision At Climavision, weâre rebuilding climate technology from the ground up and changing the way we see weather. We merge…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-backend-c-net-0d9cb8e9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
       "date_posted": "2026-12-12"
     },
     {
@@ -58,6 +91,17 @@
       "date_posted": "2026-12-12"
     },
     {
+      "id": "7b20b343-13b4-4b8c-8ea6-757e91812936",
+      "dedupe_key": "0d9cb8e999b415259daf7621",
+      "title": "Senior Software Engineer (Backend, C#/.NET)",
+      "summary": "Climavision — Senior Software Engineer (Backend, C#/.NET) Remote | United States About Climavision At Climavision, weâre rebuilding climate technology from the ground up and changing the way we see weather. We merge…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-backend-c-net-0d9cb8e9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+      "date_posted": "2026-12-12"
+    },
+    {
       "id": "e540397a-0ec2-44af-8028-dd16a5e8003c",
       "dedupe_key": "8379c503eea35e11f227834a",
       "title": "Client Success Engineer",
@@ -91,17 +135,6 @@
       "date_posted": "2026-12-12"
     },
     {
-      "id": "631fb7c5-382a-4af8-82e3-64ff2b2a92c1",
-      "dedupe_key": "a4a35bf03b9cc0688c3898f8",
-      "title": "Sales Manager (Account Executives) - 100% Remote - North America",
-      "summary": "Hostaway — NOTE: This is a FULLY remote role, but the candidate must be within North America EST or CST to collaborate with their team, peers, and internal customers. Trusted by 20,000+ property managers worldwide…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sales-manager-account-executives-100-remote-north-america-a4a35bf0.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-manager-account-executives-100-remote-north-america-hostaway-1138871",
-      "date_posted": "2026-12-12"
-    },
-    {
       "id": "dff10518-c61e-4b6b-aae5-c0cad4bb8e20",
       "dedupe_key": "b6db2764aff15954bb1159fe",
       "title": "Senior Brand Manager",
@@ -110,6 +143,17 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-brand-manager-b6db2764.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-brand-manager-ergomed-1138870",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "631fb7c5-382a-4af8-82e3-64ff2b2a92c1",
+      "dedupe_key": "a4a35bf03b9cc0688c3898f8",
+      "title": "Sales Manager (Account Executives) - 100% Remote - North America",
+      "summary": "Hostaway — NOTE: This is a FULLY remote role, but the candidate must be within North America EST or CST to collaborate with their team, peers, and internal customers. Trusted by 20,000+ property managers worldwide…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sales-manager-account-executives-100-remote-north-america-a4a35bf0.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-manager-account-executives-100-remote-north-america-hostaway-1138871",
       "date_posted": "2026-12-12"
     },
     {
@@ -234,6 +278,17 @@
       "date_posted": "2026-12-11"
     },
     {
+      "id": "2e740c93-77fa-41bc-9f2f-8838880f8210",
+      "dedupe_key": "dbfbd670706932aa06c36768",
+      "title": "Engineering Manager, Marketing Technology",
+      "summary": "Airbnb — Headquarters: United States - Remote Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-marketing-technology-dbfbd670.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-11"
+    },
+    {
       "id": "16082b66-0d63-47c3-a3da-855c8bea25b4",
       "dedupe_key": "8401d6ad8cacf4ef51d62d37",
       "title": "Study Start Up and Regulatory Affairs Specialist/Senior SSU & RA Specialist role- Europe",
@@ -275,61 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/senior-servicenow-developer-5d0543f7.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "5b220c7b-abd7-4692-b7f9-23f56c8f8eab",
-      "dedupe_key": "91912c9b5bb4e6316f1264bf",
-      "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
-      "summary": "Volga Partners — Headquarters: India URL: AI Engineer | India Department: Engineering Reports To: Product & Engineering Leadership Location: India - Fully Remote Employment Type: Full-Time Experience Level: Mid-Level…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/ai-ml-engineer-production-ai-llm-systems-india-91912c9b.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "3b4c3942-42cb-441e-bf49-764fdfda2573",
-      "dedupe_key": "a255ed8d05956fce3d88709b",
-      "title": "Engineering Manager, External Search & AI Optimization",
-      "summary": "Airbnb — Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-external-search-ai-optimization-a255ed8d.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "2e740c93-77fa-41bc-9f2f-8838880f8210",
-      "dedupe_key": "dbfbd670706932aa06c36768",
-      "title": "Engineering Manager, Marketing Technology",
-      "summary": "Airbnb — Headquarters: United States - Remote Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-marketing-technology-dbfbd670.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "bee27f9d-5b4c-484c-a1d5-f43a4131bc1d",
-      "dedupe_key": "e97a975f403908d567e812b7",
-      "title": "Senior Product Marketing Manager",
-      "summary": "Coder Technologies Inc. — The role Enterprises are under pressure to put AI coding agents to work across every team. Their security and platform leaders are under just as much pressure to keep code, data, and models…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-marketing-manager-e97a975f.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "f6ed5925-91a6-4b2e-82be-46dd78972574",
-      "dedupe_key": "1240dff5ca091d02b40d6b00",
-      "title": "Growth Marketing Engineer",
-      "summary": "Pipe17 — Headquarters: URL: Our Commitment to Our Team At Pipe17, our values aren’t just words on a wall. They’re how we operate every day. We are a high-performance team built around ownership , urgency , curiosity…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/growth-marketing-engineer-1240dff5.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/pipe17-growth-marketing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-11"
     }
   ]
