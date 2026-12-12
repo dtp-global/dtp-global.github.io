@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-12T13:40:21Z",
+  "updated_at": "2026-12-12T16:25:28Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "e540397a-0ec2-44af-8028-dd16a5e8003c",
+      "dedupe_key": "8379c503eea35e11f227834a",
+      "title": "Client Success Engineer",
+      "summary": "Lucidworks — Lucidworks is leading digital transformation for some of the world's biggest retailers, financial services firms, manufacturers, and B2B commerce organizations. We believe that the core to a great digital…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/client-success-engineer-8379c503.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "f32c0f68-0801-46bb-8166-790bc504e6b0",
+      "dedupe_key": "f88f2c86fb284f0870ef4d68",
+      "title": "Shipping Receiving and Inventory Clerks",
+      "summary": "Turing Enterprise Inc. — Turing is looking for candidates with strong experience in logistics, manufacturing, and inventory management, particularly at the level expected for shipping or inventory clerks managing…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/shipping-receiving-and-inventory-clerks-f88f2c86.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "ffd59097-aa8e-4b07-ba70-3bea86f41319",
+      "dedupe_key": "113f2126c4fad580bbce96df",
+      "title": "Senior Accounting Manager",
+      "summary": "Metabase — Metabase is the easiest way for people to get insights from their data, from tiny startups who get up and running quickly to major corporations with tens of thousands of users. That's why people love us . We…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-accounting-manager-113f2126.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-accounting-manager-metabase-1138873",
+      "date_posted": "2026-12-12"
+    },
     {
       "id": "631fb7c5-382a-4af8-82e3-64ff2b2a92c1",
       "dedupe_key": "a4a35bf03b9cc0688c3898f8",
@@ -190,6 +223,17 @@
       "date_posted": "2026-12-11"
     },
     {
+      "id": "5b220c7b-abd7-4692-b7f9-23f56c8f8eab",
+      "dedupe_key": "91912c9b5bb4e6316f1264bf",
+      "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
+      "summary": "Volga Partners — Headquarters: India URL: AI Engineer | India Department: Engineering Reports To: Product & Engineering Leadership Location: India - Fully Remote Employment Type: Full-Time Experience Level: Mid-Level…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/ai-ml-engineer-production-ai-llm-systems-india-91912c9b.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-11"
+    },
+    {
       "id": "2e740c93-77fa-41bc-9f2f-8838880f8210",
       "dedupe_key": "dbfbd670706932aa06c36768",
       "title": "Engineering Manager, Marketing Technology",
@@ -209,17 +253,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-external-search-ai-optimization-a255ed8d.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "5b220c7b-abd7-4692-b7f9-23f56c8f8eab",
-      "dedupe_key": "91912c9b5bb4e6316f1264bf",
-      "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
-      "summary": "Volga Partners — Headquarters: India URL: AI Engineer | India Department: Engineering Reports To: Product & Engineering Leadership Location: India - Fully Remote Employment Type: Full-Time Experience Level: Mid-Level…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/ai-ml-engineer-production-ai-llm-systems-india-91912c9b.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-11"
     },
     {
@@ -297,39 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/business-operations-admin-coordinator-adfb6a3f.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "65382887-450f-4bda-802c-ec72c5e44ac1",
-      "dedupe_key": "2e61109d726141d640575a94",
-      "title": "Financial Analyst",
-      "summary": "Transfr — We are seeking a detail-oriented, analytically minded Financial Analyst to join our FP&A and Commissions team at Transfr! This is a unique opportunity to be part of a fast-growing team and have a direct impact…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/financial-analyst-2e61109d.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-financial-analyst-transfr-1138847",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "a027029f-2c7e-417a-ad08-9b546d497e6c",
-      "dedupe_key": "24ab8b21e5b019a63fe0a405",
-      "title": "Real Estate & Property Law Specialist",
-      "summary": "Turing Enterprise Inc. — About Turing: Based in San Francisco, California, Turing is the worldâs leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/real-estate-property-law-specialist-24ab8b21.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-real-estate-property-law-specialist-turing-enterprise-inc-1138846",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "860f2577-777d-47a9-996a-2c64b9a11214",
-      "dedupe_key": "990aca5dd34c8b881a6171d9",
-      "title": "Senior Security AI Solutions Engineer",
-      "summary": "The Nielsen Company — Company Description At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-security-ai-solutions-engineer-990aca5d.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
       "date_posted": "2026-12-11"
     }
   ]
