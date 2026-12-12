@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-11T22:24:44Z",
+  "updated_at": "2026-12-12T01:57:32Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "57e5de43-f603-4a54-b155-7b74fae1fc91",
+      "dedupe_key": "b269adbd6f1544de9d95ef1e",
+      "title": "Director, Production Engineering",
+      "summary": "Tailscale — Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/director-production-engineering-b269adbd.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-production-engineering-tailscale-1138861",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "b5613ef4-10b4-4c31-bf79-6e1f657f948c",
+      "dedupe_key": "30db7ea2f93e7713fe630854",
+      "title": "Partner Solutions Architect, Public Sector",
+      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/partner-solutions-architect-public-sector-30db7ea2.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-partner-solutions-architect-public-sector-everpure-1138859",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "d423f231-68f3-4704-8307-aa7fc5d3607f",
+      "dedupe_key": "bea36d66fa0fb6428df42b60",
+      "title": "Director, Customer Services",
+      "summary": "Elation Health — Our team is committed to enhancing physician and patient quality of life through Elation Health, a SaaS cloud-based clinical platform. Since inception, weâve been focused on exceptional customer…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Worldwide",
+      "hub_url": "https://dtp-global.github.io/jobs/director-customer-services-bea36d66.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "0e8fd07d-dd9e-4182-ba41-7013c17f07af",
+      "dedupe_key": "59fdd00b95006d74c329ab2c",
+      "title": "Senior Creative Director",
+      "summary": "Vonage — Join Vonage and help us innovate cloud communications for businesses worldwide! Why this role matters: Vonage is looking for a Senior Director , Creative to turn the brand vision into high-quality creative work…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-creative-director-59fdd00b.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-creative-director-vonage-1138857",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "55160fb9-28f1-4efc-a0ca-e3bf83313028",
+      "dedupe_key": "7c94502ac8b1be593def1f92",
+      "title": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
+      "summary": "Flag Theory — Headquarters: Remote URL: Job Responsibilities Own the post-sale customer journey for company incorporation services across multiple jurisdictions. Guide clients through KYC and jurisdiction-specific…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/customer-onboarding-specialist-for-company-incorporations-full-ti-7c94502a.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-12"
+    },
     {
       "id": "01472176-b12a-48d7-ae02-5533e9b18eda",
       "dedupe_key": "16ab5e48a811214a7b77c072",
@@ -22,6 +77,17 @@
       "location_or_type": "UK Only",
       "hub_url": "https://dtp-global.github.io/jobs/study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-sp-8401d6ad.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-specialist-role-europe-ergomed-1138855",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "45f625d0-6dc6-423a-a07f-929e85a60625",
+      "dedupe_key": "fd2c6f3c6904d4831f27c8e1",
+      "title": "Senior Power Systems Consultant",
+      "summary": "Siemens — Headquarters: Berlin, Germany URL: Who are we? Here at Siemens Grid Software, our mission is to accelerate and secure the energy transition in a sustainable and profitable way. And for that we need you! We are…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-power-systems-consultant-fd2c6f3c.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/siemens-senior-power-systems-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-11"
     },
     {
@@ -66,17 +132,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/ai-ml-engineer-production-ai-llm-systems-india-91912c9b.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "45f625d0-6dc6-423a-a07f-929e85a60625",
-      "dedupe_key": "fd2c6f3c6904d4831f27c8e1",
-      "title": "Senior Power Systems Consultant",
-      "summary": "Siemens — Headquarters: Berlin, Germany URL: Who are we? Here at Siemens Grid Software, our mission is to accelerate and secure the energy transition in a sustainable and profitable way. And for that we need you! We are…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-power-systems-consultant-fd2c6f3c.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/siemens-senior-power-systems-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-11"
     },
     {
@@ -135,17 +190,6 @@
       "date_posted": "2026-12-11"
     },
     {
-      "id": "83ed9d07-bcd1-401f-84c0-19ba2ed364bb",
-      "dedupe_key": "0112ad6b7322737c58391681",
-      "title": "Senior Enterprise Account Executive, UK",
-      "summary": "Chaos — **This position is based in the UK with remote working options. Applicants must hold a valid work/residence permit for the respective location.** Chaos is a leading global software company that provides…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-enterprise-account-executive-uk-0112ad6b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-uk-chaos-1138850",
-      "date_posted": "2026-12-11"
-    },
-    {
       "id": "d117826d-0433-4c55-9388-a8756005ce86",
       "dedupe_key": "7cfe1f091f4ce4e65b8c65e2",
       "title": "Manager Study Start Up and Regulatory Affairs",
@@ -154,6 +198,17 @@
       "location_or_type": "UK Only",
       "hub_url": "https://dtp-global.github.io/jobs/manager-study-start-up-and-regulatory-affairs-7cfe1f09.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-manager-study-start-up-and-regulatory-affairs-ergomed-1138849",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "83ed9d07-bcd1-401f-84c0-19ba2ed364bb",
+      "dedupe_key": "0112ad6b7322737c58391681",
+      "title": "Senior Enterprise Account Executive, UK",
+      "summary": "Chaos — **This position is based in the UK with remote working options. Applicants must hold a valid work/residence permit for the respective location.** Chaos is a leading global software company that provides…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-enterprise-account-executive-uk-0112ad6b.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-uk-chaos-1138850",
       "date_posted": "2026-12-11"
     },
     {
@@ -275,61 +330,6 @@
       "location_or_type": "Bengaluru",
       "hub_url": "https://dtp-global.github.io/jobs/technical-support-engineer-contract-ab41be2d.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "e1cf2766-1712-4f89-aa5c-70b1a232b689",
-      "dedupe_key": "83001bbe86359f2ed6c64487",
-      "title": "Marketing Lead - US",
-      "summary": "Airalo — Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/marketing-lead-us-83001bbe.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-marketing-lead-us-airalo-1138827",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "0c887a2f-81b9-4a59-90b6-2e9b35d8ccf4",
-      "dedupe_key": "ee16dd434e14e2d580b069ea",
-      "title": "Business Development Representative (Remote, United States EST/CST)",
-      "summary": "M-Files — APPLICATION DEADLINE: We encourage you to apply soon if interested, this role will be taken offline based on applicant volume. Who we are: M-Files is the leading platform for knowledge work automation. With…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/business-development-representative-remote-united-states-est-cst-ee16dd43.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "8d9c9382-448a-4fe4-b92a-df5fcfb1d4c9",
-      "dedupe_key": "ea99f887e7a4a837bad8f8d4",
-      "title": "Amazon Marketplace Manager",
-      "summary": "Hadley Designs — Urgent Hiring. Applications are reviewed on a rolling basis. The selection process may take up to 4 weeks, but early applicants are strongly encouraged. Own Your Catalog Like a Business, and Win on…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/amazon-marketplace-manager-ea99f887.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "62c560d5-43d0-48bd-a535-c590101341cf",
-      "dedupe_key": "6f4c67a95851c7477691d370",
-      "title": "Forward Deployed Product Manager New Verticals",
-      "summary": "Midstream Health — Opportunity We're looking for a Forward Deployed Product Manager to help define what's next for Midstream, identifying and building new product opportunities that expand the value we deliver to health…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/forward-deployed-product-manager-new-verticals-6f4c67a9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "dff4d9b1-3ade-4493-a613-5b96e21c1499",
-      "dedupe_key": "c03dd9bd08493bd43881b129",
-      "title": "Product Solutions Engineer",
-      "summary": "Oscilar — Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Latin America",
-      "hub_url": "https://dtp-global.github.io/jobs/product-solutions-engineer-c03dd9bd.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825",
       "date_posted": "2026-12-11"
     }
   ]
