@@ -9,32 +9,32 @@
   "status": "active",
   "won_count": null,
   "total_legs": 4,
-  "updated_at": "2026-12-12T16:56:33.022569+01:00",
+  "updated_at": "2026-12-12T18:02:07.083069+01:00",
   "legs": [
     {
-      "match": "Man City vs Chelsea",
-      "league": "Premier League",
-      "kickoff_wat": "18:30 WAT",
-      "tier": "SAFE BANKER",
-      "pick_label": "Over 1.5 Goals",
-      "odds": "1.30",
-      "result": "pending",
-      "final_score": ""
-    },
-    {
-      "match": "Gladbach vs Frankfurt",
-      "league": "Bundesliga",
-      "kickoff_wat": "18:30 WAT",
-      "tier": "SAFE BANKER",
-      "pick_label": "Over 1.5 Goals",
-      "odds": "1.30",
-      "result": "pending",
-      "final_score": ""
-    },
-    {
-      "match": "PSG vs Paris FC",
+      "match": "Angers vs Strasbourg",
       "league": "Ligue 1",
-      "kickoff_wat": "17:15 WAT",
+      "kickoff_wat": "20:45 WAT",
+      "tier": "SAFE BANKER",
+      "pick_label": "Over 1.5 Goals",
+      "odds": "1.30",
+      "result": "pending",
+      "final_score": ""
+    },
+    {
+      "match": "Brest vs Troyes",
+      "league": "Ligue 1",
+      "kickoff_wat": "20:45 WAT",
+      "tier": "SAFE BANKER",
+      "pick_label": "Over 1.5 Goals",
+      "odds": "1.30",
+      "result": "pending",
+      "final_score": ""
+    },
+    {
+      "match": "Le Havre AC vs Le Mans",
+      "league": "Ligue 1",
+      "kickoff_wat": "20:45 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
@@ -42,7 +42,7 @@
       "final_score": ""
     },
     {
-      "match": "Angers vs Strasbourg",
+      "match": "Nice vs Lens",
       "league": "Ligue 1",
       "kickoff_wat": "20:45 WAT",
       "tier": "BIG VALUE",
