@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-12T16:25:28Z",
+  "updated_at": "2026-12-12T19:31:39Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "6a3332b6-d5ce-4e74-b67f-deb6cd65cacc",
+      "dedupe_key": "a19bc59203eff48d60135241",
+      "title": "Staff Engineer - Contact Center Call Routing Engineer",
+      "summary": "BETSOL — Company Description Engineering the AI-powered enterprise. With AI and cloud-native solutions, BETSOL accelerates cloud transformation for enterprises across 17+ countries. BETSOL holds several engineering…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-engineer-contact-center-call-routing-engineer-a19bc592.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "7b20b343-13b4-4b8c-8ea6-757e91812936",
+      "dedupe_key": "0d9cb8e999b415259daf7621",
+      "title": "Senior Software Engineer (Backend, C#/.NET)",
+      "summary": "Climavision — Senior Software Engineer (Backend, C#/.NET) Remote | United States About Climavision At Climavision, weâre rebuilding climate technology from the ground up and changing the way we see weather. We merge…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-backend-c-net-0d9cb8e9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "cac37877-281a-4da0-802c-439ae0dfa7b6",
+      "dedupe_key": "111776d852aede5c95ae303b",
+      "title": "Revenue Operations Analyst",
+      "summary": "QAD, Inc. — Company Description QAD is building a world-class SaaS company, and we are growing. We are looking for talented individuals who want to join us on our mission to help solve relevant real-world problems in…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/revenue-operations-analyst-111776d8.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-revenue-operations-analyst-qad-inc-1138879",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "3bb1a54e-1ba0-465e-8c02-ca913fd74a47",
+      "dedupe_key": "8c4c1f386c6e5a446f130bea",
+      "title": "Account Manager",
+      "summary": "M-Files — APPLICATION DEADLINE: This opportunity will be taken offline based on applicant volume. We encourage you to apply today if interested. We know the job search process can feel uncertain and want to be…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/account-manager-8c4c1f38.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-manager-m-files-1138878",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "2c96399d-10e3-4fb0-902a-1de460bcc854",
+      "dedupe_key": "f2dfbbe1442b141a189c11a0",
+      "title": "Enterprise Account Executive - US",
+      "summary": "AppZen — AppZen is the leader in autonomous spend-to-pay software. Its patented artificial intelligence accurately and efficiently processes information from thousands of data sources so that organizations can better…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/enterprise-account-executive-us-f2dfbbe1.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-us-appzen-1138877",
+      "date_posted": "2026-12-12"
+    },
     {
       "id": "e540397a-0ec2-44af-8028-dd16a5e8003c",
       "dedupe_key": "8379c503eea35e11f227834a",
@@ -234,17 +289,6 @@
       "date_posted": "2026-12-11"
     },
     {
-      "id": "2e740c93-77fa-41bc-9f2f-8838880f8210",
-      "dedupe_key": "dbfbd670706932aa06c36768",
-      "title": "Engineering Manager, Marketing Technology",
-      "summary": "Airbnb — Headquarters: United States - Remote Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-marketing-technology-dbfbd670.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
       "id": "3b4c3942-42cb-441e-bf49-764fdfda2573",
       "dedupe_key": "a255ed8d05956fce3d88709b",
       "title": "Engineering Manager, External Search & AI Optimization",
@@ -253,6 +297,17 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-external-search-ai-optimization-a255ed8d.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "2e740c93-77fa-41bc-9f2f-8838880f8210",
+      "dedupe_key": "dbfbd670706932aa06c36768",
+      "title": "Engineering Manager, Marketing Technology",
+      "summary": "Airbnb — Headquarters: United States - Remote Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-marketing-technology-dbfbd670.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-11"
     },
     {
@@ -275,61 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/growth-marketing-engineer-1240dff5.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/pipe17-growth-marketing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "cbe508d0-ecdc-4401-83e2-b2df4aed6432",
-      "dedupe_key": "c622b5b0159503802649b4a8",
-      "title": "Senior Design Engineer",
-      "summary": "Coder Technologies Inc. — What you'll do here Make our design system legible to AI: tokens, component docs and context that agents actually use Build and maintain the skills, rules and context files that make…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-design-engineer-c622b5b0.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "3ea9beee-b9c0-4fcc-b7fb-29e38c0dbbcb",
-      "dedupe_key": "78a7c2157ef010d7775dda90",
-      "title": "Enterprise Account Executive - Midwest",
-      "summary": "ClickHouse — The Role You'll own a mostly greenfield enterprise territory across the Midwest. The balance varies by territory and shifts over time. You're accountable for the full commercial relationship in those…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/enterprise-account-executive-midwest-78a7c215.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-midwest-clickhouse-1138852",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "d117826d-0433-4c55-9388-a8756005ce86",
-      "dedupe_key": "7cfe1f091f4ce4e65b8c65e2",
-      "title": "Manager Study Start Up and Regulatory Affairs",
-      "summary": "Ergomed — Company Description Medicine moves forward here. So will you. Ergomed is a specialist clinical research organization focused on rare disease and select oncology indications. We focus on the most complex…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/manager-study-start-up-and-regulatory-affairs-7cfe1f09.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-manager-study-start-up-and-regulatory-affairs-ergomed-1138849",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "83ed9d07-bcd1-401f-84c0-19ba2ed364bb",
-      "dedupe_key": "0112ad6b7322737c58391681",
-      "title": "Senior Enterprise Account Executive, UK",
-      "summary": "Chaos — **This position is based in the UK with remote working options. Applicants must hold a valid work/residence permit for the respective location.** Chaos is a leading global software company that provides…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-enterprise-account-executive-uk-0112ad6b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-uk-chaos-1138850",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "7867dbbb-68d3-4883-aa23-46d32dffac46",
-      "dedupe_key": "adfb6a3fabfb58d8d49c428c",
-      "title": "Business Operations & Admin Coordinator",
-      "summary": "D2B — Position : Business Operations & Admin Coordinator Salary : PHP 65,000 - PHP 75,000 Working Hours & Conditions: Observing AU business hours Holidays : Observing AU holidays ROLE OVERVIEW: Our Client is a…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/business-operations-admin-coordinator-adfb6a3f.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
       "date_posted": "2026-12-11"
     }
   ]
