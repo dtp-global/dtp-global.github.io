@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-12T10:35:00Z",
+  "updated_at": "2026-12-12T13:40:21Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "631fb7c5-382a-4af8-82e3-64ff2b2a92c1",
+      "dedupe_key": "a4a35bf03b9cc0688c3898f8",
+      "title": "Sales Manager (Account Executives) - 100% Remote - North America",
+      "summary": "Hostaway — NOTE: This is a FULLY remote role, but the candidate must be within North America EST or CST to collaborate with their team, peers, and internal customers. Trusted by 20,000+ property managers worldwide…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sales-manager-account-executives-100-remote-north-america-a4a35bf0.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-manager-account-executives-100-remote-north-america-hostaway-1138871",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "dff10518-c61e-4b6b-aae5-c0cad4bb8e20",
+      "dedupe_key": "b6db2764aff15954bb1159fe",
+      "title": "Senior Brand Manager",
+      "summary": "Ergomed — Company Description Medicine moves forward here. So will you. Clinical trials, safety studies, and audits make safe and innovative pharmaceutical-led care possible. As part of Ergomed Group, you help patients…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-brand-manager-b6db2764.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-brand-manager-ergomed-1138870",
+      "date_posted": "2026-12-12"
+    },
     {
       "id": "72402fb9-fd4b-42e1-bdb0-e6da641a1d98",
       "dedupe_key": "43b76474e3951f91d3181ccb",
@@ -80,17 +102,6 @@
       "date_posted": "2026-12-12"
     },
     {
-      "id": "b5613ef4-10b4-4c31-bf79-6e1f657f948c",
-      "dedupe_key": "30db7ea2f93e7713fe630854",
-      "title": "Partner Solutions Architect, Public Sector",
-      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/partner-solutions-architect-public-sector-30db7ea2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-partner-solutions-architect-public-sector-everpure-1138859",
-      "date_posted": "2026-12-12"
-    },
-    {
       "id": "d423f231-68f3-4704-8307-aa7fc5d3607f",
       "dedupe_key": "bea36d66fa0fb6428df42b60",
       "title": "Director, Customer Services",
@@ -99,6 +110,17 @@
       "location_or_type": "Worldwide",
       "hub_url": "https://dtp-global.github.io/jobs/director-customer-services-bea36d66.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858",
+      "date_posted": "2026-12-12"
+    },
+    {
+      "id": "b5613ef4-10b4-4c31-bf79-6e1f657f948c",
+      "dedupe_key": "30db7ea2f93e7713fe630854",
+      "title": "Partner Solutions Architect, Public Sector",
+      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/partner-solutions-architect-public-sector-30db7ea2.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-partner-solutions-architect-public-sector-everpure-1138859",
       "date_posted": "2026-12-12"
     },
     {
@@ -223,17 +245,6 @@
       "date_posted": "2026-12-11"
     },
     {
-      "id": "3ea9beee-b9c0-4fcc-b7fb-29e38c0dbbcb",
-      "dedupe_key": "78a7c2157ef010d7775dda90",
-      "title": "Enterprise Account Executive - Midwest",
-      "summary": "ClickHouse — The Role You'll own a mostly greenfield enterprise territory across the Midwest. The balance varies by territory and shifts over time. You're accountable for the full commercial relationship in those…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/enterprise-account-executive-midwest-78a7c215.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-midwest-clickhouse-1138852",
-      "date_posted": "2026-12-11"
-    },
-    {
       "id": "cbe508d0-ecdc-4401-83e2-b2df4aed6432",
       "dedupe_key": "c622b5b0159503802649b4a8",
       "title": "Senior Design Engineer",
@@ -242,6 +253,17 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-design-engineer-c622b5b0.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "3ea9beee-b9c0-4fcc-b7fb-29e38c0dbbcb",
+      "dedupe_key": "78a7c2157ef010d7775dda90",
+      "title": "Enterprise Account Executive - Midwest",
+      "summary": "ClickHouse — The Role You'll own a mostly greenfield enterprise territory across the Midwest. The balance varies by territory and shifts over time. You're accountable for the full commercial relationship in those…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/enterprise-account-executive-midwest-78a7c215.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-midwest-clickhouse-1138852",
       "date_posted": "2026-12-11"
     },
     {
@@ -308,28 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-security-ai-solutions-engineer-990aca5d.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "5ab0b28e-d46b-4042-a752-88fec41f9f23",
-      "dedupe_key": "17300e6065a7dd2e33acf4d1",
-      "title": "Enterprise Sales Engineer",
-      "summary": "Rubrik Job Board — Rubrik â Sales Engineer, Enterprise (UK) Rubrik's Sales and Sales Engineering organization is a united team of elite, cross-functional professionals helping companies build resilience against…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/enterprise-sales-engineer-17300e60.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "d0072721-dafd-4a72-b4dd-af76786dda6c",
-      "dedupe_key": "18f48ec5c052d3e1d82e5c0e",
-      "title": "Sales Development Representative | NYC or Boston | Remote",
-      "summary": "Grafana Labs — Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sales-development-representative-nyc-or-boston-remote-18f48ec5.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836",
       "date_posted": "2026-12-11"
     }
   ]
