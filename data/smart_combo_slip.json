@@ -1,6 +1,6 @@
 {
   "title": "DTP GLOBAL SMART COMBO SLIP",
-  "slip_date": "2026-12-11",
+  "slip_date": "2026-12-12",
   "combined_odds": "6.43x",
   "combined_odds_value": 6.43,
   "mode_label": "Safe Bankers + Big Value",
@@ -9,12 +9,12 @@
   "status": "active",
   "won_count": null,
   "total_legs": 4,
-  "updated_at": "2026-12-11T19:45:53.989860+01:00",
+  "updated_at": "2026-12-12T01:05:10.017771+01:00",
   "legs": [
     {
-      "match": "Elche vs Sevilla",
-      "league": "La Liga",
-      "kickoff_wat": "21:00 WAT",
+      "match": "Fulham vs Brentford",
+      "league": "Premier League",
+      "kickoff_wat": "16:00 WAT",
       "tier": "SAFE BANKER",
       "pick_label": "Over 1.5 Goals",
       "odds": "1.30",
@@ -22,9 +22,9 @@
       "final_score": ""
     },
     {
-      "match": "Udinese vs Frosinone",
-      "league": "Serie A",
-      "kickoff_wat": "20:45 WAT",
+      "match": "Ipswich vs Newcastle",
+      "league": "Premier League",
+      "kickoff_wat": "16:00 WAT",
       "tier": "SAFE BANKER",
       "pick_label": "Over 1.5 Goals",
       "odds": "1.30",
@@ -32,9 +32,9 @@
       "final_score": ""
     },
     {
-      "match": "Hamburg vs Schalke",
-      "league": "Bundesliga",
-      "kickoff_wat": "20:30 WAT",
+      "match": "Liverpool vs Leeds",
+      "league": "Premier League",
+      "kickoff_wat": "16:00 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
@@ -42,9 +42,9 @@
       "final_score": ""
     },
     {
-      "match": "Auxerre vs Toulouse",
-      "league": "Ligue 1",
-      "kickoff_wat": "20:45 WAT",
+      "match": "Man City vs Chelsea",
+      "league": "Premier League",
+      "kickoff_wat": "18:30 WAT",
       "tier": "BIG VALUE",
       "pick_label": "Over 2.5 Goals",
       "odds": "1.95",
