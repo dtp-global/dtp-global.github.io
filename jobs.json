@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-12T07:56:53Z",
+  "updated_at": "2026-12-12T10:35:00Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "72402fb9-fd4b-42e1-bdb0-e6da641a1d98",
+      "dedupe_key": "43b76474e3951f91d3181ccb",
+      "title": "Content Marketer",
+      "summary": "Pave Bank — About Pave Bank: Welcome to Pave Bank, where weâre not just redefining banking, weâre shaping the future of global institutional finance. Inspired by leading fintech innovators and powered by a…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Kuala Lumpur",
+      "hub_url": "https://dtp-global.github.io/jobs/content-marketer-43b76474.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-content-marketer-pave-bank-1138869",
+      "date_posted": "2026-12-12"
+    },
     {
       "id": "79ca865a-2952-4d6a-b306-4412a95dee16",
       "dedupe_key": "822d8d19448d28480a70ebf1",
@@ -146,17 +157,6 @@
       "date_posted": "2026-12-11"
     },
     {
-      "id": "5b220c7b-abd7-4692-b7f9-23f56c8f8eab",
-      "dedupe_key": "91912c9b5bb4e6316f1264bf",
-      "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
-      "summary": "Volga Partners — Headquarters: India URL: AI Engineer | India Department: Engineering Reports To: Product & Engineering Leadership Location: India - Fully Remote Employment Type: Full-Time Experience Level: Mid-Level…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/ai-ml-engineer-production-ai-llm-systems-india-91912c9b.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
       "id": "18246899-ceee-4d2c-a86c-16d33de52aba",
       "dedupe_key": "5d0543f749be4c7bb74346f1",
       "title": "Senior ServiceNow Developer",
@@ -187,6 +187,17 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-external-search-ai-optimization-a255ed8d.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "id": "5b220c7b-abd7-4692-b7f9-23f56c8f8eab",
+      "dedupe_key": "91912c9b5bb4e6316f1264bf",
+      "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
+      "summary": "Volga Partners — Headquarters: India URL: AI Engineer | India Department: Engineering Reports To: Product & Engineering Leadership Location: India - Fully Remote Employment Type: Full-Time Experience Level: Mid-Level…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/ai-ml-engineer-production-ai-llm-systems-india-91912c9b.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-11"
     },
     {
@@ -319,17 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/sales-development-representative-nyc-or-boston-remote-18f48ec5.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "3636c667-022d-4f09-b709-b5e5909437df",
-      "dedupe_key": "3770d81abce054ccb3940431",
-      "title": "Sr. Financial Analyst",
-      "summary": "EVERSANA — Company Description At EVERSANA ®, we are proud to be a Great Place to Work across the globe. Weâre fueled by our vision to create a healthier world. How? Our global team of more than 6,000 employees is…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-financial-analyst-3770d81a.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-eversana-1138843",
       "date_posted": "2026-12-11"
     }
   ]
