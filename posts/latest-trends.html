@@ -7,119 +7,327 @@
   <meta name="description" content="Top surging Google search trends across the US, Nigeria, and UK for 2026-12-12 with live news context.">
   <link rel="stylesheet" href="/style.css">
   <style>
-    .jump-bar { display:flex; gap:8px; flex-wrap:wrap; margin:14px 0 20px; }
-    .jump-pill { padding:6px 12px; border-radius:999px; background:#151b23; border:1px solid #262f3a; color:#f3f6fa; font-size:0.82rem; font-weight:700; text-decoration:none; }
-    .jump-pill:hover { border-color:#58a6ff; }
-    .trend-card { background:#151b23; border:1px solid #262f3a; border-radius:12px; padding:14px; margin-bottom:12px; }
-    .trend-card h3 { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:8px; font-size:1rem; }
-    .badge { display:inline-block; padding:2px 9px; border-radius:999px; font-size:0.75rem; font-weight:800; background:rgba(240,136,62,0.16); color:#ffa657; border:1px solid rgba(240,136,62,0.4); }
-    .trend-card ul { padding-left:18px; margin:0; }
-    .trend-card li { margin-bottom:5px; line-height:1.45; }
+    html { scroll-behavior: smooth; }
+    .date-nowrap { white-space: nowrap; }
+    .updated-note { font-size: 0.82rem; color: #8b949e; margin-top: 6px; }
+    .jump-bar {
+      position: sticky; top: 0; z-index: 20;
+      display: flex; gap: 8px; flex-wrap: nowrap; overflow-x: auto;
+      padding: 10px 0; margin: 14px 0 20px;
+      background: rgba(13, 17, 23, 0.94); backdrop-filter: blur(8px);
+      border-bottom: 1px solid #262f3a;
+    }
+    .jump-pill {
+      flex: 0 0 auto; padding: 6px 12px; border-radius: 999px;
+      background: #151b23; border: 1px solid #262f3a; color: #f3f6fa;
+      font-size: 0.82rem; font-weight: 700; text-decoration: none;
+    }
+    .jump-pill:hover { border-color: #58a6ff; }
+    section { scroll-margin-top: 62px; }
+    .trend-card {
+      background: #151b23; border: 1px solid #262f3a; border-radius: 12px;
+      padding: 14px; margin-bottom: 12px;
+    }
+    .card-head {
+      display: flex; align-items: flex-start; justify-content: space-between;
+      gap: 10px; margin-bottom: 8px;
+    }
+    .trend-card h3 { margin: 0; font-size: 1rem; line-height: 1.35; }
+    .topic-title { text-transform: capitalize; }
+    .badge {
+      flex: 0 0 auto; display: inline-block; padding: 2px 9px; border-radius: 999px;
+      font-size: 0.75rem; font-weight: 800; background: rgba(240,136,62,0.16);
+      color: #ffa657; border: 1px solid rgba(240,136,62,0.4);
+    }
+    .trend-card ul { padding-left: 18px; margin: 0 0 10px; }
+    .trend-card li { margin-bottom: 5px; line-height: 1.45; }
+    .card-actions { display: flex; justify-content: flex-end; }
+    .share-btn {
+      background: transparent; color: #58a6ff; border: 1px solid #262f3a;
+      border-radius: 999px; padding: 4px 10px; font-size: 0.78rem; font-weight: 600;
+      cursor: pointer;
+    }
+    .share-btn:hover { border-color: #58a6ff; }
+    .cta-box {
+      margin: 28px 0 16px; padding: 18px; border-radius: 12px;
+      background: #151b23; border: 1px solid #262f3a; text-align: center;
+    }
+    .cta-box h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .cta-box p { margin: 0 0 12px; font-size: 0.9rem; color: #8b949e; }
+    .cta-btn {
+      display: inline-block; padding: 9px 16px; border-radius: 999px;
+      background: #2f81f7; color: #fff; font-weight: 700; text-decoration: none;
+      font-size: 0.9rem;
+    }
   </style>
 </head>
 <body>
   <main style="max-width:760px;margin:1.5rem auto;padding:0 1rem;">
     <p><a href="/">← Back to DTP Global Live Feed</a></p>
-    <h1>Daily Google Trends Briefing — 2026-12-12</h1>
+    <h1>Daily Google Trends Briefing — <span class="date-nowrap">2026-12-12</span></h1>
     <p>Automated search intelligence tracking the fastest-rising queries across the US, Nigeria, and the UK.</p>
-    <nav class="jump-bar" aria-label="Jump to region"><a class="jump-pill" href="#region-us">United States</a><a class="jump-pill" href="#region-ng">Nigeria</a><a class="jump-pill" href="#region-gb">United Kingdom</a></nav>
+    <p class="updated-note">Updated daily · Dec 12, 2026 · 12:26 UTC</p>
+    <nav class="jump-bar" aria-label="Jump to region">
+      <a class="jump-pill" href="#region-us">United States</a><a class="jump-pill" href="#region-ng">Nigeria</a><a class="jump-pill" href="#region-gb">United Kingdom</a>
+      <a class="jump-pill" href="#top">↑ Top</a>
+    </nav>
     <section id="region-us"><h2>United States Top Search Trends</h2>
             <article class="trend-card">
-              <h3>#1 robert de niro <span class="badge">200+</span></h3>
-              <ul><li><a href="https://www.billboard.com/culture/tv-film/slayyyter-robert-de-niro-snl-promos-ashley-padilla-1236402510/" target="_blank" rel="noopener">Slayyyter &amp; Robert De Niro Gang Up on Ashley Padilla in New ‘SNL’ Promos: ‘Girl, Stop Glazing’</a> <small>(Billboard)</small></li><li><a href="https://latenighter.com/news/robert-de-niro-snl-five-storylines-season-52/" target="_blank" rel="noopener">Robert De Niro Hosts SNL : Five Storylines to Watch (S52 E8)</a> <small>(LateNighter)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#1</span> <span class="topic-title">levante - alavés</span></h3>
+                <span class="badge">200+</span>
+              </div>
+              <ul><li><a href="https://www.marca.com/futbol/primera-division/2026/12/12/levante-alaves-horario-donde-ver-tv-canal-partido-laliga-ea-sports-hoy.html" target="_blank" rel="noopener">Levante - Alavés: horario, dónde ver en TV y canal del partido de LaLiga EA Sports hoy</a> <small>(MARCA)</small></li><li><a href="https://www.elcorreo.com/alaves/revolucion-once-alaves-20261212130205-nt.html" target="_blank" rel="noopener">Revolución en el once del Alavés</a> <small>(El Correo)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('levante - alavés', '200+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#2 rui hachimura <span class="badge">100+</span></h3>
-              <ul><li><a href="https://www.nba.com/watch/video/rui-hachimura-rises-up-for-the-dunk-18" target="_blank" rel="noopener">Rui Hachimura rises up for the dunk</a> <small>(NBA.com)</small></li><li><a href="https://www.cbssports.com/fantasy/basketball/news/clippers-rui-hachimura-records-double-double-in-loss/" target="_blank" rel="noopener">Clippers&#x27; Rui Hachimura: Records double-double in loss</a> <small>(CBS Sports)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#2</span> <span class="topic-title">levante vs alavés</span></h3>
+                <span class="badge">5000+</span>
+              </div>
+              <ul><li><a href="https://espndeportes.espn.com/futbol/mexico/nota/_/id/17630587/pumas-america-femenil-semifinal-ida-empate-2-2" target="_blank" rel="noopener">Pumas y América empatan 2-2 en la semifinal de ida femenil</a> <small>(ESPN Deportes)</small></li><li><a href="https://www.si.com/mx/futbol/son-factores-que-pesan-pero-nada-de-excusas-villacampa-tras-el-empate-en-cu" target="_blank" rel="noopener">&quot;Son factores que pesan, pero nada de excusas&quot;: Villacampa tras el empate en CU</a> <small>(Sports Illustrated)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('levante vs alavés', '5000+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#3 tsm stock <span class="badge">100+</span></h3>
-              <ul><li><a href="https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-set-double-700-121512394.html" target="_blank" rel="noopener">Taiwan Semiconductor Is Set Up to Double to $700 in 2027—One Valuation Clue Tells Why</a> <small>(Yahoo Finance)</small></li><li><a href="https://seekingalpha.com/article/4976698-tsmc-what-a-50-percent-nvidia-cut-would-really-do-to-the-stock" target="_blank" rel="noopener">TSMC: What A 50% Nvidia Cut Would Really Do To The Stock (NYSE:TSM)</a> <small>(Seeking Alpha)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#3</span> <span class="topic-title">criminal attorney</span></h3>
+                <span class="badge">200+</span>
+              </div>
+              <ul><li><a href="https://sgfcitizen.org/economy-growth/leaders/thomas-carver-distinguished-attorney/" target="_blank" rel="noopener">Attorney Thomas Carver honored as 2026 Distinguished Attorney</a> <small>(Springfield Daily Citizen)</small></li><li><a href="https://www.newsbreak.com/the-coconut-mama-317784482/5062903212146-missouri-neighborhood-loses-grocery-store-after-chain-offered-every-worker-another-job" target="_blank" rel="noopener">Missouri neighborhood loses grocery store after chain offered every worker another job</a> <small>(NewsBreak: Local News &amp; Alerts)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('criminal attorney', '200+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#4 unrivaled basketball <span class="badge">100+</span></h3>
-              <ul><li><a href="https://www.smdp.com/historic-barker-hanger-to-become-new-home-to-unrivaled-basketball-league/" target="_blank" rel="noopener">Historic Barker Hangar to become new home to Unrivaled basketball league</a> <small>(Santa Monica Daily Press)</small></li><li><a href="https://www.sportsbusinessjournal.com/Articles/2026/12/08/unrivaled-on-verge-of-moving-to-los-angeles-for-2028-season/" target="_blank" rel="noopener">Unrivaled on verge of moving to L.A. for 2028 season</a> <small>(Sports Business Journal)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#4</span> <span class="topic-title">bowl game schedule</span></h3>
+                <span class="badge">100+</span>
+              </div>
+              <ul><li><a href="https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games" target="_blank" rel="noopener">2026 College Football Playoff and bowl game schedule: When and where to watch</a> <small>(ESPN)</small></li><li><a href="https://www.nytimes.com/athletic/7846467/2026/12/08/top-10-non-playoff-bowl-games-ranking/" target="_blank" rel="noopener">Ranking the top 10 non-Playoff bowl games, from New Orleans to Las Vegas</a> <small>(The New York Times)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('bowl game schedule', '100+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#5 p.j. washington <span class="badge">100+</span></h3>
-              <ul><li><a href="https://www.espn.com/nba/recap/_/gameId/401938765" target="_blank" rel="noopener">Mavericks 129-95 Trail Blazers (Dec 10, 2026) Game Recap</a> <small>(ESPN)</small></li><li><a href="https://www.blazersedge.com/trail-blazers-analysis/119567/portland-trail-blazers-dallas-mavericks-final-score-boxscore-stats-deni-avdija-cooper-flagg" target="_blank" rel="noopener">Blazers Play Limbo with the Effort Bar Against Dallas Mavericks</a> <small>(Blazer&#x27;s Edge)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#5</span> <span class="topic-title">indiana fever raven johnson announcement</span></h3>
+                <span class="badge">100+</span>
+              </div>
+              <ul><li><a href="https://sports.yahoo.com/wnba/articles/indiana-fever-turn-attention-raven-190900484.html" target="_blank" rel="noopener">Indiana Fever Turn Their Attention to Raven Johnson After Caitlin Clark Update</a> <small>(Yahoo Sports)</small></li><li><a href="https://www.yardbarker.com/wnba/articles/indiana_fevers_raven_johnson_makes_career_announcement_involving_caitlin_clark/s1_17615_44700838" target="_blank" rel="noopener">Indiana Fever&#x27;s Raven Johnson Makes Career Announcement Involving Caitlin Clark</a> <small>(Yardbarker)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('indiana fever raven johnson announcement', '100+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#6 arm stock <span class="badge">100+</span></h3>
-              <ul><li><a href="https://finance.yahoo.com/markets/stocks/articles/play-selloff-arm-stock-openai-190620979.html" target="_blank" rel="noopener">How to Play the Selloff in Arm Stock as OpenAI Sends Tech Names Into a Spiral</a> <small>(Yahoo Finance)</small></li><li><a href="https://kalkine.com/news/artificial-intelligence/why-arm-holdings-nasdaqarm-tumbled-on-the-nasdaq-100-the-chip-designer-was-caught-in-the-ai-financing-scare" target="_blank" rel="noopener">Why Arm Holdings (NASDAQ:ARM) Tumbled on the Nasdaq-100: The Chip Designer Was Caught in the AI-Financing Scare</a> <small>(kalkine.com)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#6</span> <span class="topic-title">temperature</span></h3>
+                <span class="badge">200+</span>
+              </div>
+              <ul><li><a href="https://www.kxan.com/weather/forecast/weekend-cold-front-brings-wind-spotty-rain-colder-temps/" target="_blank" rel="noopener">First Warning Weather: Mild tonight, warm Saturday, cold front Sunday</a> <small>(KXAN Austin)</small></li><li><a href="https://www.mysanantonio.com/news/weather/article/cold-front-texas-freeze-22569347.php" target="_blank" rel="noopener">Cold front heads for San Antonio, with temperatures set to plunge</a> <small>(MySA)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('temperature', '200+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#7 jeff bezos <span class="badge">100+</span></h3>
-              <ul><li><a href="https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a" target="_blank" rel="noopener">Blue Origin Raises More Than $10 Billion in Oversubscribed Series A</a> <small>(Blue Origin)</small></li><li><a href="https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html" target="_blank" rel="noopener">Bezos&#x27; Blue Origin valued at roughly $140 billion after closing first outside funding round</a> <small>(CNBC)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#7</span> <span class="topic-title">game awards announcements games</span></h3>
+                <span class="badge">500+</span>
+              </div>
+              <ul><li><a href="https://www.reuters.com/business/media-telecom/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win-2026-12-11/" target="_blank" rel="noopener">&#x27;Grand Theft Auto VI&#x27; caps record-breaking run with top Game Awards win</a> <small>(Reuters)</small></li><li><a href="https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/" target="_blank" rel="noopener">The Game Awards 2026 highlights: 32 games coming to PlayStation</a> <small>(PlayStation.Blog)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('game awards announcements games', '500+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#8 jaguars vs ravens <span class="badge">100+</span></h3>
-              <ul><li><a href="https://atozsports.com/nfl-stats/games/2026-wk9-jaguars-at-ravens/" target="_blank" rel="noopener">Jacksonville Jaguars vs. Baltimore Ravens Box Score, Week 9 2026: 33-10</a> <small>(A to Z Sports)</small></li><li><a href="https://www.steelers.com/news/mini-bye-ahead-of-a-major-monday-night" target="_blank" rel="noopener">Mini bye ahead of a major Monday night</a> <small>(Steelers.com)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#8</span> <span class="topic-title">orlando weather</span></h3>
+                <span class="badge">200+</span>
+              </div>
+              <ul><li><a href="https://www.wftv.com/news/local/cold-front-brings-rainfall-sharp-cooldown-central-florida/KYAUUBPCWND4DND7EF2LZQSTXI/" target="_blank" rel="noopener">Major cold snap headed to Central Florida</a> <small>(WFTV)</small></li><li><a href="https://www.fox13news.com/news/tampa-weather-cold-front-drops-temperatures-40s-before-severe-storms-return" target="_blank" rel="noopener">Tampa weather: Cold front drops temperatures into 40s before severe storms return</a> <small>(FOX 13 Tampa Bay)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('orlando weather', '200+')">↗ Share</button>
+              </div>
             </article></section><section id="region-ng"><h2>Nigeria Top Search Trends</h2>
             <article class="trend-card">
-              <h3>#1 davido <span class="badge">100+</span></h3>
-              <ul><li><a href="https://leadership.ng/davido-says-peruzzis-songwriting-earned-him-over-30m/" target="_blank" rel="noopener">Davido Says Peruzzi’s Songwriting Earned Him Over $30m</a> <small>(LEADERSHIP Newspapers)</small></li><li><a href="https://guardian.ng/life/peruzzi-wrote-songs-worth-30m-for-me-davido/" target="_blank" rel="noopener">Peruzzi wrote songs worth $30m for me – Davido</a> <small>(The Guardian Nigeria News)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#1</span> <span class="topic-title">levante vs alavés</span></h3>
+                <span class="badge">200+</span>
+              </div>
+              <ul><li><a href="https://www.pensadordeapuestas.com/liga-ea-sports-levante-alaves-atletico-de-madrid-valencia/" target="_blank" rel="noopener">Liga EA Sports: Levante - Alavés / Atlético de Madrid - Valencia CF</a> <small>(Pensador de Apuestas)</small></li><li><a href="https://www.superdeporte.es/levante-ud/2026/12/12/once-elegidos-luis-castro-enfrentarse-137419378.html" target="_blank" rel="noopener">Los once elegidos por Luís Castro para enfrentarse al Alavés</a> <small>(Superdeporte)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('levante vs alavés', '200+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#2 airport <span class="badge">100+</span></h3>
-              <ul><li><a href="https://twaslnews1.twaslnews.com/9378269/" target="_blank" rel="noopener">AAHL&#x27;s Guwahati Airport Wins Global Design Honour At Prix Versailles Awards At Unesco Headquarters</a> <small>(شبكة تواصل الإخبارية)</small></li><li><a href="https://www.livemint.com/news/india/adani-airports-guwahati-terminal-wins-2026-prix-versailles-award-in-paris-what-sets-it-apart-11797055231502.html" target="_blank" rel="noopener">Adani Airports&#x27; Guwahati terminal wins 2026 Prix Versailles award in Paris: What sets it apart</a> <small>(Livemint)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#2</span> <span class="topic-title">fpl</span></h3>
+                <span class="badge">100+</span>
+              </div>
+              <ul><li><a href="https://www.premierleague.com/en/news/4790184/scout-selection-best-fantasy-team-for-gameweek-15" target="_blank" rel="noopener">Scout Selection: Best Fantasy team for Gameweek 15</a> <small>(Premier League)</small></li><li><a href="https://www.bbc.com/sport/football/articles/cr868ey95edeo" target="_blank" rel="noopener">Too late to sign Fernandes? FPL gameweek 15 dilemmas</a> <small>(BBC)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('fpl', '100+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#3 tinubu praises us security pact <span class="badge">500+</span></h3>
-              <ul><li><a href="https://www.bbc.com/news/articles/ck3rgyxz9e3do" target="_blank" rel="noopener">Rubio says Nigeria seeks US help as attacks continue</a> <small>(BBC)</small></li><li><a href="https://www.foxnews.com/world/african-christian-leaders-issue-urgent-appeal-trump-persecution-exposes-deeper-threats" target="_blank" rel="noopener">African Christian leaders issue urgent appeal to Trump as persecution exposes deeper threats</a> <small>(Fox News)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#3</span> <span class="topic-title">governor of delta state</span></h3>
+                <span class="badge">200+</span>
+              </div>
+              <ul><li><a href="https://www.channelstv.com/2026/12/11/state-police-governors-cant-be-chief-security-officers-without-power-apc-chieftain/" target="_blank" rel="noopener">State Police: Governors Can’t Be Chief Security Officers Without Power — APC Chieftain</a> <small>(Channels Television)</small></li><li><a href="https://www.thecable.ng/state-police-can-nigeria-decentralise-without-repeating-its-mistakes/" target="_blank" rel="noopener">State police: Can Nigeria decentralise without repeating its mistakes?</a> <small>(TheCable)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('governor of delta state', '200+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#4 liverpool vs leeds <span class="badge">100+</span></h3>
-              <ul><li><a href="https://www.liverpoolfc.com/news/andoni-iraola-press-conference-leeds-united-challenge-squad-fitness" target="_blank" rel="noopener">Andoni Iraola press conference: Leeds challenge, squad fitness, Porto response and more</a> <small>(Liverpool FC)</small></li><li><a href="https://www.goal.com/en-ng/betting/tips/liverpool-vs-leeds-united-predictions-12-12-2026/A%3Ablt4cfdb21321d40048" target="_blank" rel="noopener">Liverpool vs Leeds United predictions: A high-scoring top 5 clash</a> <small>(Goal.com)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#4</span> <span class="topic-title">nnamdi kanu vs former lawyer</span></h3>
+                <span class="badge">500+</span>
+              </div>
+              <ul><li><a href="https://dailypost.ng/2026/12/02/nnamdi-kanus-ex-lawyer-ifeanyi-ejiofor-under-fire-for-praising-justice-omotosho/" target="_blank" rel="noopener">Nnamdi Kanu&#x27;s ex-lawyer Ifeanyi Ejiofor under fire for praising Justice Omotosho</a> <small>(Daily Post Nigeria)</small></li><li><a href="https://www.premiumtimesng.com/news/top-news/931853-court-strikes-out-nnamdi-kanus-n1-billion-defamation-suit-against-former-lawyer.html" target="_blank" rel="noopener">Court strikes out Nnamdi Kanu’s N1 billion defamation suit against former lawyer</a> <small>(Premium Times Nigeria)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('nnamdi kanu vs former lawyer', '500+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#5 femi otedola <span class="badge">1000+</span></h3>
-              <ul><li><a href="https://www.thecable.ng/fg-files-criminal-charge-against-nestoil-chairman-for-cyberstalking-otedola/" target="_blank" rel="noopener">FG files criminal charge against Nestoil chairman for ‘cyberstalking’ Otedola</a> <small>(TheCable)</small></li><li><a href="https://www.premiumtimesng.com/news/more-news/931910-fg-charges-nestoil-chair-obiejesi-for-allegedly-cyberstalking-otedola.html" target="_blank" rel="noopener">FG charges Nestoil chair Obiejesi for allegedly cyberstalking Otedola</a> <small>(Premium Times Nigeria)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#5</span> <span class="topic-title">nigerian education loan fund</span></h3>
+                <span class="badge">1000+</span>
+              </div>
+              <ul><li><a href="https://punchng.com/nelfund-dismisses-political-influence-claims-in-student-loan-approvals/" target="_blank" rel="noopener">NELFUND dismisses political influence claims in student loan approvals</a> <small>(Punch Newspapers)</small></li><li><a href="https://leadership.ng/student-loan-reduces-tertiary-institutions-dropout-rates-by-20-nelfund/" target="_blank" rel="noopener">Student Loan Reduces Tertiary Institutions’ Dropout Rates By 20% – NELFUND</a> <small>(LEADERSHIP Newspapers)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('nigerian education loan fund', '1000+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#6 cristiano ronaldo junior al-nassr contract <span class="badge">200+</span></h3>
-              <ul><li><a href="https://www.goal.com/en/news/al-nassr-have-contract-ready-for-cristiano-ronaldo-junior-16-year-old-could-earn-nearly-eur1-billion-a-season/bltf108398cb87e5cd9" target="_blank" rel="noopener">Al-Nassr have contract ready for Cristiano Ronaldo Junior: 16-year-old could earn nearly €1 billion a season</a> <small>(Goal.com)</small></li><li><a href="https://www.modernghana.com/news/1549533/ronaldoamp8217s-son-takes-another-step-toward.html" target="_blank" rel="noopener">Ronaldo’s son takes another step toward playing with his father at Al Nassr</a> <small>(Modern Ghana)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#6</span> <span class="topic-title">nicole osbourne</span></h3>
+                <span class="badge">100+</span>
+              </div>
+              <ul><li><a href="https://www.skysports.com/boxing/news/13622848/anthony-joshua-asks-for-forgiveness-for-not-attending-daughters-birth-before-his-victory-over-tyson-fury-in-cardiff" target="_blank" rel="noopener">Anthony Joshua asks for forgiveness for not attending daughter&#x27;s birth before his victory over Tyson Fury in Cardiff</a> <small>(Sky Sports)</small></li><li><a href="https://punchng.com/daddy-is-coming-home-joshua-tells-newborn-daughter-after-fury-win/" target="_blank" rel="noopener">‘Daddy is coming home,’ Joshua tells newborn daughter after Fury win</a> <small>(Punch Newspapers)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('nicole osbourne', '100+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#7 sunday igboho <span class="badge">500+</span></h3>
-              <ul><li><a href="https://www.channelstv.com/2026/12/11/oyo-govt-seeks-police-probe-of-sunday-igboho-over-alleged-threats-against-makinde/" target="_blank" rel="noopener">Oyo Govt Seeks Police Probe Of Sunday Igboho Over Alleged Threats Against Makinde</a> <small>(Channels Television)</small></li><li><a href="https://www.premiumtimesng.com/regional/ssouth-west/931704-makinde-sunday-igboho-clash-as-oyo-governor-demands-dismantling-of-iru-ekun-security-outfit.html" target="_blank" rel="noopener">Makinde, Sunday Igboho clash as Oyo governor demands dismantling of Iru Ekun security outfit</a> <small>(Premium Times Nigeria)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#7</span> <span class="topic-title">arteta reaction to mbappe</span></h3>
+                <span class="badge">1000+</span>
+              </div>
+              <ul><li><a href="https://www.bbc.com/sport/football/live/cw808jljdgp2t" target="_blank" rel="noopener">Arsenal 2-4 Real Madrid: Kylian Mbappe scores two in Champions League thriller</a> <small>(BBC)</small></li><li><a href="https://www.uefa.com/uefachampionsleague/news/02ac-2247f60def54-8506799c9e2d-1000--champions-league-performance-insights-the-movement-behind-re/" target="_blank" rel="noopener">Champions League Performance Insights: The movement behind Real Madrid&#x27;s London masterclass</a> <small>(UEFA.com)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('arteta reaction to mbappe', '1000+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#8 bbc sport <span class="badge">100+</span></h3>
-              <ul><li><a href="https://www.theguardian.com/football/2026/dec/11/enzo-maresca-chelsea-reunion-manchester-city-no-regrets" target="_blank" rel="noopener">Enzo Maresca relishing Chelsea reunion after ‘divorce’ and happy despite City strife</a> <small>(The Guardian)</small></li><li><a href="https://www.goal.com/en/news/enzo-maresca-man-city-chelsea-xabi-alonso-emotional-reunion/blt86cbbfc892102ac6" target="_blank" rel="noopener">Enzo Maresca warns Man City of resurgent Chelsea and Xabi Alonso&#x27;s tactical twists ahead of emotional reunion</a> <small>(Goal.com)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#8</span> <span class="topic-title">davido</span></h3>
+                <span class="badge">500+</span>
+              </div>
+              <ul><li><a href="https://theeagleonline.com.ng/my-father-knows-only-my-wife-can-keep-me-in-check-davido-video/" target="_blank" rel="noopener">My father knows only my wife can keep me in check – Davido + Video |</a> <small>(The Eagle Online)</small></li><li><a href="https://dailypost.ng/2026/12/11/they-are-controlling-davido-reveals-who-can-turn-down-his-decisions/" target="_blank" rel="noopener">‘They are controlling’ — Davido reveals who can turn down his decisions</a> <small>(Daily Post Nigeria)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('davido', '500+')">↗ Share</button>
+              </div>
             </article></section><section id="region-gb"><h2>United Kingdom Top Search Trends</h2>
             <article class="trend-card">
-              <h3>#1 peter phillips new wife harriet <span class="badge">100+</span></h3>
-              <ul><li><a href="https://www.tatler.com/article/peter-phillips-harriet-sperling-catherine-together-at-christmas-carol-service" target="_blank" rel="noopener">Peter Phillips and his new wife Harriet are joined by their daughters for Catherine&#x27;s Together at Christmas carol service</a> <small>(Tatler)</small></li><li><a href="https://www.townandcountrymag.com/society/tradition/a74643874/harriet-sperling-kate-middleton-christmas-carol-service-2026/" target="_blank" rel="noopener">Harriet Sperling Makes Her Debut at Kate Middleton’s Christmas Carol Service</a> <small>(Town &amp; Country Magazine)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#1</span> <span class="topic-title">lucy bronze</span></h3>
+                <span class="badge">200+</span>
+              </div>
+              <ul><li><a href="https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o" target="_blank" rel="noopener">&#x27;Today might be the last day&#x27; - the bond between Bronze &amp; Putellas</a> <small>(BBC)</small></li><li><a href="https://www.aol.com/articles/today-might-last-day-bond-065728000.html" target="_blank" rel="noopener">&#x27;Today might be the last day&#x27; - the bond between Bronze &amp; Putellas</a> <small>(AOL.com)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('lucy bronze', '200+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#2 suella braverman <span class="badge">500+</span></h3>
-              <ul><li><a href="https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct" target="_blank" rel="noopener">Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct</a> <small>(The Guardian)</small></li><li><a href="https://www.middleeasteye.net/news/uk-teaching-regulator-dismisses-misconduct-case-against-teacher-over-coconut-placard-gaza" target="_blank" rel="noopener">Teacher cleared of misconduct over &#x27;coconuts&#x27; placard at Gaza protest</a> <small>(Middle East Eye)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#2</span> <span class="topic-title">ospreys vs harlequins</span></h3>
+                <span class="badge">200+</span>
+              </div>
+              <ul><li><a href="https://www.quins.co.uk/article/team-news-quins-make-three-changes-ahead-of-ospreys" target="_blank" rel="noopener">Team News: Quins make three changes ahead of Ospreys</a> <small>(Harlequins FC)</small></li><li><a href="https://swanseabaynews.com/ospreys-sam-parry-says-no-excuses-as-harlequins-come-to-st-helens/" target="_blank" rel="noopener">Sam Parry says the Ospreys will not hide behind off-field uncertainty</a> <small>(Swansea Bay News)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('ospreys vs harlequins', '200+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#3 today wordle hints <span class="badge">200+</span></h3>
-              <ul><li><a href="https://www.nytimes.com/2026/12/11/crosswords/wordle-review-2002.html" target="_blank" rel="noopener">Today’s Wordle Hints for December 12, 2026</a> <small>(The New York Times)</small></li><li><a href="https://www.forbes.com/sites/erikkain/2026/12/11/wordle-hints-clues-answer-saturday-december-12/" target="_blank" rel="noopener">Today’s Wordle #2002 Hints, Clues And Answer For Saturday, December 12</a> <small>(Forbes)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#3</span> <span class="topic-title">alexia putellas</span></h3>
+                <span class="badge">100+</span>
+              </div>
+              <ul><li><a href="https://es-us.noticias.yahoo.com/deportes/alexia-putellas-corona-lista-100-131719723.html" target="_blank" rel="noopener">Alexia Putellas corona por tercera vez la lista de 100 mejores futbolistas de The Guardian</a> <small>(Yahoo)</small></li><li><a href="https://www.futbolred.com/colombianos-en-el-exterior/linda-caicedo-la-mejor-sudamericana-y-colombiana-en-ranking-de-las-mejores-del-mundo-276374" target="_blank" rel="noopener">Linda Caicedo fue elegida como una de las mejores jugadoras del mundo</a> <small>(Futbolred)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('alexia putellas', '100+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#4 island echo <span class="badge">100+</span></h3>
-              <ul><li><a href="https://www.islandecho.co.uk/air-ambulance-called-in-as-late-night-crash-shuts-the-downs/" target="_blank" rel="noopener">UPDATED: AIR AMBULANCE CALLED IN AS LATE-NIGHT CRASH SHUTS THE DOWNS</a> <small>(Island Echo)</small></li><li><a href="https://www.islandecho.co.uk/audi-smashes-into-give-way-sign-after-apparent-failed-overtake-manoeuvre/" target="_blank" rel="noopener">AUDI SMASHES INTO GIVE WAY SIGN AFTER APPARENT FAILED OVERTAKE MANOEUVRE</a> <small>(Island Echo)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#4</span> <span class="topic-title">chelsea vs london</span></h3>
+                <span class="badge">500+</span>
+              </div>
+              <ul><li><a href="https://www.bbc.co.uk/sport/football/live/cq8j4kdzkvg3t" target="_blank" rel="noopener">Watch WSL build-up: Leaders Chelsea host high-flying London City Lionesses</a> <small>(BBC)</small></li><li><a href="https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-london-city-lionesses-dec-26" target="_blank" rel="noopener">Confirmed Chelsea line up vs London City Lionesses | News | Official Site</a> <small>(Chelsea Football Club)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('chelsea vs london', '500+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#5 joe wilkinson <span class="badge">100+</span></h3>
-              <ul><li><a href="https://uk.news.yahoo.com/famous-comedian-spotted-enjoying-day-141932532.html" target="_blank" rel="noopener">Famous comedian spotted enjoying day out in Swindon</a> <small>(Yahoo News UK)</small></li><li><a href="https://www.yorkshirepost.co.uk/lifestyle/christmas/the-perfect-gift-2-meet-the-wakefield-man-behind-waitrose-advert-starring-keira-knightley-and-joe-wilkinson-9499150" target="_blank" rel="noopener">Meet the Yorkshireman behind the viral Waitrose Christmas advert</a> <small>(Yorkshire Post)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#5</span> <span class="topic-title">ulster rugby</span></h3>
+                <span class="badge">100+</span>
+              </div>
+              <ul><li><a href="https://ulster.rugby/news/ulster-team-named-home-european-clash-against-bayonne" target="_blank" rel="noopener">Ulster team named for home European clash against Bayonne</a> <small>(Ulster Rugby)</small></li><li><a href="https://www.bbc.co.uk/sport/rugby-union/articles/cwj3kg45z0v7o" target="_blank" rel="noopener">Challenge Cup: Stuart McCloskey one of nine Ulster changes for Bayonne game</a> <small>(BBC)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('ulster rugby', '100+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#6 strands hint <span class="badge">100+</span></h3>
-              <ul><li><a href="https://www.nytimes.com/2026/12/11/crosswords/strands-sidekick-1014.html" target="_blank" rel="noopener">NYT Strands Hints for December 12, 2026</a> <small>(The New York Times)</small></li><li><a href="https://cwibc.co.id/en/nyt-strands-hints-december-12-2026" target="_blank" rel="noopener">NYT Rates December 12 Strands Puzzle Moderate</a> <small>(cwibc.co.id)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#6</span> <span class="topic-title">ukraina</span></h3>
+                <span class="badge">100+</span>
+              </div>
+              <ul><li><a href="https://www.bbc.co.uk/news/articles/c6y80m73jd1go" target="_blank" rel="noopener">Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires</a> <small>(BBC)</small></li><li><a href="https://www.rte.ie/news/2026/1212/1602680-trump-invited-to-ukraine-to-see-what-they-really-think/" target="_blank" rel="noopener">Trump invited to Ukraine to &#x27;see what they really think&#x27;</a> <small>(RTE.ie)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('ukraina', '100+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#7 geminids meteor showers <span class="badge">200+</span></h3>
-              <ul><li><a href="https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/" target="_blank" rel="noopener">Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids</a> <small>(NASA (.gov))</small></li><li><a href="https://skyandtelescope.org/astronomy-news/geminid-joy-terrific-timing-for-years-richest-meteor-shower/" target="_blank" rel="noopener">Geminid Meteor Shower — Terrific Timing for the Year&#x27;s Richest Display</a> <small>(Sky &amp; Telescope)</small></li></ul>
+              <div class="card-head">
+                <h3><span class="rank">#7</span> <span class="topic-title">chesterfield vs grimsby</span></h3>
+                <span class="badge">1000+</span>
+              </div>
+              <ul><li><a href="https://www.bbc.co.uk/sport/football/live/c8kgkr7er167t" target="_blank" rel="noopener">Chesterfield v Grimsby Town: League Two stats &amp; head-to-head</a> <small>(BBC)</small></li><li><a href="https://www.livescore.com/en/news/football/tips/all-12-league-two-predictions-december-12-2026/" target="_blank" rel="noopener">All 11 League Two predictions – December 12th</a> <small>(LiveScore)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('chesterfield vs grimsby', '1000+')">↗ Share</button>
+              </div>
             </article>
             <article class="trend-card">
-              <h3>#8 clima <span class="badge">100+</span></h3>
-              <ul></ul>
+              <div class="card-head">
+                <h3><span class="rank">#8</span> <span class="topic-title">burton vs reading</span></h3>
+                <span class="badge">500+</span>
+              </div>
+              <ul><li><a href="https://www.bbc.co.uk/sport/football/live/c8r4g1vy1kklt" target="_blank" rel="noopener">Burton Albion vs Reading: League One stats &amp; head-to-head</a> <small>(BBC)</small></li><li><a href="https://thetilehurstend.sbnation.com/opposition-lowdown-reading-fc-royals/61556/opposition-lowdown-gary-bowyers-midtable-burton-albion" target="_blank" rel="noopener">Opposition Lowdown: Gary Bowyer’s Midtable Burton Albion</a> <small>(The Tilehurst End)</small></li></ul>
+              <div class="card-actions">
+                <button class="share-btn" type="button" onclick="shareTrend('burton vs reading', '500+')">↗ Share</button>
+              </div>
             </article></section>
+    <aside class="cta-box">
+      <h3>Want live breaking updates?</h3>
+      <p>Return to the DTP Global Live Feed for real-time news, football scores, and daily brief alerts.</p>
+      <a class="cta-btn" href="/">Open DTP Global Live Feed</a>
+    </aside>
   </main>
+  <script>
+    function shareTrend(topic, traffic) {
+      const url = window.location.href;
+      const text = 'Trending on DTP Global: ' + topic + ' (' + traffic + ' searches)';
+      if (navigator.share) {
+        navigator.share({ title: 'DTP Global Trends', text: text, url: url }).catch(() => {});
+      } else if (navigator.clipboard) {
+        navigator.clipboard.writeText(text + ' ' + url).then(() => alert('Link copied!'));
+      }
+    }
+  </script>
 </body>
 </html>
