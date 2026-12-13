@@ -1,7 +1,73 @@
 {
-  "updated_at": "2026-12-12T22:29:34Z",
+  "updated_at": "2026-12-13T02:00:02Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "9292231a-df2f-42c6-98f0-232bc975e512",
+      "dedupe_key": "b245447c22ae695d88a1b2fb",
+      "title": "Senior Product Marketing Manager, Retail",
+      "summary": "Qualtrics — At Qualtrics, we create software the world's best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platformâwe…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-product-marketing-manager-retail-b245447c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "81590d59-924a-4b54-80de-87139e01ce48",
+      "dedupe_key": "f5d7011e35f1ac4148f8dab2",
+      "title": "Senior Product Marketing Manager, Sports, Media & Entertainment",
+      "summary": "Qualtrics — At Qualtrics, we create software the world's best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platformâwe…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-product-marketing-manager-sports-media-entertainment-f5d7011e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-sports-media-entertainment-qualtrics-1138890",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "ee1332b9-7409-47bc-a5f5-5fb5a48c3036",
+      "dedupe_key": "0a9428f6c2720919f50225fc",
+      "title": "Sr. Revenue Management Services Advisor",
+      "summary": "Model N — Build What Matters At Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-revenue-management-services-advisor-0a9428f6.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "8217460e-e5c4-4148-85e0-01c50413bb2c",
+      "dedupe_key": "72e3ec40512217698f14a728",
+      "title": "Temporary Power BI Specialist",
+      "summary": "LSA HR — The Temp - Power BI Specialist is a part-time temporary independent contractor role that provides project-based support for the development and enhancement of business intelligence reporting solutions, with a…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/temporary-power-bi-specialist-72e3ec40.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-temporary-power-bi-specialist-lsa-hr-1138888",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "09f55c8e-ad77-4b3d-87b8-e650cac8cbe8",
+      "dedupe_key": "8cd7cb3083727e88fdfb12b3",
+      "title": "Project Manager, Commercialization",
+      "summary": "Lyra Health — About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/project-manager-commercialization-8cd7cb30.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-project-manager-commercialization-lyra-health-1138887",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "8c1e22a7-cf7d-4241-beb5-1b9dff36a1fe",
+      "dedupe_key": "36ec76d386a2090e21605a17",
+      "title": "Member Support Specialist",
+      "summary": "Lyra Health — About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/member-support-specialist-36ec76d3.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-member-support-specialist-lyra-health-1138886",
+      "date_posted": "2026-12-13"
+    },
     {
       "id": "d9c96d3e-aeb4-49ca-bbcf-c1da0df99af9",
       "dedupe_key": "6a13c16263b0ad730ae3c8d9",
@@ -265,72 +331,6 @@
       "hub_url": "https://dtp-global.github.io/jobs/senior-creative-director-59fdd00b.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-creative-director-vonage-1138857",
       "date_posted": "2026-12-12"
-    },
-    {
-      "id": "01472176-b12a-48d7-ae02-5533e9b18eda",
-      "dedupe_key": "16ab5e48a811214a7b77c072",
-      "title": "Copywriter",
-      "summary": "Gravity Global — ð Join Our Global Team Gravity Global is the worldâs most awarded marketing consultancy specialising in brands operating in complex markets. Led by strategy, innovation, technology, data, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/copywriter-16ab5e48.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-copywriter-gravity-global-1138856",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "2e740c93-77fa-41bc-9f2f-8838880f8210",
-      "dedupe_key": "dbfbd670706932aa06c36768",
-      "title": "Engineering Manager, Marketing Technology",
-      "summary": "Airbnb — Headquarters: United States - Remote Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-marketing-technology-dbfbd670.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "16082b66-0d63-47c3-a3da-855c8bea25b4",
-      "dedupe_key": "8401d6ad8cacf4ef51d62d37",
-      "title": "Study Start Up and Regulatory Affairs Specialist/Senior SSU & RA Specialist role- Europe",
-      "summary": "Ergomed — Company Description Medicine moves forward here. So will you. Ergomed is a specialist clinical research organization focused on rare disease and select oncology indications. We focus on the most complex…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-sp-8401d6ad.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-specialist-role-europe-ergomed-1138855",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "45f625d0-6dc6-423a-a07f-929e85a60625",
-      "dedupe_key": "fd2c6f3c6904d4831f27c8e1",
-      "title": "Senior Power Systems Consultant",
-      "summary": "Siemens — Headquarters: Berlin, Germany URL: Who are we? Here at Siemens Grid Software, our mission is to accelerate and secure the energy transition in a sustainable and profitable way. And for that we need you! We are…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-power-systems-consultant-fd2c6f3c.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/siemens-senior-power-systems-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "ac87b542-7bf7-4fbc-8b8f-57daca123e3c",
-      "dedupe_key": "78f22961706a7f80b5ce9333",
-      "title": "Network Administrator (Remote)",
-      "summary": "Intelligent Technical Solutions — Headquarters: International Falls, Minnesota, United States URL: Job Description: The Proactive Team Network Administrator serves as a senior technical resource, responsible for…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/network-administrator-remote-78f22961.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/intelligent-technical-solutions-network-administrator-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "id": "18246899-ceee-4d2c-a86c-16d33de52aba",
-      "dedupe_key": "5d0543f749be4c7bb74346f1",
-      "title": "Senior ServiceNow Developer",
-      "summary": "ProArch — Headquarters: Pune, Maharashtra, India URL: Overview: We are seeking an experienced ServiceNow Developer with strong expertise in Strategic Portfolio Management (SPM) to design, configure, develop, and support…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-servicenow-developer-5d0543f7.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-11"
     }
   ]
 }
