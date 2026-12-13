@@ -1,16 +1,104 @@
 {
-  "updated_at": "2026-12-13T05:13:11Z",
+  "updated_at": "2026-12-13T21:47:11Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
     {
-      "id": "699625af-72af-4ed3-a065-86958d90b0e7",
-      "dedupe_key": "4cea38bf91fb9f9d4e1ea62e",
-      "title": "Fraud Intelligence Analyst, Healthcare",
-      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
+      "id": "5f3a3837-579a-4db6-a322-4d249b7c1cc1",
+      "dedupe_key": "50722f00f4fb074745061dd7",
+      "title": "Technical Account Manager - Trackman Range",
+      "summary": "Trackman A/S — Are you passionate about technology, problem-solving, and building strong customer relationships? Join Trackman and help deliver an exceptional experience to golf facilities across the US. We are looking…",
       "source_name": "RemoteOK",
       "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/fraud-intelligence-analyst-healthcare-4cea38bf.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-healthcare-sentilink-1138899",
+      "hub_url": "https://dtp-global.github.io/jobs/technical-account-manager-trackman-range-50722f00.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "9ec36ebe-4d14-44a4-a3a4-e1d4e03a2486",
+      "dedupe_key": "1ccf209372a71dde4fa7b399",
+      "title": "Greater Chicago Sales Representative",
+      "summary": "Trackman A/S — Interested in selling Trackman launch monitor and simulator solutions to private and commercial customers in the Chicago Suburbs? Are you passionate, competitive, and looking to grow in a team…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/greater-chicago-sales-representative-1ccf2093.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-greater-chicago-sales-representative-trackman-a-s-1138900",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "491b38f6-bb22-4d6c-8318-0f25445780dc",
+      "dedupe_key": "6d4086d096ea1315c1d9dc49",
+      "title": "Senior React Full-stack Developer",
+      "summary": "Lemon.io — Headquarters: New York, NY URL: Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-react-full-stack-developer-6d4086d0.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "a31dad8a-a3ba-4974-8d9d-ab81204b3768",
+      "dedupe_key": "55c56f66c4840ef63c2f4406",
+      "title": "Field CTO, AI Factory",
+      "summary": "Armada — Headquarters: California, United States URL: About the Company Armada is the hyperscaler for the edge, delivering modular AI infrastructure from first deployment to AI factory with speed, scale and sovereignty…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/field-cto-ai-factory-55c56f66.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "efdc2256-1ab5-4d70-b2c4-e14ede5151ab",
+      "dedupe_key": "a8e9dff4bd3af381202e3da8",
+      "title": "PLM Analyst",
+      "summary": "ChargePoint — Headquarters: India URL: About Us With electric vehicles expected to be nearly 30% of new vehicle sales by 2025 and more than 50% by 2040, electric mobility is becoming a reality. ChargePoint (NYSE: CHPT)…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/plm-analyst-a8e9dff4.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/chargepoint-plm-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "fff01821-bd67-42e1-8dfd-109a10651f8a",
+      "dedupe_key": "f6022b9613baeb708baf57a4",
+      "title": "Senior Software Engineer, Query",
+      "summary": "CircleCI — Headquarters: Canada (Remote), United States (Remote), United Kingdom (Remote) Mexico City, Mexico - Hybrid About CircleCI Engineering CI/CD has been solved. Now it's being reinvented. AI agents don't just…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-query-f6022b96.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "40e9c7a1-28a0-4795-8586-5c3bc06aabaa",
+      "dedupe_key": "41417927f3e1b5339fcfc9b8",
+      "title": "Solutions Architect",
+      "summary": "Checkr — Headquarters: Denver, Colorado, United States; Remote, United States About Checkr Checkr is building the data platform to power safe and fair decisions. Over 140,000 companies and millions of people rely on…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/solutions-architect-41417927.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/checkr-solutions-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "811b0a0e-55c8-4734-89a2-46152c1e1545",
+      "dedupe_key": "44917ac35d4783b22182ad27",
+      "title": "Principal Software Engineer, DevOps",
+      "summary": "Legion — Headquarters: Remote, United States Principal Software Engineer, DevOps Remote, United States ABOUT POSITION: Are you passionate about automation, DevOps, public cloud services, Kubernetes, and observability?…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-software-engineer-devops-44917ac3.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/legion-principal-software-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "256ed832-5b65-4e21-81c3-f8aec811fbd3",
+      "dedupe_key": "6a1cf81ec2b406abd5f7c93f",
+      "title": "Staff Software Engineer - Query Planner & Reflections",
+      "summary": "Dremio — Headquarters: Portugal - Remote Be Part of Building the Future Dremio is the unified lakehouse platform for self-service analytics and AI, serving hundreds of global enterprises, including Maersk, Amazon…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-query-planner-reflections-6a1cf81e.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-13"
     },
     {
@@ -25,14 +113,14 @@
       "date_posted": "2026-12-13"
     },
     {
-      "id": "e333bb14-602f-485a-9bb6-3a25474e21fe",
-      "dedupe_key": "2ef3240bfbaf6047a148dd27",
-      "title": "Fraud Intelligence Analyst, Public Sector",
+      "id": "699625af-72af-4ed3-a065-86958d90b0e7",
+      "dedupe_key": "4cea38bf91fb9f9d4e1ea62e",
+      "title": "Fraud Intelligence Analyst, Healthcare",
       "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
       "source_name": "RemoteOK",
       "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/fraud-intelligence-analyst-public-sector-2ef3240b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-public-sector-sentilink-1138897",
+      "hub_url": "https://dtp-global.github.io/jobs/fraud-intelligence-analyst-healthcare-4cea38bf.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-healthcare-sentilink-1138899",
       "date_posted": "2026-12-13"
     },
     {
@@ -44,6 +132,17 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-blockchain-2a7f05e5.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "e333bb14-602f-485a-9bb6-3a25474e21fe",
+      "dedupe_key": "2ef3240bfbaf6047a148dd27",
+      "title": "Fraud Intelligence Analyst, Public Sector",
+      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/fraud-intelligence-analyst-public-sector-2ef3240b.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-public-sector-sentilink-1138897",
       "date_posted": "2026-12-13"
     },
     {
@@ -231,105 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/account-manager-8c4c1f38.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-account-manager-m-files-1138878",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "2c96399d-10e3-4fb0-902a-1de460bcc854",
-      "dedupe_key": "f2dfbbe1442b141a189c11a0",
-      "title": "Enterprise Account Executive - US",
-      "summary": "AppZen — AppZen is the leader in autonomous spend-to-pay software. Its patented artificial intelligence accurately and efficiently processes information from thousands of data sources so that organizations can better…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/enterprise-account-executive-us-f2dfbbe1.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-us-appzen-1138877",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "7b20b343-13b4-4b8c-8ea6-757e91812936",
-      "dedupe_key": "0d9cb8e999b415259daf7621",
-      "title": "Senior Software Engineer (Backend, C#/.NET)",
-      "summary": "Climavision — Senior Software Engineer (Backend, C#/.NET) Remote | United States About Climavision At Climavision, weâre rebuilding climate technology from the ground up and changing the way we see weather. We merge…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-backend-c-net-0d9cb8e9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "e540397a-0ec2-44af-8028-dd16a5e8003c",
-      "dedupe_key": "8379c503eea35e11f227834a",
-      "title": "Client Success Engineer",
-      "summary": "Lucidworks — Lucidworks is leading digital transformation for some of the world's biggest retailers, financial services firms, manufacturers, and B2B commerce organizations. We believe that the core to a great digital…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/client-success-engineer-8379c503.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "f32c0f68-0801-46bb-8166-790bc504e6b0",
-      "dedupe_key": "f88f2c86fb284f0870ef4d68",
-      "title": "Shipping Receiving and Inventory Clerks",
-      "summary": "Turing Enterprise Inc. — Turing is looking for candidates with strong experience in logistics, manufacturing, and inventory management, particularly at the level expected for shipping or inventory clerks managing…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/shipping-receiving-and-inventory-clerks-f88f2c86.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "ffd59097-aa8e-4b07-ba70-3bea86f41319",
-      "dedupe_key": "113f2126c4fad580bbce96df",
-      "title": "Senior Accounting Manager",
-      "summary": "Metabase — Metabase is the easiest way for people to get insights from their data, from tiny startups who get up and running quickly to major corporations with tens of thousands of users. That's why people love us . We…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-accounting-manager-113f2126.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-accounting-manager-metabase-1138873",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "dff10518-c61e-4b6b-aae5-c0cad4bb8e20",
-      "dedupe_key": "b6db2764aff15954bb1159fe",
-      "title": "Senior Brand Manager",
-      "summary": "Ergomed — Company Description Medicine moves forward here. So will you. Clinical trials, safety studies, and audits make safe and innovative pharmaceutical-led care possible. As part of Ergomed Group, you help patients…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-brand-manager-b6db2764.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-brand-manager-ergomed-1138870",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "631fb7c5-382a-4af8-82e3-64ff2b2a92c1",
-      "dedupe_key": "a4a35bf03b9cc0688c3898f8",
-      "title": "Sales Manager (Account Executives) - 100% Remote - North America",
-      "summary": "Hostaway — NOTE: This is a FULLY remote role, but the candidate must be within North America EST or CST to collaborate with their team, peers, and internal customers. Trusted by 20,000+ property managers worldwide…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sales-manager-account-executives-100-remote-north-america-a4a35bf0.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-manager-account-executives-100-remote-north-america-hostaway-1138871",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "72402fb9-fd4b-42e1-bdb0-e6da641a1d98",
-      "dedupe_key": "43b76474e3951f91d3181ccb",
-      "title": "Content Marketer",
-      "summary": "Pave Bank — About Pave Bank: Welcome to Pave Bank, where weâre not just redefining banking, weâre shaping the future of global institutional finance. Inspired by leading fintech innovators and powered by a…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Kuala Lumpur",
-      "hub_url": "https://dtp-global.github.io/jobs/content-marketer-43b76474.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-content-marketer-pave-bank-1138869",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "79ca865a-2952-4d6a-b306-4412a95dee16",
-      "dedupe_key": "822d8d19448d28480a70ebf1",
-      "title": "Account Executive, Gig Economy",
-      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/account-executive-gig-economy-822d8d19.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-gig-economy-sentilink-1138867",
       "date_posted": "2026-12-12"
     }
   ]
