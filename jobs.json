@@ -1,7 +1,95 @@
 {
-  "updated_at": "2026-12-13T02:00:02Z",
+  "updated_at": "2026-12-13T05:13:11Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "699625af-72af-4ed3-a065-86958d90b0e7",
+      "dedupe_key": "4cea38bf91fb9f9d4e1ea62e",
+      "title": "Fraud Intelligence Analyst, Healthcare",
+      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/fraud-intelligence-analyst-healthcare-4cea38bf.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-healthcare-sentilink-1138899",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "c95cad6c-f40c-4d41-b3f1-7f3feabf9155",
+      "dedupe_key": "83465b9e362b7bf7d50472f1",
+      "title": "Fraud Intelligence Analyst, AML",
+      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/fraud-intelligence-analyst-aml-83465b9e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "e333bb14-602f-485a-9bb6-3a25474e21fe",
+      "dedupe_key": "2ef3240bfbaf6047a148dd27",
+      "title": "Fraud Intelligence Analyst, Public Sector",
+      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/fraud-intelligence-analyst-public-sector-2ef3240b.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-public-sector-sentilink-1138897",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "497507d9-8aa8-4685-ad5a-43618e328180",
+      "dedupe_key": "2a7f05e56b4270a955ff50bc",
+      "title": "Staff Software Engineer, Blockchain",
+      "summary": "Paxos — Applying to Paxos? Our only careers site is paxos.com/careers , and we only recruit via @ paxos.com email. Details below. ___ About Paxos Todayâs financial infrastructure is archaic, expensive, inefficient and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-blockchain-2a7f05e5.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "24ea16ae-5b16-4d03-a10d-848f0bea1bf7",
+      "dedupe_key": "d45e888c9d04949c44c5b407",
+      "title": "Senior Partner Manager - Alliances (DACH)",
+      "summary": "Datadog — As a Senior Cloud Alliance Manager, you will lead and expand our Regional Strategic Partnership with key Cloud Providers. In this role, you will be responsible for driving joint go-to-market initiatives…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-partner-manager-alliances-dach-d45e888c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "7093093f-bd35-463f-ac93-c742509184b7",
+      "dedupe_key": "d714b8157c330ebc1bb1c83c",
+      "title": "Principal Partner Manager - Channels (AMER GSI)",
+      "summary": "Datadog — We are looking for an experienced Partner Sales Manager to ignite partnerships by identifying and recruiting new partners for long-term success and nurture ongoing relationships with key strategic Global…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-partner-manager-channels-amer-gsi-d714b815.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-partner-manager-channels-amer-gsi-datadog-1138894",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "9d7cfb44-0c37-4013-8d3f-d68e4d835b43",
+      "dedupe_key": "a824989f8ce6922a662050eb",
+      "title": "National Partner Manager - Managed Services Providers (Northeast )",
+      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/national-partner-manager-managed-services-providers-northeast-a824989f.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-national-partner-manager-managed-services-providers-northeast-everpure-1138893",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "10ec15b5-161c-46be-97a5-b8d3aefb593b",
+      "dedupe_key": "f8762884fbc7fed6ca7bc400",
+      "title": "Senior Product Marketing Manager (maternity leave coverage)",
+      "summary": "Salsify — Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-product-marketing-manager-maternity-leave-coverage-f8762884.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892",
+      "date_posted": "2026-12-13"
+    },
     {
       "id": "9292231a-df2f-42c6-98f0-232bc975e512",
       "dedupe_key": "b245447c22ae695d88a1b2fb",
@@ -11,6 +99,17 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-product-marketing-manager-retail-b245447c.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891",
+      "date_posted": "2026-12-13"
+    },
+    {
+      "id": "8c1e22a7-cf7d-4241-beb5-1b9dff36a1fe",
+      "dedupe_key": "36ec76d386a2090e21605a17",
+      "title": "Member Support Specialist",
+      "summary": "Lyra Health — About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/member-support-specialist-36ec76d3.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-member-support-specialist-lyra-health-1138886",
       "date_posted": "2026-12-13"
     },
     {
@@ -55,17 +154,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/project-manager-commercialization-8cd7cb30.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-project-manager-commercialization-lyra-health-1138887",
-      "date_posted": "2026-12-13"
-    },
-    {
-      "id": "8c1e22a7-cf7d-4241-beb5-1b9dff36a1fe",
-      "dedupe_key": "36ec76d386a2090e21605a17",
-      "title": "Member Support Specialist",
-      "summary": "Lyra Health — About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/member-support-specialist-36ec76d3.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-member-support-specialist-lyra-health-1138886",
       "date_posted": "2026-12-13"
     },
     {
@@ -242,94 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/account-executive-gig-economy-822d8d19.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-gig-economy-sentilink-1138867",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "4ae9d424-3cbc-43e4-8bc2-b86e3f53d374",
-      "dedupe_key": "72ff7ee2998170d13e9d45ad",
-      "title": "Account Executive, Retail",
-      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/account-executive-retail-72ff7ee2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-retail-sentilink-1138866",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "c002c0cc-a7ec-48f7-91f3-67b39394452c",
-      "dedupe_key": "59602d450f3188fc6af28a18",
-      "title": "Account Executive, Insurance",
-      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/account-executive-insurance-59602d45.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-insurance-sentilink-1138865",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "78ba268a-6374-45bb-afa7-ada851585e4f",
-      "dedupe_key": "3ca2264a352d484660715010",
-      "title": "Senior Internal Wholesaler- Protection & Retirement (Remote)",
-      "summary": "Protective Life — The work we do has an impact on millions of lives, and you can be a part of it. We help protect our customers against lifeâs uncertainties. Regardless of where you work within the company, youâll…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-internal-wholesaler-protection-retirement-remote-3ca2264a.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-internal-wholesaler-protection-retirement-remote-protective-life-1138863",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "55160fb9-28f1-4efc-a0ca-e3bf83313028",
-      "dedupe_key": "7c94502ac8b1be593def1f92",
-      "title": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
-      "summary": "Flag Theory — Headquarters: Remote URL: Job Responsibilities Own the post-sale customer journey for company incorporation services across multiple jurisdictions. Guide clients through KYC and jurisdiction-specific…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/customer-onboarding-specialist-for-company-incorporations-full-ti-7c94502a.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "57e5de43-f603-4a54-b155-7b74fae1fc91",
-      "dedupe_key": "b269adbd6f1544de9d95ef1e",
-      "title": "Director, Production Engineering",
-      "summary": "Tailscale — Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/director-production-engineering-b269adbd.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-production-engineering-tailscale-1138861",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "d423f231-68f3-4704-8307-aa7fc5d3607f",
-      "dedupe_key": "bea36d66fa0fb6428df42b60",
-      "title": "Director, Customer Services",
-      "summary": "Elation Health — Our team is committed to enhancing physician and patient quality of life through Elation Health, a SaaS cloud-based clinical platform. Since inception, weâve been focused on exceptional customer…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Worldwide",
-      "hub_url": "https://dtp-global.github.io/jobs/director-customer-services-bea36d66.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "b5613ef4-10b4-4c31-bf79-6e1f657f948c",
-      "dedupe_key": "30db7ea2f93e7713fe630854",
-      "title": "Partner Solutions Architect, Public Sector",
-      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/partner-solutions-architect-public-sector-30db7ea2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-partner-solutions-architect-public-sector-everpure-1138859",
-      "date_posted": "2026-12-12"
-    },
-    {
-      "id": "0e8fd07d-dd9e-4182-ba41-7013c17f07af",
-      "dedupe_key": "59fdd00b95006d74c329ab2c",
-      "title": "Senior Creative Director",
-      "summary": "Vonage — Join Vonage and help us innovate cloud communications for businesses worldwide! Why this role matters: Vonage is looking for a Senior Director , Creative to turn the brand vision into high-quality creative work…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-creative-director-59fdd00b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-creative-director-vonage-1138857",
       "date_posted": "2026-12-12"
     }
   ]
