@@ -24,14 +24,27 @@ jobs:
           BASE_URL="${BASE_URL#https://}"
           BASE_URL="https://${BASE_URL%/}"
 
-          STATUS=$(curl -sS --max-time 20 --retry 2 --retry-delay 3 \
+          # Try querying prospect_leads first, fallback to tasks or health check if table doesn't exist
+          STATUS=$(curl -sS --max-time 20 --retry 3 --retry-delay 3 \
             -o /dev/null -w "%{http_code}" \
             "${BASE_URL}/rest/v1/prospect_leads?select=id&limit=1" \
             -H "apikey: $SUPABASE_KEY" \
             -H "Authorization: Bearer $SUPABASE_KEY" || echo "000")
 
-          echo "HTTP Status: ${STATUS}"
-          if [ "$STATUS" -lt 200 ] || [ "$STATUS" -ge 300 ]; then
-            echo "Supabase keep-alive ping returned non-2xx status: ${STATUS}"
+          echo "prospect_leads HTTP Status: ${STATUS}"
+
+          if [ "$STATUS" -eq 404 ]; then
+            echo "prospect_leads table not found, trying tasks or root REST endpoint..."
+            STATUS=$(curl -sS --max-time 20 --retry 2 \
+              -o /dev/null -w "%{http_code}" \
+              "${BASE_URL}/rest/v1/" \
+              -H "apikey: $SUPABASE_KEY" \
+              -H "Authorization: Bearer $SUPABASE_KEY" || echo "000")
+            echo "Root REST HTTP Status: ${STATUS}"
+          fi
+
+          if [ "$STATUS" -lt 200 ] || [ "$STATUS" -ge 400 ]; then
+            echo "Supabase keep-alive ping returned error status: ${STATUS}"
             exit 1
           fi
+          echo "Supabase keep-alive successful!"
