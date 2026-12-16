@@ -10,6 +10,24 @@ import requests
 import feedparser
 from requests_oauthlib import OAuth1
 from datetime import datetime, timezone, timedelta
+RSS_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/124.0.0.0 Safari/537.36"
+    ),
+    "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+}
+
+def fetch_rss_entries(url: str, timeout: int = 10):
+    try:
+        resp = requests.get(url, headers=RSS_HEADERS, timeout=timeout)
+        resp.raise_for_status()
+        parsed = feedparser.parse(resp.content)
+        return getattr(parsed, "entries", [])
+    except Exception as exc:
+        print(f"[WARN] Skipped RSS feed {url}: {exc}", flush=True)
+        return []
 
 # 1. Environment Secrets & Inputs (from GitHub Actions)
 RAW_SUPABASE_URL = os.environ.get("SUPABASE_URL", "").strip()
