@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15 02:32 WAT",
+  "updated_at": "2026-12-16 03:16 WAT",
   "source": "DTP Automated Daily Energy & Pump Sync",
   "regions": {
     "NG": {
-      "petrolDefault": 1350,
+      "petrolDefault": 1071,
       "dieselDefault": 1650,
       "presets": [
         {
-          "label": "NNPC ~₦1,190",
+          "label": "NNPC ~₦950",
           "grade": "petrol",
-          "price": 1190
+          "price": 950
         },
         {
-          "label": "Lagos Pump ₦1,350",
+          "label": "Lagos Pump ₦1,071",
           "grade": "petrol",
-          "price": 1350
+          "price": 1071
         },
         {
-          "label": "Independent ₦1,380",
+          "label": "Independent ₦1,101",
           "grade": "petrol",
-          "price": 1380
+          "price": 1101
         },
         {
           "label": "Diesel AGO ₦1,650",
@@ -47,23 +47,23 @@
       ]
     },
     "UK": {
-      "petrolDefault": 153.6,
-      "dieselDefault": 187.4,
+      "petrolDefault": 150.6,
+      "dieselDefault": 184.7,
       "presets": [
         {
-          "label": "Supermarket 149.1p",
+          "label": "Supermarket 146.1p",
           "grade": "petrol",
-          "price": 149.1
+          "price": 146.1
         },
         {
-          "label": "UK Avg Petrol 153.6p",
+          "label": "UK Avg Petrol 150.6p",
           "grade": "petrol",
-          "price": 153.6
+          "price": 150.6
         },
         {
-          "label": "UK Diesel 187.4p",
+          "label": "UK Diesel 184.7p",
           "grade": "diesel",
-          "price": 187.4
+          "price": 184.7
         }
       ],
       "tiers": [
