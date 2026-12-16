@@ -1,7 +1,183 @@
 {
-  "updated_at": "2026-12-15T12:03:00Z",
+  "updated_at": "2026-12-16T05:59:14Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "6525f5c2-6b12-4fb0-af64-941bb2a4770e",
+      "dedupe_key": "a9be43008a77598c6f7a6fed",
+      "title": "Hefty (WoW Forever) â Artist / Graphic Designer",
+      "summary": "GAMURS Group — About us GAMURS Group is a gaming and entertainment media company headquartered in Sydney, with offices in Austin and Belgrade. We run 16+ publications, including Pro Game Guides, Destructoid, Twinfinite…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Oceania",
+      "hub_url": "https://dtp-global.github.io/jobs/hefty-wow-forever-artist-graphic-designer-a9be4300.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "44d4a94a-625a-4af4-ad76-1416f84aa004",
+      "dedupe_key": "27207d4cece5db0d9d793c77",
+      "title": "Hefty (WoW Forever) â Content Creator",
+      "summary": "GAMURS Group — About us GAMURS Group is a gaming and entertainment media company headquartered in Sydney, with offices in Austin and Belgrade. We run 16+ publications, including Pro Game Guides, Destructoid, Twinfinite…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Oceania",
+      "hub_url": "https://dtp-global.github.io/jobs/hefty-wow-forever-content-creator-27207d4c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-content-creator-gamurs-group-1138981",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "f3bbec88-1924-455a-98e4-b9a42464c4eb",
+      "dedupe_key": "8b4d00aef17fdc9160056c64",
+      "title": "Account Manager",
+      "summary": "Valsoft Corporation — SDS is the leader in development software tailored to the housing industry, delivering market-leading solutions and consultancy services to optimise the development of both affordable and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/account-manager-8b4d00ae.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-manager-valsoft-corporation-1138980",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "975eaa07-a747-4438-b2fe-3f88fb4774fa",
+      "dedupe_key": "9c740d70f8d860dab5e952ff",
+      "title": "Implementation Consultant",
+      "summary": "Valsoft Corporation — Flexigrant is one of the specialist software businesses within a portfolio of Fluent Software Group, which is an operating group under Valsoft Corporation, an acquirer of specialist vertical-market…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/implementation-consultant-9c740d70.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-implementation-consultant-valsoft-corporation-1138979",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "a6886c90-aa4f-4d88-a5c9-b0404f3d49b6",
+      "dedupe_key": "1c767ecf75385bac215dbbb9",
+      "title": "SaaS Account Executive, North America",
+      "summary": "Machinio — The Position This role is open to candidates based in the Central or Eastern Time Zones. Applicants residing outside of these time zones will not be considered. The Account Executive role is a key driver of…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/saas-account-executive-north-america-1c767ecf.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-saas-account-executive-north-america-machinio-1138977",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "3ff6cdb2-bd1f-4316-92a8-0f79da5b6d29",
+      "dedupe_key": "a56e777d72a663ab920be28d",
+      "title": "Staff Product Designer, AI Agents",
+      "summary": "Oscilar — Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Latin America",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-product-designer-ai-agents-a56e777d.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "01e5eb91-ee44-4d72-8330-183c20a029bd",
+      "dedupe_key": "8e1eac264f9666945d849d7d",
+      "title": "Public Sector Partnerships - US",
+      "summary": "ElevenLabs — About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/public-sector-partnerships-us-8e1eac26.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-us-elevenlabs-1138975",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "3245b04d-86c2-4831-9e45-46f323e16b7b",
+      "dedupe_key": "6f0e575efbbda1e9cbcc3288",
+      "title": "Engineering - Internal AI Transformation",
+      "summary": "ElevenLabs — About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/engineering-internal-ai-transformation-6f0e575e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "2d4b000b-f49a-43f0-b40f-0eb4b2a8b519",
+      "dedupe_key": "4857267a7a5b619a1aba6096",
+      "title": "Safety Engineer (Backend Leaning)",
+      "summary": "ElevenLabs — About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/safety-engineer-backend-leaning-4857267a.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "944dc58a-9580-4c1a-95fd-602f6cb3eb51",
+      "dedupe_key": "7826a1bfbae0fb0d8d709879",
+      "title": "Content Marketing Manager",
+      "summary": "Salesloft — Title: Content Marketing Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY Revenue is complex, and clarity…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/content-marketing-manager-7826a1bf.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "d72d8559-7534-491d-8721-7d5422c27910",
+      "dedupe_key": "146710d631324db1232b7da1",
+      "title": "Splunk SOAR Engineer II",
+      "summary": "UV Cyber — Make a difference here. UltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/splunk-soar-engineer-ii-146710d6.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "f833cde3-e317-4ca9-a61e-fcd6d075427e",
+      "dedupe_key": "a6ca7bc71bf97a5f7e8a3d6b",
+      "title": "Accounting Specialist Philippines",
+      "summary": "Cloudbeds — What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Philippines",
+      "hub_url": "https://dtp-global.github.io/jobs/accounting-specialist-philippines-a6ca7bc7.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-accounting-specialist-philippines-cloudbeds-1138964",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "037d5139-9633-4817-80e8-fb35f8bd0085",
+      "dedupe_key": "d75121e41f1c411f00fbcf62",
+      "title": "Product Owner, Integrations",
+      "summary": "agiloft — As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/product-owner-integrations-d75121e4.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "f72e1f3c-819c-440d-92ab-523f6de6bf4d",
+      "dedupe_key": "cbd4d123652c99199f1b63d9",
+      "title": "SMB Onboarding Coach",
+      "summary": "Cloudbeds — What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Indonesia",
+      "hub_url": "https://dtp-global.github.io/jobs/smb-onboarding-coach-cbd4d123.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "c2090b4a-cbef-44ac-812f-1a536646b497",
+      "dedupe_key": "90837dfc73f4d5db287ec552",
+      "title": "Director of Marketing - Clinical Data",
+      "summary": "Veeva Systems — Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/director-of-marketing-clinical-data-90837dfc.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-of-marketing-clinical-data-veeva-systems-1138961",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "4916f9a4-6e5c-4161-b506-172f5da524d5",
+      "dedupe_key": "eeaf8ca7520b1e017b24eb4a",
+      "title": "Solutions Engineer",
+      "summary": "Backblaze External Website — Headquarters: United States URL: Solutions Engineer Backblaze (Nasdaq: BLZE) | Remote, US | AI and application storage Solutions Engineering | Reports to the Solutions Engineering Manager…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/solutions-engineer-eeaf8ca7.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/backblaze-external-website-solutions-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-16"
+    },
     {
       "id": "c5746e75-38ae-4a5f-bcf9-2ae4fd0400d2",
       "dedupe_key": "8132ec9effbac761decb8aee",
@@ -155,182 +331,6 @@
       "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-os-integration-3e3f33c6.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/mozilla-staff-software-engineer-os-integration?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-15"
-    },
-    {
-      "id": "0facc30b-e308-4a10-b2ec-83c612bb2535",
-      "dedupe_key": "5faaec7ad253d60e17b62110",
-      "title": "AI Factory Customer Engineer",
-      "summary": "Armada — Headquarters: Australia URL: About the Company Armada is the hyperscaler for the edge, delivering modular AI infrastructure from first deployment to AI factory with speed, scale and sovereignty. Named one of…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/ai-factory-customer-engineer-5faaec7a.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/armada-ai-factory-customer-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-15"
-    },
-    {
-      "id": "a5b48c06-d25e-44eb-b81a-9ec5408d3ce4",
-      "dedupe_key": "290557f4bca76b4657499d41",
-      "title": "Staff Backend Engineer, Unified Search and Query API",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-backend-engineer-unified-search-and-query-api-290557f4.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
-      "date_posted": "2026-12-14"
-    },
-    {
-      "id": "4a733a9b-c8ea-4b43-8cb7-14714d3ea0a0",
-      "dedupe_key": "c7257f43e214b7ff67d29aaa",
-      "title": "Associate Mainframe Systems Programmer - Network",
-      "summary": "Ensono — The Associate Mainframe Systems Programmer helps to plan, install, test, administer, maintain, updates and implement VTAM, TCPIP, FTP, SFTP, TLS, CA/Spool, LRS VPS/DRS, InfoPrint, JQP, XPTR, Connect : Direct…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/associate-mainframe-systems-programmer-network-c7257f43.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-mainframe-systems-programmer-network-ensono-1138906",
-      "date_posted": "2026-12-14"
-    },
-    {
-      "id": "da3fc6c6-8d09-4da9-a437-3d1d5025d7e8",
-      "dedupe_key": "4e8451be7ed06585bd3e72e1",
-      "title": "Senior Backend Engineer, GitLab Orbit",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-backend-engineer-gitlab-orbit-4e8451be.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905",
-      "date_posted": "2026-12-14"
-    },
-    {
-      "id": "9f3709f1-5795-4631-9143-03583ee213a4",
-      "dedupe_key": "0c31d97e2168a08f1ace35fd",
-      "title": "Senior IT Systems Engineer",
-      "summary": "Pantheon Systems, Inc — About Pantheon Pantheon brings together exceptional builders who take ownership, drive meaningful impact, and shape whatâs next for the web. We help professionals create, run, and evolve the…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-it-systems-engineer-0c31d97e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904",
-      "date_posted": "2026-12-14"
-    },
-    {
-      "id": "5f3a3837-579a-4db6-a322-4d249b7c1cc1",
-      "dedupe_key": "50722f00f4fb074745061dd7",
-      "title": "Technical Account Manager - Trackman Range",
-      "summary": "Trackman A/S — Are you passionate about technology, problem-solving, and building strong customer relationships? Join Trackman and help deliver an exceptional experience to golf facilities across the US. We are looking…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/technical-account-manager-trackman-range-50722f00.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901",
-      "date_posted": "2026-12-13"
-    },
-    {
-      "id": "9ec36ebe-4d14-44a4-a3a4-e1d4e03a2486",
-      "dedupe_key": "1ccf209372a71dde4fa7b399",
-      "title": "Greater Chicago Sales Representative",
-      "summary": "Trackman A/S — Interested in selling Trackman launch monitor and simulator solutions to private and commercial customers in the Chicago Suburbs? Are you passionate, competitive, and looking to grow in a team…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/greater-chicago-sales-representative-1ccf2093.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-greater-chicago-sales-representative-trackman-a-s-1138900",
-      "date_posted": "2026-12-13"
-    },
-    {
-      "id": "491b38f6-bb22-4d6c-8318-0f25445780dc",
-      "dedupe_key": "6d4086d096ea1315c1d9dc49",
-      "title": "Senior React Full-stack Developer",
-      "summary": "Lemon.io — Headquarters: New York, NY URL: Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-react-full-stack-developer-6d4086d0.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-13"
-    },
-    {
-      "id": "a31dad8a-a3ba-4974-8d9d-ab81204b3768",
-      "dedupe_key": "55c56f66c4840ef63c2f4406",
-      "title": "Field CTO, AI Factory",
-      "summary": "Armada — Headquarters: California, United States URL: About the Company Armada is the hyperscaler for the edge, delivering modular AI infrastructure from first deployment to AI factory with speed, scale and sovereignty…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/field-cto-ai-factory-55c56f66.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-13"
-    },
-    {
-      "id": "efdc2256-1ab5-4d70-b2c4-e14ede5151ab",
-      "dedupe_key": "a8e9dff4bd3af381202e3da8",
-      "title": "PLM Analyst",
-      "summary": "ChargePoint — Headquarters: India URL: About Us With electric vehicles expected to be nearly 30% of new vehicle sales by 2025 and more than 50% by 2040, electric mobility is becoming a reality. ChargePoint (NYSE: CHPT)…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/plm-analyst-a8e9dff4.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/chargepoint-plm-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-13"
-    },
-    {
-      "id": "fff01821-bd67-42e1-8dfd-109a10651f8a",
-      "dedupe_key": "f6022b9613baeb708baf57a4",
-      "title": "Senior Software Engineer, Query",
-      "summary": "CircleCI — Headquarters: Canada (Remote), United States (Remote), United Kingdom (Remote) Mexico City, Mexico - Hybrid About CircleCI Engineering CI/CD has been solved. Now it's being reinvented. AI agents don't just…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-query-f6022b96.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-13"
-    },
-    {
-      "id": "40e9c7a1-28a0-4795-8586-5c3bc06aabaa",
-      "dedupe_key": "41417927f3e1b5339fcfc9b8",
-      "title": "Solutions Architect",
-      "summary": "Checkr — Headquarters: Denver, Colorado, United States; Remote, United States About Checkr Checkr is building the data platform to power safe and fair decisions. Over 140,000 companies and millions of people rely on…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/solutions-architect-41417927.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/checkr-solutions-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "date_posted": "2026-12-13"
-    },
-    {
-      "id": "811b0a0e-55c8-4734-89a2-46152c1e1545",
-      "dedupe_key": "44917ac35d4783b22182ad27",
-      "title": "Principal Software Engineer, DevOps",
-      "summary": "Legion — Headquarters: Remote, United States Principal Software Engineer, DevOps Remote, United States ABOUT POSITION: Are you passionate about automation, DevOps, public cloud services, Kubernetes, and observability?…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-software-engineer-devops-44917ac3.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/legion-principal-software-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-13"
-    },
-    {
-      "id": "256ed832-5b65-4e21-81c3-f8aec811fbd3",
-      "dedupe_key": "6a1cf81ec2b406abd5f7c93f",
-      "title": "Staff Software Engineer - Query Planner & Reflections",
-      "summary": "Dremio — Headquarters: Portugal - Remote Be Part of Building the Future Dremio is the unified lakehouse platform for self-service analytics and AI, serving hundreds of global enterprises, including Maersk, Amazon…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-query-planner-reflections-6a1cf81e.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-13"
-    },
-    {
-      "id": "c95cad6c-f40c-4d41-b3f1-7f3feabf9155",
-      "dedupe_key": "83465b9e362b7bf7d50472f1",
-      "title": "Fraud Intelligence Analyst, AML",
-      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/fraud-intelligence-analyst-aml-83465b9e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898",
-      "date_posted": "2026-12-13"
-    },
-    {
-      "id": "699625af-72af-4ed3-a065-86958d90b0e7",
-      "dedupe_key": "4cea38bf91fb9f9d4e1ea62e",
-      "title": "Fraud Intelligence Analyst, Healthcare",
-      "summary": "SentiLink — SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/fraud-intelligence-analyst-healthcare-4cea38bf.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-healthcare-sentilink-1138899",
-      "date_posted": "2026-12-13"
     }
   ]
 }
