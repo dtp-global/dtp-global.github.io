@@ -110,16 +110,19 @@ jobs:
 
           for attempt in 1 2 3; do
             echo "Push attempt $attempt of 3..."
+            
+            # Ensure we pull/rebase before pushing to avoid fast-forward rejection
+            git fetch origin main
+            git pull --rebase origin main || true
+
             if git push origin HEAD:main; then
               echo "Pushed updates on attempt $attempt"
               exit 0
             fi
 
-            echo "Push rejected; fetching origin/main and rebasing..."
-            git fetch origin main
-
+            echo "Push rejected; rebasing over origin/main..."
             if ! git rebase origin/main; then
-              echo "Rebase conflicted (likely feed.xml); aborting rebase and syncing with origin/main..."
+              echo "Rebase conflicted; aborting rebase and resetting to origin/main..."
               git rebase --abort 2>/dev/null || true
               git reset --hard origin/main
               stage_outputs
