@@ -1153,22 +1153,13 @@
       }
     };
 
-    function buildPostSlug(title, postId) {
-      const clean = String(title || "news")
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, "-")
-        .replace(/^-+|-+$/g, "");
-      const shortId = String(postId || "")
-        .replace(/[^a-zA-Z0-9]/g, "")
-        .slice(0, 8) || "post";
-      return `${clean.slice(0, 60).replace(/-+$/g, "")}-${shortId}`;
-    }
-
     function getPostShareUrl(post, explicitUrl) {
       const safeExplicit = safeHttpsUrl(explicitUrl);
-      if (safeExplicit && safeExplicit !== `${SITE_BASE_URL}/`) return safeExplicit;
+      if (safeExplicit && safeExplicit !== `${SITE_BASE_URL}/` && !/\/posts\/[^/]+\.html$/i.test(safeExplicit)) {
+        return safeExplicit;
+      }
       if (post && post.id) {
-        return `${SITE_BASE_URL}/posts/${buildPostSlug(post.title, post.id)}.html`;
+        return `${SITE_BASE_URL}/?post=${encodeURIComponent(String(post.id))}`;
       }
       return `${SITE_BASE_URL}/`;
     }
