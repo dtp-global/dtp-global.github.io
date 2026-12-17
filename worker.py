@@ -6,10 +6,12 @@ import html
 import random
 import hashlib
 import urllib.parse
+from datetime import datetime, timezone, timedelta
+
 import requests
 import feedparser
 from requests_oauthlib import OAuth1
-from datetime import datetime, timezone, timedelta
+
 RSS_HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -18,6 +20,7 @@ RSS_HEADERS = {
     ),
     "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
 }
+
 
 def fetch_rss_entries(url: str, timeout: int = 10):
     try:
@@ -29,9 +32,15 @@ def fetch_rss_entries(url: str, timeout: int = 10):
         print(f"[WARN] Skipped RSS feed {url}: {exc}", flush=True)
         return []
 
+
 # 1. Environment Secrets & Inputs (from GitHub Actions)
 RAW_SUPABASE_URL = os.environ.get("SUPABASE_URL", "").strip()
-SUPABASE_KEY = os.environ.get("SUPABASE_KEY", "").strip()
+SUPABASE_KEY = (
+    os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "").strip()
+    or os.environ.get("SUPABASE_KEY", "").strip()
+    or os.environ.get("SUPABASE_ANON_KEY", "").strip()
+)
+SUPABASE_TABLE = os.environ.get("SUPABASE_NEWS_TABLE", "").strip()
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHANNEL_ID = os.environ.get("TELEGRAM_CHANNEL_ID", "").strip()
 FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "").strip()
@@ -44,28 +53,47 @@ X_ACCESS_TOKEN = os.environ.get("X_ACCESS_TOKEN", "").strip()
 X_ACCESS_SECRET = os.environ.get("X_ACCESS_SECRET", "").strip()
 SOCIAL_WEBHOOK_URL = os.environ.get("SOCIAL_WEBHOOK_URL", "").strip()
 BOOKMAKER_NAME = os.environ.get("BOOKMAKER_NAME", "DTP Global").strip() or "DTP Global"
-SMART_SLIP_JSON_PATH = os.environ.get("SMART_SLIP_JSON_PATH", "data/smart_combo_slip.json").strip() or "data/smart_combo_slip.json"
+SMART_SLIP_JSON_PATH = (
+    os.environ.get("SMART_SLIP_JSON_PATH", "data/smart_combo_slip.json").strip()
+    or "data/smart_combo_slip.json"
+)
 
 # Optional VAPID keys for Web Push alerts (e.g. pywebpush if installed)
 VAPID_PRIVATE_KEY = os.environ.get("VAPID_PRIVATE_KEY", "").strip()
-VAPID_CLAIMS_EMAIL = os.environ.get("VAPID_CLAIMS_EMAIL", "mailto:admin@dtp-global.github.io").strip()
+VAPID_CLAIMS_EMAIL = (
+    os.environ.get("VAPID_CLAIMS_EMAIL", "mailto:admin@dtp-global.github.io").strip()
+)
 
 # Temu Marketplace Automation Config (supports either TEMU_CATALOG_CSV_URL or TEMU_SHEET_CSV_URL)
 TEMU_SHEET_CSV_URL = (
     os.environ.get("TEMU_CATALOG_CSV_URL", "").strip()
     or os.environ.get("TEMU_SHEET_CSV_URL", "").strip()
 )
-TEMU_MASTER_JSON_PATH = os.environ.get("TEMU_MASTER_JSON_PATH", "data/temu_master_catalog.json").strip() or "data/temu_master_catalog.json"
-TEMU_PRODUCTS_JSON_PATH = os.environ.get("TEMU_PRODUCTS_JSON_PATH", "data/temu_products.json").strip() or "data/temu_products.json"
+TEMU_MASTER_JSON_PATH = (
+    os.environ.get("TEMU_MASTER_JSON_PATH", "data/temu_master_catalog.json").strip()
+    or "data/temu_master_catalog.json"
+)
+TEMU_PRODUCTS_JSON_PATH = (
+    os.environ.get("TEMU_PRODUCTS_JSON_PATH", "data/temu_products.json").strip()
+    or "data/temu_products.json"
+)
 TEMU_PROMO_CODE = os.environ.get("TEMU_PROMO_CODE", "alf241562").strip() or "alf241562"
-TEMU_DEFAULT_LINK = os.environ.get("TEMU_DEFAULT_LINK", "https://temu.to/k/earc11ebo1j").strip() or "https://temu.to/k/earc11ebo1j"
-TEMU_TG_STATE_PATH = os.environ.get("TEMU_TG_STATE_PATH", "data/.last_temu_tg_post.txt").strip() or "data/.last_temu_tg_post.txt"
+TEMU_DEFAULT_LINK = (
+    os.environ.get("TEMU_DEFAULT_LINK", "https://temu.to/k/earc11ebo1j").strip()
+    or "https://temu.to/k/earc11ebo1j"
+)
+TEMU_TG_STATE_PATH = (
+    os.environ.get("TEMU_TG_STATE_PATH", "data/.last_temu_tg_post.txt").strip()
+    or "data/.last_temu_tg_post.txt"
+)
 try:
     TEMU_ROTATE_LIMIT = max(1, int(os.environ.get("TEMU_ROTATE_LIMIT", "8").strip()))
 except Exception:
     TEMU_ROTATE_LIMIT = 8
 try:
-    TEMU_TG_DEAL_INTERVAL_HOURS = max(0, int(os.environ.get("TEMU_TG_DEAL_INTERVAL_HOURS", "24").strip()))
+    TEMU_TG_DEAL_INTERVAL_HOURS = max(
+        0, int(os.environ.get("TEMU_TG_DEAL_INTERVAL_HOURS", "24").strip())
+    )
 except Exception:
     TEMU_TG_DEAL_INTERVAL_HOURS = 24
 
@@ -85,7 +113,9 @@ SUPABASE_URL = normalize_supabase_url(RAW_SUPABASE_URL)
 
 WAT_TZ = timezone(timedelta(hours=1))
 
-SITE_BASE_URL = os.environ.get("SITE_BASE_URL", "https://dtp-global.github.io").strip().rstrip("/")
+SITE_BASE_URL = (
+    os.environ.get("SITE_BASE_URL", "https://dtp-global.github.io").strip().rstrip("/")
+)
 SITE_URL = f"{SITE_BASE_URL}/"
 JOBS_URL = f"{SITE_BASE_URL}/jobs.html"
 
@@ -147,33 +177,203 @@ SOCCER_LEAGUES = [
     ("por.1", "Primeira Liga"),
 ]
 
+
+def clean_text(raw: str, max_len: int = 320) -> str:
+    if not raw:
+        return ""
+    no_tags = re.sub(r"<[^>]+>", " ", str(raw))
+    unescaped = html.unescape(no_tags)
+    collapsed = re.sub(r"\s+", " ", unescaped).strip()
+    if len(collapsed) > max_len:
+        return collapsed[: max_len - 3].rstrip() + "..."
+    return collapsed
+
+
+def extract_image_url(entry) -> str:
+    for attr in ("media_content", "media_thumbnail"):
+        items = getattr(entry, attr, None) or []
+        if isinstance(items, list) and items:
+            url = items[0].get("url") if isinstance(items[0], dict) else getattr(items[0], "url", "")
+            if url and str(url).startswith(("http://", "https://")):
+                return str(url).strip()
+    links = getattr(entry, "links", None) or []
+    for lnk in links:
+        href = lnk.get("href", "") if isinstance(lnk, dict) else getattr(lnk, "href", "")
+        rel = lnk.get("rel", "") if isinstance(lnk, dict) else getattr(lnk, "rel", "")
+        mime = (lnk.get("type", "") if isinstance(lnk, dict) else getattr(lnk, "type", "")).lower()
+        if href and ("image" in mime or rel == "enclosure") and str(href).startswith(("http://", "https://")):
+            return str(href).strip()
+    blob = f"{getattr(entry, 'summary', '')} {getattr(entry, 'description', '')}"
+    match = re.search(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', blob, flags=re.IGNORECASE)
+    if match:
+        return match.group(1).strip()
+    return ""
+
+
+def parse_published_iso(entry) -> str:
+    for key in ("published_parsed", "updated_parsed"):
+        parsed_dt = getattr(entry, key, None)
+        if parsed_dt:
+            try:
+                dt = datetime(*parsed_dt[:6], tzinfo=timezone.utc).astimezone(WAT_TZ)
+                return dt.isoformat()
+            except Exception:
+                pass
+    return datetime.now(WAT_TZ).isoformat()
+
+
+def normalize_entry(entry) -> dict:
+    title = clean_text(getattr(entry, "title", ""), max_len=200)
+    link = (getattr(entry, "link", "") or "").strip()
+    summary = clean_text(
+        getattr(entry, "summary", "") or getattr(entry, "description", ""),
+        max_len=360,
+    )
+    source = entry.get("_source", "DTP Global")
+    lane = entry.get("_lane", "trending")
+    region = entry.get("_region", "GLOBAL")
+    image_url = extract_image_url(entry)
+    published_at = parse_published_iso(entry)
+
+    digest_basis = f"{link or title}|{source}|{region}"
+    article_id = hashlib.sha256(digest_basis.encode("utf-8")).hexdigest()[:16]
+
+    return {
+        "id": article_id,
+        "title": title,
+        "summary": summary,
+        "url": link,
+        "image_url": image_url,
+        "source": source,
+        "lane": lane,
+        "region": region,
+        "published_at": published_at,
+    }
+
+
 def get_all_rss_articles():
     all_articles = []
+    seen_ids = set()
     for f in FEEDS:
         entries = fetch_rss_entries(f["url"], timeout=10)
         for e in entries:
             e["_source"] = f["source"]
             e["_lane"] = f["lane"]
             e["_region"] = f["region"]
-            all_articles.append(e)
+            item = normalize_entry(e)
+            if not item["title"] or item["id"] in seen_ids:
+                continue
+            seen_ids.add(item["id"])
+            all_articles.append(item)
+    all_articles.sort(key=lambda x: x["published_at"], reverse=True)
     return all_articles
+
+
+def save_static_feeds(articles: list):
+    os.makedirs("data", exist_ok=True)
+    payload = {
+        "updated_at": datetime.now(WAT_TZ).isoformat(),
+        "bookmaker": BOOKMAKER_NAME,
+        "count": len(articles),
+        "articles": articles[:250],
+    }
+    for filename in ("data/articles.json", "data/news.json", "data/feed.json"):
+        with open(filename, "w", encoding="utf-8") as fh:
+            json.dump(payload, fh, ensure_ascii=False, indent=2)
+    print(f"[INFO] Wrote {len(payload['articles'])} articles to data/articles.json, news.json, and feed.json.", flush=True)
+
+
+def push_to_supabase(articles: list) -> int:
+    if not SUPABASE_URL or not SUPABASE_KEY:
+        print("[WARN] SUPABASE_URL or SUPABASE_KEY missing; skipping Supabase upsert.", flush=True)
+        return 0
+
+    headers = {
+        "apikey": SUPABASE_KEY,
+        "Authorization": f"Bearer {SUPABASE_KEY}",
+        "Content-Type": "application/json",
+        "Prefer": "resolution=merge-duplicates,return=minimal",
+    }
+
+    candidate_tables = [SUPABASE_TABLE] if SUPABASE_TABLE else [
+        "articles",
+        "news",
+        "news_articles",
+        "feed_items",
+        "posts",
+    ]
+    candidate_tables = [t for t in candidate_tables if t]
+
+    batch = articles[:120]
+    for table in candidate_tables:
+        endpoint = f"{SUPABASE_URL}/rest/v1/{table}?on_conflict=id"
+        try:
+            resp = requests.post(endpoint, headers=headers, json=batch, timeout=15)
+            if resp.status_code in (200, 201, 204):
+                print(f"[INFO] Upserted {len(batch)} articles into Supabase table '{table}'.", flush=True)
+                return len(batch)
+            print(f"[WARN] Supabase upsert to '{table}' returned HTTP {resp.status_code}: {resp.text[:200]}", flush=True)
+        except Exception as exc:
+            print(f"[WARN] Supabase request error for '{table}': {exc}", flush=True)
+
+    return 0
+
+
+def post_telegram_top_headline(articles: list):
+    if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHANNEL_ID or not articles:
+        return
+    top = articles[0]
+    msg = (
+        f"*{html.escape(top['title'])}*\n"
+        f"_{html.escape(top['source'])} • {html.escape(top['region'])}_\n"
+        f"{html.escape(top['url'])}"
+    )
+    url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
+    try:
+        resp = requests.post(
+            url,
+            json={
+                "chat_id": TELEGRAM_CHANNEL_ID,
+                "text": msg,
+                "parse_mode": "Markdown",
+                "disable_web_page_preview": False,
+            },
+            timeout=10,
+        )
+        if resp.status_code == 200:
+            print("[INFO] Sent latest top headline to Telegram.", flush=True)
+    except Exception as exc:
+        print(f"[WARN] Telegram send skipped: {exc}", flush=True)
+
 
 def main():
     print(f"[{datetime.now(WAT_TZ)}] Starting DTP Global Worker execution (Bookmaker: {BOOKMAKER_NAME})...", flush=True)
     articles = get_all_rss_articles()
-    print(f"[{datetime.now(WAT_TZ)}] Successfully fetched {len(articles)} total articles across {len(FEEDS)} feeds using fetch_rss_entries.", flush=True)
-    
+    print(
+        f"[{datetime.now(WAT_TZ)}] Fetched {len(articles)} unique articles across {len(FEEDS)} feeds.",
+        flush=True,
+    )
+
+    save_static_feeds(articles)
+    pushed_count = push_to_supabase(articles)
+    post_telegram_top_headline(articles)
+
     os.makedirs("data", exist_ok=True)
     summary_path = "data/worker_summary.json"
     summary_data = {
         "timestamp": datetime.now(WAT_TZ).isoformat(),
         "bookmaker": BOOKMAKER_NAME,
         "articles_fetched": len(articles),
-        "feeds_processed": len(FEEDS)
+        "supabase_upserted": pushed_count,
+        "feeds_processed": len(FEEDS),
     }
     with open(summary_path, "w", encoding="utf-8") as sf:
         json.dump(summary_data, sf, indent=2)
-    print(f"[{datetime.now(WAT_TZ)}] Worker run completed successfully. Summary saved to {summary_path}.", flush=True)
+    print(
+        f"[{datetime.now(WAT_TZ)}] Worker run completed successfully. Summary saved to {summary_path}.",
+        flush=True,
+    )
+
 
 if __name__ == "__main__":
     main()
