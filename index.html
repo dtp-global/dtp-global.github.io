@@ -1131,6 +1131,12 @@
       return escapeHtml(str).replace(/'/g, "&#39;");
     }
 
+    function cleanHeadlineText(raw) {
+      return String(raw || "DTP Global Breaking Update")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
     function cleanEditorialSummary(raw) {
       return String(raw || "")
         .replace(/\s*Read More:\s*https?:\/\/\S+/gi, "")
@@ -1180,6 +1186,36 @@
         return `${SITE_BASE_URL}/?post=${encodeURIComponent(String(post.id))}`;
       }
       return `${SITE_BASE_URL}/`;
+    }
+
+    async function copyTextWithFallback(textToCopy, toastMessage) {
+      try {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+          await navigator.clipboard.writeText(textToCopy);
+          showToast(toastMessage || "Link copied to share!");
+          return true;
+        }
+      } catch {}
+
+      try {
+        const tempInput = document.createElement("textarea");
+        tempInput.value = textToCopy;
+        tempInput.setAttribute("readonly", "");
+        tempInput.style.position = "fixed";
+        tempInput.style.opacity = "0";
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        tempInput.setSelectionRange(0, tempInput.value.length);
+        const copied = document.execCommand("copy");
+        document.body.removeChild(tempInput);
+        if (copied) {
+          showToast(toastMessage || "Link copied to share!");
+          return true;
+        }
+      } catch {}
+
+      window.prompt("Copy this link to share:", textToCopy);
+      return false;
     }
 
     window.resetFiltersToAllUs = function() {
@@ -1291,12 +1327,7 @@
         }
       }
 
-      try {
-        await navigator.clipboard.writeText(`${shareData.text}\n${shareUrl}`);
-        showToast("Site link copied!");
-      } catch {
-        alert(`${shareData.text}\n${shareUrl}`);
-      }
+      await copyTextWithFallback(`${shareData.text}\n${shareUrl}`, "Site link copied!");
     }
 
     const topBarShareBtn = document.getElementById("topBarShareBtn");
@@ -1424,9 +1455,9 @@
     };
 
     window.sharePost = async function(btn, title, url, postId) {
-      const cleanTitle = String(title || "DTP Global Breaking Update").trim();
-      const postObj = allPosts.find((p) => String(p.id) === String(postId)) || { id: postId, title: cleanTitle };
-      const shareUrl = getPostShareUrl(postObj, url);
+      const postObj = allPosts.find((p) => String(p.id) === String(postId)) || null;
+      const cleanTitle = cleanHeadlineText((postObj && postObj.title) || title);
+      const shareUrl = getPostShareUrl(postObj || { id: postId }, url);
       const shareText = `${cleanTitle} — via DTP Global`;
 
       trackEvent("share_story_click", { region: activeRegion, post_id: String(postId || "") });
@@ -1441,14 +1472,11 @@
       }
 
       const fallbackText = `${cleanTitle}\n${shareUrl}`;
-      try {
-        await navigator.clipboard.writeText(fallbackText);
-        showToast("Story link copied to share!");
+      const copied = await copyTextWithFallback(fallbackText, "Story link copied to share!");
+      if (copied && btn) {
         const old = btn.innerHTML;
         btn.textContent = "✓ Copied";
         setTimeout(() => { btn.innerHTML = old; }, 1400);
-      } catch {
-        alert(fallbackText);
       }
     };
 
@@ -1559,7 +1587,6 @@
       const replyTarget = replyTargetByPost[post.id];
       const sourceOrAuthor = (post.source_name || post.author_name || "DTP Global").trim();
       const initials = sourceOrAuthor.replace(/[^a-zA-Z0-9]/g, "").slice(0, 2).toUpperCase() || "DG";
-      const shareUrl = getPostShareUrl(post);
       const isPromo = Boolean(post.is_sponsored || post.is_pinned);
       const isFocused = Boolean(focusedPostId && String(post.id) === String(focusedPostId));
       const normRegion = normalizeRegionCode(post.region);
@@ -1672,7 +1699,7 @@
               </button>
             </div>
             <div class="post-actions-cta">
-              <button type="button" class="action-btn share-card-btn" onclick="sharePost(this, '${escapeJs(post.title)}', '${escapeJs(shareUrl)}', '${escapeJs(post.id)}')">
+              <button type="button" class="action-btn share-card-btn" data-share-post-id="${escapeHtml(post.id)}">
                 📤 Share
               </button>
               ${readLinkHtml}
@@ -1693,6 +1720,19 @@
           </div>
         </article>
       `;
+    }
+
+    const timelineEl = document.getElementById("timeline");
+    if (timelineEl) {
+      timelineEl.addEventListener("click", (e) => {
+        const shareBtn = e.target.closest("[data-share-post-id]");
+        if (!shareBtn) return;
+        const postId = shareBtn.getAttribute("data-share-post-id");
+        const postObj = allPosts.find((p) => String(p.id) === String(postId)) || null;
+        const title = postObj ? postObj.title : "DTP Global Breaking Update";
+        const shareUrl = getPostShareUrl(postObj || { id: postId });
+        window.sharePost(shareBtn, title, shareUrl, postId);
+      });
     }
 
     function sortBySelectedRegion(posts, regionCode, minLocalCount = 3) {
