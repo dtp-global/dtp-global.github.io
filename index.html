@@ -1002,11 +1002,11 @@
     };
 
     const TOPIC_KEYWORDS = {
-      tech_ai: ["ai", "artificial intelligence", "tech", "apple", "google", "openai", "chip", "cyber", "software", "app", "meta", "microsoft", "verge", "techcrunch"],
-      markets: ["market", "stock", "wall street", "fed", "economy", "inflation", "dollar", "billion", "million", "trade", "business", "oil", "tanker", "business insider", "cnbc"],
-      politics: ["us", "u.s.", "washington", "white house", "congress", "senate", "supreme court", "trump", "biden", "election", "court", "law", "justice", "pbs", "abc news"],
-      world: ["global", "world", "europe", "uk", "britain", "russia", "ukraine", "middle east", "israel", "iran", "china", "africa", "nigeria"],
-      football: ["football", "soccer", "premier league", "champions league", "la liga", "serie a", "bundesliga", "cup", "match", "league", "transfer"]
+      tech_ai: ["ai", "artificial intelligence", "tech", "technology", "apple", "google", "openai", "nvidia", "chip", "chips", "cyber", "software", "app", "meta", "microsoft", "robot", "robotics"],
+      markets: ["market", "markets", "stock", "stocks", "wall street", "fed", "federal reserve", "economy", "economic", "inflation", "dollar", "billion", "million", "trade", "tariff", "tariffs", "oil", "treasury", "earnings", "gdp"],
+      politics: ["us", "u.s.", "washington", "white house", "congress", "senate", "house", "supreme court", "trump", "biden", "election", "court", "law", "justice", "bill", "veto", "indicted", "capitol"],
+      world: ["global", "world", "europe", "uk", "britain", "russia", "ukraine", "middle east", "israel", "iran", "china", "africa", "nigeria", "un", "diplomacy"],
+      football: ["football", "soccer", "premier league", "champions league", "la liga", "serie a", "bundesliga", "cup", "match", "league", "transfer", "goal", "fifa", "uefa"]
     };
 
     const logoEl = document.getElementById("brandLogoImg");
@@ -1469,11 +1469,12 @@
     }
 
     function matchesTopicAndSearch(post) {
-      const haystack = `${post.title || ""} ${post.summary || ""} ${post.source_name || ""} ${post.region || ""} ${post.feed_lane || ""}`.toLowerCase();
+      const haystack = `${post.title || ""} ${post.summary || ""}`.toLowerCase();
 
       if (searchQuery) {
+        const fullHaystack = `${haystack} ${post.source_name || ""} ${post.region || ""} ${post.feed_lane || ""}`.toLowerCase();
         const terms = searchQuery.toLowerCase().split(/\s+/).filter(Boolean);
-        if (!terms.every((t) => haystack.includes(t))) return false;
+        if (!terms.every((t) => fullHaystack.includes(t))) return false;
       }
 
       if (activeTopic !== "all") {
@@ -1627,6 +1628,7 @@
     function sortBySelectedRegion(posts, regionCode, minLocalCount = 3) {
       if (!regionCode || regionCode === "ALL") return posts;
       const local = posts.filter((p) => (p.region || "GLOBAL") === regionCode);
+      if (regionCode === "US") return local;
       if (local.length >= minLocalCount) return local;
       const localIds = new Set(local.map((p) => p.id));
       const others = posts.filter((p) => !localIds.has(p.id));
@@ -1658,7 +1660,9 @@
       if (!filtered.length) {
         const emptyMsg = savedOnly
           ? "No saved stories match this filter yet."
-          : "No stories match this filter yet.";
+          : (activeRegion === "US"
+              ? "No US stories match this filter right now. Try 'All Topics' or 'All' regions."
+              : "No stories match this filter yet.");
         timeline.innerHTML = `<div class="status-box">${escapeHtml(emptyMsg)}</div>`;
         return;
       }
