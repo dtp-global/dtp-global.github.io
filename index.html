@@ -886,7 +886,7 @@
         form.addEventListener("submit", async (e) => {
           e.preventDefault();
           const email = emailEl.value.trim().toLowerCase();
-          const region = regionEl ? regionEl.value : "Nigeria";
+          const region = regionEl ? regionEl.value : "All";
 
           const emailPattern = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
           if (!emailPattern.test(email)) {
@@ -1043,6 +1043,19 @@
       IL: "🇮🇱 Israel",
       AU: "🇦🇺 Australia",
       GLOBAL: "🌍 Global"
+    };
+
+    const REGION_TO_BREVO = {
+      NG: "Nigeria",
+      UK: "UK",
+      US: "US",
+      RU: "Russia",
+      IR: "Iran",
+      IL: "Israel",
+      EU: "All",
+      AU: "All",
+      GLOBAL: "All",
+      ALL: "All"
     };
 
     const REGION_FALLBACK_IMG = {
@@ -1690,6 +1703,10 @@
       document.querySelectorAll("#regionBar .region-pill").forEach((pill) => {
         pill.classList.toggle("active", pill.dataset.region === activeRegion);
       });
+      const subRegionEl = document.getElementById("dtpSubRegion");
+      if (subRegionEl && REGION_TO_BREVO[activeRegion]) {
+        subRegionEl.value = REGION_TO_BREVO[activeRegion];
+      }
     }
 
     async function loadFeed() {
