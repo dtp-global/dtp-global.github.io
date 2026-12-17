@@ -1179,11 +1179,12 @@
 
     function getPostShareUrl(post, explicitUrl) {
       const safeExplicit = safeHttpsUrl(explicitUrl);
-      if (safeExplicit && safeExplicit.includes("?post=")) {
+      if (safeExplicit && (safeExplicit.includes("/s/") || safeExplicit.includes("?post="))) {
         return safeExplicit;
       }
       if (post && post.id) {
-        return `${SITE_BASE_URL}/?post=${encodeURIComponent(String(post.id))}`;
+        const safeId = String(post.id).trim().replace(/[^A-Za-z0-9._-]/g, "_");
+        return `${SITE_BASE_URL}/s/${encodeURIComponent(safeId)}.html`;
       }
       return `${SITE_BASE_URL}/`;
     }
