@@ -45,7 +45,8 @@ jobs:
 
       - name: Install Dependencies
         run: |
-          pip install --upgrade pip
+          set -e
+          python -m pip install --upgrade pip
           pip install -r requirements.txt
 
       - name: Run DTP Global Worker
@@ -79,11 +80,12 @@ jobs:
           FORCE_PROMO_INPUT: ${{ inputs.force_promo_banner }}
           FORCE_PROMO_SECRET: ${{ secrets.FORCE_PROMO_BANNER }}
         run: |
+          set -e
           BOOKMAKER_NAME="${BOOKMAKER_INPUT:-${BOOKMAKER_SECRET:-DTP Global}}"
           DAILY_BOOKING_CODE="${BOOKING_CODE_INPUT:-$BOOKING_CODE_SECRET}"
           FORCE_PROMO_BANNER="${FORCE_PROMO_INPUT:-$FORCE_PROMO_SECRET}"
           export BOOKMAKER_NAME DAILY_BOOKING_CODE FORCE_PROMO_BANNER
-          python worker.py
+          python -u worker.py
 
       - name: Commit & Push Updated AI Discovery, Marketplace & Slip Files
         run: |
@@ -110,7 +112,7 @@ jobs:
 
           for attempt in 1 2 3; do
             echo "Push attempt $attempt of 3..."
-            
+
             # Ensure we pull/rebase before pushing to avoid fast-forward rejection
             git fetch origin main
             git pull --rebase origin main || true
