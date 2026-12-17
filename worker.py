@@ -25,6 +25,54 @@ RSS_HEADERS = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 
+SOCCER_KEYWORDS = (
+    "football",
+    "soccer",
+    "premier league",
+    "champions league",
+    "europa league",
+    "la liga",
+    "serie a",
+    "bundesliga",
+    "ligue 1",
+    "mls",
+    "world cup",
+    "transfer",
+    "goal",
+    "striker",
+    "midfielder",
+    "goalkeeper",
+    "manager",
+    "fc ",
+    " arsenal",
+    "chelsea",
+    "liverpool",
+    "manchester",
+    "real madrid",
+    "barcelona",
+    "juventus",
+    "bayern",
+    "psg",
+    "super eagles",
+)
+
+NON_SOCCER_SPORTS_KEYWORDS = (
+    "darts",
+    "snooker",
+    "golf",
+    "tennis",
+    "cricket",
+    "rugby",
+    "boxing",
+    "ufc",
+    "formula 1",
+    "f1",
+    "nba",
+    "nfl",
+    "mlb",
+    "nhl",
+)
+
 
 def fetch_rss_entries(url: str, timeout: int = 10):
     try:
@@ -132,6 +180,9 @@ FEEDS = [
     # United States (US)
     {"url": "https://feeds.npr.org/1001/rss.xml", "source": "NPR News", "lane": "trending", "region": "US"},
     {"url": "https://www.cbsnews.com/latest/rss/main", "source": "CBS News", "lane": "breaking", "region": "US"},
+    {"url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "source": "CNBC US", "lane": "trending", "region": "US"},
+    {"url": "https://www.pbs.org/newshour/feeds/rss/headlines", "source": "PBS NewsHour", "lane": "breaking", "region": "US"},
+    {"url": "https://abcnews.go.com/abcnews/topstories", "source": "ABC News US", "lane": "breaking", "region": "US"},
 
     # United Kingdom (UK)
     {"url": "https://feeds.bbci.co.uk/news/uk/rss.xml", "source": "BBC News UK", "lane": "trending", "region": "UK"},
@@ -193,6 +244,19 @@ def clean_text(raw: str, max_len: int = 320) -> str:
     return collapsed
 
 
+def resolve_lane(default_lane: str, title: str, summary: str, link: str) -> str:
+    if default_lane != "football":
+        return default_lane
+    haystack = f" {title} {summary} {link} ".lower()
+    if any(kw in haystack for kw in NON_SOCCER_SPORTS_KEYWORDS) and not any(
+        kw in haystack for kw in ("soccer", "premier league", "champions league", "la liga", "serie a", "bundesliga", "ligue 1", "mls")
+    ):
+        return "trending"
+    if "/sport/football/" in haystack or "/football/" in haystack or any(kw in haystack for kw in SOCCER_KEYWORDS):
+        return "football"
+    return "trending"
+
+
 def extract_image_url(entry) -> str:
     for attr in ("media_content", "media_thumbnail"):
         items = getattr(entry, attr, None) or []
@@ -236,7 +300,7 @@ def normalize_entry(entry) -> dict:
     )
     summary = clean_text(raw_summary, max_len=240) or title
     source = entry.get("_source", "DTP Global")
-    lane = entry.get("_lane", "trending")
+    lane = resolve_lane(entry.get("_lane", "trending"), title, summary, link)
     region = entry.get("_region", "GLOBAL")
     image_url = extract_image_url(entry)
     published_at = parse_published_iso(entry)
