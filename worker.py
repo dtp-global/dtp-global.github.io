@@ -73,6 +73,16 @@ NON_SOCCER_SPORTS_KEYWORDS = (
     "nhl",
 )
 
+JUNK_IMAGE_PATTERN = re.compile(
+    r"(logo|favicon|sprite|icon|avatar|badge|blank|spacer|pixel|1x1|placeholder|default[-_]?thumb|watermark)",
+    re.IGNORECASE,
+)
+
+HOTLINK_OR_HTTP_PATTERN = re.compile(
+    r"(^http://|\.ir/|tehrantimes\.com|mehrnews\.com|rt\.com|presstv\.ir)",
+    re.IGNORECASE,
+)
+
 
 def fetch_rss_entries(url: str, timeout: int = 10):
     try:
@@ -170,6 +180,7 @@ SITE_BASE_URL = (
 )
 SITE_URL = f"{SITE_BASE_URL}/"
 JOBS_URL = f"{SITE_BASE_URL}/jobs.html"
+SHARE_PAGES_DIR = "s"
 
 # 2. Direct Publisher RSS Feeds (every feed carries real per-article photos)
 FEEDS = [
@@ -257,24 +268,48 @@ def resolve_lane(default_lane: str, title: str, summary: str, link: str) -> str:
     return "trending"
 
 
+def is_clean_article_image_url(url: str) -> bool:
+    u = (url or "").strip()
+    if not u.startswith(("http://", "https://")):
+        return False
+    if u.endswith("/logo.jpg"):
+        return False
+    if JUNK_IMAGE_PATTERN.search(u):
+        return False
+    return True
+
+
+def sanitize_share_image_url(raw_url: str, width: int = 1200) -> str:
+    """Return a clean, social-crawler-friendly HTTPS image URL, falling back to site logo."""
+    default_img = f"{SITE_BASE_URL}/logo.jpg"
+    if not is_clean_article_image_url(raw_url):
+        return default_img
+    clean = raw_url.strip()
+    if HOTLINK_OR_HTTP_PATTERN.search(clean):
+        stripped = re.sub(r"^https?://", "", clean, flags=re.IGNORECASE)
+        return f"https://wsrv.nl/?url={urllib.parse.quote(stripped, safe='')}&w={width}&output=jpg"
+    return re.sub(r"^http://", "https://", clean, flags=re.IGNORECASE)
+
+
 def extract_image_url(entry) -> str:
     for attr in ("media_content", "media_thumbnail"):
         items = getattr(entry, attr, None) or []
         if isinstance(items, list) and items:
             url = items[0].get("url") if isinstance(items[0], dict) else getattr(items[0], "url", "")
-            if url and str(url).startswith(("http://", "https://")):
+            if url and is_clean_article_image_url(str(url)):
                 return str(url).strip()
     links = getattr(entry, "links", None) or []
     for lnk in links:
         href = lnk.get("href", "") if isinstance(lnk, dict) else getattr(lnk, "href", "")
         rel = lnk.get("rel", "") if isinstance(lnk, dict) else getattr(lnk, "rel", "")
         mime = (lnk.get("type", "") if isinstance(lnk, dict) else getattr(lnk, "type", "")).lower()
-        if href and ("image" in mime or rel == "enclosure") and str(href).startswith(("http://", "https://")):
+        if href and ("image" in mime or rel == "enclosure") and is_clean_article_image_url(str(href)):
             return str(href).strip()
     blob = f"{getattr(entry, 'summary', '')} {getattr(entry, 'description', '')}"
-    match = re.search(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', blob, flags=re.IGNORECASE)
-    if match:
-        return match.group(1).strip()
+    for match in re.finditer(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', blob, flags=re.IGNORECASE):
+        candidate = match.group(1).strip()
+        if is_clean_article_image_url(candidate):
+            return candidate
     return ""
 
 
@@ -301,7 +336,9 @@ def normalize_entry(entry) -> dict:
     summary = clean_text(raw_summary, max_len=240) or title
     source = entry.get("_source", "DTP Global")
     lane = resolve_lane(entry.get("_lane", "trending"), title, summary, link)
-    region = entry.get("_region", "GLOBAL")
+    region = (entry.get("_region", "GLOBAL") or "GLOBAL").upper()
+    if region in ("USA", "U.S.", "UNITED STATES"):
+        region = "US"
     image_url = extract_image_url(entry)
     published_at = parse_published_iso(entry)
 
@@ -311,6 +348,7 @@ def normalize_entry(entry) -> dict:
         f"{digest_hex[0:8]}-{digest_hex[8:12]}-{digest_hex[12:16]}-"
         f"{digest_hex[16:20]}-{digest_hex[20:32]}"
     )
+    share_url = f"{SITE_BASE_URL}/{SHARE_PAGES_DIR}/{article_id}.html"
 
     return {
         "id": article_id,
@@ -319,6 +357,7 @@ def normalize_entry(entry) -> dict:
         "summary": summary,
         "source_name": source,
         "source_url": link,
+        "share_url": share_url,
         "media_url": image_url,
         "media_type": "image" if image_url else "none",
         "feed_lane": lane,
@@ -350,6 +389,72 @@ def get_all_rss_articles():
             all_articles.append(item)
     all_articles.sort(key=lambda x: x["published_at"], reverse=True)
     return all_articles
+
+
+def generate_share_pages(articles: list, max_pages: int = 120) -> int:
+    """Write static HTML share pages under /s/<id>.html with per-story Open Graph tags."""
+    os.makedirs(SHARE_PAGES_DIR, exist_ok=True)
+    written = 0
+
+    for item in articles[:max_pages]:
+        art_id = re.sub(r"[^a-zA-Z0-9_-]", "", str(item.get("id") or ""))
+        if not art_id:
+            continue
+
+        title_plain = clean_text(item.get("title") or "DTP Global Story", max_len=120)
+        desc_plain = clean_text(item.get("summary") or title_plain, max_len=180)
+        raw_img = item.get("media_url") or item.get("image_url") or ""
+        og_img = sanitize_share_image_url(raw_img, width=1200)
+
+        target_app_url = f"{SITE_BASE_URL}/?post={urllib.parse.quote(art_id)}"
+        page_url = f"{SITE_BASE_URL}/{SHARE_PAGES_DIR}/{art_id}.html"
+
+        title_attr = html.escape(title_plain, quote=True)
+        desc_attr = html.escape(desc_plain, quote=True)
+        og_img_attr = html.escape(og_img, quote=True)
+        page_url_attr = html.escape(page_url, quote=True)
+        target_js = json.dumps(target_app_url)
+        target_html = html.escape(target_app_url, quote=True)
+
+        share_html = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{html.escape(title_plain)} — DTP Global</title>
+  <meta name="description" content="{desc_attr}" />
+  <link rel="canonical" href="{page_url_attr}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="DTP Global" />
+  <meta property="og:title" content="{title_attr}" />
+  <meta property="og:description" content="{desc_attr}" />
+  <meta property="og:url" content="{page_url_attr}" />
+  <meta property="og:image" content="{og_img_attr}" />
+  <meta property="og:image:secure_url" content="{og_img_attr}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{title_attr}" />
+  <meta name="twitter:description" content="{desc_attr}" />
+  <meta name="twitter:image" content="{og_img_attr}" />
+  <meta http-equiv="refresh" content="0;url={target_html}" />
+  <script>
+    window.location.replace({target_js});
+  </script>
+</head>
+<body style="background:#0b0f14;color:#f3f6fa;font-family:sans-serif;padding:24px;">
+  <p>Opening story on DTP Global... <a href="{target_html}" style="color:#58a6ff;">Continue</a></p>
+</body>
+</html>
+"""
+        out_path = os.path.join(SHARE_PAGES_DIR, f"{art_id}.html")
+        try:
+            with open(out_path, "w", encoding="utf-8") as fh:
+                fh.write(share_html)
+            written += 1
+        except Exception as exc:
+            print(f"[WARN] Could not write share page {out_path}: {exc}", flush=True)
+
+    print(f"[INFO] Generated {written} social share pages in '{SHARE_PAGES_DIR}/'.", flush=True)
+    return written
 
 
 def save_static_feeds(articles: list):
@@ -399,17 +504,19 @@ def push_to_supabase(articles: list) -> int:
     rows = []
     for item in articles:
         src_url = (item.get("source_url") or "").strip()
-        if not item.get("media_url") or not src_url or src_url in seen_urls:
+        if not src_url or src_url in seen_urls:
             continue
         seen_urls.add(src_url)
         row = {k: v for k, v in item.items() if k in feed_posts_columns}
-        row["media_type"] = "image"
+        clean_media = item.get("media_url") if is_clean_article_image_url(item.get("media_url") or "") else ""
+        row["media_url"] = clean_media
+        row["media_type"] = "image" if clean_media else "none"
         rows.append(row)
-        if len(rows) >= 120:
+        if len(rows) >= 160:
             break
 
     if not rows:
-        print(f"[WARN] No unique articles with media_url and source_url to upsert into '{target_table}'.", flush=True)
+        print(f"[WARN] No unique articles with source_url to upsert into '{target_table}'.", flush=True)
         return 0
 
     for conflict_col in ("source_url", "id"):
@@ -440,10 +547,11 @@ def post_telegram_top_headline(articles: list):
     if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHANNEL_ID or not articles:
         return
     top = articles[0]
+    share_link = top.get("share_url") or top.get("source_url") or SITE_URL
     msg = (
         f"*{html.escape(top['title'])}*\n"
         f"_{html.escape(top['source_name'])} • {html.escape(top['region'])}_\n"
-        f"{html.escape(top['source_url'])}"
+        f"{html.escape(share_link)}"
     )
     url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
     try:
@@ -472,6 +580,7 @@ def main():
     )
 
     save_static_feeds(articles)
+    share_count = generate_share_pages(articles, max_pages=120)
     pushed_count = push_to_supabase(articles)
     post_telegram_top_headline(articles)
 
@@ -481,6 +590,7 @@ def main():
         "timestamp": datetime.now(WAT_TZ).isoformat(),
         "bookmaker": BOOKMAKER_NAME,
         "articles_fetched": len(articles),
+        "share_pages_generated": share_count,
         "supabase_upserted": pushed_count,
         "feeds_processed": len(FEEDS),
     }
