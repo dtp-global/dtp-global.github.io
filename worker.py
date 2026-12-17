@@ -236,7 +236,11 @@ def normalize_entry(entry) -> dict:
     published_at = parse_published_iso(entry)
 
     digest_basis = f"{link or title}|{source}|{region}"
-    article_id = hashlib.sha256(digest_basis.encode("utf-8")).hexdigest()[:16]
+    digest_hex = hashlib.sha256(digest_basis.encode("utf-8")).hexdigest()
+    article_id = (
+        f"{digest_hex[0:8]}-{digest_hex[8:12]}-{digest_hex[12:16]}-"
+        f"{digest_hex[16:20]}-{digest_hex[20:32]}"
+    )
 
     return {
         "id": article_id,
