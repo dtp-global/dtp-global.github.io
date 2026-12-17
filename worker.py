@@ -395,6 +395,7 @@ def generate_share_pages(articles: list, max_pages: int = 120) -> int:
     """Write static HTML share pages under /s/<id>.html with per-story Open Graph tags."""
     os.makedirs(SHARE_PAGES_DIR, exist_ok=True)
     written = 0
+    active_filenames = set()
 
     for item in articles[:max_pages]:
         art_id = re.sub(r"[^a-zA-Z0-9_-]", "", str(item.get("id") or ""))
@@ -445,13 +446,22 @@ def generate_share_pages(articles: list, max_pages: int = 120) -> int:
 </body>
 </html>
 """
-        out_path = os.path.join(SHARE_PAGES_DIR, f"{art_id}.html")
+        filename = f"{art_id}.html"
+        out_path = os.path.join(SHARE_PAGES_DIR, filename)
         try:
             with open(out_path, "w", encoding="utf-8") as fh:
                 fh.write(share_html)
             written += 1
+            active_filenames.add(filename)
         except Exception as exc:
             print(f"[WARN] Could not write share page {out_path}: {exc}", flush=True)
+
+    for existing in os.listdir(SHARE_PAGES_DIR):
+        if existing.endswith(".html") and existing not in active_filenames:
+            try:
+                os.remove(os.path.join(SHARE_PAGES_DIR, existing))
+            except OSError:
+                pass
 
     print(f"[INFO] Generated {written} social share pages in '{SHARE_PAGES_DIR}/'.", flush=True)
     return written
