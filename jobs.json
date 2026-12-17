@@ -1,7 +1,128 @@
 {
-  "updated_at": "2026-12-17T06:03:52Z",
+  "updated_at": "2026-12-17T13:15:42Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "aa5155cc-a601-4367-bd39-60dbae6c1b6b",
+      "dedupe_key": "e45d89447431ef11e4056afd",
+      "title": "Sales Executive",
+      "summary": "Thomson Reuters — Job Description As a Sales Executive focusing on our comprehensive legal suite for small Canadian law firms (1-10 attorneys), you'll have the unique opportunity to help these practices overcome their…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sales-executive-e45d8944.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-executive-thomson-reuters-1139056",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "f2edfdbe-a80c-4634-a9bc-39b42b2d475b",
+      "dedupe_key": "ddc3303d06a2b229c01fc1a1",
+      "title": "Manager, Solutions Architecture - FSI Solution Architect Manager",
+      "summary": "NVIDIA — NVIDIA supports financial institutions by providing AI-driven solutions across investment processes, payments, portfolio management, and other activities. Using advanced AI technology, NVIDIA enables financial…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/manager-solutions-architecture-fsi-solution-architect-manager-ddc3303d.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-manager-solutions-architecture-fsi-solution-architect-manager-nvidia-1139053",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "aa79f4c9-7967-4e77-9a02-68dc6e6a1e9e",
+      "dedupe_key": "3c0a4430d22b970d35a02a4c",
+      "title": "Enterprise Account Executive - Israel",
+      "summary": "ClickHouse — ClickHouse is on a mission to grow a vibrant global user community and accelerate our journey as a cloud first company . Weâre looking for a seasoned Account Executive to help expand our customer base and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "EMEA",
+      "hub_url": "https://dtp-global.github.io/jobs/enterprise-account-executive-israel-3c0a4430.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-israel-clickhouse-1139051",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "cdf342c4-c453-4a5e-b91f-cb7132498f53",
+      "dedupe_key": "952f9cff615ec552ef7c017e",
+      "title": "Sales Manager, Growth - Corporates SMB",
+      "summary": "Thomson Reuters — Job Description This leadership role manages a team of new business sales executives who acquire new CoCounsel customers across the corporate SMB market, from prospecting through close. The leader…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sales-manager-growth-corporates-smb-952f9cff.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-manager-growth-corporates-smb-thomson-reuters-1139045",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "1787a5ea-859b-4467-aa7d-7537b83788c4",
+      "dedupe_key": "e90656dd673c4d307eee8287",
+      "title": "Corporate Account Executive (Remote, NZD)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Oceania",
+      "hub_url": "https://dtp-global.github.io/jobs/corporate-account-executive-remote-nzd-e90656dd.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-corporate-account-executive-remote-nzd-crowdstrike-1139044",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "0ca93363-db5a-4add-bcf6-017fa171982f",
+      "dedupe_key": "7698e3ab2504f799129ef179",
+      "title": "Data Ctr Operations Support",
+      "summary": "Unisys — What success looks like in this role: â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of on-line systems…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Latin America",
+      "hub_url": "https://dtp-global.github.io/jobs/data-ctr-operations-support-7698e3ab.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "dc632907-835b-4c8d-8841-71499ac5756d",
+      "dedupe_key": "e8c2c3d9a4b6ffebd87e346d",
+      "title": "Customer Success Manager (E-Invoicing)",
+      "summary": "Thomson Reuters — Job Description In this opportunity as a Customer Success Manager , you will play a critical role in driving customer value, adoption, and long-term success. You will serve as the primary trusted…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/customer-success-manager-e-invoicing-e8c2c3d9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-e-invoicing-thomson-reuters-1139038",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "1f6bb8bc-6da7-4193-86b6-e6dc395592ed",
+      "dedupe_key": "582759f33428474f1084d080",
+      "title": "Commercial Account Executive (Korea)",
+      "summary": "ClickHouse — ClickHouse is on a mission to grow a vibrant global user community and accelerate our journey as a cloud first company. We're looking for a seasoned Commercial Account Executive to help expand our customer…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/commercial-account-executive-korea-582759f3.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-korea-clickhouse-1139036",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "1ddbc958-5242-4819-ad05-d864b93f8354",
+      "dedupe_key": "46e0ac5c15753f7c20b28b51",
+      "title": "Senior Sales Engineer - Ohio",
+      "summary": "Saviynt — Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-sales-engineer-ohio-46e0ac5c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "fdba5f9b-694e-4e25-8a68-2499d437a78d",
+      "dedupe_key": "2d8fb2234763303903e5491c",
+      "title": "Customer Marketing Lead",
+      "summary": "Lyra Health — About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/customer-marketing-lead-2d8fb223.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-marketing-lead-lyra-health-1139019",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "1b79ca57-6d0d-4387-a044-c8144179fbd5",
+      "dedupe_key": "3ff03b0e42e25282f13b0380",
+      "title": "Scheduling Coordinator",
+      "summary": "Magnals — Position Magna Legal Services is seeking a reliable, detail-oriented Scheduling Coordinator to support our legal services team. In this role, youâll coordinate scheduling for court reporters, legal…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/scheduling-coordinator-3ff03b0e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-scheduling-coordinator-magnals-1139018",
+      "date_posted": "2026-12-17"
+    },
     {
       "id": "7220d485-ec95-4940-b4ae-e47e44c87bf0",
       "dedupe_key": "750f2a423ef651746e96636f",
@@ -77,39 +198,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/account-executive-executive-san-diego-b40d9b0a.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "1ddbc958-5242-4819-ad05-d864b93f8354",
-      "dedupe_key": "46e0ac5c15753f7c20b28b51",
-      "title": "Senior Sales Engineer - Ohio",
-      "summary": "Saviynt — Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-sales-engineer-ohio-46e0ac5c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "fdba5f9b-694e-4e25-8a68-2499d437a78d",
-      "dedupe_key": "2d8fb2234763303903e5491c",
-      "title": "Customer Marketing Lead",
-      "summary": "Lyra Health — About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/customer-marketing-lead-2d8fb223.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-marketing-lead-lyra-health-1139019",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "1b79ca57-6d0d-4387-a044-c8144179fbd5",
-      "dedupe_key": "3ff03b0e42e25282f13b0380",
-      "title": "Scheduling Coordinator",
-      "summary": "Magnals — Position Magna Legal Services is seeking a reliable, detail-oriented Scheduling Coordinator to support our legal services team. In this role, youâll coordinate scheduling for court reporters, legal…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/scheduling-coordinator-3ff03b0e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-scheduling-coordinator-magnals-1139018",
       "date_posted": "2026-12-17"
     },
     {
@@ -242,94 +330,6 @@
       "location_or_type": "Asia",
       "hub_url": "https://dtp-global.github.io/jobs/senior-sde-customer-engineering-automation-testing-selenium-pre-s-555bcdb4.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "020e95cf-4747-4e0e-a061-62bee21de299",
-      "dedupe_key": "ad35b05dce90bac7a60c13f2",
-      "title": "Talent Acquisition Consultant",
-      "summary": "BrowserStack — Who are we and what do we do? BrowserStack is the world's leading software testing platform powering over two million tests every day across 22 global data centers. BrowserStack's products help developers…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/talent-acquisition-consultant-ad35b05d.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-talent-acquisition-consultant-browserstack-1138994",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "b27784ab-70cb-417b-8fd1-43b0ee9b25fb",
-      "dedupe_key": "e42a4bd1932b6eca35359568",
-      "title": "Senior Applied Research Scientist â Computational Geometry and Meshing",
-      "summary": "NVIDIA — Industrial simulation depends on turning product and device geometry into valid, efficient discretizations. This role will advance computational geometry, meshing, simulation-ready representations, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-applied-research-scientist-computational-geometry-and-mesh-e42a4bd1.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "8df1e5ca-26c3-419f-bf6c-f73868e31104",
-      "dedupe_key": "a697962b8b30241568c72aa4",
-      "title": "Senior Reliability Engineer, DGX Cloud",
-      "summary": "NVIDIA — Be a member of NVIDIA dedicated to DGX Cloud's approach to reliability and incident management. We are looking for engineers with a strong background in incident management fundamentals who are interested in…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-reliability-engineer-dgx-cloud-a697962b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "f60fdba3-507a-445c-8ee0-b7afbaab03cd",
-      "dedupe_key": "c07247bd6a93cf7d0ac045a6",
-      "title": "Senior Forward Deployed Engineer, Post-Training",
-      "summary": "NVIDIA — Do you want to help the world build custom AI? We're hiring a Senior Forward Deployed Engineer to drive technical engagement with partners and customers across NVIDIA's open model portfolio, including NVIDIA…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-forward-deployed-engineer-post-training-c07247bd.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "d3631fa2-4fa9-485b-93bf-2f91f4ec81e4",
-      "dedupe_key": "bcd5b9fabf391e4331f7e9fe",
-      "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
-      "summary": "BrowserStack — Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/lead-engineer-customer-engineering-automation-testing-selenium-pr-bcd5b9fa.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "91f0cc7e-c5a3-4f57-9c56-10e576ae1f47",
-      "dedupe_key": "1467b723c28e93f15c9337a6",
-      "title": "Enterprise Account Executive - Major Accounts, Minnesota",
-      "summary": "Darktrace — Darktrace is a global leader in AI-driven cybersecurity, helping organizations stay ahead of evolving threats every day. Darktrace was built on a genuinely differentiated idea: that Adaptive AI could detect…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/enterprise-account-executive-major-accounts-minnesota-1467b723.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-major-accounts-minnesota-darktrace-1138987",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "6525f5c2-6b12-4fb0-af64-941bb2a4770e",
-      "dedupe_key": "a9be43008a77598c6f7a6fed",
-      "title": "Hefty (WoW Forever) â Artist / Graphic Designer",
-      "summary": "GAMURS Group — About us GAMURS Group is a gaming and entertainment media company headquartered in Sydney, with offices in Austin and Belgrade. We run 16+ publications, including Pro Game Guides, Destructoid, Twinfinite…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Oceania",
-      "hub_url": "https://dtp-global.github.io/jobs/hefty-wow-forever-artist-graphic-designer-a9be4300.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "44d4a94a-625a-4af4-ad76-1416f84aa004",
-      "dedupe_key": "27207d4cece5db0d9d793c77",
-      "title": "Hefty (WoW Forever) â Content Creator",
-      "summary": "GAMURS Group — About us GAMURS Group is a gaming and entertainment media company headquartered in Sydney, with offices in Austin and Belgrade. We run 16+ publications, including Pro Game Guides, Destructoid, Twinfinite…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Oceania",
-      "hub_url": "https://dtp-global.github.io/jobs/hefty-wow-forever-content-creator-27207d4c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-content-creator-gamurs-group-1138981",
       "date_posted": "2026-12-16"
     }
   ]
