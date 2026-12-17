@@ -707,6 +707,14 @@
       font-size: 0.88rem;
     }
 
+    .status-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
     /* Compact Floating AI Button */
     .dtp-ai-fab {
       position: fixed;
@@ -998,7 +1006,7 @@
 
     const CONFIG = {
       LOGO_URL: "./logo.jpg",
-      FALLBACK_NEWS_IMG: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=400&q=80",
+      FALLBACK_NEWS_IMG: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=480&q=80",
       ULTIMATE_FALLBACK_IMG: "./logo.jpg",
       DONATION_URL: "https://selar.com/showlove/dtpglobal",
       SUPABASE_URL: "https://pzaavnfswisvosgdfbgl.supabase.co",
@@ -1015,7 +1023,7 @@
       markets: ["market", "markets", "stock", "stocks", "wall street", "fed", "federal reserve", "economy", "economic", "inflation", "dollar", "billion", "million", "trade", "tariff", "tariffs", "oil", "treasury", "earnings", "gdp"],
       politics: ["us", "u.s.", "washington", "white house", "congress", "senate", "house", "supreme court", "trump", "biden", "election", "court", "law", "justice", "bill", "veto", "indicted", "capitol"],
       world: ["global", "world", "europe", "uk", "britain", "russia", "ukraine", "middle east", "israel", "iran", "china", "africa", "nigeria", "un", "diplomacy"],
-      football: ["football", "soccer", "premier league", "champions league", "la liga", "serie a", "bundesliga", "cup", "match", "league", "transfer", "goal", "fifa", "uefa"]
+      football: ["football", "soccer", "premier league", "champions league", "la liga", "serie a", "bundesliga", "ligue 1", "cup", "match", "league", "transfer", "goal", "fifa", "uefa"]
     };
 
     const logoEl = document.getElementById("brandLogoImg");
@@ -1047,18 +1055,24 @@
     };
 
     const REGION_FALLBACK_IMG = {
-      US: "https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=400&q=80",
-      NG: "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=400&q=80",
-      UK: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=400&q=80",
-      EU: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=400&q=80",
-      RU: "https://images.unsplash.com/photo-1513326738677-b964603b136d?auto=format&fit=crop&w=400&q=80",
-      IR: "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=400&q=80",
-      IL: "https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&w=400&q=80",
-      AU: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=400&q=80",
-      GLOBAL: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=400&q=80"
+      US: "https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=480&q=80",
+      NG: "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=480&q=80",
+      UK: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=480&q=80",
+      EU: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=480&q=80",
+      RU: "https://images.unsplash.com/photo-1513326738677-b964603b136d?auto=format&fit=crop&w=480&q=80",
+      IR: "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=480&q=80",
+      IL: "https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&w=480&q=80",
+      AU: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=480&q=80",
+      GLOBAL: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=480&q=80"
     };
 
     const JUNK_IMAGE_PATTERN = /(logo|favicon|sprite|icon|avatar|badge|blank|spacer|pixel|1x1|placeholder|default[-_]?thumb|watermark)/i;
+
+    function normalizeRegionCode(raw) {
+      const code = String(raw || "GLOBAL").trim().toUpperCase();
+      if (code === "USA" || code === "U.S." || code === "UNITED STATES") return "US";
+      return REGION_BADGE_MAP[code] ? code : "GLOBAL";
+    }
 
     function trackEvent(eventName, params = {}) {
       try {
@@ -1083,17 +1097,10 @@
 
     function detectDefaultRegion() {
       const saved = localStorage.getItem(CONFIG.REGION_STORAGE_KEY);
-      if (saved && (saved === "ALL" || REGION_BADGE_MAP[saved])) return saved;
-
-      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-      if (tz.startsWith("America/")) return "US";
-      if (tz === "Africa/Lagos") return "NG";
-      if (tz === "Europe/London") return "UK";
-      if (tz === "Europe/Moscow" || tz.startsWith("Asia/Yekaterinburg") || tz.startsWith("Asia/Novosibirsk")) return "RU";
-      if (tz === "Asia/Tehran") return "IR";
-      if (tz === "Asia/Jerusalem" || tz === "Asia/Tel_Aviv") return "IL";
-      if (tz.startsWith("Australia/")) return "AU";
-      if (tz.startsWith("Europe/")) return "EU";
+      if (saved) {
+        const normalized = saved === "ALL" ? "ALL" : normalizeRegionCode(saved);
+        if (normalized === "ALL" || REGION_BADGE_MAP[normalized]) return normalized;
+      }
       return "ALL";
     }
 
@@ -1166,14 +1173,43 @@
 
     function getPostShareUrl(post, explicitUrl) {
       const safeExplicit = safeHttpsUrl(explicitUrl);
-      if (safeExplicit && safeExplicit !== `${SITE_BASE_URL}/` && !/\/posts\/[^/]+\.html$/i.test(safeExplicit)) {
+      if (safeExplicit && safeExplicit.includes("/s/")) {
         return safeExplicit;
       }
       if (post && post.id) {
-        return `${SITE_BASE_URL}/?post=${encodeURIComponent(String(post.id))}`;
+        const cleanId = String(post.id).replace(/[^a-zA-Z0-9_-]/g, "");
+        if (cleanId) {
+          return `${SITE_BASE_URL}/s/${encodeURIComponent(cleanId)}.html`;
+        }
       }
       return `${SITE_BASE_URL}/`;
     }
+
+    window.resetFiltersToAllUs = function() {
+      activeRegion = "US";
+      activeTopic = "all";
+      activeLane = "all";
+      searchQuery = "";
+      savedOnly = false;
+      const searchEl = document.getElementById("usSearchInput");
+      if (searchEl) searchEl.value = "";
+      localStorage.setItem(CONFIG.REGION_STORAGE_KEY, activeRegion);
+      syncFilterUi();
+      renderTimeline();
+    };
+
+    window.resetFiltersToAllRegions = function() {
+      activeRegion = "ALL";
+      activeTopic = "all";
+      activeLane = "all";
+      searchQuery = "";
+      savedOnly = false;
+      const searchEl = document.getElementById("usSearchInput");
+      if (searchEl) searchEl.value = "";
+      localStorage.setItem(CONFIG.REGION_STORAGE_KEY, activeRegion);
+      syncFilterUi();
+      renderTimeline();
+    };
 
     function timeAgo(iso) {
       if (!iso) return "just now";
@@ -1229,7 +1265,7 @@
         .split(/(?<=[.!?])\s+/)
         .map((s) => s.trim())
         .filter(Boolean);
-      const regionLabel = REGION_BADGE_MAP[(post.region || "GLOBAL").toUpperCase()] || "Global";
+      const regionLabel = REGION_BADGE_MAP[normalizeRegionCode(post.region)] || "Global";
       const sourceLabel = post.source_name || post.author_name || "DTP Global";
 
       const bullets = [];
@@ -1304,6 +1340,7 @@
     function normalizeFeedItem(item, index = 0) {
       const id = String(item.id || item.slug || `static-${index}`);
       const createdAt = item.created_at || item.published_at || item.updated_at || new Date().toISOString();
+      const region = normalizeRegionCode(item.region);
       return {
         ...item,
         id,
@@ -1311,9 +1348,10 @@
         summary: item.summary || item.description || "",
         source_name: item.source_name || item.source || item.author_name || "DTP Global",
         source_url: item.source_url || item.url || item.link || "",
+        share_url: item.share_url || `${SITE_BASE_URL}/s/${encodeURIComponent(id.replace(/[^a-zA-Z0-9_-]/g, ""))}.html`,
         media_url: pickBestImageField(item),
         feed_lane: (item.feed_lane || item.lane || "trending").toLowerCase(),
-        region: (item.region || "GLOBAL").toUpperCase(),
+        region,
         is_pinned: Boolean(item.is_pinned),
         likes_count: Number(item.likes_count) || 0,
         created_at: createdAt
@@ -1391,7 +1429,8 @@
 
     window.sharePost = async function(btn, title, url, postId) {
       const cleanTitle = String(title || "DTP Global Breaking Update").trim();
-      const shareUrl = getPostShareUrl({ id: postId, title: cleanTitle }, url);
+      const postObj = allPosts.find((p) => String(p.id) === String(postId)) || { id: postId, title: cleanTitle };
+      const shareUrl = getPostShareUrl(postObj, url);
       const shareText = `${cleanTitle} — via DTP Global`;
 
       trackEvent("share_story_click", { region: activeRegion, post_id: String(postId || "") });
@@ -1486,7 +1525,7 @@
     }
 
     function getCleanNewsImageUrl(post) {
-      const region = (post.region || "GLOBAL").toUpperCase();
+      const region = normalizeRegionCode(post.region);
       const regionFallback = REGION_FALLBACK_IMG[region] || CONFIG.FALLBACK_NEWS_IMG;
       const raw = pickBestImageField(post);
       if (!raw) return regionFallback;
@@ -1524,10 +1563,11 @@
       const replyTarget = replyTargetByPost[post.id];
       const sourceOrAuthor = (post.source_name || post.author_name || "DTP Global").trim();
       const initials = sourceOrAuthor.replace(/[^a-zA-Z0-9]/g, "").slice(0, 2).toUpperCase() || "DG";
-      const shareUrl = getPostShareUrl(post);
+      const shareUrl = getPostShareUrl(post, post.share_url);
       const isPromo = Boolean(post.is_sponsored || post.is_pinned);
       const isFocused = Boolean(focusedPostId && String(post.id) === String(focusedPostId));
-      const regionBadge = REGION_BADGE_MAP[post.region || "GLOBAL"] || "🌍 Global";
+      const normRegion = normalizeRegionCode(post.region);
+      const regionBadge = REGION_BADGE_MAP[normRegion] || "🌍 Global";
       const postLoved = likedPostIds.has(String(post.id));
       const postLikes = Number(post.likes_count) || 0;
       const cleanSummary = cleanEditorialSummary(post.summary);
@@ -1536,7 +1576,7 @@
       const rawMedia = safeHttpsUrl(post.media_url);
       const isVideo = Boolean(rawMedia && (post.media_type === "video" || /\.(mp4|webm|mov)(\?|$)/i.test(rawMedia)));
       const thumbUrl = getCleanNewsImageUrl(post);
-      const fallbackImg = REGION_FALLBACK_IMG[(post.region || "GLOBAL").toUpperCase()] || CONFIG.FALLBACK_NEWS_IMG;
+      const fallbackImg = REGION_FALLBACK_IMG[normRegion] || CONFIG.FALLBACK_NEWS_IMG;
 
       const takeawaysHtml = showTakeaways
         ? `<div class="us-takeaways-box">
@@ -1661,7 +1701,7 @@
 
     function sortBySelectedRegion(posts, regionCode, minLocalCount = 3) {
       if (!regionCode || regionCode === "ALL") return posts;
-      const local = posts.filter((p) => (p.region || "GLOBAL") === regionCode);
+      const local = posts.filter((p) => normalizeRegionCode(p.region) === regionCode);
       if (regionCode === "US") return local;
       if (local.length >= minLocalCount) return local;
       const localIds = new Set(local.map((p) => p.id));
@@ -1695,18 +1735,32 @@
         const emptyMsg = savedOnly
           ? "No saved stories match this filter yet."
           : (activeRegion === "US"
-              ? "No US stories match this filter right now. Try 'All Topics' or 'All' regions."
-              : "No stories match this filter yet.");
-        timeline.innerHTML = `<div class="status-box">${escapeHtml(emptyMsg)}</div>`;
+              ? "No US stories match this filter right now."
+              : "No stories match this filter right now.");
+        timeline.innerHTML = `
+          <div class="status-box">
+            <div>${escapeHtml(emptyMsg)}</div>
+            <div class="status-actions">
+              <button type="button" class="btn btn-primary" onclick="resetFiltersToAllUs()">Show All US Stories</button>
+              <button type="button" class="action-btn" style="flex:0 0 auto;padding:6px 12px;" onclick="resetFiltersToAllRegions()">Show All Regions</button>
+            </div>
+          </div>
+        `;
         return;
       }
 
       timeline.innerHTML = filtered.map((post) => renderPostCard(post)).join("");
     }
 
-    function syncRegionPills() {
+    function syncFilterUi() {
       document.querySelectorAll("#regionBar .region-pill").forEach((pill) => {
         pill.classList.toggle("active", pill.dataset.region === activeRegion);
+      });
+      document.querySelectorAll("#laneTabs .lane-tab").forEach((tab) => {
+        tab.classList.toggle("active", tab.dataset.lane === activeLane);
+      });
+      document.querySelectorAll("#usTopicChips .us-topic-chip").forEach((chip) => {
+        chip.classList.toggle("active", chip.dataset.topic === activeTopic);
       });
       const subRegionEl = document.getElementById("dtpSubRegion");
       if (subRegionEl && REGION_TO_BREVO[activeRegion]) {
@@ -1719,7 +1773,7 @@
       let sbError = null;
 
       try {
-        const sbPosts = await sbFetch("feed_posts?status=eq.published&order=is_pinned.desc,created_at.desc&limit=80");
+        const sbPosts = await sbFetch("feed_posts?status=eq.published&order=is_pinned.desc,created_at.desc&limit=160");
         if (Array.isArray(sbPosts) && sbPosts.length) {
           combinedPosts = sbPosts.map((row, idx) => normalizeFeedItem(row, idx));
         }
@@ -1774,9 +1828,8 @@
 
     document.querySelectorAll("#laneTabs .lane-tab").forEach((tab) => {
       tab.addEventListener("click", () => {
-        document.querySelectorAll("#laneTabs .lane-tab").forEach((t) => t.classList.remove("active"));
-        tab.classList.add("active");
         activeLane = tab.dataset.lane;
+        syncFilterUi();
         renderTimeline();
       });
     });
@@ -1785,16 +1838,15 @@
       pill.addEventListener("click", () => {
         activeRegion = pill.dataset.region;
         localStorage.setItem(CONFIG.REGION_STORAGE_KEY, activeRegion);
-        syncRegionPills();
+        syncFilterUi();
         renderTimeline();
       });
     });
 
     document.querySelectorAll("#usTopicChips .us-topic-chip").forEach((chip) => {
       chip.addEventListener("click", () => {
-        document.querySelectorAll("#usTopicChips .us-topic-chip").forEach((c) => c.classList.remove("active"));
-        chip.classList.add("active");
         activeTopic = chip.dataset.topic;
+        syncFilterUi();
         renderTimeline();
       });
     });
@@ -1815,7 +1867,7 @@
       });
     }
 
-    syncRegionPills();
+    syncFilterUi();
     updateSavedCounterUi();
     loadFeed();
     setInterval(loadFeed, 2 * 60 * 1000);
