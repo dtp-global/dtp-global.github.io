@@ -83,6 +83,16 @@ HOTLINK_OR_HTTP_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
+OG_IMAGE_META_RE = re.compile(
+    r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\'](https?://[^"\']+)["\']',
+    re.IGNORECASE,
+)
+
+OG_IMAGE_CONTENT_FIRST_RE = re.compile(
+    r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']',
+    re.IGNORECASE,
+)
+
 
 def fetch_rss_entries(url: str, timeout: int = 10):
     try:
@@ -313,6 +323,31 @@ def extract_image_url(entry) -> str:
     return ""
 
 
+def fetch_article_og_image(article_url: str, timeout: int = 6) -> str:
+    """Fetch an article's HTML page and extract og:image / twitter:image when RSS has no photo."""
+    u = (article_url or "").strip()
+    if not u.startswith(("http://", "https://")):
+        return ""
+    try:
+        resp = requests.get(u, headers=RSS_HEADERS, timeout=timeout)
+        if resp.status_code != 200 or not resp.text:
+            return ""
+        head_slice = resp.text[:40000]
+        for pattern in (OG_IMAGE_META_RE, OG_IMAGE_CONTENT_FIRST_RE):
+            match = pattern.search(head_slice)
+            if match:
+                candidate = html.unescape(match.group(1)).strip()
+                if candidate.startswith("//"):
+                    candidate = "https:" + candidate
+                elif candidate.startswith("/"):
+                    candidate = urllib.parse.urljoin(u, candidate)
+                if is_clean_article_image_url(candidate):
+                    return candidate
+    except Exception:
+        return ""
+    return ""
+
+
 def parse_published_iso(entry) -> str:
     for key in ("published_parsed", "updated_parsed"):
         parsed_dt = getattr(entry, key, None)
@@ -373,6 +408,27 @@ def normalize_entry(entry) -> dict:
     }
 
 
+def enrich_missing_article_images(articles: list, max_fetches: int = 45) -> int:
+    """Populate per-story images for top articles that lacked a photo in the RSS feed."""
+    fetched = 0
+    for item in articles:
+        if fetched >= max_fetches:
+            break
+        current_img = (item.get("media_url") or item.get("image_url") or "").strip()
+        if is_clean_article_image_url(current_img):
+            continue
+        src_url = (item.get("source_url") or item.get("url") or "").strip()
+        if not src_url:
+            continue
+        fetched += 1
+        scraped_img = fetch_article_og_image(src_url)
+        if scraped_img and is_clean_article_image_url(scraped_img):
+            item["media_url"] = scraped_img
+            item["image_url"] = scraped_img
+            item["media_type"] = "image"
+    return fetched
+
+
 def get_all_rss_articles():
     all_articles = []
     seen_ids = set()
@@ -388,6 +444,7 @@ def get_all_rss_articles():
             seen_ids.add(item["id"])
             all_articles.append(item)
     all_articles.sort(key=lambda x: x["published_at"], reverse=True)
+    enrich_missing_article_images(all_articles, max_fetches=45)
     return all_articles
 
 
@@ -432,7 +489,11 @@ def generate_share_pages(articles: list, max_pages: int = 120) -> int:
   <meta property="og:url" content="{page_url_attr}" />
   <meta property="og:image" content="{og_img_attr}" />
   <meta property="og:image:secure_url" content="{og_img_attr}" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@Damian6pvp" />
   <meta name="twitter:title" content="{title_attr}" />
   <meta name="twitter:description" content="{desc_attr}" />
   <meta name="twitter:image" content="{og_img_attr}" />
