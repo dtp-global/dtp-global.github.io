@@ -250,7 +250,7 @@ def normalize_entry(entry) -> dict:
         "source_name": source,
         "source_url": link,
         "media_url": image_url,
-        "media_type": "image" if image_url else None,
+        "media_type": "image" if image_url else "none",
         "feed_lane": lane,
         "region": region,
         "is_pinned": False,
