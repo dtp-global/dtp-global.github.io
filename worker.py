@@ -323,16 +323,16 @@ def extract_image_url(entry) -> str:
     return ""
 
 
-def fetch_article_og_image(article_url: str, timeout: int = 6) -> str:
+def fetch_article_og_image(article_url: str, timeout: int = 10) -> str:
     """Fetch an article's HTML page and extract og:image / twitter:image when RSS has no photo."""
     u = (article_url or "").strip()
     if not u.startswith(("http://", "https://")):
         return ""
     try:
-        resp = requests.get(u, headers=RSS_HEADERS, timeout=timeout)
+        resp = requests.get(u, headers=RSS_HEADERS, timeout=timeout, allow_redirects=True)
         if resp.status_code != 200 or not resp.text:
             return ""
-        head_slice = resp.text[:40000]
+        head_slice = resp.text[:100000]
         for pattern in (OG_IMAGE_META_RE, OG_IMAGE_CONTENT_FIRST_RE):
             match = pattern.search(head_slice)
             if match:
@@ -408,7 +408,7 @@ def normalize_entry(entry) -> dict:
     }
 
 
-def enrich_missing_article_images(articles: list, max_fetches: int = 45) -> int:
+def enrich_missing_article_images(articles: list, max_fetches: int = 120) -> int:
     """Populate per-story images for top articles that lacked a photo in the RSS feed."""
     fetched = 0
     for item in articles:
@@ -444,7 +444,7 @@ def get_all_rss_articles():
             seen_ids.add(item["id"])
             all_articles.append(item)
     all_articles.sort(key=lambda x: x["published_at"], reverse=True)
-    enrich_missing_article_images(all_articles, max_fetches=45)
+    enrich_missing_article_images(all_articles, max_fetches=120)
     return all_articles
 
 
