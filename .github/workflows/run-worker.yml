@@ -95,9 +95,9 @@ jobs:
 
           stage_outputs() {
             git add data/ sitemap.xml feed.xml llms.txt 2>/dev/null || true
-            for dir in posts deals; do
+            for dir in posts deals s; do
               if [ -d "$dir" ]; then
-                git add "$dir/"
+                git add -A "$dir/"
               fi
             done
           }
@@ -108,12 +108,11 @@ jobs:
             exit 0
           fi
 
-          git commit -m "chore(dtp-global): update Temu deals, discovery files, and smart combo slip [skip ci]"
+          git commit -m "chore(dtp-global): update Temu deals, share pages, and discovery files [skip ci]"
 
           for attempt in 1 2 3; do
             echo "Push attempt $attempt of 3..."
 
-            # Ensure we pull/rebase before pushing to avoid fast-forward rejection
             git fetch origin main
             git pull --rebase origin main || true
 
@@ -132,7 +131,7 @@ jobs:
                 echo "No remaining changes after syncing with origin/main"
                 exit 0
               fi
-              git commit -m "chore(dtp-global): update Temu deals, discovery files, and smart combo slip [skip ci]"
+              git commit -m "chore(dtp-global): update Temu deals, share pages, and discovery files [skip ci]"
             fi
 
             if [ "$attempt" -eq 3 ]; then
