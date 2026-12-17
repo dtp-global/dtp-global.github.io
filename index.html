@@ -12,29 +12,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0b0f14" />
-  <meta name="description" content="DTP Global — Divine Thanksgiving and Praising. Real-time breaking news and trending updates across Nigeria, UK, US, Europe, Russia, Iran, Israel, Australia, and Global feeds." />
+  <meta name="description" content="DTP Global — Real-time US and global breaking news, markets, AI and tech updates, and trending stories." />
   <link rel="canonical" href="https://dtp-global.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DTP Global" />
-  <meta property="og:locale" content="en_NG" />
-  <meta property="og:title" content="DTP Global — Breaking News &amp; Global Feed" />
-  <meta property="og:description" content="DTP Global — Real-time regional and global breaking news, trending stories, and football updates." />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="DTP Global — US &amp; Global Breaking News" />
+  <meta property="og:description" content="Real-time US and global breaking news, markets, tech, and trending updates." />
   <meta property="og:url" content="https://dtp-global.github.io/" />
   <meta property="og:image" content="https://dtp-global.github.io/logo.jpg" />
   <meta property="og:image:secure_url" content="https://dtp-global.github.io/logo.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:alt" content="DTP Global Breaking News &amp; Global Feed" />
+  <meta property="og:image:alt" content="DTP Global US &amp; Global Breaking News" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://dtp-global.github.io/" />
-  <meta name="twitter:title" content="DTP Global — Breaking News &amp; Global Feed" />
-  <meta name="twitter:description" content="DTP Global — Real-time regional and global breaking news, trending stories, and football updates." />
+  <meta name="twitter:title" content="DTP Global — US &amp; Global Breaking News" />
+  <meta name="twitter:description" content="Real-time US and global breaking news, markets, tech, and trending updates." />
   <meta name="twitter:image" content="https://dtp-global.github.io/logo.jpg" />
-  <meta name="twitter:image:alt" content="DTP Global Breaking News &amp; Global Feed" />
+  <meta name="twitter:image:alt" content="DTP Global US &amp; Global Breaking News" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/jpeg" href="./logo.jpg" />
   <link rel="apple-touch-icon" href="./logo.jpg" />
   <link rel="alternate" type="application/rss+xml" title="DTP Global RSS" href="./feed.xml" />
-  <title>DTP Global — Breaking News &amp; Global Feed</title>
+  <title>DTP Global — US &amp; Global Breaking News</title>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -46,7 +46,7 @@
       "@type": "Organization",
       "name": "Divine Thanksgiving and Praising"
     },
-    "description": "Real-time regional and global breaking news, trending stories, and football updates."
+    "description": "Real-time US and global breaking news, markets, tech, and trending stories."
   }
   </script>
   <style>
@@ -61,7 +61,6 @@
       --secondary: #cbd5e1;
       --muted: #8b98a9;
       --accent: #3fb950;
-      --accent-dark: #238636;
       --blue: #58a6ff;
       --breaking: #f85149;
       --trending: #f0883e;
@@ -78,20 +77,19 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.55;
-      padding: 0 14px 84px;
+      line-height: 1.5;
+      padding: 0 12px 76px;
       font-variant-numeric: tabular-nums;
     }
 
     .container { max-width: 680px; margin: 0 auto; }
 
-    /* Compact Header */
+    /* Header */
     .topbar {
-      position: relative;
       background: var(--bg);
       border-bottom: 1px solid var(--border);
-      padding: 10px 0 8px;
-      margin-bottom: 12px;
+      padding: 9px 0 7px;
+      margin-bottom: 10px;
     }
 
     .brand-center {
@@ -99,7 +97,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      margin-bottom: 8px;
+      margin-bottom: 7px;
     }
 
     .brand-row {
@@ -110,9 +108,9 @@
 
     .brand-logo-img,
     .brand-logo-fallback {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
       object-fit: cover;
       border: 1px solid rgba(210, 168, 255, 0.45);
       flex-shrink: 0;
@@ -120,10 +118,10 @@
     }
 
     .brand-name {
-      font-size: 1.18rem;
+      font-size: 1.1rem;
       font-weight: 900;
       color: #ffffff;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.02em;
       line-height: 1.1;
     }
 
@@ -131,7 +129,7 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      font-size: 0.66rem;
+      font-size: 0.64rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
@@ -143,21 +141,21 @@
     }
 
     .live-dot {
-      width: 7px;
-      height: 7px;
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
       background: var(--breaking);
       flex-shrink: 0;
     }
 
-    /* Top Action Buttons */
+    /* Lean Nav Strip */
     .nav-strip-scroll {
       display: flex;
       align-items: center;
       gap: 6px;
       overflow-x: auto;
       padding-bottom: 4px;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
       scrollbar-width: none;
       -webkit-overflow-scrolling: touch;
     }
@@ -168,14 +166,14 @@
       flex: 0 0 auto;
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      min-height: 32px;
-      padding: 5px 11px;
+      gap: 4px;
+      min-height: 30px;
+      padding: 4px 10px;
       border-radius: 999px;
       border: 1px solid var(--border);
       background: var(--surface);
       color: #ffffff;
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 700;
       text-decoration: none;
       white-space: nowrap;
@@ -187,20 +185,16 @@
       background: var(--card-elevated);
     }
 
-    .nav-chip-sponsor { border-color: rgba(210, 168, 255, 0.45); color: var(--sponsor-accent); }
-    .nav-chip-donate { border-color: rgba(244, 63, 94, 0.55); background: rgba(225, 29, 72, 0.22); color: #ffe4e6; }
+    .nav-chip-donate { border-color: rgba(244, 63, 94, 0.5); background: rgba(225, 29, 72, 0.2); color: #ffe4e6; }
     .nav-chip-share { border-color: rgba(88, 166, 255, 0.45); background: rgba(88, 166, 255, 0.12); color: #e0f2fe; }
-    .nav-chip-scores { border-color: rgba(63, 185, 80, 0.5); background: rgba(63, 185, 80, 0.14); color: #dcfce7; }
-    .nav-chip-indicator { border-color: rgba(88, 166, 255, 0.45); background: rgba(88, 166, 255, 0.14); }
-    .nav-chip-traffic { border-color: rgba(248, 81, 73, 0.45); background: rgba(248, 81, 73, 0.14); }
-    .nav-chip-trends { border-color: rgba(240, 136, 62, 0.5); background: rgba(240, 136, 62, 0.14); color: #ffedd5; }
+    .nav-chip-scores { border-color: rgba(63, 185, 80, 0.45); background: rgba(63, 185, 80, 0.12); color: #dcfce7; }
+    .nav-chip-trends { border-color: rgba(240, 136, 62, 0.45); background: rgba(240, 136, 62, 0.12); color: #ffedd5; }
 
-    /* Editorial Lane Tabs */
+    /* Lane Tabs */
     .lane-tabs {
       display: flex;
-      gap: 4px;
+      gap: 2px;
       overflow-x: auto;
-      scroll-padding-left: 12px;
       border-bottom: 1px solid var(--border-subtle);
       scrollbar-width: none;
     }
@@ -210,15 +204,14 @@
     .lane-tab {
       position: relative;
       flex: 0 0 auto;
-      min-height: 38px;
-      padding: 8px 13px 9px;
+      min-height: 34px;
+      padding: 6px 11px;
       border: none;
       background: transparent;
       color: var(--muted);
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
-      transition: color 0.15s ease;
     }
 
     .lane-tab:hover { color: var(--text); }
@@ -227,10 +220,10 @@
     .lane-tab.active::after {
       content: "";
       position: absolute;
-      left: 10px;
-      right: 10px;
+      left: 8px;
+      right: 8px;
       bottom: 0;
-      height: 2.5px;
+      height: 2px;
       border-radius: 2px 2px 0 0;
       background: var(--blue);
     }
@@ -239,9 +232,9 @@
     .region-bar {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       overflow-x: auto;
-      margin-top: 8px;
+      margin-top: 7px;
       padding-bottom: 2px;
       scrollbar-width: none;
     }
@@ -249,26 +242,24 @@
     .region-bar::-webkit-scrollbar { display: none; }
 
     .region-label {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       color: var(--muted);
       font-weight: 700;
       white-space: nowrap;
       flex-shrink: 0;
-      margin-right: 2px;
     }
 
     .region-pill {
       flex: 0 0 auto;
-      min-height: 32px;
-      padding: 5px 12px;
+      min-height: 28px;
+      padding: 3px 10px;
       border-radius: 999px;
       border: 1px solid var(--border-subtle);
       background: var(--surface);
       color: var(--secondary);
-      font-size: 0.8rem;
+      font-size: 0.76rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all 0.15s ease;
     }
 
     .region-pill:hover { color: #ffffff; border-color: var(--border); }
@@ -279,50 +270,45 @@
       border-color: rgba(88, 166, 255, 0.6);
     }
 
-    /* US Pulse Bar: Search, Saved Toggle & Topic Chips */
+    /* Compact Filter Bar */
     .us-pulse-bar {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 10px;
-      margin-bottom: 12px;
+      border-radius: 10px;
+      padding: 8px;
+      margin-bottom: 10px;
     }
 
     .us-pulse-top {
       display: flex;
-      gap: 8px;
+      gap: 6px;
       align-items: center;
-      margin-bottom: 8px;
+      margin-bottom: 7px;
     }
 
     .us-search-input {
       flex: 1;
       min-width: 0;
-      padding: 8px 11px;
-      border-radius: 9px;
+      padding: 7px 10px;
+      border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--bg);
       color: var(--text);
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       outline: none;
     }
 
-    .us-search-input:focus {
-      border-color: var(--blue);
-    }
-
-    .us-search-input::placeholder {
-      color: var(--muted);
-    }
+    .us-search-input:focus { border-color: var(--blue); }
+    .us-search-input::placeholder { color: var(--muted); }
 
     .us-saved-pill {
       flex: 0 0 auto;
-      padding: 8px 11px;
-      border-radius: 9px;
+      padding: 7px 10px;
+      border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--card);
       color: var(--secondary);
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       font-weight: 700;
       cursor: pointer;
       white-space: nowrap;
@@ -336,31 +322,27 @@
 
     .us-topic-chips {
       display: flex;
-      gap: 6px;
+      gap: 5px;
       overflow-x: auto;
       scrollbar-width: none;
-      padding-bottom: 2px;
     }
 
     .us-topic-chips::-webkit-scrollbar { display: none; }
 
     .us-topic-chip {
       flex: 0 0 auto;
-      padding: 5px 11px;
+      padding: 4px 10px;
       border-radius: 999px;
       border: 1px solid var(--border-subtle);
       background: var(--card);
       color: var(--secondary);
-      font-size: 0.76rem;
+      font-size: 0.73rem;
       font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
     }
 
-    .us-topic-chip:hover {
-      color: #ffffff;
-      border-color: var(--border);
-    }
+    .us-topic-chip:hover { color: #ffffff; border-color: var(--border); }
 
     .us-topic-chip.active {
       background: rgba(63, 185, 80, 0.16);
@@ -369,29 +351,28 @@
     }
 
     .us-takeaways-box {
-      margin-top: 10px;
-      padding: 10px 12px;
-      border-radius: 9px;
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 8px;
       background: rgba(88, 166, 255, 0.09);
       border: 1px solid rgba(88, 166, 255, 0.3);
-      font-size: 0.82rem;
-      color: var(--text);
+      font-size: 0.8rem;
     }
 
     .us-takeaways-title {
       font-weight: 700;
       color: var(--blue);
-      margin-bottom: 4px;
-      font-size: 0.8rem;
+      margin-bottom: 3px;
+      font-size: 0.76rem;
     }
 
     .us-takeaways-list {
-      padding-left: 16px;
+      padding-left: 15px;
       margin: 0;
     }
 
     .us-takeaways-list li {
-      margin-bottom: 3px;
+      margin-bottom: 2px;
       color: var(--secondary);
     }
 
@@ -400,45 +381,39 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 40px;
-      padding: 8px 14px;
-      border-radius: 9px;
+      min-height: 34px;
+      padding: 6px 12px;
+      border-radius: 8px;
       font-weight: 700;
-      font-size: 0.84rem;
+      font-size: 0.8rem;
       text-decoration: none;
       border: 1px solid transparent;
       cursor: pointer;
-      transition: all 0.15s ease;
     }
 
     .btn-primary { background: var(--blue); color: #071320; }
-    .btn-primary:hover { filter: brightness(1.08); }
     .btn-sponsor { background: var(--sponsor-cta); color: var(--sponsor-cta-text); }
-    .btn-sponsor:hover { background: #ffffff; }
 
     /* Toast */
     .toast {
       display: none;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       color: var(--accent);
       background: rgba(63, 185, 80, 0.12);
       border: 1px solid rgba(63, 185, 80, 0.35);
-      padding: 9px 13px;
+      padding: 8px 12px;
       border-radius: 8px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
-    /* Clean Editorial News Card */
+    /* Story Card */
     .post-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 15px;
-      margin-bottom: 12px;
-      transition: border-color 0.15s ease, background 0.15s ease;
+      padding: 13px;
+      margin-bottom: 10px;
     }
-
-    .post-card:hover { border-color: #323d4b; }
 
     .post-card.highlighted {
       border-color: var(--blue);
@@ -454,28 +429,28 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 10px;
+      gap: 8px;
+      margin-bottom: 8px;
     }
 
     .author-wrap {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       min-width: 0;
     }
 
     .avatar {
-      width: 34px;
-      height: 34px;
-      border-radius: 8px;
+      width: 30px;
+      height: 30px;
+      border-radius: 7px;
       background: var(--card-elevated);
       border: 1px solid var(--border);
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 700;
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       color: var(--secondary);
       flex-shrink: 0;
     }
@@ -483,7 +458,7 @@
     .author-meta { min-width: 0; }
 
     .author-name {
-      font-size: 0.88rem;
+      font-size: 0.84rem;
       font-weight: 700;
       color: #ffffff;
       white-space: nowrap;
@@ -492,7 +467,7 @@
     }
 
     .author-sub {
-      font-size: 0.74rem;
+      font-size: 0.7rem;
       color: var(--muted);
       white-space: nowrap;
       overflow: hidden;
@@ -500,10 +475,10 @@
     }
 
     .lane-pill {
-      font-size: 0.68rem;
+      font-size: 0.64rem;
       font-weight: 700;
       letter-spacing: 0.03em;
-      padding: 3px 8px;
+      padding: 2px 7px;
       border-radius: 6px;
       white-space: nowrap;
       flex-shrink: 0;
@@ -515,13 +490,12 @@
     .lane-community { background: rgba(88, 166, 255, 0.14); color: #79c0ff; }
     .lane-sponsored { background: rgba(210, 168, 255, 0.14); color: var(--sponsor-accent); }
 
-    /* Story Row with Guaranteed Right Thumbnail */
     .story-main {
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 12px;
+      gap: 10px;
+      margin-bottom: 9px;
     }
 
     .story-copy {
@@ -530,28 +504,28 @@
     }
 
     .post-title {
-      font-size: 1.02rem;
+      font-size: 0.98rem;
       font-weight: 700;
       color: #ffffff;
-      line-height: 1.38;
-      margin-bottom: 5px;
+      line-height: 1.35;
+      margin-bottom: 4px;
     }
 
     .post-body {
-      font-size: 0.9rem;
+      font-size: 0.85rem;
       color: var(--secondary);
-      line-height: 1.5;
+      line-height: 1.45;
       white-space: pre-line;
       display: -webkit-box;
-      -webkit-line-clamp: 3;
+      -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
 
     .story-thumb {
-      width: 92px;
-      height: 92px;
-      border-radius: 10px;
+      width: 78px;
+      height: 78px;
+      border-radius: 9px;
       object-fit: cover;
       object-position: 50% 25%;
       border: 1px solid var(--border);
@@ -562,39 +536,46 @@
 
     .post-media-video {
       width: 100%;
-      max-height: 340px;
+      max-height: 320px;
       object-fit: cover;
-      border-radius: 10px;
+      border-radius: 9px;
       border: 1px solid var(--border-subtle);
-      margin-bottom: 12px;
+      margin-bottom: 9px;
       display: block;
       background: var(--bg);
     }
 
-    /* Action Bar */
+    /* Single-Row Compact Action Bar */
     .post-actions {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
-      gap: 8px;
-      padding-top: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding-top: 8px;
       border-top: 1px solid var(--border-subtle);
+      overflow-x: auto;
+      scrollbar-width: none;
     }
 
+    .post-actions::-webkit-scrollbar { display: none; }
+
     .action-btn {
+      flex: 1 1 0;
+      min-width: fit-content;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 38px;
+      gap: 4px;
+      min-height: 32px;
       background: var(--surface);
       border: 1px solid var(--border);
       color: var(--secondary);
-      font-size: 0.82rem;
+      font-size: 0.75rem;
       font-weight: 700;
-      padding: 6px 10px;
-      border-radius: 8px;
+      padding: 4px 8px;
+      border-radius: 7px;
       cursor: pointer;
       text-decoration: none;
-      transition: all 0.15s ease;
+      white-space: nowrap;
     }
 
     .action-btn:hover {
@@ -618,24 +599,32 @@
     /* Comments & Nested Replies */
     .comments-drawer {
       display: none;
-      margin-top: 12px;
-      padding-top: 10px;
+      margin-top: 10px;
+      padding-top: 9px;
       border-top: 1px solid var(--border-subtle);
     }
 
     .comments-drawer.open { display: block; }
 
+    .drawer-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+
     .comment-node {
       background: var(--surface);
       border: 1px solid var(--border-subtle);
       border-radius: 8px;
-      padding: 10px 12px;
-      margin-bottom: 8px;
-      font-size: 0.85rem;
+      padding: 8px 10px;
+      margin-bottom: 7px;
+      font-size: 0.82rem;
     }
 
     .comment-reply {
-      margin-left: 18px;
+      margin-left: 16px;
       border-left: 2px solid var(--blue);
     }
 
@@ -643,25 +632,25 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 4px;
+      margin-bottom: 3px;
       gap: 6px;
     }
 
-    .comment-user { font-weight: 700; color: var(--blue); font-size: 0.82rem; }
+    .comment-user { font-weight: 700; color: var(--blue); font-size: 0.78rem; }
 
     .comment-actions {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
 
     .reply-link {
       background: none;
       border: none;
       color: var(--muted);
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       font-weight: 600;
-      padding: 4px 6px;
+      padding: 3px 5px;
       cursor: pointer;
     }
 
@@ -670,12 +659,12 @@
 
     .replying-banner {
       display: none;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--blue);
       background: rgba(88, 166, 255, 0.12);
-      padding: 7px 11px;
+      padding: 6px 10px;
       border-radius: 6px;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
       justify-content: space-between;
       align-items: center;
     }
@@ -685,18 +674,18 @@
     .comment-form {
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      margin-top: 8px;
+      gap: 7px;
+      margin-top: 7px;
     }
 
     .comment-form input, .comment-form textarea {
       width: 100%;
-      padding: 9px 11px;
+      padding: 8px 10px;
       border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--bg);
       color: var(--text);
-      font-size: 0.86rem;
+      font-size: 0.82rem;
       font-family: inherit;
     }
 
@@ -704,45 +693,45 @@
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 28px 16px;
+      padding: 24px 14px;
       text-align: center;
       color: var(--muted);
-      font-size: 0.92rem;
+      font-size: 0.88rem;
     }
 
-    /* DTP AI Floating Assistant */
+    /* Compact Floating AI Button */
     .dtp-ai-fab {
       position: fixed;
-      right: 16px;
-      bottom: 18px;
+      right: 14px;
+      bottom: 14px;
       z-index: 999;
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      padding: 11px 16px;
+      gap: 5px;
+      padding: 8px 13px;
       border-radius: 999px;
       border: 1px solid rgba(88, 166, 255, 0.55);
       background: linear-gradient(135deg, #1d4ed8, #0f172a);
       color: #ffffff;
-      font-size: 0.85rem;
+      font-size: 0.78rem;
       font-weight: 800;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
       cursor: pointer;
     }
 
     .dtp-ai-drawer {
       position: fixed;
-      right: 14px;
-      bottom: 72px;
-      width: min(400px, calc(100vw - 28px));
-      max-height: 72vh;
+      right: 12px;
+      bottom: 58px;
+      width: min(390px, calc(100vw - 24px));
+      max-height: 70vh;
       z-index: 1000;
       display: none;
       flex-direction: column;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65);
+      border-radius: 12px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
       overflow: hidden;
     }
 
@@ -752,27 +741,27 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 11px 14px;
+      padding: 10px 12px;
       background: var(--card-elevated);
       border-bottom: 1px solid var(--border);
-      font-size: 0.88rem;
+      font-size: 0.84rem;
       font-weight: 800;
     }
 
     .dtp-ai-messages {
       flex: 1;
       overflow-y: auto;
-      padding: 12px;
+      padding: 10px;
       display: flex;
       flex-direction: column;
-      gap: 9px;
-      font-size: 0.85rem;
+      gap: 8px;
+      font-size: 0.82rem;
     }
 
     .dtp-ai-msg {
-      padding: 9px 12px;
-      border-radius: 10px;
-      line-height: 1.45;
+      padding: 8px 10px;
+      border-radius: 9px;
+      line-height: 1.42;
       white-space: pre-wrap;
     }
 
@@ -793,7 +782,7 @@
     .dtp-ai-form {
       display: flex;
       gap: 6px;
-      padding: 10px;
+      padding: 8px;
       border-top: 1px solid var(--border);
       background: var(--bg);
     }
@@ -801,18 +790,17 @@
     .dtp-ai-form input {
       flex: 1;
       min-width: 0;
-      padding: 8px 10px;
+      padding: 7px 9px;
       border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.85rem;
+      font-size: 0.82rem;
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <!-- Clean Header -->
     <header class="topbar">
       <div class="brand-center">
         <div class="brand-row">
@@ -823,7 +811,7 @@
             alt="DTP Global Logo"
             onerror="this.style.display='none';document.getElementById('brandLogoFallback').style.display='block';"
           />
-          <svg id="brandLogoFallback" class="brand-logo-fallback" style="display:none;" viewBox="0 0 64 64" width="34" height="34" aria-label="DTP Global Logo" role="img">
+          <svg id="brandLogoFallback" class="brand-logo-fallback" style="display:none;" viewBox="0 0 64 64" width="30" height="30" aria-label="DTP Global Logo" role="img">
             <defs>
               <linearGradient id="dtpLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
                 <stop offset="0%" stop-color="#58a6ff" />
@@ -832,7 +820,6 @@
               </linearGradient>
             </defs>
             <rect x="3" y="3" width="58" height="58" rx="16" fill="#131a24" stroke="url(#dtpLogoGrad)" stroke-width="2.5" />
-            <circle cx="32" cy="32" r="20" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.2" />
             <text x="32" y="38" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="900" letter-spacing="1">DTP</text>
           </svg>
           <span class="brand-name">DTP Global</span>
@@ -843,32 +830,29 @@
       <nav class="nav-strip-scroll" aria-label="Primary actions">
         <a class="nav-chip nav-chip-trends" href="./posts/latest-trends.html">📈 Trends</a>
         <a class="nav-chip" href="./jobs.html">💼 Jobs &amp; Market</a>
-        <a class="nav-chip nav-chip-sponsor" href="./jobs.html" id="sponsorHeaderBtn">📣 Promote</a>
         <a class="nav-chip nav-chip-donate" href="https://selar.com/showlove/dtpglobal" target="_blank" rel="noopener noreferrer" onclick="trackEvent('donate_click', { location: 'header' })">❤️ Donate</a>
-        <a class="nav-chip nav-chip-scores" href="./scores.html">⚽ Live Scores</a>
-        <a class="nav-chip nav-chip-indicator" href="./indicator.html">📡 Indicator</a>
-        <a class="nav-chip nav-chip-traffic" href="./traffic.html">🚦 Traffic</a>
+        <a class="nav-chip nav-chip-scores" href="./scores.html">⚽ Scores</a>
         <button type="button" class="nav-chip nav-chip-share" id="topBarShareBtn">📤 Share</button>
       </nav>
 
-      <!-- Compact DTP Daily Digest Bar (Connected to Brevo) -->
-      <div id="dtpSubscribeCard" style="margin:6px 0;padding:7px 9px;border-radius:10px;background:#0f172a;border:1px solid rgba(59,130,246,0.35);">
-        <form id="dtpSubscribeForm" style="display:flex;align-items:center;gap:6px;">
-          <input id="dtpSubEmail" type="email" required placeholder="📩 Daily brief email..." style="flex:1;min-width:0;padding:6px 9px;border-radius:8px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12.5px;" />
-          <select id="dtpSubRegion" aria-label="Subscriber Region" style="padding:6px 4px;border-radius:8px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;">
-            <option value="Nigeria" selected>🇳🇬</option>
+      <!-- Daily Digest Bar (Connected to Brevo) -->
+      <div id="dtpSubscribeCard" style="margin:5px 0;padding:6px 8px;border-radius:9px;background:#0f172a;border:1px solid rgba(59,130,246,0.35);">
+        <form id="dtpSubscribeForm" style="display:flex;align-items:center;gap:5px;">
+          <input id="dtpSubEmail" type="email" required placeholder="📩 Daily brief email..." style="flex:1;min-width:0;padding:5px 8px;border-radius:7px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;" />
+          <select id="dtpSubRegion" aria-label="Subscriber Region" style="padding:5px 4px;border-radius:7px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;">
+            <option value="US" selected>🇺🇸</option>
+            <option value="Nigeria">🇳🇬</option>
             <option value="UK">🇬🇧</option>
-            <option value="US">🇺🇸</option>
             <option value="Russia">🇷🇺</option>
             <option value="Iran">🇮🇷</option>
             <option value="Israel">🇮🇱</option>
             <option value="All">🌍</option>
           </select>
-          <button type="submit" id="dtpSubBtn" style="padding:6px 11px;border:none;border-radius:8px;background:#2563eb;color:#fff;font-weight:700;font-size:12.5px;white-space:nowrap;cursor:pointer;">
+          <button type="submit" id="dtpSubBtn" style="padding:5px 10px;border:none;border-radius:7px;background:#2563eb;color:#fff;font-weight:700;font-size:12px;white-space:nowrap;cursor:pointer;">
             Subscribe
           </button>
         </form>
-        <div id="dtpSubMsg" style="margin-top:5px;font-size:11.5px;display:none;"></div>
+        <div id="dtpSubMsg" style="margin-top:4px;font-size:11px;display:none;"></div>
       </div>
 
       <script>
@@ -892,12 +876,12 @@
           if (!emailPattern.test(email)) {
             msgEl.style.display = "block";
             msgEl.style.color = "#facc15";
-            msgEl.textContent = "⚠️ Please enter a valid email address (e.g. name@gmail.com).";
+            msgEl.textContent = "⚠️ Please enter a valid email address.";
             return;
           }
 
           btnEl.disabled = true;
-          btnEl.textContent = "Subscribing...";
+          btnEl.textContent = "...";
           msgEl.style.display = "none";
 
           try {
@@ -905,9 +889,7 @@
             formData.append("EMAIL", email);
             formData.append("email_address_check", "");
             formData.append("locale", "en");
-            if (region) {
-              formData.append("REGION", region);
-            }
+            if (region) formData.append("REGION", region);
 
             await fetch(BREVO_FORM_URL, {
               method: "POST",
@@ -925,7 +907,7 @@
           } catch (err) {
             msgEl.style.display = "block";
             msgEl.style.color = "#f87171";
-            msgEl.textContent = "⚠️ Could not subscribe right now. Please try again.";
+            msgEl.textContent = "⚠️ Could not subscribe right now.";
             console.error("Subscribe error:", err);
           } finally {
             btnEl.disabled = false;
@@ -937,8 +919,8 @@
 
       <div class="lane-tabs" id="laneTabs">
         <button type="button" class="lane-tab active" data-lane="all">For You</button>
-        <button type="button" class="lane-tab" data-lane="breaking">Breaking News</button>
-        <button type="button" class="lane-tab" data-lane="trending">Trending Now</button>
+        <button type="button" class="lane-tab" data-lane="breaking">Breaking</button>
+        <button type="button" class="lane-tab" data-lane="trending">Trending</button>
         <button type="button" class="lane-tab" data-lane="football">Football</button>
         <button type="button" class="lane-tab" data-lane="community">Community</button>
       </div>
@@ -946,9 +928,9 @@
       <div class="region-bar" id="regionBar">
         <span class="region-label">Region:</span>
         <button type="button" class="region-pill active" data-region="ALL">All</button>
+        <button type="button" class="region-pill" data-region="US">🇺🇸 US</button>
         <button type="button" class="region-pill" data-region="NG">🇳🇬 Nigeria</button>
         <button type="button" class="region-pill" data-region="UK">🇬🇧 UK</button>
-        <button type="button" class="region-pill" data-region="US">🇺🇸 US</button>
         <button type="button" class="region-pill" data-region="EU">🇪🇺 Europe</button>
         <button type="button" class="region-pill" data-region="RU">🇷🇺 Russia</button>
         <button type="button" class="region-pill" data-region="IR">🇮🇷 Iran</button>
@@ -958,14 +940,14 @@
       </div>
     </header>
 
-    <!-- US Pulse: Instant Search, Topic Chips & Saved Filter -->
+    <!-- Search, Saved & US Topic Chips -->
     <section class="us-pulse-bar" id="usPulseBar" aria-label="Search and topic filters">
       <div class="us-pulse-top">
         <input
           type="search"
           id="usSearchInput"
           class="us-search-input"
-          placeholder="Search US &amp; global stories, AI, markets..."
+          placeholder="Search US stories, AI, markets..."
           aria-label="Search stories"
         />
         <button type="button" id="usSavedToggleBtn" class="us-saved-pill">Saved (0)</button>
@@ -973,16 +955,15 @@
       <div class="us-topic-chips" id="usTopicChips">
         <button type="button" class="us-topic-chip active" data-topic="all">All Topics</button>
         <button type="button" class="us-topic-chip" data-topic="tech_ai">AI &amp; Tech</button>
-        <button type="button" class="us-topic-chip" data-topic="markets">Markets &amp; Business</button>
-        <button type="button" class="us-topic-chip" data-topic="politics">US Politics &amp; Courts</button>
+        <button type="button" class="us-topic-chip" data-topic="markets">Markets</button>
+        <button type="button" class="us-topic-chip" data-topic="politics">US Politics</button>
         <button type="button" class="us-topic-chip" data-topic="world">World</button>
-        <button type="button" class="us-topic-chip" data-topic="football">Sports &amp; Football</button>
+        <button type="button" class="us-topic-chip" data-topic="football">Football</button>
       </div>
     </section>
 
     <div id="toast" class="toast"></div>
 
-    <!-- Clean News Feed -->
     <main id="timeline">
       <div class="status-box">Loading live breaking news &amp; trending feed...</div>
     </main>
@@ -996,11 +977,11 @@
       <button type="button" class="reply-link" id="dtpAiCloseBtn">✕</button>
     </div>
     <div class="dtp-ai-messages" id="dtpAiMessages">
-      <div class="dtp-ai-msg bot">Hi! I can read the stories currently on your screen, summarize headlines, open replies, or switch your region/category. Try: "Show US breaking", "Open first replies", or "Read my screen".</div>
+      <div class="dtp-ai-msg bot">Ask me to summarize visible headlines or switch filters (e.g., "Show US breaking", "Read my screen").</div>
     </div>
     <form class="dtp-ai-form" id="dtpAiForm">
-      <input type="text" id="dtpAiInput" placeholder="Ask about screen news or give a command..." required />
-      <button type="submit" class="btn btn-primary" style="min-height:36px;padding:6px 12px;">Send</button>
+      <input type="text" id="dtpAiInput" placeholder="Ask about screen news..." required />
+      <button type="submit" class="btn btn-primary" style="min-height:34px;padding:5px 10px;">Send</button>
     </form>
   </section>
 
@@ -1022,21 +1003,19 @@
 
     const TOPIC_KEYWORDS = {
       tech_ai: ["ai", "artificial intelligence", "tech", "apple", "google", "openai", "chip", "cyber", "software", "app", "meta", "microsoft", "verge", "techcrunch"],
-      markets: ["market", "stock", "wall street", "fed", "economy", "inflation", "dollar", "billion", "million", "trade", "business", "oil", "tanker", "business insider"],
-      politics: ["us", "u.s.", "washington", "white house", "congress", "senate", "supreme court", "trump", "biden", "election", "court", "law", "justice"],
-      world: ["global", "world", "europe", "uk", "britain", "russia", "ukraine", "middle east", "israel", "iran", "china", "africa", "nigeria", "djibouti"],
-      football: ["football", "soccer", "premier league", "champions league", "la liga", "serie a", "bundesliga", "sport", "cup", "match", "league", "transfer", "bbc sport", "sky sports"]
+      markets: ["market", "stock", "wall street", "fed", "economy", "inflation", "dollar", "billion", "million", "trade", "business", "oil", "tanker", "business insider", "cnbc"],
+      politics: ["us", "u.s.", "washington", "white house", "congress", "senate", "supreme court", "trump", "biden", "election", "court", "law", "justice", "pbs", "abc news"],
+      world: ["global", "world", "europe", "uk", "britain", "russia", "ukraine", "middle east", "israel", "iran", "china", "africa", "nigeria"],
+      football: ["football", "soccer", "premier league", "champions league", "la liga", "serie a", "bundesliga", "cup", "match", "league", "transfer"]
     };
 
     const logoEl = document.getElementById("brandLogoImg");
-    if (logoEl && CONFIG.LOGO_URL) {
-      logoEl.src = CONFIG.LOGO_URL;
-    }
+    if (logoEl && CONFIG.LOGO_URL) logoEl.src = CONFIG.LOGO_URL;
 
     const REGION_BADGE_MAP = {
+      US: "🇺🇸 US",
       NG: "🇳🇬 Nigeria",
       UK: "🇬🇧 UK",
-      US: "🇺🇸 US",
       EU: "🇪🇺 Europe",
       RU: "🇷🇺 Russia",
       IR: "🇮🇷 Iran",
@@ -1046,9 +1025,9 @@
     };
 
     const REGION_TO_BREVO = {
+      US: "US",
       NG: "Nigeria",
       UK: "UK",
-      US: "US",
       RU: "Russia",
       IR: "Iran",
       IL: "Israel",
@@ -1059,9 +1038,9 @@
     };
 
     const REGION_FALLBACK_IMG = {
+      US: "https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=400&q=80",
       NG: "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=400&q=80",
       UK: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=400&q=80",
-      US: "https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=400&q=80",
       EU: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=400&q=80",
       RU: "https://images.unsplash.com/photo-1513326738677-b964603b136d?auto=format&fit=crop&w=400&q=80",
       IR: "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=400&q=80",
@@ -1072,9 +1051,7 @@
 
     function trackEvent(eventName, params = {}) {
       try {
-        if (typeof window.gtag === "function") {
-          window.gtag("event", eventName, params);
-        }
+        if (typeof window.gtag === "function") window.gtag("event", eventName, params);
       } catch {}
     }
 
@@ -1098,9 +1075,9 @@
       if (saved && (saved === "ALL" || REGION_BADGE_MAP[saved])) return saved;
 
       const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+      if (tz.startsWith("America/")) return "US";
       if (tz === "Africa/Lagos") return "NG";
       if (tz === "Europe/London") return "UK";
-      if (tz.startsWith("America/")) return "US";
       if (tz === "Europe/Moscow" || tz.startsWith("Asia/Yekaterinburg") || tz.startsWith("Asia/Novosibirsk")) return "RU";
       if (tz === "Asia/Tehran") return "IR";
       if (tz === "Asia/Jerusalem" || tz === "Asia/Tel_Aviv") return "IL";
@@ -1204,7 +1181,7 @@
       el.textContent = msg;
       el.style.display = "block";
       clearTimeout(window._tTimer);
-      window._tTimer = setTimeout(() => { el.style.display = "none"; }, 2400);
+      window._tTimer = setTimeout(() => { el.style.display = "none"; }, 2200);
     }
 
     function updateSavedCounterUi() {
@@ -1218,10 +1195,10 @@
       const key = String(postId);
       if (savedPostIds.has(key)) {
         savedPostIds.delete(key);
-        showToast("Removed from Saved stories.");
+        showToast("Removed from Saved.");
       } else {
         savedPostIds.add(key);
-        showToast("Saved for later reading.");
+        showToast("Saved for later.");
         trackEvent("save_story_click", { region: activeRegion });
       }
       saveIdSet(CONFIG.SAVED_POSTS_KEY, savedPostIds);
@@ -1248,15 +1225,15 @@
       const bullets = [];
       if (sentences[0]) bullets.push(sentences[0]);
       if (sentences[1]) bullets.push(sentences[1]);
-      bullets.push(`Coverage: ${sourceLabel} (${regionLabel}) in ${post.feed_lane || "news"} lane.`);
+      bullets.push(`Source: ${sourceLabel} (${regionLabel})`);
       return bullets.slice(0, 3);
     }
 
     async function shareDtpGlobalApp() {
       const shareUrl = `${SITE_BASE_URL}/`;
       const shareData = {
-        title: "DTP Global — Breaking News & Global Feed",
-        text: "Follow real-time breaking news, trending stories, and football updates on DTP Global:",
+        title: "DTP Global — US & Global Breaking News",
+        text: "Follow real-time US & global breaking news, markets, and tech on DTP Global:",
         url: shareUrl
       };
 
@@ -1273,16 +1250,14 @@
 
       try {
         await navigator.clipboard.writeText(`${shareData.text}\n${shareUrl}`);
-        showToast("DTP Global link copied!");
+        showToast("Link copied!");
       } catch {
         alert(`${shareData.text}\n${shareUrl}`);
       }
     }
 
     const topBarShareBtn = document.getElementById("topBarShareBtn");
-    if (topBarShareBtn) {
-      topBarShareBtn.addEventListener("click", shareDtpGlobalApp);
-    }
+    if (topBarShareBtn) topBarShareBtn.addEventListener("click", shareDtpGlobalApp);
 
     async function sbFetch(path, options = {}) {
       const base = CONFIG.SUPABASE_URL.replace(/\/+$/, "");
@@ -1334,7 +1309,6 @@
       return [];
     }
 
-    /* Love / Like toggle for Posts and Comments */
     window.togglePostLove = async function(postId) {
       const key = String(postId);
       const post = allPosts.find((p) => String(p.id) === key);
@@ -1389,18 +1363,13 @@
       }
     };
 
-    /* Share helper */
     window.sharePost = async function(btn, title, url, postId) {
       const cleanTitle = String(title || "DTP Global Breaking Update").trim();
       const shareUrl = getPostShareUrl({ id: postId, title: cleanTitle }, url);
 
       if (navigator.share) {
         try {
-          await navigator.share({
-            title: cleanTitle,
-            text: cleanTitle,
-            url: shareUrl
-          });
+          await navigator.share({ title: cleanTitle, text: cleanTitle, url: shareUrl });
           return;
         } catch (e) {
           if (e && e.name === "AbortError") return;
@@ -1412,13 +1381,12 @@
         await navigator.clipboard.writeText(fallbackText);
         const old = btn.textContent;
         btn.textContent = "Copied";
-        setTimeout(() => { btn.textContent = old; }, 1500);
+        setTimeout(() => { btn.textContent = old; }, 1400);
       } catch {
         alert(fallbackText);
       }
     };
 
-    /* Comments & Nested Replies */
     window.toggleComments = function(postId) {
       if (openPostIds.has(postId)) openPostIds.delete(postId);
       else openPostIds.add(postId);
@@ -1445,7 +1413,7 @@
     window.submitPostComment = async function(e, postId) {
       e.preventDefault();
       const form = e.target;
-      const author_name = form.author.value.trim() || "Visitor";
+      const author_name = form.author.value.trim() || "Reader";
       const comment_text = form.text.value.trim();
       if (!comment_text) return;
 
@@ -1511,9 +1479,7 @@
       if (activeTopic !== "all") {
         if (activeTopic === "football" && post.feed_lane === "football") return true;
         const keywords = TOPIC_KEYWORDS[activeTopic] || [];
-        if (keywords.length && !keywords.some((kw) => haystack.includes(kw))) {
-          return false;
-        }
+        if (keywords.length && !keywords.some((kw) => haystack.includes(kw))) return false;
       }
 
       return true;
@@ -1584,7 +1550,7 @@
               </div>
             `;
           }).join("")
-        : `<div style="font-size:0.8rem;color:var(--muted);">No replies yet — start the conversation.</div>`;
+        : `<div style="font-size:0.78rem;color:var(--muted);">No replies yet.</div>`;
 
       return `
         <article class="post-card ${isPromo ? "sponsored" : ""} ${isFocused ? "highlighted" : ""}">
@@ -1622,26 +1588,27 @@
               ${postLoved ? "♥" : "♡"} ${postLikes}
             </button>
             <button type="button" class="action-btn" onclick="toggleComments('${escapeJs(post.id)}')">
-              ${comments.length} ${comments.length === 1 ? "Reply" : "Replies"}
+              💬 ${comments.length}
             </button>
             <button type="button" class="action-btn ${isSaved ? "bookmarked" : ""}" onclick="toggleSavePost('${escapeJs(post.id)}')">
               ${isSaved ? "Saved" : "Save"}
             </button>
             <button type="button" class="action-btn" onclick="toggleTakeaways('${escapeJs(post.id)}')">
-              ${showTakeaways ? "Hide Brief" : "Why It Matters"}
-            </button>
-            <button type="button" class="action-btn" onclick="sharePost(this, '${escapeJs(post.title)}', '${escapeJs(shareUrl)}', '${escapeJs(post.id)}')">
-              Share
+              ${showTakeaways ? "Hide" : "Brief"}
             </button>
             ${safeCtaUrl
               ? `<a class="btn btn-sponsor" href="${escapeHtml(safeCtaUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(post.cta_label || "Read ↗")}</a>`
               : (safeSourceUrl
-                  ? `<a class="action-btn" href="${escapeHtml(safeSourceUrl)}" target="_blank" rel="noopener noreferrer">Source ↗</a>`
+                  ? `<a class="action-btn" href="${escapeHtml(safeSourceUrl)}" target="_blank" rel="noopener noreferrer">Read ↗</a>`
                   : "")
             }
           </div>
 
           <div id="drawer-${escapeHtml(post.id)}" class="comments-drawer ${isOpen ? "open" : ""}">
+            <div class="drawer-toolbar">
+              <span style="font-size:0.75rem;color:var(--muted);font-weight:700;">Discussion</span>
+              <button type="button" class="reply-link" onclick="sharePost(this, '${escapeJs(post.title)}', '${escapeJs(shareUrl)}', '${escapeJs(post.id)}')">📤 Share Story</button>
+            </div>
             ${commentsHtml}
             <form id="form-${escapeHtml(post.id)}" class="comment-form" onsubmit="submitPostComment(event, '${escapeJs(post.id)}')">
               <div class="replying-banner ${replyTarget ? "active" : ""}">
@@ -1690,8 +1657,8 @@
 
       if (!filtered.length) {
         const emptyMsg = savedOnly
-          ? "No saved stories match this filter yet. Tap Save on any story card to bookmark it."
-          : "No news stories match this filter yet.";
+          ? "No saved stories match this filter yet."
+          : "No stories match this filter yet.";
         timeline.innerHTML = `<div class="status-box">${escapeHtml(emptyMsg)}</div>`;
         return;
       }
@@ -1724,9 +1691,7 @@
 
       if (!combinedPosts.length) {
         const fallbackPosts = await loadStaticFallbackPosts();
-        if (fallbackPosts.length) {
-          combinedPosts = fallbackPosts;
-        }
+        if (fallbackPosts.length) combinedPosts = fallbackPosts;
       }
 
       if (!combinedPosts.length && sbError) {
@@ -1820,8 +1785,7 @@
 
   <script>
     (function () {
-      // Optional: point this to your Railway / Cloudflare Worker AI endpoint for full LLM chat
-      const DTP_AI_ENDPOINT = ""; // e.g. "https://your-worker.up.railway.app/chat"
+      const DTP_AI_ENDPOINT = "";
 
       const drawer = document.getElementById("dtpAiDrawer");
       const toggleBtn = document.getElementById("dtpAiToggleBtn");
@@ -1863,9 +1827,9 @@
         const q = promptText.toLowerCase();
 
         const regionMap = {
+          us: "US", usa: "US", america: "US",
           nigeria: "NG", ng: "NG",
           uk: "UK", britain: "UK",
-          us: "US", usa: "US", america: "US",
           europe: "EU", eu: "EU",
           russia: "RU", ru: "RU",
           iran: "IR", ir: "IR",
@@ -1929,15 +1893,15 @@
         if (acted.length) {
           const ctx = captureScreenContext();
           const topHeadlines = ctx.visible_stories.slice(0, 3).join("\n");
-          return `Done (${acted.join(", ")}). Here are the top stories now on your screen:\n\n${topHeadlines || "No stories in this filter yet."}`;
+          return `Done (${acted.join(", ")}). Top stories on screen:\n\n${topHeadlines || "No stories in this filter yet."}`;
         }
 
         if (/\b(read|screen|summarize|summary|what is on|headlines|news)\b/.test(q)) {
           const ctx = captureScreenContext();
           if (!ctx.visible_stories.length) {
-            return "I checked your screen, and there are currently no visible stories under this filter.";
+            return "No visible stories under this filter right now.";
           }
-          return `Here is what's currently on your screen (${ctx.active_region} · ${ctx.active_lane} · ${ctx.active_topic}):\n\n${ctx.visible_stories.slice(0, 5).join("\n\n")}`;
+          return `On screen (${ctx.active_region} · ${ctx.active_lane} · ${ctx.active_topic}):\n\n${ctx.visible_stories.slice(0, 5).join("\n\n")}`;
         }
 
         return null;
@@ -1967,11 +1931,10 @@
 
         if (!DTP_AI_ENDPOINT) {
           const ctx = captureScreenContext();
-          const fallbackMsg =
-            `I can read your live feed (${ctx.visible_stories.length} visible stories) and control filters right now.\n` +
-            `• Try "Show US breaking", "Open first replies", or "Read my screen"\n` +
-            `• To enable full free-flowing AI conversation, connect your Railway/Cloudflare LLM endpoint to DTP_AI_ENDPOINT.`;
-          appendMessage("bot", fallbackMsg);
+          appendMessage(
+            "bot",
+            `I can read your feed (${ctx.visible_stories.length} visible stories) and switch filters.\nTry: "Show US breaking", "Open first replies", or "Read my screen".`
+          );
           return;
         }
 
