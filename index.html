@@ -381,18 +381,19 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 34px;
-      padding: 6px 12px;
-      border-radius: 8px;
+      min-height: 32px;
+      padding: 5px 11px;
+      border-radius: 7px;
       font-weight: 700;
-      font-size: 0.8rem;
+      font-size: 0.76rem;
       text-decoration: none;
       border: 1px solid transparent;
       cursor: pointer;
+      white-space: nowrap;
     }
 
     .btn-primary { background: var(--blue); color: #071320; }
-    .btn-sponsor { background: var(--sponsor-cta); color: var(--sponsor-cta-text); }
+    .btn-sponsor { background: var(--sponsor-cta); color: var(--sponsor-cta-text); flex: 1 1 0; }
 
     /* Toast */
     .toast {
@@ -411,7 +412,7 @@
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 13px;
+      padding: 12px;
       margin-bottom: 10px;
     }
 
@@ -430,7 +431,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      margin-bottom: 8px;
+      margin-bottom: 7px;
     }
 
     .author-wrap {
@@ -441,8 +442,8 @@
     }
 
     .avatar {
-      width: 30px;
-      height: 30px;
+      width: 28px;
+      height: 28px;
       border-radius: 7px;
       background: var(--card-elevated);
       border: 1px solid var(--border);
@@ -450,7 +451,7 @@
       align-items: center;
       justify-content: center;
       font-weight: 700;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       color: var(--secondary);
       flex-shrink: 0;
     }
@@ -458,7 +459,7 @@
     .author-meta { min-width: 0; }
 
     .author-name {
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       font-weight: 700;
       color: #ffffff;
       white-space: nowrap;
@@ -467,7 +468,7 @@
     }
 
     .author-sub {
-      font-size: 0.7rem;
+      font-size: 0.69rem;
       color: var(--muted);
       white-space: nowrap;
       overflow: hidden;
@@ -475,7 +476,7 @@
     }
 
     .lane-pill {
-      font-size: 0.64rem;
+      font-size: 0.63rem;
       font-weight: 700;
       letter-spacing: 0.03em;
       padding: 2px 7px;
@@ -495,7 +496,7 @@
       align-items: flex-start;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 9px;
+      margin-bottom: 8px;
     }
 
     .story-copy {
@@ -504,17 +505,17 @@
     }
 
     .post-title {
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       font-weight: 700;
       color: #ffffff;
-      line-height: 1.35;
-      margin-bottom: 4px;
+      line-height: 1.33;
+      margin-bottom: 3px;
     }
 
     .post-body {
-      font-size: 0.85rem;
+      font-size: 0.83rem;
       color: var(--secondary);
-      line-height: 1.45;
+      line-height: 1.42;
       white-space: pre-line;
       display: -webkit-box;
       -webkit-line-clamp: 2;
@@ -523,8 +524,8 @@
     }
 
     .story-thumb {
-      width: 78px;
-      height: 78px;
+      width: 74px;
+      height: 74px;
       border-radius: 9px;
       object-fit: cover;
       object-position: 50% 25%;
@@ -540,38 +541,41 @@
       object-fit: cover;
       border-radius: 9px;
       border: 1px solid var(--border-subtle);
-      margin-bottom: 9px;
+      margin-bottom: 8px;
       display: block;
       background: var(--bg);
     }
 
-    /* Single-Row Compact Action Bar */
-    .post-actions {
+    /* Compact 2-Row Card Actions with Dedicated Social Share Button */
+    .post-actions-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-top: 7px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .post-actions-meta,
+    .post-actions-cta {
       display: flex;
       align-items: center;
       gap: 6px;
-      padding-top: 8px;
-      border-top: 1px solid var(--border-subtle);
-      overflow-x: auto;
-      scrollbar-width: none;
     }
-
-    .post-actions::-webkit-scrollbar { display: none; }
 
     .action-btn {
       flex: 1 1 0;
-      min-width: fit-content;
+      min-width: 0;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 4px;
-      min-height: 32px;
+      min-height: 31px;
       background: var(--surface);
       border: 1px solid var(--border);
       color: var(--secondary);
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 700;
-      padding: 4px 8px;
+      padding: 4px 7px;
       border-radius: 7px;
       cursor: pointer;
       text-decoration: none;
@@ -582,6 +586,18 @@
       color: #ffffff;
       border-color: var(--blue);
       background: var(--card-elevated);
+    }
+
+    .share-card-btn {
+      background: rgba(88, 166, 255, 0.12);
+      border-color: rgba(88, 166, 255, 0.45);
+      color: #e0f2fe;
+    }
+
+    .share-card-btn:hover {
+      background: rgba(88, 166, 255, 0.22);
+      border-color: var(--blue);
+      color: #ffffff;
     }
 
     .action-btn.bookmarked {
@@ -599,20 +615,12 @@
     /* Comments & Nested Replies */
     .comments-drawer {
       display: none;
-      margin-top: 10px;
-      padding-top: 9px;
+      margin-top: 9px;
+      padding-top: 8px;
       border-top: 1px solid var(--border-subtle);
     }
 
     .comments-drawer.open { display: block; }
-
-    .drawer-toolbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 8px;
-      gap: 8px;
-    }
 
     .comment-node {
       background: var(--surface);
@@ -832,7 +840,7 @@
         <a class="nav-chip" href="./jobs.html">💼 Jobs &amp; Market</a>
         <a class="nav-chip nav-chip-donate" href="https://selar.com/showlove/dtpglobal" target="_blank" rel="noopener noreferrer" onclick="trackEvent('donate_click', { location: 'header' })">❤️ Donate</a>
         <a class="nav-chip nav-chip-scores" href="./scores.html">⚽ Scores</a>
-        <button type="button" class="nav-chip nav-chip-share" id="topBarShareBtn">📤 Share</button>
+        <button type="button" class="nav-chip nav-chip-share" id="topBarShareBtn">📤 Share Site</button>
       </nav>
 
       <!-- Daily Digest Bar (Connected to Brevo) -->
@@ -1250,7 +1258,7 @@
 
       try {
         await navigator.clipboard.writeText(`${shareData.text}\n${shareUrl}`);
-        showToast("Link copied!");
+        showToast("Site link copied!");
       } catch {
         alert(`${shareData.text}\n${shareUrl}`);
       }
@@ -1366,10 +1374,13 @@
     window.sharePost = async function(btn, title, url, postId) {
       const cleanTitle = String(title || "DTP Global Breaking Update").trim();
       const shareUrl = getPostShareUrl({ id: postId, title: cleanTitle }, url);
+      const shareText = `${cleanTitle} — via DTP Global`;
+
+      trackEvent("share_story_click", { region: activeRegion, post_id: String(postId || "") });
 
       if (navigator.share) {
         try {
-          await navigator.share({ title: cleanTitle, text: cleanTitle, url: shareUrl });
+          await navigator.share({ title: cleanTitle, text: shareText, url: shareUrl });
           return;
         } catch (e) {
           if (e && e.name === "AbortError") return;
@@ -1379,9 +1390,10 @@
       const fallbackText = `${cleanTitle}\n${shareUrl}`;
       try {
         await navigator.clipboard.writeText(fallbackText);
-        const old = btn.textContent;
-        btn.textContent = "Copied";
-        setTimeout(() => { btn.textContent = old; }, 1400);
+        showToast("Story link copied to share!");
+        const old = btn.innerHTML;
+        btn.textContent = "✓ Copied";
+        setTimeout(() => { btn.innerHTML = old; }, 1400);
       } catch {
         alert(fallbackText);
       }
@@ -1553,6 +1565,12 @@
           }).join("")
         : `<div style="font-size:0.78rem;color:var(--muted);">No replies yet.</div>`;
 
+      const readLinkHtml = safeCtaUrl
+        ? `<a class="btn btn-sponsor" href="${escapeHtml(safeCtaUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(post.cta_label || "Read ↗")}</a>`
+        : (safeSourceUrl
+            ? `<a class="action-btn" href="${escapeHtml(safeSourceUrl)}" target="_blank" rel="noopener noreferrer">Read ↗</a>`
+            : "");
+
       return `
         <article class="post-card ${isPromo ? "sponsored" : ""} ${isFocused ? "highlighted" : ""}">
           <div class="post-header">
@@ -1584,32 +1602,30 @@
             : ""
           }
 
-          <div class="post-actions">
-            <button type="button" class="action-btn heart-btn ${postLoved ? "loved" : ""}" onclick="togglePostLove('${escapeJs(post.id)}')">
-              ${postLoved ? "♥" : "♡"} ${postLikes}
-            </button>
-            <button type="button" class="action-btn" onclick="toggleComments('${escapeJs(post.id)}')">
-              💬 ${comments.length}
-            </button>
-            <button type="button" class="action-btn ${isSaved ? "bookmarked" : ""}" onclick="toggleSavePost('${escapeJs(post.id)}')">
-              ${isSaved ? "Saved" : "Save"}
-            </button>
-            <button type="button" class="action-btn" onclick="toggleTakeaways('${escapeJs(post.id)}')">
-              ${showTakeaways ? "Hide" : "Brief"}
-            </button>
-            ${safeCtaUrl
-              ? `<a class="btn btn-sponsor" href="${escapeHtml(safeCtaUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(post.cta_label || "Read ↗")}</a>`
-              : (safeSourceUrl
-                  ? `<a class="action-btn" href="${escapeHtml(safeSourceUrl)}" target="_blank" rel="noopener noreferrer">Read ↗</a>`
-                  : "")
-            }
+          <div class="post-actions-wrap">
+            <div class="post-actions-meta">
+              <button type="button" class="action-btn heart-btn ${postLoved ? "loved" : ""}" onclick="togglePostLove('${escapeJs(post.id)}')">
+                ${postLoved ? "♥" : "♡"} ${postLikes}
+              </button>
+              <button type="button" class="action-btn" onclick="toggleComments('${escapeJs(post.id)}')">
+                💬 ${comments.length}
+              </button>
+              <button type="button" class="action-btn ${isSaved ? "bookmarked" : ""}" onclick="toggleSavePost('${escapeJs(post.id)}')">
+                ${isSaved ? "Saved" : "Save"}
+              </button>
+              <button type="button" class="action-btn" onclick="toggleTakeaways('${escapeJs(post.id)}')">
+                ${showTakeaways ? "Hide" : "Brief"}
+              </button>
+            </div>
+            <div class="post-actions-cta">
+              <button type="button" class="action-btn share-card-btn" onclick="sharePost(this, '${escapeJs(post.title)}', '${escapeJs(shareUrl)}', '${escapeJs(post.id)}')">
+                📤 Share
+              </button>
+              ${readLinkHtml}
+            </div>
           </div>
 
           <div id="drawer-${escapeHtml(post.id)}" class="comments-drawer ${isOpen ? "open" : ""}">
-            <div class="drawer-toolbar">
-              <span style="font-size:0.75rem;color:var(--muted);font-weight:700;">Discussion</span>
-              <button type="button" class="reply-link" onclick="sharePost(this, '${escapeJs(post.title)}', '${escapeJs(shareUrl)}', '${escapeJs(post.id)}')">📤 Share Story</button>
-            </div>
             ${commentsHtml}
             <form id="form-${escapeHtml(post.id)}" class="comment-form" onsubmit="submitPostComment(event, '${escapeJs(post.id)}')">
               <div class="replying-banner ${replyTarget ? "active" : ""}">
@@ -1855,7 +1871,7 @@
 
         if (/\b(open|show|toggle)\b.*\b(repl(y|ies)|comment|comments)\b/.test(q)) {
           const firstCard = document.querySelector("#timeline .post-card");
-          const replyBtn = firstCard?.querySelector(".post-actions button:nth-child(2)");
+          const replyBtn = firstCard?.querySelector(".post-actions-meta button:nth-child(2)");
           if (replyBtn) {
             replyBtn.click();
             firstCard.scrollIntoView({ behavior: "smooth", block: "center" });
