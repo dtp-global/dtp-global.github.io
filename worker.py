@@ -240,13 +240,22 @@ def normalize_entry(entry) -> dict:
 
     return {
         "id": article_id,
+        "status": "published",
         "title": title,
         "summary": summary,
+        "source_name": source,
+        "source_url": link,
+        "media_url": image_url,
+        "media_type": "image" if image_url else None,
+        "feed_lane": lane,
+        "region": region,
+        "is_pinned": False,
+        "likes_count": 0,
+        "created_at": published_at,
         "url": link,
         "image_url": image_url,
         "source": source,
         "lane": lane,
-        "region": region,
         "published_at": published_at,
     }
 
@@ -295,26 +304,37 @@ def push_to_supabase(articles: list) -> int:
         "Prefer": "resolution=merge-duplicates,return=minimal",
     }
 
-    candidate_tables = [SUPABASE_TABLE] if SUPABASE_TABLE else [
-        "articles",
-        "news",
-        "news_articles",
-        "feed_items",
-        "posts",
-    ]
-    candidate_tables = [t for t in candidate_tables if t]
+    target_table = SUPABASE_TABLE or "feed_posts"
+    feed_posts_columns = {
+        "id",
+        "status",
+        "title",
+        "summary",
+        "source_name",
+        "source_url",
+        "media_url",
+        "media_type",
+        "feed_lane",
+        "region",
+        "is_pinned",
+        "likes_count",
+        "created_at",
+    }
 
-    batch = articles[:120]
-    for table in candidate_tables:
-        endpoint = f"{SUPABASE_URL}/rest/v1/{table}?on_conflict=id"
-        try:
-            resp = requests.post(endpoint, headers=headers, json=batch, timeout=15)
-            if resp.status_code in (200, 201, 204):
-                print(f"[INFO] Upserted {len(batch)} articles into Supabase table '{table}'.", flush=True)
-                return len(batch)
-            print(f"[WARN] Supabase upsert to '{table}' returned HTTP {resp.status_code}: {resp.text[:200]}", flush=True)
-        except Exception as exc:
-            print(f"[WARN] Supabase request error for '{table}': {exc}", flush=True)
+    rows = [
+        {k: v for k, v in item.items() if k in feed_posts_columns}
+        for item in articles[:120]
+    ]
+
+    endpoint = f"{SUPABASE_URL}/rest/v1/{target_table}?on_conflict=id"
+    try:
+        resp = requests.post(endpoint, headers=headers, json=rows, timeout=15)
+        if resp.status_code in (200, 201, 204):
+            print(f"[INFO] Upserted {len(rows)} articles into Supabase table '{target_table}'.", flush=True)
+            return len(rows)
+        print(f"[WARN] Supabase upsert to '{target_table}' returned HTTP {resp.status_code}: {resp.text[:300]}", flush=True)
+    except Exception as exc:
+        print(f"[WARN] Supabase request error for '{target_table}': {exc}", flush=True)
 
     return 0
 
@@ -325,8 +345,8 @@ def post_telegram_top_headline(articles: list):
     top = articles[0]
     msg = (
         f"*{html.escape(top['title'])}*\n"
-        f"_{html.escape(top['source'])} • {html.escape(top['region'])}_\n"
-        f"{html.escape(top['url'])}"
+        f"_{html.escape(top['source_name'])} • {html.escape(top['region'])}_\n"
+        f"{html.escape(top['source_url'])}"
     )
     url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
     try:
