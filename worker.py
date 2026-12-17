@@ -327,28 +327,43 @@ def push_to_supabase(articles: list) -> int:
         "created_at",
     }
 
-    rows = [
-        {
-            **{k: v for k, v in item.items() if k in feed_posts_columns},
-            "media_type": "image",
-        }
-        for item in articles
-        if item.get("media_url")
-    ][:120]
+    seen_urls = set()
+    rows = []
+    for item in articles:
+        src_url = (item.get("source_url") or "").strip()
+        if not item.get("media_url") or not src_url or src_url in seen_urls:
+            continue
+        seen_urls.add(src_url)
+        row = {k: v for k, v in item.items() if k in feed_posts_columns}
+        row["media_type"] = "image"
+        rows.append(row)
+        if len(rows) >= 120:
+            break
 
     if not rows:
-        print(f"[WARN] No articles with media_url to upsert into '{target_table}'.", flush=True)
+        print(f"[WARN] No unique articles with media_url and source_url to upsert into '{target_table}'.", flush=True)
         return 0
 
-    endpoint = f"{SUPABASE_URL}/rest/v1/{target_table}?on_conflict=id"
-    try:
-        resp = requests.post(endpoint, headers=headers, json=rows, timeout=15)
-        if resp.status_code in (200, 201, 204):
-            print(f"[INFO] Upserted {len(rows)} articles into Supabase table '{target_table}'.", flush=True)
-            return len(rows)
-        print(f"[WARN] Supabase upsert to '{target_table}' returned HTTP {resp.status_code}: {resp.text[:300]}", flush=True)
-    except Exception as exc:
-        print(f"[WARN] Supabase request error for '{target_table}': {exc}", flush=True)
+    for conflict_col in ("source_url", "id"):
+        endpoint = f"{SUPABASE_URL}/rest/v1/{target_table}?on_conflict={conflict_col}"
+        try:
+            resp = requests.post(endpoint, headers=headers, json=rows, timeout=15)
+            if resp.status_code in (200, 201, 204):
+                print(
+                    f"[INFO] Upserted {len(rows)} articles into Supabase table '{target_table}' (on_conflict={conflict_col}).",
+                    flush=True,
+                )
+                return len(rows)
+            if "42P10" in resp.text and conflict_col == "source_url":
+                continue
+            print(
+                f"[WARN] Supabase upsert to '{target_table}' returned HTTP {resp.status_code}: {resp.text[:300]}",
+                flush=True,
+            )
+            break
+        except Exception as exc:
+            print(f"[WARN] Supabase request error for '{target_table}': {exc}", flush=True)
+            break
 
     return 0
 
