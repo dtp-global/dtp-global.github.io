@@ -1,7 +1,73 @@
 {
-  "updated_at": "2026-12-17T13:15:42Z",
+  "updated_at": "2026-12-17T19:46:30Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "0ed24318-a0a7-4890-b496-ba6bda410cbe",
+      "dedupe_key": "b631670ce2d5974eb4b01f54",
+      "title": "Principal Technical Support Engineer",
+      "summary": "Red Hat — About the Job: As an L3 Care Engineer, you will be responsible for the performance, availability and reliability of our cloud-based services and underlying infrastructure, acting as a critical technical…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-technical-support-engineer-b631670c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "9c0e694e-1a27-43d2-bc27-7a30fe9170ef",
+      "dedupe_key": "db849ac9a4d37223898d7caa",
+      "title": "Senior Business Development Manager - DSX",
+      "summary": "NVIDIA — NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by pioneering technology and amazing people…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-business-development-manager-dsx-db849ac9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-business-development-manager-dsx-nvidia-1139061",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "c181a504-db06-4fd7-ade5-054fcaa7b29a",
+      "dedupe_key": "c839eac86cdcdf90c377e62b",
+      "title": "Lead Sales Operations Specialist",
+      "summary": "CDW — Provides end-to-end Sales Operations support across opportunity management, quoting, order execution, and customer operations. The role partners with sellers, customers, manufacturers, and cross-functional teams…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/lead-sales-operations-specialist-c839eac8.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-lead-sales-operations-specialist-cdw-1139058",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "7fa1b4df-faa4-493c-b924-811400e64877",
+      "dedupe_key": "879802a94957c5dcc9f1764b",
+      "title": "Machine Learning Engineer, Assistance Engineering",
+      "summary": "Airbnb — Headquarters: Remote-USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/machine-learning-engineer-assistance-engineering-879802a9.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-machine-learning-engineer-assistance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "9136900e-1688-4432-83d5-a9df3a506299",
+      "dedupe_key": "0444293fcadb309300cf3d60",
+      "title": "Staff Software Engineer, Delivery Engineering",
+      "summary": "CircleCI — Headquarters: Remote, Canada (EST) OR Remote, US (EST) OR Remote, UK About CircleCI Engineering CI/CD has been solved. Now it's being reinvented. AI agents don't just run pipelines. They write code, trigger…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-delivery-engineering-0444293f.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "1787a5ea-859b-4467-aa7d-7537b83788c4",
+      "dedupe_key": "e90656dd673c4d307eee8287",
+      "title": "Corporate Account Executive (Remote, NZD)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Oceania",
+      "hub_url": "https://dtp-global.github.io/jobs/corporate-account-executive-remote-nzd-e90656dd.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-corporate-account-executive-remote-nzd-crowdstrike-1139044",
+      "date_posted": "2026-12-17"
+    },
     {
       "id": "aa5155cc-a601-4367-bd39-60dbae6c1b6b",
       "dedupe_key": "e45d89447431ef11e4056afd",
@@ -44,17 +110,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/sales-manager-growth-corporates-smb-952f9cff.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-manager-growth-corporates-smb-thomson-reuters-1139045",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "1787a5ea-859b-4467-aa7d-7537b83788c4",
-      "dedupe_key": "e90656dd673c4d307eee8287",
-      "title": "Corporate Account Executive (Remote, NZD)",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Oceania",
-      "hub_url": "https://dtp-global.github.io/jobs/corporate-account-executive-remote-nzd-e90656dd.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-corporate-account-executive-remote-nzd-crowdstrike-1139044",
       "date_posted": "2026-12-17"
     },
     {
@@ -124,6 +179,39 @@
       "date_posted": "2026-12-17"
     },
     {
+      "id": "a3a5316f-e33f-429b-9da5-76f3d8cbc02e",
+      "dedupe_key": "bb87cbf99a14fdc79407b6d4",
+      "title": "Senior Sales Engineer - Atlanta, GA",
+      "summary": "Saviynt — Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-sales-engineer-atlanta-ga-bb87cbf9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "3f3aa8a8-120f-4b65-8b49-80a0d9bc6123",
+      "dedupe_key": "f3971cc776eb09cff69228c1",
+      "title": "Product Marketing Manager (B2B)",
+      "summary": "Salsify — Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/product-marketing-manager-b2b-f3971cc7.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "bd2570b9-6c2b-4a51-9898-60b8b24a64d8",
+      "dedupe_key": "b40d9b0a20d678753593a75e",
+      "title": "Account Executive, Executive (San Diego)",
+      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/account-executive-executive-san-diego-b40d9b0a.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
+      "date_posted": "2026-12-17"
+    },
+    {
       "id": "7220d485-ec95-4940-b4ae-e47e44c87bf0",
       "dedupe_key": "750f2a423ef651746e96636f",
       "title": "Creative Strategy Manager",
@@ -165,39 +253,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/territory-sales-specialist-cns-san-antonio-austin-b5056981.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-territory-sales-specialist-cns-san-antonio-austin-eversana-1139029",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "a3a5316f-e33f-429b-9da5-76f3d8cbc02e",
-      "dedupe_key": "bb87cbf99a14fdc79407b6d4",
-      "title": "Senior Sales Engineer - Atlanta, GA",
-      "summary": "Saviynt — Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-sales-engineer-atlanta-ga-bb87cbf9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "3f3aa8a8-120f-4b65-8b49-80a0d9bc6123",
-      "dedupe_key": "f3971cc776eb09cff69228c1",
-      "title": "Product Marketing Manager (B2B)",
-      "summary": "Salsify — Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/product-marketing-manager-b2b-f3971cc7.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "bd2570b9-6c2b-4a51-9898-60b8b24a64d8",
-      "dedupe_key": "b40d9b0a20d678753593a75e",
-      "title": "Account Executive, Executive (San Diego)",
-      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/account-executive-executive-san-diego-b40d9b0a.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
       "date_posted": "2026-12-17"
     },
     {
@@ -275,61 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/talent-development-internship-master-s-or-phd-c0e96a4d.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-talent-development-internship-masters-or-phd-j-s-held-llc-1139009",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "051a16d2-3980-428f-a0f0-021f349bcf99",
-      "dedupe_key": "117a4a4f9892cfa03f66c349",
-      "title": "Sales & Solutions Specialist",
-      "summary": "Adobe — The Sales Specialist is the primary resource for the sales teams for Document Cloud/CC and will work in conjunction with the sales team as the key advisor. Sales Specialist will help sales teams build, maintain…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/sales-solutions-specialist-117a4a4f.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-solutions-specialist-adobe-1139005",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "85f435e9-8c86-45eb-a7f9-9668023a6e89",
-      "dedupe_key": "174dc996cbaf07facd5acaf4",
-      "title": "Product Marketing Operations Director",
-      "summary": "Workiva — We are seeking a highly organized, strategic, and execution-oriented Product Marketing Operations Director to serve as a strategic partner and operational right hand to the SVP of Product Marketing and GTM…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/product-marketing-operations-director-174dc996.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "e1b2c1b4-0ca4-4701-a5f6-30e7c5894bff",
-      "dedupe_key": "293a9a3c38b99ee8bc56b581",
-      "title": "System Technologist",
-      "summary": "Motorola Solutions — Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/system-technologist-293a9a3c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-system-technologist-motorola-solutions-1139004",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "d940747d-c577-4cbe-b8bc-c6f9f24821aa",
-      "dedupe_key": "4ecd9da7ebf24802e1e33f33",
-      "title": "Financial Translator (English-Spanish)",
-      "summary": "TransPerfect — Financial Translator (English â Spanish) Location: Puerto Rico (Fully Remote) We are seeking a detail-oriented Financial Translator to provide accurate and high-quality English-to-Spanish and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/financial-translator-english-spanish-4ecd9da7.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-financial-translator-english-spanish-transperfect-1139003",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "46626d81-606e-4536-a2bd-4f676de9f596",
-      "dedupe_key": "555bcdb44e6246e03d5edc6f",
-      "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales |",
-      "summary": "BrowserStack — Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-sde-customer-engineering-automation-testing-selenium-pre-s-555bcdb4.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002",
       "date_posted": "2026-12-16"
     }
   ]
