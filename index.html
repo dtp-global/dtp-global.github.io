@@ -279,6 +279,122 @@
       border-color: rgba(88, 166, 255, 0.6);
     }
 
+    /* US Pulse Bar: Search, Saved Toggle & Topic Chips */
+    .us-pulse-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      margin-bottom: 12px;
+    }
+
+    .us-pulse-top {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .us-search-input {
+      flex: 1;
+      min-width: 0;
+      padding: 8px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.85rem;
+      outline: none;
+    }
+
+    .us-search-input:focus {
+      border-color: var(--blue);
+    }
+
+    .us-search-input::placeholder {
+      color: var(--muted);
+    }
+
+    .us-saved-pill {
+      flex: 0 0 auto;
+      padding: 8px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--secondary);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .us-saved-pill.active {
+      background: rgba(88, 166, 255, 0.18);
+      border-color: rgba(88, 166, 255, 0.65);
+      color: #ffffff;
+    }
+
+    .us-topic-chips {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+
+    .us-topic-chips::-webkit-scrollbar { display: none; }
+
+    .us-topic-chip {
+      flex: 0 0 auto;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: var(--card);
+      color: var(--secondary);
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .us-topic-chip:hover {
+      color: #ffffff;
+      border-color: var(--border);
+    }
+
+    .us-topic-chip.active {
+      background: rgba(63, 185, 80, 0.16);
+      border-color: rgba(63, 185, 80, 0.55);
+      color: #dcfce7;
+    }
+
+    .us-takeaways-box {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 9px;
+      background: rgba(88, 166, 255, 0.09);
+      border: 1px solid rgba(88, 166, 255, 0.3);
+      font-size: 0.82rem;
+      color: var(--text);
+    }
+
+    .us-takeaways-title {
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 4px;
+      font-size: 0.8rem;
+    }
+
+    .us-takeaways-list {
+      padding-left: 16px;
+      margin: 0;
+    }
+
+    .us-takeaways-list li {
+      margin-bottom: 3px;
+      color: var(--secondary);
+    }
+
     /* Buttons */
     .btn {
       display: inline-flex;
@@ -485,6 +601,12 @@
       color: #ffffff;
       border-color: var(--blue);
       background: var(--card-elevated);
+    }
+
+    .action-btn.bookmarked {
+      color: var(--blue);
+      border-color: rgba(88, 166, 255, 0.5);
+      background: rgba(88, 166, 255, 0.12);
     }
 
     .heart-btn.loved {
@@ -836,6 +958,28 @@
       </div>
     </header>
 
+    <!-- US Pulse: Instant Search, Topic Chips & Saved Filter -->
+    <section class="us-pulse-bar" id="usPulseBar" aria-label="Search and topic filters">
+      <div class="us-pulse-top">
+        <input
+          type="search"
+          id="usSearchInput"
+          class="us-search-input"
+          placeholder="Search US &amp; global stories, AI, markets..."
+          aria-label="Search stories"
+        />
+        <button type="button" id="usSavedToggleBtn" class="us-saved-pill">Saved (0)</button>
+      </div>
+      <div class="us-topic-chips" id="usTopicChips">
+        <button type="button" class="us-topic-chip active" data-topic="all">All Topics</button>
+        <button type="button" class="us-topic-chip" data-topic="tech_ai">AI &amp; Tech</button>
+        <button type="button" class="us-topic-chip" data-topic="markets">Markets &amp; Business</button>
+        <button type="button" class="us-topic-chip" data-topic="politics">US Politics &amp; Courts</button>
+        <button type="button" class="us-topic-chip" data-topic="world">World</button>
+        <button type="button" class="us-topic-chip" data-topic="football">Sports &amp; Football</button>
+      </div>
+    </section>
+
     <div id="toast" class="toast"></div>
 
     <!-- Clean News Feed -->
@@ -852,7 +996,7 @@
       <button type="button" class="reply-link" id="dtpAiCloseBtn">✕</button>
     </div>
     <div class="dtp-ai-messages" id="dtpAiMessages">
-      <div class="dtp-ai-msg bot">Hi! I can read the stories currently on your screen, summarize headlines, open replies, or switch your region/category. Try: "Show Iran breaking", "Open first replies", or "Read my screen".</div>
+      <div class="dtp-ai-msg bot">Hi! I can read the stories currently on your screen, summarize headlines, open replies, or switch your region/category. Try: "Show US breaking", "Open first replies", or "Read my screen".</div>
     </div>
     <form class="dtp-ai-form" id="dtpAiForm">
       <input type="text" id="dtpAiInput" placeholder="Ask about screen news or give a command..." required />
@@ -872,7 +1016,16 @@
       REGION_STORAGE_KEY: "dtp_global_selected_region",
       LIKED_POSTS_KEY: "dtp_global_liked_posts",
       LIKED_COMMENTS_KEY: "dtp_global_liked_comments",
+      SAVED_POSTS_KEY: "dtp_global_saved_posts",
       STATIC_FEED_PATHS: ["./data/articles.json", "./data/news.json", "./data/feed.json"]
+    };
+
+    const TOPIC_KEYWORDS = {
+      tech_ai: ["ai", "artificial intelligence", "tech", "apple", "google", "openai", "chip", "cyber", "software", "app", "meta", "microsoft", "verge", "techcrunch"],
+      markets: ["market", "stock", "wall street", "fed", "economy", "inflation", "dollar", "billion", "million", "trade", "business", "oil", "tanker", "business insider"],
+      politics: ["us", "u.s.", "washington", "white house", "congress", "senate", "supreme court", "trump", "biden", "election", "court", "law", "justice"],
+      world: ["global", "world", "europe", "uk", "britain", "russia", "ukraine", "middle east", "israel", "iran", "china", "africa", "nigeria", "djibouti"],
+      football: ["football", "soccer", "premier league", "champions league", "la liga", "serie a", "bundesliga", "sport", "cup", "match", "league", "transfer", "bbc sport", "sky sports"]
     };
 
     const logoEl = document.getElementById("brandLogoImg");
@@ -946,11 +1099,16 @@
     let allPosts = [];
     let commentsByPost = {};
     let openPostIds = new Set();
+    let openTakeawayIds = new Set();
     let replyTargetByPost = {};
     let likedPostIds = loadIdSet(CONFIG.LIKED_POSTS_KEY);
     let likedCommentIds = loadIdSet(CONFIG.LIKED_COMMENTS_KEY);
+    let savedPostIds = loadIdSet(CONFIG.SAVED_POSTS_KEY);
     let activeLane = "all";
     let activeRegion = detectDefaultRegion();
+    let activeTopic = "all";
+    let searchQuery = "";
+    let savedOnly = false;
     let focusedPostId = "";
 
     function escapeHtml(str) {
@@ -1034,6 +1192,51 @@
       el.style.display = "block";
       clearTimeout(window._tTimer);
       window._tTimer = setTimeout(() => { el.style.display = "none"; }, 2400);
+    }
+
+    function updateSavedCounterUi() {
+      const btn = document.getElementById("usSavedToggleBtn");
+      if (!btn) return;
+      btn.textContent = `Saved (${savedPostIds.size})`;
+      btn.classList.toggle("active", savedOnly);
+    }
+
+    window.toggleSavePost = function(postId) {
+      const key = String(postId);
+      if (savedPostIds.has(key)) {
+        savedPostIds.delete(key);
+        showToast("Removed from Saved stories.");
+      } else {
+        savedPostIds.add(key);
+        showToast("Saved for later reading.");
+        trackEvent("save_story_click", { region: activeRegion });
+      }
+      saveIdSet(CONFIG.SAVED_POSTS_KEY, savedPostIds);
+      updateSavedCounterUi();
+      renderTimeline();
+    };
+
+    window.toggleTakeaways = function(postId) {
+      const key = String(postId);
+      if (openTakeawayIds.has(key)) openTakeawayIds.delete(key);
+      else openTakeawayIds.add(key);
+      renderTimeline();
+    };
+
+    function buildStoryTakeaways(post) {
+      const summary = cleanEditorialSummary(post.summary);
+      const sentences = summary
+        .split(/(?<=[.!?])\s+/)
+        .map((s) => s.trim())
+        .filter(Boolean);
+      const regionLabel = REGION_BADGE_MAP[(post.region || "GLOBAL").toUpperCase()] || "Global";
+      const sourceLabel = post.source_name || post.author_name || "DTP Global";
+
+      const bullets = [];
+      if (sentences[0]) bullets.push(sentences[0]);
+      if (sentences[1]) bullets.push(sentences[1]);
+      bullets.push(`Coverage: ${sourceLabel} (${regionLabel}) in ${post.feed_lane || "news"} lane.`);
+      return bullets.slice(0, 3);
     }
 
     async function shareDtpGlobalApp() {
@@ -1284,9 +1487,30 @@
       return safeHttpsUrl(raw, regionFallback);
     }
 
+    function matchesTopicAndSearch(post) {
+      const haystack = `${post.title || ""} ${post.summary || ""} ${post.source_name || ""} ${post.region || ""} ${post.feed_lane || ""}`.toLowerCase();
+
+      if (searchQuery) {
+        const terms = searchQuery.toLowerCase().split(/\s+/).filter(Boolean);
+        if (!terms.every((t) => haystack.includes(t))) return false;
+      }
+
+      if (activeTopic !== "all") {
+        if (activeTopic === "football" && post.feed_lane === "football") return true;
+        const keywords = TOPIC_KEYWORDS[activeTopic] || [];
+        if (keywords.length && !keywords.some((kw) => haystack.includes(kw))) {
+          return false;
+        }
+      }
+
+      return true;
+    }
+
     function renderPostCard(post) {
       const comments = commentsByPost[post.id] || [];
       const isOpen = openPostIds.has(post.id);
+      const isSaved = savedPostIds.has(String(post.id));
+      const showTakeaways = openTakeawayIds.has(String(post.id));
       const replyTarget = replyTargetByPost[post.id];
       const sourceOrAuthor = (post.source_name || post.author_name || "DTP Global").trim();
       const initials = sourceOrAuthor.replace(/[^a-zA-Z0-9]/g, "").slice(0, 2).toUpperCase() || "DG";
@@ -1303,6 +1527,15 @@
       const isVideo = Boolean(rawMedia && (post.media_type === "video" || /\.(mp4|webm|mov)(\?|$)/i.test(rawMedia)));
       const thumbUrl = getPostImageUrl(post);
       const fallbackImg = REGION_FALLBACK_IMG[(post.region || "GLOBAL").toUpperCase()] || CONFIG.FALLBACK_NEWS_IMG;
+
+      const takeawaysHtml = showTakeaways
+        ? `<div class="us-takeaways-box">
+             <div class="us-takeaways-title">Why It Matters</div>
+             <ul class="us-takeaways-list">
+               ${buildStoryTakeaways(post).map((b) => `<li>${escapeHtml(b)}</li>`).join("")}
+             </ul>
+           </div>`
+        : "";
 
       const topLevel = comments.filter((c) => !c.parent_comment_id);
       const byParent = {};
@@ -1364,6 +1597,8 @@
             }
           </div>
 
+          ${takeawaysHtml}
+
           ${isVideo
             ? `<video class="post-media-video" src="${escapeHtml(rawMedia)}" controls playsinline preload="metadata"></video>`
             : ""
@@ -1375,6 +1610,12 @@
             </button>
             <button type="button" class="action-btn" onclick="toggleComments('${escapeJs(post.id)}')">
               ${comments.length} ${comments.length === 1 ? "Reply" : "Replies"}
+            </button>
+            <button type="button" class="action-btn ${isSaved ? "bookmarked" : ""}" onclick="toggleSavePost('${escapeJs(post.id)}')">
+              ${isSaved ? "Saved" : "Save"}
+            </button>
+            <button type="button" class="action-btn" onclick="toggleTakeaways('${escapeJs(post.id)}')">
+              ${showTakeaways ? "Hide Brief" : "Why It Matters"}
             </button>
             <button type="button" class="action-btn" onclick="sharePost(this, '${escapeJs(post.title)}', '${escapeJs(shareUrl)}', '${escapeJs(post.id)}')">
               Share
@@ -1414,10 +1655,13 @@
 
     function renderTimeline() {
       const timeline = document.getElementById("timeline");
+      updateSavedCounterUi();
 
       const laneFiltered = allPosts.filter((p) => {
         if (focusedPostId && String(p.id) === String(focusedPostId)) return true;
+        if (savedOnly && !savedPostIds.has(String(p.id))) return false;
         if (activeLane !== "all" && !p.is_pinned && p.feed_lane !== activeLane) return false;
+        if (!matchesTopicAndSearch(p)) return false;
         return true;
       });
 
@@ -1432,7 +1676,10 @@
       }
 
       if (!filtered.length) {
-        timeline.innerHTML = `<div class="status-box">No news stories in this section yet.</div>`;
+        const emptyMsg = savedOnly
+          ? "No saved stories match this filter yet. Tap Save on any story card to bookmark it."
+          : "No news stories match this filter yet.";
+        timeline.innerHTML = `<div class="status-box">${escapeHtml(emptyMsg)}</div>`;
         return;
       }
 
@@ -1523,7 +1770,33 @@
       });
     });
 
+    document.querySelectorAll("#usTopicChips .us-topic-chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        document.querySelectorAll("#usTopicChips .us-topic-chip").forEach((c) => c.classList.remove("active"));
+        chip.classList.add("active");
+        activeTopic = chip.dataset.topic;
+        renderTimeline();
+      });
+    });
+
+    const usSearchInput = document.getElementById("usSearchInput");
+    if (usSearchInput) {
+      usSearchInput.addEventListener("input", (e) => {
+        searchQuery = e.target.value.trim();
+        renderTimeline();
+      });
+    }
+
+    const usSavedToggleBtn = document.getElementById("usSavedToggleBtn");
+    if (usSavedToggleBtn) {
+      usSavedToggleBtn.addEventListener("click", () => {
+        savedOnly = !savedOnly;
+        renderTimeline();
+      });
+    }
+
     syncRegionPills();
+    updateSavedCounterUi();
     loadFeed();
     setInterval(loadFeed, 2 * 60 * 1000);
   </script>
@@ -1562,6 +1835,8 @@
         return {
           active_lane: activeLane,
           active_region: activeRegion,
+          active_topic: activeTopic,
+          saved_count: savedPostIds.size,
           total_loaded_posts: allPosts.length,
           visible_stories: visibleStories
         };
@@ -1645,7 +1920,7 @@
           if (!ctx.visible_stories.length) {
             return "I checked your screen, and there are currently no visible stories under this filter.";
           }
-          return `Here is what's currently on your screen (${ctx.active_region} · ${ctx.active_lane}):\n\n${ctx.visible_stories.slice(0, 5).join("\n\n")}`;
+          return `Here is what's currently on your screen (${ctx.active_region} · ${ctx.active_lane} · ${ctx.active_topic}):\n\n${ctx.visible_stories.slice(0, 5).join("\n\n")}`;
         }
 
         return null;
@@ -1677,7 +1952,7 @@
           const ctx = captureScreenContext();
           const fallbackMsg =
             `I can read your live feed (${ctx.visible_stories.length} visible stories) and control filters right now.\n` +
-            `• Try "Show Iran breaking", "Open first replies", or "Read my screen"\n` +
+            `• Try "Show US breaking", "Open first replies", or "Read my screen"\n` +
             `• To enable full free-flowing AI conversation, connect your Railway/Cloudflare LLM endpoint to DTP_AI_ENDPOINT.`;
           appendMessage("bot", fallbackMsg);
           return;
