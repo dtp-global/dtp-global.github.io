@@ -1,16 +1,115 @@
 {
-  "updated_at": "2026-12-17T00:11:53Z",
+  "updated_at": "2026-12-17T06:03:52Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
     {
-      "id": "eae1d83c-b404-4fa8-ad51-a1eeb904a7ae",
-      "dedupe_key": "fb4194d29084e079c1f5ea92",
-      "title": "Referral Operations Representative (Bilingual - Spanish)",
-      "summary": "Foodsmart — About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines…",
+      "id": "7220d485-ec95-4940-b4ae-e47e44c87bf0",
+      "dedupe_key": "750f2a423ef651746e96636f",
+      "title": "Creative Strategy Manager",
+      "summary": "PerformYard — Do you love finding the hook that makes a scroll stop? Do you watch other brands' ads to figure out why they work? Want to own creative for a growing SaaS company's paid channels? Read on. PerformYard is a…",
       "source_name": "RemoteOK",
       "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/referral-operations-representative-bilingual-spanish-fb4194d2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
+      "hub_url": "https://dtp-global.github.io/jobs/creative-strategy-manager-750f2a42.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-creative-strategy-manager-performyard-1139035",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "a88f1ddd-96d0-4b06-9fcb-848b997657ca",
+      "dedupe_key": "fde74ce8828061496585d376",
+      "title": "HealthShare Engineer (Remote Opportunity)",
+      "summary": "VetsEZ — We are currently looking for a HealthShare Engineer for a 100% remote position supporting a large federal government healthcare modernization project. The selected candidate will support enterprise healthcare…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/healthshare-engineer-remote-opportunity-fde74ce8.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "49f93f83-bcd8-4f3e-9d00-40ce146a7fd9",
+      "dedupe_key": "533d57d9b8c5df4c034d1a5d",
+      "title": "Sr. Director, Sales - Retail Analytics",
+      "summary": "NielsenIQ — Company Description R26_0029836 Location: Remote in US, must be in US at time of application to be considered. Job Description About this job At NielsenIQ (NIQ), you will play an important role in driving…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-director-sales-retail-analytics-533d57d9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "9dbab8d0-7a43-47db-bf63-9f9364bdedd0",
+      "dedupe_key": "b5056981b6a500ba0a849634",
+      "title": "Territory Sales Specialist - CNS - San Antonio/Austin",
+      "summary": "EVERSANA — Company Description At EVERSANA, we are proud to be a Great Place to Work across the globe. Weâre fueled by our vision to create a healthier world. How? Our global team of more than 6,000 employees is…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/territory-sales-specialist-cns-san-antonio-austin-b5056981.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-territory-sales-specialist-cns-san-antonio-austin-eversana-1139029",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "a3a5316f-e33f-429b-9da5-76f3d8cbc02e",
+      "dedupe_key": "bb87cbf99a14fdc79407b6d4",
+      "title": "Senior Sales Engineer - Atlanta, GA",
+      "summary": "Saviynt — Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-sales-engineer-atlanta-ga-bb87cbf9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "3f3aa8a8-120f-4b65-8b49-80a0d9bc6123",
+      "dedupe_key": "f3971cc776eb09cff69228c1",
+      "title": "Product Marketing Manager (B2B)",
+      "summary": "Salsify — Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/product-marketing-manager-b2b-f3971cc7.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "bd2570b9-6c2b-4a51-9898-60b8b24a64d8",
+      "dedupe_key": "b40d9b0a20d678753593a75e",
+      "title": "Account Executive, Executive (San Diego)",
+      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/account-executive-executive-san-diego-b40d9b0a.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "1ddbc958-5242-4819-ad05-d864b93f8354",
+      "dedupe_key": "46e0ac5c15753f7c20b28b51",
+      "title": "Senior Sales Engineer - Ohio",
+      "summary": "Saviynt — Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-sales-engineer-ohio-46e0ac5c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "fdba5f9b-694e-4e25-8a68-2499d437a78d",
+      "dedupe_key": "2d8fb2234763303903e5491c",
+      "title": "Customer Marketing Lead",
+      "summary": "Lyra Health — About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/customer-marketing-lead-2d8fb223.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-marketing-lead-lyra-health-1139019",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "1b79ca57-6d0d-4387-a044-c8144179fbd5",
+      "dedupe_key": "3ff03b0e42e25282f13b0380",
+      "title": "Scheduling Coordinator",
+      "summary": "Magnals — Position Magna Legal Services is seeking a reliable, detail-oriented Scheduling Coordinator to support our legal services team. In this role, youâll coordinate scheduling for court reporters, legal…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/scheduling-coordinator-3ff03b0e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-scheduling-coordinator-magnals-1139018",
       "date_posted": "2026-12-17"
     },
     {
@@ -23,6 +122,28 @@
       "hub_url": "https://dtp-global.github.io/jobs/director-solutions-engineering-4ecb62a2.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/fin-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-17"
+    },
+    {
+      "id": "eae1d83c-b404-4fa8-ad51-a1eeb904a7ae",
+      "dedupe_key": "fb4194d29084e079c1f5ea92",
+      "title": "Referral Operations Representative (Bilingual - Spanish)",
+      "summary": "Foodsmart — About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/referral-operations-representative-bilingual-spanish-fb4194d2.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "7a356257-ca3c-41ba-ae87-eb69b756a75b",
+      "dedupe_key": "97b6c75266d5c25548b6af4d",
+      "title": "Senior Software Engineer, Issuing",
+      "summary": "Lithic — Headquarters: Remote Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments. Our infrastructure powers card programs for 100+…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-issuing-97b6c752.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-16"
     },
     {
       "id": "088ae5fd-b141-4fce-a77f-b7f6ab15a0cb",
@@ -190,17 +311,6 @@
       "date_posted": "2026-12-16"
     },
     {
-      "id": "7a356257-ca3c-41ba-ae87-eb69b756a75b",
-      "dedupe_key": "97b6c75266d5c25548b6af4d",
-      "title": "Senior Software Engineer, Issuing",
-      "summary": "Lithic — Headquarters: Remote Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments. Our infrastructure powers card programs for 100+…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-issuing-97b6c752.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-16"
-    },
-    {
       "id": "6525f5c2-6b12-4fb0-af64-941bb2a4770e",
       "dedupe_key": "a9be43008a77598c6f7a6fed",
       "title": "Hefty (WoW Forever) â Artist / Graphic Designer",
@@ -220,116 +330,6 @@
       "location_or_type": "Oceania",
       "hub_url": "https://dtp-global.github.io/jobs/hefty-wow-forever-content-creator-27207d4c.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-content-creator-gamurs-group-1138981",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "f3bbec88-1924-455a-98e4-b9a42464c4eb",
-      "dedupe_key": "8b4d00aef17fdc9160056c64",
-      "title": "Account Manager",
-      "summary": "Valsoft Corporation — SDS is the leader in development software tailored to the housing industry, delivering market-leading solutions and consultancy services to optimise the development of both affordable and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/account-manager-8b4d00ae.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-manager-valsoft-corporation-1138980",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "975eaa07-a747-4438-b2fe-3f88fb4774fa",
-      "dedupe_key": "9c740d70f8d860dab5e952ff",
-      "title": "Implementation Consultant",
-      "summary": "Valsoft Corporation — Flexigrant is one of the specialist software businesses within a portfolio of Fluent Software Group, which is an operating group under Valsoft Corporation, an acquirer of specialist vertical-market…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/implementation-consultant-9c740d70.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-implementation-consultant-valsoft-corporation-1138979",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "a6886c90-aa4f-4d88-a5c9-b0404f3d49b6",
-      "dedupe_key": "1c767ecf75385bac215dbbb9",
-      "title": "SaaS Account Executive, North America",
-      "summary": "Machinio — The Position This role is open to candidates based in the Central or Eastern Time Zones. Applicants residing outside of these time zones will not be considered. The Account Executive role is a key driver of…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/saas-account-executive-north-america-1c767ecf.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-saas-account-executive-north-america-machinio-1138977",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "3ff6cdb2-bd1f-4316-92a8-0f79da5b6d29",
-      "dedupe_key": "a56e777d72a663ab920be28d",
-      "title": "Staff Product Designer, AI Agents",
-      "summary": "Oscilar — Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Latin America",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-product-designer-ai-agents-a56e777d.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "01e5eb91-ee44-4d72-8330-183c20a029bd",
-      "dedupe_key": "8e1eac264f9666945d849d7d",
-      "title": "Public Sector Partnerships - US",
-      "summary": "ElevenLabs — About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/public-sector-partnerships-us-8e1eac26.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-us-elevenlabs-1138975",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "3245b04d-86c2-4831-9e45-46f323e16b7b",
-      "dedupe_key": "6f0e575efbbda1e9cbcc3288",
-      "title": "Engineering - Internal AI Transformation",
-      "summary": "ElevenLabs — About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-internal-ai-transformation-6f0e575e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "2d4b000b-f49a-43f0-b40f-0eb4b2a8b519",
-      "dedupe_key": "4857267a7a5b619a1aba6096",
-      "title": "Safety Engineer (Backend Leaning)",
-      "summary": "ElevenLabs — About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/safety-engineer-backend-leaning-4857267a.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "944dc58a-9580-4c1a-95fd-602f6cb3eb51",
-      "dedupe_key": "7826a1bfbae0fb0d8d709879",
-      "title": "Content Marketing Manager",
-      "summary": "Salesloft — Title: Content Marketing Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY Revenue is complex, and clarity…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/content-marketing-manager-7826a1bf.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "d72d8559-7534-491d-8721-7d5422c27910",
-      "dedupe_key": "146710d631324db1232b7da1",
-      "title": "Splunk SOAR Engineer II",
-      "summary": "UV Cyber — Make a difference here. UltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/splunk-soar-engineer-ii-146710d6.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "f833cde3-e317-4ca9-a61e-fcd6d075427e",
-      "dedupe_key": "a6ca7bc71bf97a5f7e8a3d6b",
-      "title": "Accounting Specialist Philippines",
-      "summary": "Cloudbeds — What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Philippines",
-      "hub_url": "https://dtp-global.github.io/jobs/accounting-specialist-philippines-a6ca7bc7.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-accounting-specialist-philippines-cloudbeds-1138964",
       "date_posted": "2026-12-16"
     }
   ]
