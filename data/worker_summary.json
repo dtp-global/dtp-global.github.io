@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-17T18:45:17.632168+01:00",
+  "timestamp": "2026-12-17T21:00:53.181446+01:00",
   "bookmaker": "DTP Global",
-  "articles_fetched": 743,
+  "articles_fetched": 737,
   "share_pages_generated": 120,
   "supabase_upserted": 0,
   "feeds_processed": 25
