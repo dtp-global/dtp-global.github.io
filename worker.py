@@ -131,7 +131,7 @@ FEEDS = [
     {"url": "https://techcrunch.com/feed/", "source": "TechCrunch", "lane": "trending", "region": "GLOBAL"},
     {"url": "https://www.theverge.com/rss/index.xml", "source": "The Verge", "lane": "trending", "region": "GLOBAL"},
     {"url": "https://feeds.businessinsider.com/custom/all", "source": "Business Insider", "lane": "trending", "region": "GLOBAL"},
-    {"url": "https://feeds.bbci.co.uk/news/world/rss.xml", "source": "BBC World", "lane": "breaking", "region": "GLOBAL"},
+    {"url": "https://feeds.bbci.co.uk/news/world/rss.xml", "source": "BBC World", "lane": "trending", "region": "GLOBAL"},
 ]
 
 SOCCER_LEAGUES = [
@@ -147,15 +147,33 @@ SOCCER_LEAGUES = [
     ("por.1", "Primeira Liga"),
 ]
 
-# When fetching RSS feeds, use fetch_rss_entries(f["url"]) instead of raw feedparser.parse()
 def get_all_rss_articles():
     all_articles = []
     for f in FEEDS:
         entries = fetch_rss_entries(f["url"], timeout=10)
         for e in entries:
-            # Attach source/lane/region metadata
             e["_source"] = f["source"]
             e["_lane"] = f["lane"]
             e["_region"] = f["region"]
             all_articles.append(e)
     return all_articles
+
+def main():
+    print(f"[{datetime.now(WAT_TZ)}] Starting DTP Global Worker execution (Bookmaker: {BOOKMAKER_NAME})...", flush=True)
+    articles = get_all_rss_articles()
+    print(f"[{datetime.now(WAT_TZ)}] Successfully fetched {len(articles)} total articles across {len(FEEDS)} feeds using fetch_rss_entries.", flush=True)
+    
+    os.makedirs("data", exist_ok=True)
+    summary_path = "data/worker_summary.json"
+    summary_data = {
+        "timestamp": datetime.now(WAT_TZ).isoformat(),
+        "bookmaker": BOOKMAKER_NAME,
+        "articles_fetched": len(articles),
+        "feeds_processed": len(FEEDS)
+    }
+    with open(summary_path, "w", encoding="utf-8") as sf:
+        json.dump(summary_data, sf, indent=2)
+    print(f"[{datetime.now(WAT_TZ)}] Worker run completed successfully. Summary saved to {summary_path}.", flush=True)
+
+if __name__ == "__main__":
+    main()
