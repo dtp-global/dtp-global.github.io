@@ -326,9 +326,17 @@ def push_to_supabase(articles: list) -> int:
     }
 
     rows = [
-        {k: v for k, v in item.items() if k in feed_posts_columns}
-        for item in articles[:120]
-    ]
+        {
+            **{k: v for k, v in item.items() if k in feed_posts_columns},
+            "media_type": "image",
+        }
+        for item in articles
+        if item.get("media_url")
+    ][:120]
+
+    if not rows:
+        print(f"[WARN] No articles with media_url to upsert into '{target_table}'.", flush=True)
+        return 0
 
     endpoint = f"{SUPABASE_URL}/rest/v1/{target_table}?on_conflict=id"
     try:
