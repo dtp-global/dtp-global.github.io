@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-16T17:20:05Z",
+  "updated_at": "2026-12-17T00:11:53Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "eae1d83c-b404-4fa8-ad51-a1eeb904a7ae",
+      "dedupe_key": "fb4194d29084e079c1f5ea92",
+      "title": "Referral Operations Representative (Bilingual - Spanish)",
+      "summary": "Foodsmart — About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/referral-operations-representative-bilingual-spanish-fb4194d2.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
+      "date_posted": "2026-12-17"
+    },
+    {
+      "id": "3c8b8439-6abd-4abb-921e-72a4ad2e0f20",
+      "dedupe_key": "4ecb62a2a9cad0141b542b46",
+      "title": "Director, Solutions Engineering",
+      "summary": "Fin — Headquarters: NYC, Remote; San Francisco, California Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/director-solutions-engineering-4ecb62a2.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/fin-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-17"
+    },
     {
       "id": "088ae5fd-b141-4fce-a77f-b7f6ab15a0cb",
       "dedupe_key": "e34834acb72e4b62432b3456",
@@ -55,6 +77,17 @@
       "location_or_type": "Asia",
       "hub_url": "https://dtp-global.github.io/jobs/sales-solutions-specialist-117a4a4f.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-solutions-specialist-adobe-1139005",
+      "date_posted": "2026-12-16"
+    },
+    {
+      "id": "85f435e9-8c86-45eb-a7f9-9668023a6e89",
+      "dedupe_key": "174dc996cbaf07facd5acaf4",
+      "title": "Product Marketing Operations Director",
+      "summary": "Workiva — We are seeking a highly organized, strategic, and execution-oriented Product Marketing Operations Director to serve as a strategic partner and operational right hand to the SVP of Product Marketing and GTM…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/product-marketing-operations-director-174dc996.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985",
       "date_posted": "2026-12-16"
     },
     {
@@ -154,17 +187,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/enterprise-account-executive-major-accounts-minnesota-1467b723.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-major-accounts-minnesota-darktrace-1138987",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "85f435e9-8c86-45eb-a7f9-9668023a6e89",
-      "dedupe_key": "174dc996cbaf07facd5acaf4",
-      "title": "Product Marketing Operations Director",
-      "summary": "Workiva — We are seeking a highly organized, strategic, and execution-oriented Product Marketing Operations Director to serve as a strategic partner and operational right hand to the SVP of Product Marketing and GTM…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/product-marketing-operations-director-174dc996.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985",
       "date_posted": "2026-12-16"
     },
     {
@@ -308,28 +330,6 @@
       "location_or_type": "Philippines",
       "hub_url": "https://dtp-global.github.io/jobs/accounting-specialist-philippines-a6ca7bc7.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-accounting-specialist-philippines-cloudbeds-1138964",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "037d5139-9633-4817-80e8-fb35f8bd0085",
-      "dedupe_key": "d75121e41f1c411f00fbcf62",
-      "title": "Product Owner, Integrations",
-      "summary": "agiloft — As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/product-owner-integrations-d75121e4.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "f72e1f3c-819c-440d-92ab-523f6de6bf4d",
-      "dedupe_key": "cbd4d123652c99199f1b63d9",
-      "title": "SMB Onboarding Coach",
-      "summary": "Cloudbeds — What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Indonesia",
-      "hub_url": "https://dtp-global.github.io/jobs/smb-onboarding-coach-cbd4d123.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962",
       "date_posted": "2026-12-16"
     }
   ]
