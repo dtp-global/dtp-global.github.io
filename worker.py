@@ -225,10 +225,12 @@ def parse_published_iso(entry) -> str:
 def normalize_entry(entry) -> dict:
     title = clean_text(getattr(entry, "title", ""), max_len=200)
     link = (getattr(entry, "link", "") or "").strip()
-    summary = clean_text(
-        getattr(entry, "summary", "") or getattr(entry, "description", ""),
-        max_len=360,
+    raw_summary = (
+        getattr(entry, "summary", "")
+        or getattr(entry, "description", "")
+        or title
     )
+    summary = clean_text(raw_summary, max_len=240) or title
     source = entry.get("_source", "DTP Global")
     lane = entry.get("_lane", "trending")
     region = entry.get("_region", "GLOBAL")
