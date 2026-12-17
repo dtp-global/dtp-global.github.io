@@ -1,8 +1,30 @@
 {
-  "updated_at": "2026-12-17T14:09:34.292517+01:00",
+  "updated_at": "2026-12-17T14:19:44.288880+01:00",
   "bookmaker": "DTP Global",
-  "count": 609,
+  "count": 607,
   "articles": [
+    {
+      "id": "afc1f770ebdf82e6",
+      "title": "EU slams TikTok with record £1.6bn fine over addictive features",
+      "summary": "The EU has hit TikTok with a record £1.6bn fine over addictive features like infinite scrolling. The firm rejects the decision and plans to appeal. Read More: https://punchng.com/eu-slams-tiktok-with-record-1-6bn-fine-over-addictive-features/",
+      "url": "https://punchng.com/eu-slams-tiktok-with-record-1-6bn-fine-over-addictive-features/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+      "source": "Punch NG",
+      "lane": "trending",
+      "region": "NG",
+      "published_at": "2026-12-17T15:10:17+01:00"
+    },
+    {
+      "id": "68b25125b6be7129",
+      "title": "Morocco fails to prove bias claim in Senegal AFCON title case",
+      "summary": "The ICAS Challenge Commission dismissed Morocco’s bid to disqualify arbitrator Ulrich Haas, saying no evidence backed its bias claim in the Senegal AFCON c Read More: https://punchng.com/morocco-fails-to-prove-bias-claim-in-senegal-afcon-title-case/",
+      "url": "https://punchng.com/morocco-fails-to-prove-bias-claim-in-senegal-afcon-title-case/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+      "source": "Punch NG",
+      "lane": "trending",
+      "region": "NG",
+      "published_at": "2026-12-17T15:08:56+01:00"
+    },
     {
       "id": "9a0b4c6501b0645e",
       "title": "FG empowers polytechnics to award degrees, unveils two new universities",
@@ -125,6 +147,28 @@
       "published_at": "2026-12-17T14:20:44+01:00"
     },
     {
+      "id": "1db2c2eb4ec297d3",
+      "title": "Over 1M Back ‘Women’s Manifesto’ Calling for Domestic Violence Law",
+      "summary": "The manifesto’s author said that the government had yet to review either of her bills criminalizing domestic violence and stalking since they were submitted over the summer.",
+      "url": "https://www.themoscowtimes.com/2026/12/17/over-1m-back-womens-manifesto-calling-for-domestic-violence-law-a812554",
+      "image_url": "https://static.themoscowtimes.com/image/og/73/646968.jpg",
+      "source": "The Moscow Times",
+      "lane": "breaking",
+      "region": "RU",
+      "published_at": "2026-12-17T14:18:26+01:00"
+    },
+    {
+      "id": "2ba6049c498a128e",
+      "title": "Howard Lutnick to defend his handling of Nvidia chip exports in a much-anticipated Senate hearing",
+      "summary": "\"If you smuggle American technology to our adversaries, BIS will bring you to justice,\" Lutnick will say in prepared remarks on Thursday.",
+      "url": "https://www.businessinsider.com/howard-lutnick-senate-testimony-opening-remarks-defend-chip-smuggling-rules-2026-12",
+      "image_url": "https://i.insider.com/6b23defd4ded2f4fadf42e54?format=jpeg",
+      "source": "Business Insider",
+      "lane": "trending",
+      "region": "GLOBAL",
+      "published_at": "2026-12-17T14:16:27+01:00"
+    },
+    {
       "id": "4b8f0bdb0a99eab7",
       "title": "GenCos’ association CEO Joy Ogaji resigns after over 10 years",
       "summary": "Joy Ogaji has resigned as CEO of the Association of Power Generation Companies after over 10 years, saying she is moving to other challenges. Read More: https://punchng.com/gencos-association-ceo-joy-ogaji-resigns-after-over-10-years/",
@@ -145,6 +189,28 @@
       "lane": "trending",
       "region": "NG",
       "published_at": "2026-12-17T14:14:55+01:00"
+    },
+    {
+      "id": "6a56bb8e20b09ebb",
+      "title": "Key hearing set for man who was on brink of execution 3 times",
+      "summary": "Richard Glossip received nine separate execution dates and three \"last meals\" in Oklahoma before his murder conviction was thrown out in 2025.",
+      "url": "https://www.cbsnews.com/news/oklahoma-richard-glossip-brink-execution-3-times-hearing/",
+      "image_url": "",
+      "source": "CBS News",
+      "lane": "breaking",
+      "region": "US",
+      "published_at": "2026-12-17T14:10:36+01:00"
+    },
+    {
+      "id": "8682d932908d3198",
+      "title": "One laid-off worker's six-month job search, week by week",
+      "summary": "Lamar Rogers spent more than six months looking for a job after he was laid off by Morgan Stanley. We tracked his journey, week by week.",
+      "url": "https://www.businessinsider.com/laid-off-morgan-stanley-employee-six-month-job-search-diary-2026-12",
+      "image_url": "https://i.insider.com/6b230b84332880fa2c3ad5c9?format=jpeg",
+      "source": "Business Insider",
+      "lane": "trending",
+      "region": "GLOBAL",
+      "published_at": "2026-12-17T14:10:22+01:00"
     },
     {
       "id": "7365695fb707a823",
@@ -299,6 +365,17 @@
       "lane": "trending",
       "region": "NG",
       "published_at": "2026-12-17T13:55:56+01:00"
+    },
+    {
+      "id": "424a4dc3f959872e",
+      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+      "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ace/live/2a1d1b00-fa0f-11f1-9bd3-41cc38a77406.jpg",
+      "source": "BBC World",
+      "lane": "trending",
+      "region": "GLOBAL",
+      "published_at": "2026-12-17T13:55:51+01:00"
     },
     {
       "id": "e7379a0e596a53ea",
@@ -1071,17 +1148,6 @@
       "published_at": "2026-12-17T12:41:37+01:00"
     },
     {
-      "id": "316234314eadd6c3",
-      "title": "South Africa faults Nigeria, Kenya over silence on G20 exclusion",
-      "summary": "South Africa’s Ronald Lamola faults Nigeria and Kenya for not raising Pretoria’s G20 exclusion at the Miami summit hosted by Trump, despite its 2025 suppor Read More: https://punchng.com/south-africa-faults-nigeria-kenya-over-silence-on-g20-exclusion/",
-      "url": "https://punchng.com/south-africa-faults-nigeria-kenya-over-silence-on-g20-exclusion/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-      "source": "Punch NG",
-      "lane": "trending",
-      "region": "NG",
-      "published_at": "2026-12-17T12:40:27+01:00"
-    },
-    {
       "id": "2bcecf153b7b1fc4",
       "title": "Zelensky after Trump opponents’ money as he attacks US leader — Medvedev",
       "summary": "Another goal pursued by Vladimir Zelensky is \"pumping up his deflating prestige,\" the Russian Security Council deputy chairman said",
@@ -1102,17 +1168,6 @@
       "lane": "breaking",
       "region": "IR",
       "published_at": "2026-12-17T12:39:51+01:00"
-    },
-    {
-      "id": "fd873e24312a2a33",
-      "title": "Rwandan varsity, Nigerian colleges to deepen academic ties",
-      "summary": "The University of Kigali and Nigerian colleges of education plan an MOU to strengthen collaboration in teacher education, research and digital innovation. Read More: https://punchng.com/rwandan-varsity-nigerian-colleges-to-deepen-academic-ties/",
-      "url": "https://punchng.com/rwandan-varsity-nigerian-colleges-to-deepen-academic-ties/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-      "source": "Punch NG",
-      "lane": "trending",
-      "region": "NG",
-      "published_at": "2026-12-17T12:39:46+01:00"
     },
     {
       "id": "ba1628aa0bf7a3d7",
@@ -1995,10 +2050,10 @@
       "published_at": "2026-12-17T11:00:01+01:00"
     },
     {
-      "id": "864277bd58501412",
-      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-      "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+      "id": "7719ceea26140178",
+      "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+      "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
       "image_url": "",
       "source": "NPR News",
       "lane": "trending",
@@ -2017,10 +2072,10 @@
       "published_at": "2026-12-17T11:00:00+01:00"
     },
     {
-      "id": "dfff0c420d2a5009",
-      "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
-      "summary": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+      "id": "864277bd58501412",
+      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+      "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
       "image_url": "",
       "source": "NPR News",
       "lane": "trending",
@@ -2028,10 +2083,10 @@
       "published_at": "2026-12-17T11:00:00+01:00"
     },
     {
-      "id": "7719ceea26140178",
-      "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
-      "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+      "id": "dfff0c420d2a5009",
+      "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
+      "summary": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
       "image_url": "",
       "source": "NPR News",
       "lane": "trending",
@@ -2697,61 +2752,6 @@
       "lane": "breaking",
       "region": "NG",
       "published_at": "2026-12-17T09:13:11+01:00"
-    },
-    {
-      "id": "07b565e843b0e684",
-      "title": "Trump vetoes House bill to disclose Epstein files",
-      "summary": "The US president described the bill and calls for disclosing more files as \"a diversion by the Democrats\" aimed at distracting his administration from priority political issues and diverting law enforcement resources",
-      "url": "https://tass.com/world/2236645",
-      "image_url": "",
-      "source": "TASS",
-      "lane": "breaking",
-      "region": "RU",
-      "published_at": "2026-12-17T09:09:48+01:00"
-    },
-    {
-      "id": "6d5e3c7d04f3719c",
-      "title": "Europe wants to scale AI deployment in factories. But is its certification infrastructure ready?",
-      "summary": "The EU plans to deploy AI-powered robots at scale across industries, but safety and compliance certification processes aren’t keeping pace. Can Europe align its technological ambitions with its testing methods before it's too late?",
-      "url": "https://www.euronews.com/2026/12/17/europe-wants-to-scale-ai-deployment-in-factories-but-is-its-certification-infrastructure-r",
-      "image_url": "",
-      "source": "Euronews",
-      "lane": "breaking",
-      "region": "EU",
-      "published_at": "2026-12-17T09:09:20+01:00"
-    },
-    {
-      "id": "6a34f6afce5200e3",
-      "title": "American HIMARS systems lose their effectiveness in Ukraine — expert",
-      "summary": "Xavier Moreau said that the Russians have adapted to their use",
-      "url": "https://tass.com/world/2236643",
-      "image_url": "",
-      "source": "TASS",
-      "lane": "breaking",
-      "region": "RU",
-      "published_at": "2026-12-17T09:08:31+01:00"
-    },
-    {
-      "id": "7e045f83c14e4631",
-      "title": "Google agrees €935 million settlement over children’s privacy, disables search features",
-      "summary": "The tech giant will allow schools to switch off AI features in Search, giving parents and educators more control over how children use the technology.",
-      "url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features",
-      "image_url": "",
-      "source": "Euronews",
-      "lane": "breaking",
-      "region": "EU",
-      "published_at": "2026-12-17T09:02:04+01:00"
-    },
-    {
-      "id": "a62a543b06a885e8",
-      "title": "Listen: Edinburgh special - European nights and relegation fears",
-      "summary": "Hearts chase European glory as Hibs face a relegation battle.",
-      "url": "https://www.bbc.co.uk/sounds/play/p0ptpx4k?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptpx5g.jpg",
-      "source": "BBC Football",
-      "lane": "football",
-      "region": "GLOBAL",
-      "published_at": "2026-12-17T09:00:00+01:00"
     }
   ]
 }
