@@ -1173,14 +1173,11 @@
 
     function getPostShareUrl(post, explicitUrl) {
       const safeExplicit = safeHttpsUrl(explicitUrl);
-      if (safeExplicit && safeExplicit.includes("/s/")) {
+      if (safeExplicit && safeExplicit.includes("?post=")) {
         return safeExplicit;
       }
       if (post && post.id) {
-        const cleanId = String(post.id).replace(/[^a-zA-Z0-9_-]/g, "");
-        if (cleanId) {
-          return `${SITE_BASE_URL}/s/${encodeURIComponent(cleanId)}.html`;
-        }
+        return `${SITE_BASE_URL}/?post=${encodeURIComponent(String(post.id))}`;
       }
       return `${SITE_BASE_URL}/`;
     }
@@ -1348,7 +1345,6 @@
         summary: item.summary || item.description || "",
         source_name: item.source_name || item.source || item.author_name || "DTP Global",
         source_url: item.source_url || item.url || item.link || "",
-        share_url: item.share_url || `${SITE_BASE_URL}/s/${encodeURIComponent(id.replace(/[^a-zA-Z0-9_-]/g, ""))}.html`,
         media_url: pickBestImageField(item),
         feed_lane: (item.feed_lane || item.lane || "trending").toLowerCase(),
         region,
@@ -1563,7 +1559,7 @@
       const replyTarget = replyTargetByPost[post.id];
       const sourceOrAuthor = (post.source_name || post.author_name || "DTP Global").trim();
       const initials = sourceOrAuthor.replace(/[^a-zA-Z0-9]/g, "").slice(0, 2).toUpperCase() || "DG";
-      const shareUrl = getPostShareUrl(post, post.share_url);
+      const shareUrl = getPostShareUrl(post);
       const isPromo = Boolean(post.is_sponsored || post.is_pinned);
       const isFocused = Boolean(focusedPostId && String(post.id) === String(focusedPostId));
       const normRegion = normalizeRegionCode(post.region);
