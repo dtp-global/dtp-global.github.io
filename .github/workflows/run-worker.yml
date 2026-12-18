@@ -53,6 +53,7 @@ jobs:
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
           TEMU_CATALOG_CSV_URL: ${{ secrets.TEMU_CATALOG_CSV_URL }}
           TEMU_SHEET_CSV_URL: ${{ secrets.TEMU_SHEET_CSV_URL }}
           TEMU_PROMO_CODE: "alf241562"
