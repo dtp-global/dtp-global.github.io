@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-18T17:44:19Z",
+  "updated_at": "2026-12-18T22:05:11Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "fed6d105-d002-4ad9-b578-fb75070aae59",
+      "dedupe_key": "e697b4589c35147a2dc1b804",
+      "title": "Customer Success Manager",
+      "summary": "Expensify — Headquarters: San Francisco, CA URL: Your Mission, Should You Choose To Accept Join our passionate team of customer experts to solve real-world problems and help people spend less time managing expenses and…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/customer-success-manager-e697b458.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/expensify-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-18"
+    },
+    {
+      "id": "3645844c-5d52-4a3b-bb7a-4edb1397bf7f",
+      "dedupe_key": "76f7a9d7ade06c63d3dcae7b",
+      "title": "Architect",
+      "summary": "Twilio — Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/architect-76f7a9d7.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/twilio-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-18"
+    },
     {
       "id": "20c30095-5c65-4bf3-a82b-61b5dc9e854b",
       "dedupe_key": "544df298d337228558315882",
@@ -157,17 +179,6 @@
       "date_posted": "2026-12-18"
     },
     {
-      "id": "3645844c-5d52-4a3b-bb7a-4edb1397bf7f",
-      "dedupe_key": "76f7a9d7ade06c63d3dcae7b",
-      "title": "Architect",
-      "summary": "Twilio — Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/architect-76f7a9d7.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/twilio-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-18"
-    },
-    {
       "id": "f28d9c47-6805-44ea-aea8-1db6892b679e",
       "dedupe_key": "422dd0d8b2844dc8e5c9270f",
       "title": "Client Services Analyst - Swedish",
@@ -320,17 +331,6 @@
       "hub_url": "https://dtp-global.github.io/jobs/senior-customer-support-engineer-8e99a2e0.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-18"
-    },
-    {
-      "id": "0ed24318-a0a7-4890-b496-ba6bda410cbe",
-      "dedupe_key": "b631670ce2d5974eb4b01f54",
-      "title": "Principal Technical Support Engineer",
-      "summary": "Red Hat — About the Job: As an L3 Care Engineer, you will be responsible for the performance, availability and reliability of our cloud-based services and underlying infrastructure, acting as a critical technical…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-technical-support-engineer-b631670c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
-      "date_posted": "2026-12-17"
     }
   ]
 }
