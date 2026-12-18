@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-17T19:46:30Z",
+  "updated_at": "2026-12-18T00:41:06Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "9fcbbc22-46af-4bfc-8925-895738547bcb",
+      "dedupe_key": "4b96c2c4db15f13ee9842f71",
+      "title": "Strategic Account Executive (Hunter)",
+      "summary": "Salsify — Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/strategic-account-executive-hunter-4b96c2c4.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-hunter-salsify-1139068",
+      "date_posted": "2026-12-18"
+    },
+    {
+      "id": "3c949f57-3a29-405a-aad5-256ecf5d50db",
+      "dedupe_key": "4faff504968f3e8df0f8ebc5",
+      "title": "Agentic Growth & Conversion Specialist (Remote)",
+      "summary": "Decile Group — Decile Group ( ) is transforming venture capital into a force for good in the world. We are working to launch 10,000 next-generation venture capital firms by 2030, fundamentally changing the face of…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/agentic-growth-conversion-specialist-remote-4faff504.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-agentic-growth-conversion-specialist-remote-decile-group-1139067",
+      "date_posted": "2026-12-18"
+    },
+    {
+      "id": "89227cb3-45b3-45e3-8a4c-54c7e0a8da6a",
+      "dedupe_key": "17080239bb49b73e8b5bdae3",
+      "title": "Territory Account Executive - Indianapolis, Ohio Valley",
+      "summary": "Saviynt — Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/territory-account-executive-indianapolis-ohio-valley-17080239.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
+      "date_posted": "2026-12-18"
+    },
+    {
+      "id": "c8fdc625-4f95-4840-801b-550fe16ff00f",
+      "dedupe_key": "8e99a2e0c15e368aeb6ca91b",
+      "title": "Senior Customer Support Engineer",
+      "summary": "Collibra — Headquarters: Remote, Australia Joining Collibra’s Support team Collibra seeks to expand our Support Engineering team with the addition of a Senior Technical Support Engineer to support the company's growth…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-customer-support-engineer-8e99a2e0.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-18"
+    },
     {
       "id": "0ed24318-a0a7-4890-b496-ba6bda410cbe",
       "dedupe_key": "b631670ce2d5974eb4b01f54",
@@ -212,17 +256,6 @@
       "date_posted": "2026-12-17"
     },
     {
-      "id": "7220d485-ec95-4940-b4ae-e47e44c87bf0",
-      "dedupe_key": "750f2a423ef651746e96636f",
-      "title": "Creative Strategy Manager",
-      "summary": "PerformYard — Do you love finding the hook that makes a scroll stop? Do you watch other brands' ads to figure out why they work? Want to own creative for a growing SaaS company's paid channels? Read on. PerformYard is a…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/creative-strategy-manager-750f2a42.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-creative-strategy-manager-performyard-1139035",
-      "date_posted": "2026-12-17"
-    },
-    {
       "id": "a88f1ddd-96d0-4b06-9fcb-848b997657ca",
       "dedupe_key": "fde74ce8828061496585d376",
       "title": "HealthShare Engineer (Remote Opportunity)",
@@ -256,6 +289,17 @@
       "date_posted": "2026-12-17"
     },
     {
+      "id": "7220d485-ec95-4940-b4ae-e47e44c87bf0",
+      "dedupe_key": "750f2a423ef651746e96636f",
+      "title": "Creative Strategy Manager",
+      "summary": "PerformYard — Do you love finding the hook that makes a scroll stop? Do you watch other brands' ads to figure out why they work? Want to own creative for a growing SaaS company's paid channels? Read on. PerformYard is a…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/creative-strategy-manager-750f2a42.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-creative-strategy-manager-performyard-1139035",
+      "date_posted": "2026-12-17"
+    },
+    {
       "id": "3c8b8439-6abd-4abb-921e-72a4ad2e0f20",
       "dedupe_key": "4ecb62a2a9cad0141b542b46",
       "title": "Director, Solutions Engineering",
@@ -286,50 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-issuing-97b6c752.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "088ae5fd-b141-4fce-a77f-b7f6ab15a0cb",
-      "dedupe_key": "e34834acb72e4b62432b3456",
-      "title": "Staff Engineer AI Native Commerce",
-      "summary": "Reign — Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on…",
-      "source_name": "RemoteOK",
-      "location_or_type": "U.S.",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-engineer-ai-native-commerce-e34834ac.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "a686f18d-c8b4-470c-bd07-233ca88b2e80",
-      "dedupe_key": "1cb8d5d3b0fd346e7f75cccb",
-      "title": "Panel Content Manager",
-      "summary": "M3USA — Company Description About M3: A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/panel-content-manager-1cb8d5d3.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-panel-content-manager-m3usa-1139013",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "cb331134-83e8-4ca9-be44-5b009e7f26ba",
-      "dedupe_key": "080a07d291856e56770effce",
-      "title": "Lead Customer Value Consultant - Germany",
-      "summary": "Tricentis — Job title: Lead Customer Value Consultant - Germany Location: Germany - remote Language requirements: English â fluent, German â native/fluent This is a remote role for candidates residing in Germany…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/lead-customer-value-consultant-germany-080a07d2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-lead-customer-value-consultant-germany-tricentis-1139010",
-      "date_posted": "2026-12-16"
-    },
-    {
-      "id": "0fc282a8-518b-41d4-9b76-41c3f6a502cd",
-      "dedupe_key": "c0e96a4dca8fe4dec9d269b7",
-      "title": "Talent Development Internship (Master's or PHD)",
-      "summary": "J.S. Held LLC — Company Description Are you looking to join an organization that is growing and dynamic? What about a high-energy, collaborative environment that rewards hard work? J.S. Held is a global consulting firm…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/talent-development-internship-master-s-or-phd-c0e96a4d.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-talent-development-internship-masters-or-phd-j-s-held-llc-1139009",
       "date_posted": "2026-12-16"
     }
   ]
