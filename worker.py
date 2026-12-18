@@ -135,6 +135,21 @@ SMART_SLIP_JSON_PATH = (
     or "data/smart_combo_slip.json"
 )
 
+# Markets Index Config (Twelve Data free-tier quote snapshot -> data/markets.json)
+TWELVEDATA_API_KEY = os.environ.get("TWELVEDATA_API_KEY", "").strip()
+MARKETS_JSON_PATH = (
+    os.environ.get("MARKETS_JSON_PATH", "data/markets.json").strip()
+    or "data/markets.json"
+)
+MARKET_SYMBOLS = [
+    ("SPY", "S&P 500 ETF"),
+    ("QQQ", "Nasdaq 100"),
+    ("DIA", "Dow ETF"),
+    ("NVDA", "NVIDIA"),
+    ("AAPL", "Apple"),
+    ("EUR/USD", "EUR/USD"),
+]
+
 # Optional VAPID keys for Web Push alerts (e.g. pywebpush if installed)
 VAPID_PRIVATE_KEY = os.environ.get("VAPID_PRIVATE_KEY", "").strip()
 VAPID_CLAIMS_EMAIL = (
@@ -453,6 +468,92 @@ def get_all_rss_articles():
     return all_articles
 
 
+def _load_cached_markets(path: str) -> dict:
+    if not os.path.exists(path):
+        return {}
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            data = json.load(fh)
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def update_markets_snapshot() -> dict:
+    """Fetch US market snapshots into data/markets.json with safe cached fallback."""
+    os.makedirs(os.path.dirname(MARKETS_JSON_PATH) or "data", exist_ok=True)
+    cached = _load_cached_markets(MARKETS_JSON_PATH)
+    cached_items = {
+        str(row.get("symbol") or "").upper(): row
+        for row in (cached.get("items") or [])
+        if isinstance(row, dict) and row.get("symbol")
+    }
+
+    items = []
+    live_updates = 0
+
+    if TWELVEDATA_API_KEY:
+        symbols_csv = ",".join(sym for sym, _ in MARKET_SYMBOLS)
+        try:
+            resp = requests.get(
+                "https://api.twelvedata.com/quote",
+                params={"symbol": symbols_csv, "apikey": TWELVEDATA_API_KEY},
+                timeout=12,
+            )
+            resp.raise_for_status()
+            payload = resp.json()
+            if isinstance(payload, dict) and "symbol" in payload:
+                payload = {payload["symbol"]: payload}
+
+            for sym, label in MARKET_SYMBOLS:
+                row = payload.get(sym) if isinstance(payload, dict) else None
+                if isinstance(row, dict) and row.get("close") is not None:
+                    try:
+                        price = round(float(row["close"]), 4 if "/" in sym else 2)
+                        pct = round(float(row.get("percent_change") or 0.0), 2)
+                        items.append(
+                            {
+                                "symbol": sym,
+                                "label": label,
+                                "price": price,
+                                "percent_change": pct,
+                                "source": "twelvedata",
+                            }
+                        )
+                        live_updates += 1
+                        continue
+                    except Exception:
+                        pass
+                if sym in cached_items:
+                    items.append(cached_items[sym])
+        except Exception as exc:
+            print(f"[WARN] Markets fetch failed, keeping cached snapshot: {exc}", flush=True)
+            for sym, _ in MARKET_SYMBOLS:
+                if sym in cached_items:
+                    items.append(cached_items[sym])
+    else:
+        for sym, _ in MARKET_SYMBOLS:
+            if sym in cached_items:
+                items.append(cached_items[sym])
+
+    snapshot = {
+        "updated_at": datetime.now(WAT_TZ).isoformat(),
+        "provider": "twelvedata" if live_updates else (cached.get("provider") or "cache"),
+        "status": "delayed_live" if live_updates else ("cached_fallback" if items else "unavailable"),
+        "note": "Delayed market snapshot for editorial context only.",
+        "items": items,
+    }
+
+    if items or not cached:
+        with open(MARKETS_JSON_PATH, "w", encoding="utf-8") as fh:
+            json.dump(snapshot, fh, ensure_ascii=False, indent=2)
+        print(f"[INFO] Wrote {len(items)} market items to {MARKETS_JSON_PATH} (live={live_updates}).", flush=True)
+    else:
+        print(f"[INFO] Kept existing {MARKETS_JSON_PATH} snapshot.", flush=True)
+
+    return snapshot
+
+
 def generate_share_pages(articles: list, max_pages: int = 250, max_age_days: int = 7) -> int:
     """Write static HTML share pages under /s/<id>.html with per-story Open Graph tags."""
     os.makedirs(SHARE_PAGES_DIR, exist_ok=True)
@@ -650,6 +751,7 @@ def main():
     )
 
     save_static_feeds(articles)
+    markets = update_markets_snapshot()
     share_count = generate_share_pages(articles, max_pages=250, max_age_days=7)
     pushed_count = push_to_supabase(articles)
 
@@ -659,6 +761,7 @@ def main():
         "timestamp": datetime.now(WAT_TZ).isoformat(),
         "bookmaker": BOOKMAKER_NAME,
         "articles_fetched": len(articles),
+        "markets_items": len(markets.get("items") or []),
         "share_pages_generated": share_count,
         "supabase_upserted": pushed_count,
         "feeds_processed": len(FEEDS),
