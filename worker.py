@@ -628,31 +628,8 @@ def push_to_supabase(articles: list) -> int:
 
 
 def post_telegram_top_headline(articles: list):
-    if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHANNEL_ID or not articles:
-        return
-    top = articles[0]
-    share_link = top.get("share_url") or top.get("source_url") or SITE_URL
-    msg = (
-        f"*{html.escape(top['title'])}*\n"
-        f"_{html.escape(top['source_name'])} • {html.escape(top['region'])}_\n"
-        f"{html.escape(share_link)}"
-    )
-    url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
-    try:
-        resp = requests.post(
-            url,
-            json={
-                "chat_id": TELEGRAM_CHANNEL_ID,
-                "text": msg,
-                "parse_mode": "Markdown",
-                "disable_web_page_preview": False,
-            },
-            timeout=10,
-        )
-        if resp.status_code == 200:
-            print("[INFO] Sent latest top headline to Telegram.", flush=True)
-    except Exception as exc:
-        print(f"[WARN] Telegram send skipped: {exc}", flush=True)
+    # Telegram news posting disabled — focus exclusively on the DTP Global page.
+    return
 
 
 def main():
@@ -666,7 +643,6 @@ def main():
     save_static_feeds(articles)
     share_count = generate_share_pages(articles, max_pages=120)
     pushed_count = push_to_supabase(articles)
-    post_telegram_top_headline(articles)
 
     os.makedirs("data", exist_ok=True)
     summary_path = "data/worker_summary.json"
