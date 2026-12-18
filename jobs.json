@@ -1,7 +1,106 @@
 {
-  "updated_at": "2026-12-18T00:41:06Z",
+  "updated_at": "2026-12-18T09:43:29Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "21d64a3a-670d-405d-b68a-b81bb3c510e8",
+      "dedupe_key": "210619cfc7d70ca309804b85",
+      "title": "Specialist Solutions II",
+      "summary": "Motorola Solutions — Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer…",
+      "source_name": "RemoteOK",
+      "location_or_type": "North America",
+      "hub_url": "https://dtp-global.github.io/jobs/specialist-solutions-ii-210619cf.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-specialist-solutions-ii-motorola-solutions-1139095",
+      "date_posted": "2026-12-18"
+    },
+    {
+      "id": "de390f76-2fb0-4281-889a-5a259cb7412c",
+      "dedupe_key": "ec368f432e9fd84b059f9dc0",
+      "title": "Staff Software Engineer, Full Stack",
+      "summary": "NVIDIA — NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-full-stack-ec368f43.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+      "date_posted": "2026-12-18"
+    },
+    {
+      "id": "40380e17-f50d-4f62-b8d0-8127e2ae2367",
+      "dedupe_key": "298e501eeb4c326fac522466",
+      "title": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
+      "summary": "Syneos Health — RA Regulatory Lead (Regulatory Consultant in Argentina) Syneos Health ® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Latin America",
+      "hub_url": "https://dtp-global.github.io/jobs/ra-regulatory-lead-regulatory-consultant-in-argentina-298e501e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-ra-regulatory-lead-regulatory-consultant-in-argentina-syneos-health-1139087",
+      "date_posted": "2026-12-18"
+    },
+    {
+      "id": "18f55839-e880-48b3-a6fb-d3f818c7b3c4",
+      "dedupe_key": "272007d74df4a0a1c4243a3c",
+      "title": "SDE II Frontend (Contract)",
+      "summary": "Netomi — About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sde-ii-frontend-contract-272007d7.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
+      "date_posted": "2026-12-18"
+    },
+    {
+      "id": "21235dbb-d345-4ae6-9959-a81b973bc740",
+      "dedupe_key": "8a178fec0dd9c8e7f2c67d57",
+      "title": "Service Operations Lead",
+      "summary": "Valsoft Corporation — About Vocantas Vocantas helps healthcare and manufacturing organizations across Canada and the US fill critical shifts and keep their teams informed. Our Communicateâ¢ platform connects…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/service-operations-lead-8a178fec.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
+      "date_posted": "2026-12-18"
+    },
+    {
+      "id": "f140597c-7d3c-4258-bec0-d51030be6818",
+      "dedupe_key": "21679ba9cc50bc52486f728e",
+      "title": "Senior Software Engineer (UI/UX)",
+      "summary": "FinStrat Management — About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-ui-ux-21679ba9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
+      "date_posted": "2026-12-18"
+    },
+    {
+      "id": "3e04f6e4-9e06-4f20-a9ac-8360c281fa9b",
+      "dedupe_key": "bec1fad7256ff8915431769c",
+      "title": "Senior Frontend Engineer (React",
+      "summary": "FinStrat Management — About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Latin America",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-frontend-engineer-react-bec1fad7.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+      "date_posted": "2026-12-18"
+    },
+    {
+      "id": "4f72cd3d-338f-422e-a111-59e001057f5c",
+      "dedupe_key": "49621512ecf889efdab9d85a",
+      "title": "Senior Deal Desk Manager",
+      "summary": "ClickHouse — Deal Desk Manager (US) About the Role As a Deal Desk Manager at ClickHouse, you will be the day-to-day owner of how we structure, price, negotiate, and close complex deals for our US field teams. You will…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-deal-desk-manager-49621512.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-deal-desk-manager-clickhouse-1139074",
+      "date_posted": "2026-12-18"
+    },
+    {
+      "id": "26b0287c-c4ba-46e8-bc48-a8137084206c",
+      "dedupe_key": "eb9043a2fb5c49553c2e4fab",
+      "title": "Strategic Account Executive, France",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/strategic-account-executive-france-eb9043a2.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-france-gitlab-1139070",
+      "date_posted": "2026-12-18"
+    },
     {
       "id": "9fcbbc22-46af-4bfc-8925-895738547bcb",
       "dedupe_key": "4b96c2c4db15f13ee9842f71",
@@ -232,105 +331,6 @@
       "hub_url": "https://dtp-global.github.io/jobs/senior-sales-engineer-atlanta-ga-bb87cbf9.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028",
       "date_posted": "2026-12-17"
-    },
-    {
-      "id": "3f3aa8a8-120f-4b65-8b49-80a0d9bc6123",
-      "dedupe_key": "f3971cc776eb09cff69228c1",
-      "title": "Product Marketing Manager (B2B)",
-      "summary": "Salsify — Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/product-marketing-manager-b2b-f3971cc7.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "bd2570b9-6c2b-4a51-9898-60b8b24a64d8",
-      "dedupe_key": "b40d9b0a20d678753593a75e",
-      "title": "Account Executive, Executive (San Diego)",
-      "summary": "Everpure — Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/account-executive-executive-san-diego-b40d9b0a.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "a88f1ddd-96d0-4b06-9fcb-848b997657ca",
-      "dedupe_key": "fde74ce8828061496585d376",
-      "title": "HealthShare Engineer (Remote Opportunity)",
-      "summary": "VetsEZ — We are currently looking for a HealthShare Engineer for a 100% remote position supporting a large federal government healthcare modernization project. The selected candidate will support enterprise healthcare…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/healthshare-engineer-remote-opportunity-fde74ce8.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "49f93f83-bcd8-4f3e-9d00-40ce146a7fd9",
-      "dedupe_key": "533d57d9b8c5df4c034d1a5d",
-      "title": "Sr. Director, Sales - Retail Analytics",
-      "summary": "NielsenIQ — Company Description R26_0029836 Location: Remote in US, must be in US at time of application to be considered. Job Description About this job At NielsenIQ (NIQ), you will play an important role in driving…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-director-sales-retail-analytics-533d57d9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "9dbab8d0-7a43-47db-bf63-9f9364bdedd0",
-      "dedupe_key": "b5056981b6a500ba0a849634",
-      "title": "Territory Sales Specialist - CNS - San Antonio/Austin",
-      "summary": "EVERSANA — Company Description At EVERSANA, we are proud to be a Great Place to Work across the globe. Weâre fueled by our vision to create a healthier world. How? Our global team of more than 6,000 employees is…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/territory-sales-specialist-cns-san-antonio-austin-b5056981.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-territory-sales-specialist-cns-san-antonio-austin-eversana-1139029",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "7220d485-ec95-4940-b4ae-e47e44c87bf0",
-      "dedupe_key": "750f2a423ef651746e96636f",
-      "title": "Creative Strategy Manager",
-      "summary": "PerformYard — Do you love finding the hook that makes a scroll stop? Do you watch other brands' ads to figure out why they work? Want to own creative for a growing SaaS company's paid channels? Read on. PerformYard is a…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/creative-strategy-manager-750f2a42.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-creative-strategy-manager-performyard-1139035",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "3c8b8439-6abd-4abb-921e-72a4ad2e0f20",
-      "dedupe_key": "4ecb62a2a9cad0141b542b46",
-      "title": "Director, Solutions Engineering",
-      "summary": "Fin — Headquarters: NYC, Remote; San Francisco, California Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/director-solutions-engineering-4ecb62a2.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/fin-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "eae1d83c-b404-4fa8-ad51-a1eeb904a7ae",
-      "dedupe_key": "fb4194d29084e079c1f5ea92",
-      "title": "Referral Operations Representative (Bilingual - Spanish)",
-      "summary": "Foodsmart — About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/referral-operations-representative-bilingual-spanish-fb4194d2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
-      "date_posted": "2026-12-17"
-    },
-    {
-      "id": "7a356257-ca3c-41ba-ae87-eb69b756a75b",
-      "dedupe_key": "97b6c75266d5c25548b6af4d",
-      "title": "Senior Software Engineer, Issuing",
-      "summary": "Lithic — Headquarters: Remote Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments. Our infrastructure powers card programs for 100+…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-issuing-97b6c752.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-16"
     }
   ]
 }
