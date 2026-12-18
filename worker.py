@@ -573,22 +573,35 @@ def push_to_supabase(articles: list) -> int:
 
     seen_urls = set()
     rows = []
+    skipped_no_media = 0
     for item in articles:
         src_url = (item.get("source_url") or "").strip()
         if not src_url or src_url in seen_urls:
             continue
         seen_urls.add(src_url)
-        row = {k: v for k, v in item.items() if k in feed_posts_columns}
         clean_media = item.get("media_url") if is_clean_article_image_url(item.get("media_url") or "") else ""
+        if not clean_media:
+            skipped_no_media += 1
+            continue
+        row = {k: v for k, v in item.items() if k in feed_posts_columns}
         row["media_url"] = clean_media
-        row["media_type"] = "image" if clean_media else "none"
+        row["media_type"] = "image"
         rows.append(row)
         if len(rows) >= 160:
             break
 
     if not rows:
-        print(f"[WARN] No unique articles with source_url to upsert into '{target_table}'.", flush=True)
+        print(
+            f"[WARN] No unique articles with valid media_url to upsert into '{target_table}' (skipped {skipped_no_media} without media).",
+            flush=True,
+        )
         return 0
+
+    if skipped_no_media:
+        print(
+            f"[INFO] Filtered out {skipped_no_media} articles without media for '{target_table}' (chk_news_requires_media).",
+            flush=True,
+        )
 
     for conflict_col in ("source_url", "id"):
         endpoint = f"{SUPABASE_URL}/rest/v1/{target_table}?on_conflict={conflict_col}"
