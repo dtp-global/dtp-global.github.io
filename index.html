@@ -1179,8 +1179,12 @@
 
     function getPostShareUrl(post, explicitUrl) {
       const safeExplicit = safeHttpsUrl(explicitUrl);
-      if (safeExplicit && (safeExplicit.includes("/s/") || safeExplicit.includes("?post="))) {
+      if (safeExplicit && safeExplicit.includes(`${SITE_BASE_URL}/s/`)) {
         return safeExplicit;
+      }
+      if (post && post.share_url) {
+        const safeShare = safeHttpsUrl(post.share_url);
+        if (safeShare && safeShare.includes(`${SITE_BASE_URL}/s/`)) return safeShare;
       }
       if (post && post.id) {
         const safeId = String(post.id).trim().replace(/[^A-Za-z0-9._-]/g, "_");
@@ -1313,7 +1317,6 @@
       const shareUrl = `${SITE_BASE_URL}/`;
       const shareData = {
         title: "DTP Global — US & Global Breaking News",
-        text: "Follow real-time US & global breaking news, markets, and tech on DTP Global:",
         url: shareUrl
       };
 
@@ -1328,7 +1331,7 @@
         }
       }
 
-      await copyTextWithFallback(`${shareData.text}\n${shareUrl}`, "Site link copied!");
+      await copyTextWithFallback(shareUrl, "Site link copied!");
     }
 
     const topBarShareBtn = document.getElementById("topBarShareBtn");
@@ -1377,6 +1380,7 @@
         summary: item.summary || item.description || "",
         source_name: item.source_name || item.source || item.author_name || "DTP Global",
         source_url: item.source_url || item.url || item.link || "",
+        share_url: item.share_url || `${SITE_BASE_URL}/s/${encodeURIComponent(id)}.html`,
         media_url: pickBestImageField(item),
         feed_lane: (item.feed_lane || item.lane || "trending").toLowerCase(),
         region,
@@ -1459,21 +1463,19 @@
       const postObj = allPosts.find((p) => String(p.id) === String(postId)) || null;
       const cleanTitle = cleanHeadlineText((postObj && postObj.title) || title);
       const shareUrl = getPostShareUrl(postObj || { id: postId }, url);
-      const shareText = `${cleanTitle} — via DTP Global`;
 
       trackEvent("share_story_click", { region: activeRegion, post_id: String(postId || "") });
 
       if (navigator.share) {
         try {
-          await navigator.share({ title: cleanTitle, text: shareText, url: shareUrl });
+          await navigator.share({ title: cleanTitle, url: shareUrl });
           return;
         } catch (e) {
           if (e && e.name === "AbortError") return;
         }
       }
 
-      const fallbackText = `${cleanTitle}\n${shareUrl}`;
-      const copied = await copyTextWithFallback(fallbackText, "Story link copied to share!");
+      const copied = await copyTextWithFallback(shareUrl, "Story link copied to share!");
       if (copied && btn) {
         const old = btn.innerHTML;
         btn.textContent = "✓ Copied";
@@ -1808,19 +1810,34 @@
     async function loadFeed() {
       let combinedPosts = [];
       let sbError = null;
+      let staticMap = new Map();
+
+      try {
+        const staticPosts = await loadStaticFallbackPosts();
+        for (const sp of staticPosts) {
+          if (sp.id) staticMap.set(String(sp.id), sp);
+          if (sp.source_url) staticMap.set(String(sp.source_url), sp);
+        }
+      } catch {}
 
       try {
         const sbPosts = await sbFetch("feed_posts?status=eq.published&order=is_pinned.desc,created_at.desc&limit=160");
         if (Array.isArray(sbPosts) && sbPosts.length) {
-          combinedPosts = sbPosts.map((row, idx) => normalizeFeedItem(row, idx));
+          combinedPosts = sbPosts.map((row, idx) => {
+            const norm = normalizeFeedItem(row, idx);
+            const staticMatch = staticMap.get(String(norm.id)) || (norm.source_url ? staticMap.get(String(norm.source_url)) : null);
+            if (staticMatch && staticMatch.share_url) {
+              norm.share_url = staticMatch.share_url;
+            }
+            return norm;
+          });
         }
       } catch (err) {
         sbError = err;
       }
 
-      if (!combinedPosts.length) {
-        const fallbackPosts = await loadStaticFallbackPosts();
-        if (fallbackPosts.length) combinedPosts = fallbackPosts;
+      if (!combinedPosts.length && staticMap.size) {
+        combinedPosts = Array.from(new Set(staticMap.values()));
       }
 
       if (!combinedPosts.length && sbError) {
