@@ -1,8 +1,14 @@
 import os
-import requests
 from datetime import datetime, timezone
+from urllib.parse import urlparse
+import requests
 
-SUPABASE_URL = os.environ["SUPABASE_URL"].strip().rstrip("/")
+raw_supabase_url = os.environ["SUPABASE_URL"].strip()
+parsed_supabase = urlparse(
+    raw_supabase_url if "://" in raw_supabase_url else f"https://{raw_supabase_url}"
+)
+SUPABASE_URL = f"https://{parsed_supabase.netloc}".rstrip("/")
+
 SUPABASE_KEY = (
     os.environ.get("SUPABASE_SERVICE_ROLE_KEY")
     or os.environ.get("SUPABASE_KEY")
@@ -54,11 +60,14 @@ REGION_NAME_TO_CODE = {
 
 
 def sb_get(path_and_query):
-    url = f"{SUPABASE_URL}/rest/v1/{path_and_query.lstrip('/')}"
+    clean_path = path_and_query.lstrip("/")
+    if clean_path.startswith("rest/v1/"):
+        clean_path = clean_path[len("rest/v1/") :]
+    url = f"{SUPABASE_URL}/rest/v1/{clean_path}"
     res = requests.get(url, headers=SB_HEADERS, timeout=20)
     if res.status_code == 404:
         raise RuntimeError(
-            f"404 from Supabase at {url} — verify SUPABASE_URL secret and confirm the table exists in the public schema. Response: {res.text}"
+            f"404 from Supabase at {url} — verify SUPABASE_URL is https://<project-ref>.supabase.co (no extra path) and feed_posts exists in public. Response: {res.text}"
         )
     if res.status_code == 401:
         raise RuntimeError(
