@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="stylesheet" href="style.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-3VNKEKJQM2"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -180,18 +179,14 @@
       cursor: pointer;
     }
 
-    .nav-chip:hover {
-      border-color: var(--blue);
-      background: var(--card-elevated);
-    }
-
+    .nav-chip:hover { border-color: var(--blue); background: var(--card-elevated); }
     .nav-chip-donate { border-color: rgba(244, 63, 94, 0.5); background: rgba(225, 29, 72, 0.2); color: #ffe4e6; }
     .nav-chip-share { border-color: rgba(88, 166, 255, 0.45); background: rgba(88, 166, 255, 0.12); color: #e0f2fe; }
     .nav-chip-scores { border-color: rgba(63, 185, 80, 0.45); background: rgba(63, 185, 80, 0.12); color: #dcfce7; }
     .nav-chip-trends { border-color: rgba(240, 136, 62, 0.45); background: rgba(240, 136, 62, 0.12); color: #ffedd5; }
     .nav-chip-traffic { border-color: rgba(250, 204, 21, 0.45); background: rgba(250, 204, 21, 0.12); color: #fef9c3; }
 
-    /* Markets Index Strip + Status Indicator */
+    /* Markets Index Strip */
     .markets-strip {
       display: flex;
       align-items: center;
@@ -222,14 +217,7 @@
       white-space: nowrap;
     }
 
-    .markets-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--muted);
-      flex-shrink: 0;
-    }
-
+    .markets-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--muted); flex-shrink: 0; }
     .markets-indicator.live .markets-dot { background: var(--accent); }
     .markets-indicator.cached .markets-dot { background: var(--trending); }
     .markets-indicator.offline .markets-dot { background: var(--breaking); }
@@ -259,11 +247,7 @@
       white-space: nowrap;
     }
 
-    .market-pill:hover {
-      border-color: var(--blue);
-      background: var(--card-elevated);
-    }
-
+    .market-pill:hover { border-color: var(--blue); background: var(--card-elevated); }
     .market-chg-up { color: var(--accent); }
     .market-chg-down { color: var(--breaking); }
     .market-chg-flat { color: var(--muted); }
@@ -294,7 +278,6 @@
 
     .lane-tab:hover { color: var(--text); }
     .lane-tab.active { color: #ffffff; font-weight: 700; }
-
     .lane-tab.active::after {
       content: "";
       position: absolute;
@@ -319,13 +302,7 @@
 
     .region-bar::-webkit-scrollbar { display: none; }
 
-    .region-label {
-      font-size: 0.72rem;
-      color: var(--muted);
-      font-weight: 700;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
+    .region-label { font-size: 0.72rem; color: var(--muted); font-weight: 700; white-space: nowrap; flex-shrink: 0; }
 
     .region-pill {
       flex: 0 0 auto;
@@ -341,7 +318,6 @@
     }
 
     .region-pill:hover { color: #ffffff; border-color: var(--border); }
-
     .region-pill.active {
       background: rgba(88, 166, 255, 0.16);
       color: #ffffff;
@@ -357,12 +333,7 @@
       margin-bottom: 10px;
     }
 
-    .us-pulse-top {
-      display: flex;
-      gap: 6px;
-      align-items: center;
-      margin-bottom: 7px;
-    }
+    .us-pulse-top { display: flex; gap: 6px; align-items: center; margin-bottom: 7px; }
 
     .us-search-input {
       flex: 1;
@@ -398,13 +369,7 @@
       color: #ffffff;
     }
 
-    .us-topic-chips {
-      display: flex;
-      gap: 5px;
-      overflow-x: auto;
-      scrollbar-width: none;
-    }
-
+    .us-topic-chips { display: flex; gap: 5px; overflow-x: auto; scrollbar-width: none; }
     .us-topic-chips::-webkit-scrollbar { display: none; }
 
     .us-topic-chip {
@@ -421,11 +386,39 @@
     }
 
     .us-topic-chip:hover { color: #ffffff; border-color: var(--border); }
-
     .us-topic-chip.active {
       background: rgba(63, 185, 80, 0.16);
       border-color: rgba(63, 185, 80, 0.55);
       color: #dcfce7;
+    }
+
+    /* US Monetization Card */
+    .us-money-card {
+      background: linear-gradient(135deg, rgba(88, 166, 255, 0.12), rgba(210, 168, 255, 0.08));
+      border: 1px solid rgba(88, 166, 255, 0.35);
+      border-radius: 11px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .us-money-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .us-money-title { font-size: 0.85rem; font-weight: 800; color: #ffffff; }
+    .us-money-note { font-size: 0.73rem; color: var(--secondary); }
+
+    .us-money-actions {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
     }
 
     .us-takeaways-box {
@@ -437,22 +430,9 @@
       font-size: 0.8rem;
     }
 
-    .us-takeaways-title {
-      font-weight: 700;
-      color: var(--blue);
-      margin-bottom: 3px;
-      font-size: 0.76rem;
-    }
-
-    .us-takeaways-list {
-      padding-left: 15px;
-      margin: 0;
-    }
-
-    .us-takeaways-list li {
-      margin-bottom: 2px;
-      color: var(--secondary);
-    }
+    .us-takeaways-title { font-weight: 700; color: var(--blue); margin-bottom: 3px; font-size: 0.76rem; }
+    .us-takeaways-list { padding-left: 15px; margin: 0; }
+    .us-takeaways-list li { margin-bottom: 2px; color: var(--secondary); }
 
     /* Buttons */
     .btn {
@@ -471,6 +451,7 @@
     }
 
     .btn-primary { background: var(--blue); color: #071320; }
+    .btn-ghost { background: var(--surface); color: var(--text); border-color: var(--border); }
     .btn-sponsor { background: var(--sponsor-cta); color: var(--sponsor-cta-text); flex: 1 1 0; }
 
     /* Toast */
@@ -494,403 +475,101 @@
       margin-bottom: 10px;
     }
 
-    .post-card.highlighted {
-      border-color: var(--blue);
-      box-shadow: 0 0 0 2px rgba(88, 166, 255, 0.2);
-    }
+    .post-card.highlighted { border-color: var(--blue); box-shadow: 0 0 0 2px rgba(88, 166, 255, 0.2); }
+    .post-card.sponsored { border-color: rgba(210, 168, 255, 0.35); background: var(--surface); }
 
-    .post-card.sponsored {
-      border-color: rgba(210, 168, 255, 0.35);
-      background: var(--surface);
-    }
-
-    .post-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 7px;
-    }
-
-    .author-wrap {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      min-width: 0;
-    }
+    .post-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 7px; }
+    .author-wrap { display: flex; align-items: center; gap: 8px; min-width: 0; }
 
     .avatar {
-      width: 28px;
-      height: 28px;
-      border-radius: 7px;
-      background: var(--card-elevated);
-      border: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 700;
-      font-size: 0.72rem;
-      color: var(--secondary);
-      flex-shrink: 0;
+      width: 28px; height: 28px; border-radius: 7px;
+      background: var(--card-elevated); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 0.72rem; color: var(--secondary); flex-shrink: 0;
     }
 
     .author-meta { min-width: 0; }
+    .author-name { font-size: 0.83rem; font-weight: 700; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .author-sub { font-size: 0.69rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-    .author-name {
-      font-size: 0.83rem;
-      font-weight: 700;
-      color: #ffffff;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .author-sub {
-      font-size: 0.69rem;
-      color: var(--muted);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .lane-pill {
-      font-size: 0.63rem;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      padding: 2px 7px;
-      border-radius: 6px;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
+    .lane-pill { font-size: 0.63rem; font-weight: 700; letter-spacing: 0.03em; padding: 2px 7px; border-radius: 6px; white-space: nowrap; flex-shrink: 0; }
     .lane-breaking { background: rgba(248, 81, 73, 0.14); color: #ff7b72; }
     .lane-trending { background: rgba(240, 136, 62, 0.14); color: #ffa657; }
     .lane-football { background: rgba(63, 185, 80, 0.14); color: #56d364; }
     .lane-community { background: rgba(88, 166, 255, 0.14); color: #79c0ff; }
     .lane-sponsored { background: rgba(210, 168, 255, 0.14); color: var(--sponsor-accent); }
 
-    .story-main {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 8px;
-    }
-
-    .story-copy {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .post-title {
-      font-size: 0.96rem;
-      font-weight: 700;
-      color: #ffffff;
-      line-height: 1.33;
-      margin-bottom: 3px;
-    }
-
+    .story-main { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+    .story-copy { flex: 1; min-width: 0; }
+    .post-title { font-size: 0.96rem; font-weight: 700; color: #ffffff; line-height: 1.33; margin-bottom: 3px; }
     .post-body {
-      font-size: 0.83rem;
-      color: var(--secondary);
-      line-height: 1.42;
-      white-space: pre-line;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
+      font-size: 0.83rem; color: var(--secondary); line-height: 1.42; white-space: pre-line;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
     }
 
     .story-thumb {
-      width: 78px;
-      height: 78px;
-      border-radius: 9px;
-      object-fit: cover;
-      object-position: 50% 20%;
-      border: 1px solid var(--border);
-      flex-shrink: 0;
-      background: var(--bg);
-      display: block;
+      width: 78px; height: 78px; border-radius: 9px; object-fit: cover; object-position: 50% 20%;
+      border: 1px solid var(--border); flex-shrink: 0; background: var(--bg); display: block;
     }
 
     .post-media-video {
-      width: 100%;
-      max-height: 320px;
-      object-fit: cover;
-      border-radius: 9px;
-      border: 1px solid var(--border-subtle);
-      margin-bottom: 8px;
-      display: block;
-      background: var(--bg);
+      width: 100%; max-height: 320px; object-fit: cover; border-radius: 9px;
+      border: 1px solid var(--border-subtle); margin-bottom: 8px; display: block; background: var(--bg);
     }
 
-    /* Compact 2-Row Card Actions with Dedicated Social Share Button */
-    .post-actions-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      padding-top: 7px;
-      border-top: 1px solid var(--border-subtle);
-    }
-
-    .post-actions-meta,
-    .post-actions-cta {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
+    .post-actions-wrap { display: flex; flex-direction: column; gap: 6px; padding-top: 7px; border-top: 1px solid var(--border-subtle); }
+    .post-actions-meta, .post-actions-cta { display: flex; align-items: center; gap: 6px; }
 
     .action-btn {
-      flex: 1 1 0;
-      min-width: 0;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      min-height: 31px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--secondary);
-      font-size: 0.74rem;
-      font-weight: 700;
-      padding: 4px 7px;
-      border-radius: 7px;
-      cursor: pointer;
-      text-decoration: none;
-      white-space: nowrap;
+      flex: 1 1 0; min-width: 0; display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+      min-height: 31px; background: var(--surface); border: 1px solid var(--border); color: var(--secondary);
+      font-size: 0.74rem; font-weight: 700; padding: 4px 7px; border-radius: 7px; cursor: pointer; text-decoration: none; white-space: nowrap;
     }
 
-    .action-btn:hover {
-      color: #ffffff;
-      border-color: var(--blue);
-      background: var(--card-elevated);
-    }
+    .action-btn:hover { color: #ffffff; border-color: var(--blue); background: var(--card-elevated); }
+    .share-card-btn { background: rgba(88, 166, 255, 0.12); border-color: rgba(88, 166, 255, 0.45); color: #e0f2fe; }
+    .action-btn.bookmarked { color: var(--blue); border-color: rgba(88, 166, 255, 0.5); background: rgba(88, 166, 255, 0.12); }
+    .heart-btn.loved { color: var(--heart); border-color: rgba(255, 107, 139, 0.5); background: rgba(255, 107, 139, 0.12); }
 
-    .share-card-btn {
-      background: rgba(88, 166, 255, 0.12);
-      border-color: rgba(88, 166, 255, 0.45);
-      color: #e0f2fe;
-    }
-
-    .share-card-btn:hover {
-      background: rgba(88, 166, 255, 0.22);
-      border-color: var(--blue);
-      color: #ffffff;
-    }
-
-    .action-btn.bookmarked {
-      color: var(--blue);
-      border-color: rgba(88, 166, 255, 0.5);
-      background: rgba(88, 166, 255, 0.12);
-    }
-
-    .heart-btn.loved {
-      color: var(--heart);
-      border-color: rgba(255, 107, 139, 0.5);
-      background: rgba(255, 107, 139, 0.12);
-    }
-
-    /* Comments & Nested Replies */
-    .comments-drawer {
-      display: none;
-      margin-top: 9px;
-      padding-top: 8px;
-      border-top: 1px solid var(--border-subtle);
-    }
-
+    .comments-drawer { display: none; margin-top: 9px; padding-top: 8px; border-top: 1px solid var(--border-subtle); }
     .comments-drawer.open { display: block; }
-
-    .comment-node {
-      background: var(--surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 8px 10px;
-      margin-bottom: 7px;
-      font-size: 0.82rem;
-    }
-
-    .comment-reply {
-      margin-left: 16px;
-      border-left: 2px solid var(--blue);
-    }
-
-    .comment-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 3px;
-      gap: 6px;
-    }
-
+    .comment-node { background: var(--surface); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 8px 10px; margin-bottom: 7px; font-size: 0.82rem; }
+    .comment-reply { margin-left: 16px; border-left: 2px solid var(--blue); }
+    .comment-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px; gap: 6px; }
     .comment-user { font-weight: 700; color: var(--blue); font-size: 0.78rem; }
-
-    .comment-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .reply-link {
-      background: none;
-      border: none;
-      color: var(--muted);
-      font-size: 0.74rem;
-      font-weight: 600;
-      padding: 3px 5px;
-      cursor: pointer;
-    }
-
+    .comment-actions { display: flex; align-items: center; gap: 10px; }
+    .reply-link { background: none; border: none; color: var(--muted); font-size: 0.74rem; font-weight: 600; padding: 3px 5px; cursor: pointer; }
     .reply-link:hover { color: #ffffff; }
     .reply-link.loved { color: var(--heart); }
-
-    .replying-banner {
-      display: none;
-      font-size: 0.76rem;
-      color: var(--blue);
-      background: rgba(88, 166, 255, 0.12);
-      padding: 6px 10px;
-      border-radius: 6px;
-      margin-bottom: 5px;
-      justify-content: space-between;
-      align-items: center;
-    }
-
+    .replying-banner { display: none; font-size: 0.76rem; color: var(--blue); background: rgba(88, 166, 255, 0.12); padding: 6px 10px; border-radius: 6px; margin-bottom: 5px; justify-content: space-between; align-items: center; }
     .replying-banner.active { display: flex; }
+    .comment-form { display: flex; flex-direction: column; gap: 7px; margin-top: 7px; }
+    .comment-form input, .comment-form textarea { width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-size: 0.82rem; font-family: inherit; }
 
-    .comment-form {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      margin-top: 7px;
-    }
+    .status-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px 14px; text-align: center; color: var(--muted); font-size: 0.88rem; }
+    .status-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
 
-    .comment-form input, .comment-form textarea {
-      width: 100%;
-      padding: 8px 10px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-size: 0.82rem;
-      font-family: inherit;
-    }
-
-    .status-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 24px 14px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-
-    .status-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-      margin-top: 12px;
-    }
-
-    /* Compact Floating AI Button */
+    /* Floating AI Button */
     .dtp-ai-fab {
-      position: fixed;
-      right: 14px;
-      bottom: 14px;
-      z-index: 999;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 8px 13px;
-      border-radius: 999px;
-      border: 1px solid rgba(88, 166, 255, 0.55);
-      background: linear-gradient(135deg, #1d4ed8, #0f172a);
-      color: #ffffff;
-      font-size: 0.78rem;
-      font-weight: 800;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
-      cursor: pointer;
+      position: fixed; right: 14px; bottom: 14px; z-index: 999; display: inline-flex; align-items: center; gap: 5px;
+      padding: 8px 13px; border-radius: 999px; border: 1px solid rgba(88, 166, 255, 0.55);
+      background: linear-gradient(135deg, #1d4ed8, #0f172a); color: #ffffff; font-size: 0.78rem; font-weight: 800;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5); cursor: pointer;
     }
 
     .dtp-ai-drawer {
-      position: fixed;
-      right: 12px;
-      bottom: 58px;
-      width: min(390px, calc(100vw - 24px));
-      max-height: 70vh;
-      z-index: 1000;
-      display: none;
-      flex-direction: column;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
-      overflow: hidden;
+      position: fixed; right: 12px; bottom: 58px; width: min(390px, calc(100vw - 24px)); max-height: 70vh; z-index: 1000;
+      display: none; flex-direction: column; background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65); overflow: hidden;
     }
-
     .dtp-ai-drawer.open { display: flex; }
-
-    .dtp-ai-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 10px 12px;
-      background: var(--card-elevated);
-      border-bottom: 1px solid var(--border);
-      font-size: 0.84rem;
-      font-weight: 800;
-    }
-
-    .dtp-ai-messages {
-      flex: 1;
-      overflow-y: auto;
-      padding: 10px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      font-size: 0.82rem;
-    }
-
-    .dtp-ai-msg {
-      padding: 8px 10px;
-      border-radius: 9px;
-      line-height: 1.42;
-      white-space: pre-wrap;
-    }
-
-    .dtp-ai-msg.bot {
-      background: var(--card);
-      border: 1px solid var(--border-subtle);
-      color: var(--text);
-      align-self: flex-start;
-    }
-
-    .dtp-ai-msg.user {
-      background: rgba(88, 166, 255, 0.18);
-      border: 1px solid rgba(88, 166, 255, 0.4);
-      color: #ffffff;
-      align-self: flex-end;
-    }
-
-    .dtp-ai-form {
-      display: flex;
-      gap: 6px;
-      padding: 8px;
-      border-top: 1px solid var(--border);
-      background: var(--bg);
-    }
-
-    .dtp-ai-form input {
-      flex: 1;
-      min-width: 0;
-      padding: 7px 9px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      font-size: 0.82rem;
-    }
+    .dtp-ai-head { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; background: var(--card-elevated); border-bottom: 1px solid var(--border); font-size: 0.84rem; font-weight: 800; }
+    .dtp-ai-messages { flex: 1; overflow-y: auto; padding: 10px; display: flex; flex-direction: column; gap: 8px; font-size: 0.82rem; }
+    .dtp-ai-msg { padding: 8px 10px; border-radius: 9px; line-height: 1.42; white-space: pre-wrap; }
+    .dtp-ai-msg.bot { background: var(--card); border: 1px solid var(--border-subtle); color: var(--text); align-self: flex-start; }
+    .dtp-ai-msg.user { background: rgba(88, 166, 255, 0.18); border: 1px solid rgba(88, 166, 255, 0.4); color: #ffffff; align-self: flex-end; }
+    .dtp-ai-form { display: flex; gap: 6px; padding: 8px; border-top: 1px solid var(--border); background: var(--bg); }
+    .dtp-ai-form input { flex: 1; min-width: 0; padding: 7px 9px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.82rem; }
   </style>
 </head>
 <body>
@@ -898,13 +577,7 @@
     <header class="topbar">
       <div class="brand-center">
         <div class="brand-row">
-          <img
-            id="brandLogoImg"
-            class="brand-logo-img"
-            src="./logo.jpg"
-            alt="DTP Global Logo"
-            onerror="this.style.display='none';document.getElementById('brandLogoFallback').style.display='block';"
-          />
+          <img id="brandLogoImg" class="brand-logo-img" src="./logo.jpg" alt="DTP Global Logo" onerror="this.style.display='none';document.getElementById('brandLogoFallback').style.display='block';" />
           <svg id="brandLogoFallback" class="brand-logo-fallback" style="display:none;" viewBox="0 0 64 64" width="30" height="30" aria-label="DTP Global Logo" role="img">
             <defs>
               <linearGradient id="dtpLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -918,7 +591,7 @@
           </svg>
           <span class="brand-name">DTP Global</span>
         </div>
-        <span class="live-pill"><span class="live-dot"></span>Live Feed</span>
+        <span class="live-pill"><span class="live-dot"></span>US First</span>
       </div>
 
       <nav class="nav-strip-scroll" aria-label="Primary actions">
@@ -930,7 +603,6 @@
         <button type="button" class="nav-chip nav-chip-share" id="topBarShareBtn">📤 Share Site</button>
       </nav>
 
-      <!-- Slim US Markets Index Strip + Status Indicator (from ./data/markets.json) -->
       <div class="markets-strip" id="marketsStrip" aria-label="US Markets Index">
         <span class="markets-indicator" id="marketsIndicator">
           <span class="markets-dot" id="marketsDot"></span>
@@ -940,17 +612,16 @@
         <div id="marketsPills" style="display:flex;align-items:center;gap:6px;"></div>
       </div>
 
-      <!-- Daily Digest Bar (Connected to Brevo) -->
       <div id="dtpSubscribeCard" style="margin:5px 0;padding:6px 8px;border-radius:9px;background:#0f172a;border:1px solid rgba(59,130,246,0.35);">
         <form id="dtpSubscribeForm" style="display:flex;align-items:center;gap:5px;">
-          <input id="dtpSubEmail" type="email" required placeholder="📩 Daily brief email..." style="flex:1;min-width:0;padding:5px 8px;border-radius:7px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;" />
+          <input id="dtpSubEmail" type="email" required placeholder="📩 US daily brief email..." style="flex:1;min-width:0;padding:5px 8px;border-radius:7px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;" />
           <select id="dtpSubRegion" aria-label="Subscriber Region" style="padding:5px 4px;border-radius:7px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;">
             <option value="US" selected>🇺🇸</option>
-            <option value="Nigeria">🇳🇬</option>
             <option value="UK">🇬🇧</option>
             <option value="Russia">🇷🇺</option>
             <option value="Iran">🇮🇷</option>
             <option value="Israel">🇮🇱</option>
+            <option value="Nigeria">🇳🇬</option>
             <option value="All">🌍</option>
           </select>
           <button type="submit" id="dtpSubBtn" style="padding:5px 10px;border:none;border-radius:7px;background:#2563eb;color:#fff;font-weight:700;font-size:12px;white-space:nowrap;cursor:pointer;">
@@ -963,60 +634,38 @@
       <script>
       (function () {
         const BREVO_FORM_URL = "https://32e95f0c.sibforms.com/serve/MUIFAJw0qE8b8EornHW3HGWzphKFWDnLo-o9Z7-uGkNymUe_ZyCgFhXaS3V19qgxsmv3fRdEhShRJb4Et54DjuTLnKqDp4KMQpOFIupFMr1pazkcd9Too7zoROfEpB1_n8Rvy0fH_MDSTZojUBilGmX5QiQqmHe_Gp-foPfRhgsdCmLFx75CmOOGP0entkhhXSKSw2SRGpTpQwImxA==";
-
         const form = document.getElementById("dtpSubscribeForm");
         const emailEl = document.getElementById("dtpSubEmail");
         const regionEl = document.getElementById("dtpSubRegion");
         const btnEl = document.getElementById("dtpSubBtn");
         const msgEl = document.getElementById("dtpSubMsg");
-
         if (!form) return;
-
         form.addEventListener("submit", async (e) => {
           e.preventDefault();
           const email = emailEl.value.trim().toLowerCase();
-          const region = regionEl ? regionEl.value : "All";
-
-          const emailPattern = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
-          if (!emailPattern.test(email)) {
-            msgEl.style.display = "block";
-            msgEl.style.color = "#facc15";
+          const region = regionEl ? regionEl.value : "US";
+          if (!/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/.test(email)) {
+            msgEl.style.display = "block"; msgEl.style.color = "#facc15";
             msgEl.textContent = "⚠️ Please enter a valid email address.";
             return;
           }
-
-          btnEl.disabled = true;
-          btnEl.textContent = "...";
-          msgEl.style.display = "none";
-
+          btnEl.disabled = true; btnEl.textContent = "..."; msgEl.style.display = "none";
           try {
             const formData = new FormData();
             formData.append("EMAIL", email);
             formData.append("email_address_check", "");
             formData.append("locale", "en");
-            if (region) formData.append("REGION", region);
-
-            await fetch(BREVO_FORM_URL, {
-              method: "POST",
-              mode: "no-cors",
-              body: formData
-            });
-
-            msgEl.style.display = "block";
-            msgEl.style.color = "#4ade80";
-            msgEl.textContent = "✅ Subscribed! You'll receive the next DTP Global Daily Briefing.";
+            formData.append("REGION", region);
+            await fetch(BREVO_FORM_URL, { method: "POST", mode: "no-cors", body: formData });
+            msgEl.style.display = "block"; msgEl.style.color = "#4ade80";
+            msgEl.textContent = "✅ Subscribed! You'll receive the next DTP Global US Briefing.";
             emailEl.value = "";
-            if (typeof window.gtag === "function") {
-              window.gtag("event", "newsletter_subscribe", { region, provider: "brevo" });
-            }
-          } catch (err) {
-            msgEl.style.display = "block";
-            msgEl.style.color = "#f87171";
+            if (typeof window.gtag === "function") window.gtag("event", "newsletter_subscribe", { region, provider: "brevo" });
+          } catch {
+            msgEl.style.display = "block"; msgEl.style.color = "#f87171";
             msgEl.textContent = "⚠️ Could not subscribe right now.";
-            console.error("Subscribe error:", err);
           } finally {
-            btnEl.disabled = false;
-            btnEl.textContent = "Subscribe";
+            btnEl.disabled = false; btnEl.textContent = "Subscribe";
           }
         });
       })();
@@ -1032,29 +681,22 @@
 
       <div class="region-bar" id="regionBar">
         <span class="region-label">Region:</span>
-        <button type="button" class="region-pill active" data-region="ALL">All</button>
-        <button type="button" class="region-pill" data-region="US">🇺🇸 US</button>
-        <button type="button" class="region-pill" data-region="NG">🇳🇬 Nigeria</button>
+        <button type="button" class="region-pill active" data-region="US">🇺🇸 US</button>
+        <button type="button" class="region-pill" data-region="ALL">All</button>
         <button type="button" class="region-pill" data-region="UK">🇬🇧 UK</button>
         <button type="button" class="region-pill" data-region="EU">🇪🇺 Europe</button>
         <button type="button" class="region-pill" data-region="RU">🇷🇺 Russia</button>
         <button type="button" class="region-pill" data-region="IR">🇮🇷 Iran</button>
         <button type="button" class="region-pill" data-region="IL">🇮🇱 Israel</button>
         <button type="button" class="region-pill" data-region="AU">🇦🇺 Australia</button>
+        <button type="button" class="region-pill" data-region="NG">🇳🇬 Nigeria</button>
         <button type="button" class="region-pill" data-region="GLOBAL">Global</button>
       </div>
     </header>
 
-    <!-- Search, Saved & Topic Chips -->
     <section class="us-pulse-bar" id="usPulseBar" aria-label="Search and topic filters">
       <div class="us-pulse-top">
-        <input
-          type="search"
-          id="usSearchInput"
-          class="us-search-input"
-          placeholder="Search US stories, AI, markets, traffic..."
-          aria-label="Search stories"
-        />
+        <input type="search" id="usSearchInput" class="us-search-input" placeholder="Search US stories, AI, markets, traffic..." aria-label="Search stories" />
         <button type="button" id="usSavedToggleBtn" class="us-saved-pill">Saved (0)</button>
       </div>
       <div class="us-topic-chips" id="usTopicChips">
@@ -1068,10 +710,22 @@
       </div>
     </section>
 
+    <section class="us-money-card" id="usMonetizeCard" aria-label="Featured US deals and books">
+      <div class="us-money-top">
+        <span class="us-money-title">🇺🇸 US Deals &amp; Digital Reads</span>
+        <span class="us-money-note">New app users: redeem code <strong>alf241562</strong> within 1 hr</span>
+      </div>
+      <div class="us-money-actions">
+        <a class="btn btn-primary" href="https://temu.to/k/earc11ebo1j" target="_blank" rel="noopener noreferrer" onclick="trackEvent('temu_deal_click', { placement: 'top_us_card' })">Shop Temu Deal ↗</a>
+        <button type="button" class="btn btn-ghost" id="copyTemuCodeBtn">Copy Code: alf241562</button>
+        <a class="btn btn-ghost" href="https://gumroad.com" target="_blank" rel="noopener noreferrer" onclick="trackEvent('gumroad_click', { placement: 'top_us_card' })">E-Books (USD) ↗</a>
+      </div>
+    </section>
+
     <div id="toast" class="toast"></div>
 
     <main id="timeline">
-      <div class="status-box">Loading live breaking news &amp; trending feed...</div>
+      <div class="status-box">Loading live US breaking news &amp; trending feed...</div>
     </main>
   </div>
 
@@ -1099,6 +753,7 @@
       FALLBACK_NEWS_IMG: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=480&q=80",
       ULTIMATE_FALLBACK_IMG: "./logo.jpg",
       DONATION_URL: "https://selar.com/showlove/dtpglobal",
+      TEMU_CODE: "alf241562",
       SUPABASE_URL: "https://pzaavnfswisvosgdfbgl.supabase.co",
       SUPABASE_ANON_KEY: "sb_publishable_He61GsY9EO5I6Pf8D8pUZw_jgscYPNp",
       REGION_STORAGE_KEY: "dtp_global_selected_region",
@@ -1122,28 +777,12 @@
     if (logoEl && CONFIG.LOGO_URL) logoEl.src = CONFIG.LOGO_URL;
 
     const REGION_BADGE_MAP = {
-      US: "🇺🇸 US",
-      NG: "🇳🇬 Nigeria",
-      UK: "🇬🇧 UK",
-      EU: "🇪🇺 Europe",
-      RU: "🇷🇺 Russia",
-      IR: "🇮🇷 Iran",
-      IL: "🇮🇱 Israel",
-      AU: "🇦🇺 Australia",
-      GLOBAL: "🌍 Global"
+      US: "🇺🇸 US", NG: "🇳🇬 Nigeria", UK: "🇬🇧 UK", EU: "🇪🇺 Europe",
+      RU: "🇷🇺 Russia", IR: "🇮🇷 Iran", IL: "🇮🇱 Israel", AU: "🇦🇺 Australia", GLOBAL: "🌍 Global"
     };
 
     const REGION_TO_BREVO = {
-      US: "US",
-      NG: "Nigeria",
-      UK: "UK",
-      RU: "Russia",
-      IR: "Iran",
-      IL: "Israel",
-      EU: "All",
-      AU: "All",
-      GLOBAL: "All",
-      ALL: "All"
+      US: "US", NG: "Nigeria", UK: "UK", RU: "Russia", IR: "Iran", IL: "Israel", EU: "All", AU: "All", GLOBAL: "All", ALL: "All"
     };
 
     const REGION_FALLBACK_IMG = {
@@ -1167,24 +806,18 @@
     }
 
     function trackEvent(eventName, params = {}) {
-      try {
-        if (typeof window.gtag === "function") window.gtag("event", eventName, params);
-      } catch {}
+      try { if (typeof window.gtag === "function") window.gtag("event", eventName, params); } catch {}
     }
 
     function loadIdSet(storageKey) {
       try {
         const arr = JSON.parse(localStorage.getItem(storageKey) || "[]");
         return new Set(Array.isArray(arr) ? arr.map(String) : []);
-      } catch {
-        return new Set();
-      }
+      } catch { return new Set(); }
     }
 
     function saveIdSet(storageKey, setObj) {
-      try {
-        localStorage.setItem(storageKey, JSON.stringify([...setObj]));
-      } catch {}
+      try { localStorage.setItem(storageKey, JSON.stringify([...setObj])); } catch {}
     }
 
     function detectDefaultRegion() {
@@ -1193,7 +826,7 @@
         const normalized = saved === "ALL" ? "ALL" : normalizeRegionCode(saved);
         if (normalized === "ALL" || REGION_BADGE_MAP[normalized]) return normalized;
       }
-      return "ALL";
+      return "US";
     }
 
     let allPosts = [];
@@ -1214,168 +847,95 @@
     let focusedPostId = "";
 
     function escapeHtml(str) {
-      return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+      return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     }
-
-    function escapeJs(str) {
-      return escapeHtml(str).replace(/'/g, "&#39;");
-    }
-
-    function cleanHeadlineText(raw) {
-      return String(raw || "DTP Global Breaking Update")
-        .replace(/\s+/g, " ")
-        .trim();
-    }
-
+    function escapeJs(str) { return escapeHtml(str).replace(/'/g, "&#39;"); }
+    function cleanHeadlineText(raw) { return String(raw || "DTP Global Breaking Update").replace(/\s+/g, " ").trim(); }
     function cleanEditorialSummary(raw) {
-      return String(raw || "")
-        .replace(/\s*Read More:\s*https?:\/\/\S+/gi, "")
-        .replace(/\s+https?:\/\/\S+$/gi, "")
-        .trim();
+      return String(raw || "").replace(/\s*Read More:\s*https?:\/\/\S+/gi, "").replace(/\s+https?:\/\/\S+$/gi, "").trim();
     }
-
     function safeHttpsUrl(raw, fallback = "") {
       const val = String(raw || "").trim();
       if (/^https?:\/\//i.test(val) || /^\.\//i.test(val)) return val.replace(/^http:\/\//i, "https://");
       return fallback;
     }
-
     function isCleanArticleImageUrl(url) {
       const clean = safeHttpsUrl(url);
-      if (!clean) return false;
-      if (clean.endsWith("/logo.jpg") || clean === "./logo.jpg") return false;
-      if (JUNK_IMAGE_PATTERN.test(clean)) return false;
+      if (!clean || clean.endsWith("/logo.jpg") || clean === "./logo.jpg" || JUNK_IMAGE_PATTERN.test(clean)) return false;
       return true;
     }
 
     window.handleNewsImageError = function(imgEl, fallbackSrc) {
       if (!imgEl) return;
-      const targetFallback = fallbackSrc || CONFIG.FALLBACK_NEWS_IMG;
       const stage = imgEl.dataset.fallbackApplied || "0";
-      if (stage === "0") {
-        imgEl.dataset.fallbackApplied = "1";
-        imgEl.src = targetFallback;
-      } else if (stage === "1") {
-        imgEl.dataset.fallbackApplied = "2";
-        imgEl.src = CONFIG.ULTIMATE_FALLBACK_IMG;
-      }
+      if (stage === "0") { imgEl.dataset.fallbackApplied = "1"; imgEl.src = fallbackSrc || CONFIG.FALLBACK_NEWS_IMG; }
+      else if (stage === "1") { imgEl.dataset.fallbackApplied = "2"; imgEl.src = CONFIG.ULTIMATE_FALLBACK_IMG; }
     };
-
     window.handleNewsImageLoad = function(imgEl, fallbackSrc) {
-      if (imgEl && imgEl.naturalWidth > 0 && imgEl.naturalWidth < 60) {
-        window.handleNewsImageError(imgEl, fallbackSrc);
-      }
+      if (imgEl && imgEl.naturalWidth > 0 && imgEl.naturalWidth < 60) window.handleNewsImageError(imgEl, fallbackSrc);
     };
 
-    function isUuidLikeId(id) {
-      return /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(String(id || "").trim());
-    }
-
+    function isUuidLikeId(id) { return /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(String(id || "").trim()); }
     function hasGeneratedSharePage(post) {
       if (!post || !post.id) return false;
       const id = String(post.id).trim();
       if (staticShareIds.has(id)) return true;
-      if (post.share_url && safeHttpsUrl(post.share_url).includes(`${SITE_BASE_URL}/s/`)) {
-        return isUuidLikeId(id);
-      }
-      return false;
+      return Boolean(post.share_url && safeHttpsUrl(post.share_url).includes(`${SITE_BASE_URL}/s/`) && isUuidLikeId(id));
     }
-
     function getPostShareUrl(post, explicitUrl) {
       const safeExplicit = safeHttpsUrl(explicitUrl);
-      if (safeExplicit && safeExplicit.includes(`${SITE_BASE_URL}/s/`)) {
-        return safeExplicit;
-      }
-      if (post && post.share_url) {
-        const safeShare = safeHttpsUrl(post.share_url);
-        if (safeShare && safeShare.includes(`${SITE_BASE_URL}/s/`)) return safeShare;
-      }
-      if (post && post.id && hasGeneratedSharePage(post)) {
-        const safeId = String(post.id).trim().replace(/[^A-Za-z0-9._-]/g, "_");
-        return `${SITE_BASE_URL}/s/${encodeURIComponent(safeId)}.html`;
-      }
-      if (post && post.source_url) {
-        const safeSource = safeHttpsUrl(post.source_url);
-        if (safeSource) return safeSource;
-      }
+      if (safeExplicit && safeExplicit.includes(`${SITE_BASE_URL}/s/`)) return safeExplicit;
+      if (post && post.share_url && safeHttpsUrl(post.share_url).includes(`${SITE_BASE_URL}/s/`)) return safeHttpsUrl(post.share_url);
+      if (post && post.id && hasGeneratedSharePage(post)) return `${SITE_BASE_URL}/s/${encodeURIComponent(String(post.id).trim())}.html`;
+      if (post && post.source_url) return safeHttpsUrl(post.source_url) || `${SITE_BASE_URL}/`;
       return `${SITE_BASE_URL}/`;
     }
 
     async function copyTextWithFallback(textToCopy, toastMessage) {
       try {
-        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
           await navigator.clipboard.writeText(textToCopy);
-          showToast(toastMessage || "Link copied to share!");
+          showToast(toastMessage || "Copied!");
           return true;
         }
       } catch {}
-
-      try {
-        const tempInput = document.createElement("textarea");
-        tempInput.value = textToCopy;
-        tempInput.setAttribute("readonly", "");
-        tempInput.style.position = "fixed";
-        tempInput.style.opacity = "0";
-        document.body.appendChild(tempInput);
-        tempInput.select();
-        tempInput.setSelectionRange(0, tempInput.value.length);
-        const copied = document.execCommand("copy");
-        document.body.removeChild(tempInput);
-        if (copied) {
-          showToast(toastMessage || "Link copied to share!");
-          return true;
-        }
-      } catch {}
-
-      window.prompt("Copy this link to share:", textToCopy);
+      window.prompt("Copy this:", textToCopy);
       return false;
     }
 
-    window.resetFiltersToAllUs = function() {
-      activeRegion = "US";
-      activeTopic = "all";
-      activeLane = "all";
-      searchQuery = "";
-      savedOnly = false;
-      const searchEl = document.getElementById("usSearchInput");
-      if (searchEl) searchEl.value = "";
-      localStorage.setItem(CONFIG.REGION_STORAGE_KEY, activeRegion);
-      syncFilterUi();
-      renderTimeline();
-    };
+    const copyTemuCodeBtn = document.getElementById("copyTemuCodeBtn");
+    if (copyTemuCodeBtn) {
+      copyTemuCodeBtn.addEventListener("click", () => {
+        trackEvent("temu_code_copy", { code: CONFIG.TEMU_CODE });
+        copyTextWithFallback(CONFIG.TEMU_CODE, `Copied Temu code: ${CONFIG.TEMU_CODE}`);
+      });
+    }
 
-    window.resetFiltersToAllRegions = function() {
-      activeRegion = "ALL";
-      activeTopic = "all";
-      activeLane = "all";
-      searchQuery = "";
-      savedOnly = false;
-      const searchEl = document.getElementById("usSearchInput");
-      if (searchEl) searchEl.value = "";
+    window.resetFiltersToAllUs = function() {
+      activeRegion = "US"; activeTopic = "all"; activeLane = "all"; searchQuery = ""; savedOnly = false;
+      const s = document.getElementById("usSearchInput"); if (s) s.value = "";
       localStorage.setItem(CONFIG.REGION_STORAGE_KEY, activeRegion);
-      syncFilterUi();
-      renderTimeline();
+      syncFilterUi(); renderTimeline();
+    };
+    window.resetFiltersToAllRegions = function() {
+      activeRegion = "ALL"; activeTopic = "all"; activeLane = "all"; searchQuery = ""; savedOnly = false;
+      const s = document.getElementById("usSearchInput"); if (s) s.value = "";
+      localStorage.setItem(CONFIG.REGION_STORAGE_KEY, activeRegion);
+      syncFilterUi(); renderTimeline();
     };
 
     function timeAgo(iso) {
       if (!iso) return "just now";
       const secs = Math.max(1, Math.floor((Date.now() - new Date(iso).getTime()) / 1000));
       if (secs < 60) return `${secs}s`;
-      const mins = Math.floor(secs / 60);
-      if (mins < 60) return `${mins}m`;
-      const hrs = Math.floor(mins / 60);
-      if (hrs < 24) return `${hrs}h`;
+      const mins = Math.floor(secs / 60); if (mins < 60) return `${mins}m`;
+      const hrs = Math.floor(mins / 60); if (hrs < 24) return `${hrs}h`;
       return `${Math.floor(hrs / 24)}d`;
     }
 
     function showToast(msg) {
       const el = document.getElementById("toast");
-      el.textContent = msg;
-      el.style.display = "block";
+      el.textContent = msg; el.style.display = "block";
       clearTimeout(window._tTimer);
       window._tTimer = setTimeout(() => { el.style.display = "none"; }, 2200);
     }
@@ -1397,147 +957,80 @@
     }
 
     async function loadMarketsStrip() {
-      const stripEl = document.getElementById("marketsStrip");
       const pillsEl = document.getElementById("marketsPills");
       const metaEl = document.getElementById("marketsMeta");
-      if (!stripEl || !pillsEl) return;
-
+      if (!pillsEl) return;
       setMarketsIndicator("cached", "SYNCING");
-
       try {
         const res = await fetch(`${CONFIG.MARKETS_JSON_PATH}?t=${Date.now()}`, { cache: "no-store" });
-        if (!res.ok) {
-          setMarketsIndicator("offline", "OFFLINE");
-          return;
-        }
+        if (!res.ok) { setMarketsIndicator("offline", "OFFLINE"); return; }
         const data = await res.json();
         const items = Array.isArray(data.items) ? data.items : [];
-        if (!items.length) {
-          setMarketsIndicator("offline", "NO DATA");
-          return;
-        }
-
+        if (!items.length) { setMarketsIndicator("offline", "NO DATA"); return; }
         const isCached = data.status === "cached_fallback";
         setMarketsIndicator(isCached ? "cached" : "live", isCached ? "CACHED" : "LIVE");
-
-        if (metaEl) {
-          const modeLabel = isCached ? "Cached" : "Delayed";
-          metaEl.textContent = `Markets · ${modeLabel}`;
-        }
-
+        if (metaEl) metaEl.textContent = `Markets · ${isCached ? "Cached" : "Delayed"}`;
         pillsEl.innerHTML = items.map((item) => {
           const sym = String(item.symbol || "").trim();
           const price = Number(item.price);
           const pct = Number(item.percent_change);
-          const priceText = Number.isFinite(price)
-            ? price.toLocaleString("en-US", { minimumFractionDigits: sym.includes("/") ? 4 : 2, maximumFractionDigits: sym.includes("/") ? 4 : 2 })
-            : "—";
+          const priceText = Number.isFinite(price) ? price.toLocaleString("en-US", { minimumFractionDigits: sym.includes("/") ? 4 : 2, maximumFractionDigits: sym.includes("/") ? 4 : 2 }) : "—";
           const pctClass = Number.isFinite(pct) && pct > 0 ? "market-chg-up" : (Number.isFinite(pct) && pct < 0 ? "market-chg-down" : "market-chg-flat");
           const pctText = Number.isFinite(pct) ? `${pct > 0 ? "+" : ""}${pct.toFixed(2)}%` : "0.00%";
-          return `
-            <button type="button" class="market-pill" data-market-symbol="${escapeHtml(sym)}" title="${escapeHtml(item.label || sym)}">
-              <span>${escapeHtml(sym)}</span>
-              <span>${escapeHtml(priceText)}</span>
-              <span class="${pctClass}">${escapeHtml(pctText)}</span>
-            </button>
-          `;
+          return `<button type="button" class="market-pill" data-market-symbol="${escapeHtml(sym)}" title="${escapeHtml(item.label || sym)}"><span>${escapeHtml(sym)}</span><span>${escapeHtml(priceText)}</span><span class="${pctClass}">${escapeHtml(pctText)}</span></button>`;
         }).join("");
-      } catch {
-        setMarketsIndicator("offline", "OFFLINE");
-      }
+      } catch { setMarketsIndicator("offline", "OFFLINE"); }
     }
 
-    const marketsPillsEl = document.getElementById("marketsPills");
-    if (marketsPillsEl) {
-      marketsPillsEl.addEventListener("click", (e) => {
-        const pill = e.target.closest("[data-market-symbol]");
-        if (!pill) return;
-        const sym = pill.getAttribute("data-market-symbol") || "";
-        trackEvent("market_pill_click", { symbol: sym, region: activeRegion });
-        activeTopic = "markets";
-        const searchEl = document.getElementById("usSearchInput");
-        if (searchEl) {
-          searchEl.value = sym;
-          searchQuery = sym;
-        }
-        syncFilterUi();
-        renderTimeline();
-        showToast(`Filtered feed for ${sym} & Markets`);
-      });
-    }
+    document.getElementById("marketsPills")?.addEventListener("click", (e) => {
+      const pill = e.target.closest("[data-market-symbol]");
+      if (!pill) return;
+      const sym = pill.getAttribute("data-market-symbol") || "";
+      trackEvent("market_pill_click", { symbol: sym, region: activeRegion });
+      activeTopic = "markets";
+      const s = document.getElementById("usSearchInput");
+      if (s) { s.value = sym; searchQuery = sym; }
+      syncFilterUi(); renderTimeline();
+      showToast(`Filtered feed for ${sym} & Markets`);
+    });
 
     window.toggleSavePost = function(postId) {
       const key = String(postId);
-      if (savedPostIds.has(key)) {
-        savedPostIds.delete(key);
-        showToast("Removed from Saved.");
-      } else {
-        savedPostIds.add(key);
-        showToast("Saved for later.");
-        trackEvent("save_story_click", { region: activeRegion });
-      }
+      if (savedPostIds.has(key)) { savedPostIds.delete(key); showToast("Removed from Saved."); }
+      else { savedPostIds.add(key); showToast("Saved for later."); trackEvent("save_story_click", { region: activeRegion }); }
       saveIdSet(CONFIG.SAVED_POSTS_KEY, savedPostIds);
-      updateSavedCounterUi();
-      renderTimeline();
+      updateSavedCounterUi(); renderTimeline();
     };
 
     window.toggleTakeaways = function(postId) {
       const key = String(postId);
-      if (openTakeawayIds.has(key)) openTakeawayIds.delete(key);
-      else openTakeawayIds.add(key);
+      if (openTakeawayIds.has(key)) openTakeawayIds.delete(key); else openTakeawayIds.add(key);
       renderTimeline();
     };
 
     function buildStoryTakeaways(post) {
-      const summary = cleanEditorialSummary(post.summary);
-      const sentences = summary
-        .split(/(?<=[.!?])\s+/)
-        .map((s) => s.trim())
-        .filter(Boolean);
+      const sentences = cleanEditorialSummary(post.summary).split(/(?<=[.!?])\s+/).map((s) => s.trim()).filter(Boolean);
       const regionLabel = REGION_BADGE_MAP[normalizeRegionCode(post.region)] || "Global";
       const sourceLabel = post.source_name || post.author_name || "DTP Global";
-
-      const bullets = [];
-      if (sentences[0]) bullets.push(sentences[0]);
-      if (sentences[1]) bullets.push(sentences[1]);
-      bullets.push(`Source: ${sourceLabel} (${regionLabel})`);
-      return bullets.slice(0, 3);
+      return [...sentences.slice(0, 2), `Source: ${sourceLabel} (${regionLabel})`].slice(0, 3);
     }
 
     async function shareDtpGlobalApp() {
       const shareUrl = `${SITE_BASE_URL}/`;
-      const shareData = {
-        title: "DTP Global — US & Global Breaking News",
-        url: shareUrl
-      };
-
       trackEvent("share_app_click", { region: activeRegion });
-
       if (navigator.share) {
-        try {
-          await navigator.share(shareData);
-          return;
-        } catch (err) {
-          if (err && err.name === "AbortError") return;
-        }
+        try { await navigator.share({ title: "DTP Global — US & Global Breaking News", url: shareUrl }); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
       }
-
       await copyTextWithFallback(shareUrl, "Site link copied!");
     }
-
-    const topBarShareBtn = document.getElementById("topBarShareBtn");
-    if (topBarShareBtn) topBarShareBtn.addEventListener("click", shareDtpGlobalApp);
+    document.getElementById("topBarShareBtn")?.addEventListener("click", shareDtpGlobalApp);
 
     async function sbFetch(path, options = {}) {
       const base = CONFIG.SUPABASE_URL.replace(/\/+$/, "");
       const res = await fetch(`${base}/rest/v1/${path}`, {
         ...options,
-        headers: {
-          apikey: CONFIG.SUPABASE_ANON_KEY,
-          Authorization: `Bearer ${CONFIG.SUPABASE_ANON_KEY}`,
-          "Content-Type": "application/json",
-          ...(options.headers || {})
-        }
+        headers: { apikey: CONFIG.SUPABASE_ANON_KEY, Authorization: `Bearer ${CONFIG.SUPABASE_ANON_KEY}`, "Content-Type": "application/json", ...(options.headers || {}) }
       });
       const text = await res.text();
       if (!res.ok) throw new Error(text || `HTTP ${res.status}`);
@@ -1545,16 +1038,7 @@
     }
 
     function pickBestImageField(item) {
-      const candidates = [
-        item.media_url,
-        item.image_url,
-        item.urlToImage,
-        item.image,
-        item.thumbnail,
-        item.photo_url,
-        item.banner_url
-      ];
-      for (const c of candidates) {
+      for (const c of [item.media_url, item.image_url, item.urlToImage, item.image, item.thumbnail, item.photo_url, item.banner_url]) {
         if (isCleanArticleImageUrl(c)) return String(c).trim();
       }
       return "";
@@ -1562,13 +1046,11 @@
 
     function normalizeFeedItem(item, index = 0) {
       const id = String(item.id || item.slug || `static-${index}`);
-      const createdAt = item.created_at || item.published_at || item.updated_at || new Date().toISOString();
       const region = normalizeRegionCode(item.region);
       const sourceUrl = item.source_url || item.url || item.link || "";
       const hasStaticShare = Boolean(item.share_url) || isUuidLikeId(id);
       return {
-        ...item,
-        id,
+        ...item, id,
         title: item.title || "Untitled Story",
         summary: item.summary || item.description || "",
         source_name: item.source_name || item.source || item.author_name || "DTP Global",
@@ -1576,10 +1058,9 @@
         share_url: item.share_url || (hasStaticShare ? `${SITE_BASE_URL}/s/${encodeURIComponent(id)}.html` : ""),
         media_url: pickBestImageField(item),
         feed_lane: (item.feed_lane || item.lane || "trending").toLowerCase(),
-        region,
-        is_pinned: Boolean(item.is_pinned),
+        region, is_pinned: Boolean(item.is_pinned),
         likes_count: Number(item.likes_count) || 0,
-        created_at: createdAt
+        created_at: item.created_at || item.published_at || item.updated_at || new Date().toISOString()
       };
     }
 
@@ -1590,9 +1071,7 @@
           if (!res.ok) continue;
           const data = await res.json();
           const list = Array.isArray(data) ? data : (data.articles || data.posts || data.items || []);
-          if (Array.isArray(list) && list.length) {
-            return list.map((row, idx) => normalizeFeedItem(row, idx));
-          }
+          if (Array.isArray(list) && list.length) return list.map((row, idx) => normalizeFeedItem(row, idx));
         } catch {}
       }
       return [];
@@ -1602,102 +1081,53 @@
       const key = String(postId);
       const post = allPosts.find((p) => String(p.id) === key);
       if (!post) return;
-
       const currentlyLoved = likedPostIds.has(key);
-      const delta = currentlyLoved ? -1 : 1;
-      const nextCount = Math.max(0, (Number(post.likes_count) || 0) + delta);
-
-      if (currentlyLoved) likedPostIds.delete(key);
-      else likedPostIds.add(key);
+      const nextCount = Math.max(0, (Number(post.likes_count) || 0) + (currentlyLoved ? -1 : 1));
+      if (currentlyLoved) likedPostIds.delete(key); else likedPostIds.add(key);
       saveIdSet(CONFIG.LIKED_POSTS_KEY, likedPostIds);
-      post.likes_count = nextCount;
-      renderTimeline();
-
+      post.likes_count = nextCount; renderTimeline();
       try {
-        await sbFetch(`feed_posts?id=eq.${encodeURIComponent(key)}`, {
-          method: "PATCH",
-          headers: { Prefer: "return=minimal" },
-          body: JSON.stringify({ likes_count: nextCount })
-        });
-      } catch (err) {
-        console.warn("Could not sync post love:", err.message);
-      }
+        await sbFetch(`feed_posts?id=eq.${encodeURIComponent(key)}`, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ likes_count: nextCount }) });
+      } catch {}
     };
 
     window.toggleCommentLove = async function(postId, commentId) {
-      const commentKey = String(commentId);
-      const list = commentsByPost[postId] || [];
-      const comment = list.find((c) => String(c.id) === commentKey);
+      const key = String(commentId);
+      const comment = (commentsByPost[postId] || []).find((c) => String(c.id) === key);
       if (!comment) return;
-
-      const currentlyLoved = likedCommentIds.has(commentKey);
-      const delta = currentlyLoved ? -1 : 1;
-      const nextCount = Math.max(0, (Number(comment.likes_count) || 0) + delta);
-
-      if (currentlyLoved) likedCommentIds.delete(commentKey);
-      else likedCommentIds.add(commentKey);
+      const currentlyLoved = likedCommentIds.has(key);
+      const nextCount = Math.max(0, (Number(comment.likes_count) || 0) + (currentlyLoved ? -1 : 1));
+      if (currentlyLoved) likedCommentIds.delete(key); else likedCommentIds.add(key);
       saveIdSet(CONFIG.LIKED_COMMENTS_KEY, likedCommentIds);
-      comment.likes_count = nextCount;
-      openPostIds.add(postId);
-      renderTimeline();
-
+      comment.likes_count = nextCount; openPostIds.add(postId); renderTimeline();
       try {
-        await sbFetch(`post_comments?id=eq.${encodeURIComponent(commentKey)}`, {
-          method: "PATCH",
-          headers: { Prefer: "return=minimal" },
-          body: JSON.stringify({ likes_count: nextCount })
-        });
-      } catch (err) {
-        console.warn("Could not sync comment love:", err.message);
-      }
+        await sbFetch(`post_comments?id=eq.${encodeURIComponent(key)}`, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ likes_count: nextCount }) });
+      } catch {}
     };
 
     window.sharePost = async function(btn, title, url, postId) {
       const postObj = allPosts.find((p) => String(p.id) === String(postId)) || null;
-      const cleanTitle = cleanHeadlineText((postObj && postObj.title) || title);
       const shareUrl = getPostShareUrl(postObj || { id: postId }, url);
-
       trackEvent("share_story_click", { region: activeRegion, post_id: String(postId || "") });
-
       if (navigator.share) {
-        try {
-          await navigator.share({ title: cleanTitle, url: shareUrl });
-          return;
-        } catch (e) {
-          if (e && e.name === "AbortError") return;
-        }
+        try { await navigator.share({ title: cleanHeadlineText((postObj && postObj.title) || title), url: shareUrl }); return; }
+        catch (e) { if (e && e.name === "AbortError") return; }
       }
-
       const copied = await copyTextWithFallback(shareUrl, "Story link copied to share!");
-      if (copied && btn) {
-        const old = btn.innerHTML;
-        btn.textContent = "✓ Copied";
-        setTimeout(() => { btn.innerHTML = old; }, 1400);
-      }
+      if (copied && btn) { const old = btn.innerHTML; btn.textContent = "✓ Copied"; setTimeout(() => { btn.innerHTML = old; }, 1400); }
     };
 
     window.toggleComments = function(postId) {
-      if (openPostIds.has(postId)) openPostIds.delete(postId);
-      else openPostIds.add(postId);
-      const drawer = document.getElementById(`drawer-${postId}`);
-      if (drawer) drawer.classList.toggle("open", openPostIds.has(postId));
+      if (openPostIds.has(postId)) openPostIds.delete(postId); else openPostIds.add(postId);
+      document.getElementById(`drawer-${postId}`)?.classList.toggle("open", openPostIds.has(postId));
     };
 
     window.setReplyTarget = function(postId, commentId, authorName) {
-      openPostIds.add(postId);
-      replyTargetByPost[postId] = { commentId, authorName };
-      renderTimeline();
+      openPostIds.add(postId); replyTargetByPost[postId] = { commentId, authorName }; renderTimeline();
       const input = document.querySelector(`#form-${postId} textarea`);
-      if (input) {
-        input.value = `@${authorName} `;
-        input.focus();
-      }
+      if (input) { input.value = `@${authorName} `; input.focus(); }
     };
-
-    window.clearReplyTarget = function(postId) {
-      delete replyTargetByPost[postId];
-      renderTimeline();
-    };
+    window.clearReplyTarget = function(postId) { delete replyTargetByPost[postId]; renderTimeline(); };
 
     window.submitPostComment = async function(e, postId) {
       e.preventDefault();
@@ -1705,39 +1135,21 @@
       const author_name = form.author.value.trim() || "Reader";
       const comment_text = form.text.value.trim();
       if (!comment_text) return;
-
       const replyTarget = replyTargetByPost[postId] || null;
       const btn = form.querySelector("button[type='submit']");
-      btn.disabled = true;
-      btn.textContent = "Posting...";
-
+      btn.disabled = true; btn.textContent = "Posting...";
       try {
         await sbFetch("post_comments", {
-          method: "POST",
-          headers: { Prefer: "return=minimal" },
-          body: JSON.stringify({
-            post_id: postId,
-            parent_comment_id: replyTarget ? replyTarget.commentId : null,
-            author_name,
-            comment_text,
-            status: "approved"
-          })
+          method: "POST", headers: { Prefer: "return=minimal" },
+          body: JSON.stringify({ post_id: postId, parent_comment_id: replyTarget ? replyTarget.commentId : null, author_name, comment_text, status: "approved" })
         });
-        delete replyTargetByPost[postId];
-        openPostIds.add(postId);
-        await loadFeed();
-      } catch (err) {
-        alert("Could not post reply: " + err.message);
-      } finally {
-        btn.disabled = false;
-        btn.textContent = "Reply";
-      }
+        delete replyTargetByPost[postId]; openPostIds.add(postId); await loadFeed();
+      } catch (err) { alert("Could not post reply: " + err.message); }
+      finally { btn.disabled = false; btn.textContent = "Reply"; }
     };
 
     function getLaneBadge(post) {
-      if (post.is_sponsored || post.is_pinned) {
-        return `<span class="lane-pill lane-sponsored">${escapeHtml(post.sponsor_label || "SPONSORED")}</span>`;
-      }
+      if (post.is_sponsored || post.is_pinned) return `<span class="lane-pill lane-sponsored">${escapeHtml(post.sponsor_label || "SPONSORED")}</span>`;
       if (post.feed_lane === "breaking") return `<span class="lane-pill lane-breaking">BREAKING</span>`;
       if (post.feed_lane === "trending") return `<span class="lane-pill lane-trending">TRENDING</span>`;
       if (post.feed_lane === "football") return `<span class="lane-pill lane-football">FOOTBALL</span>`;
@@ -1749,29 +1161,23 @@
       const regionFallback = REGION_FALLBACK_IMG[region] || CONFIG.FALLBACK_NEWS_IMG;
       const raw = pickBestImageField(post);
       if (!raw) return regionFallback;
-
       if (/^https?:\/\//i.test(raw) && (/(\.ir\/|tehrantimes\.com|mehrnews\.com|rt\.com|presstv\.ir)/i.test(raw) || /^http:\/\//i.test(raw))) {
-        const stripped = raw.replace(/^https?:\/\//i, "");
-        return `https://wsrv.nl/?url=${encodeURIComponent(stripped)}&w=480&output=webp`;
+        return `https://wsrv.nl/?url=${encodeURIComponent(raw.replace(/^https?:\/\//i, ""))}&w=480&output=webp`;
       }
       return safeHttpsUrl(raw, regionFallback);
     }
 
     function matchesTopicAndSearch(post) {
       const haystack = `${post.title || ""} ${post.summary || ""}`.toLowerCase();
-
       if (searchQuery) {
         const fullHaystack = `${haystack} ${post.source_name || ""} ${post.region || ""} ${post.feed_lane || ""}`.toLowerCase();
-        const terms = searchQuery.toLowerCase().split(/\s+/).filter(Boolean);
-        if (!terms.every((t) => fullHaystack.includes(t))) return false;
+        if (!searchQuery.toLowerCase().split(/\s+/).filter(Boolean).every((t) => fullHaystack.includes(t))) return false;
       }
-
       if (activeTopic !== "all") {
         if (activeTopic === "football" && post.feed_lane === "football") return true;
         const keywords = TOPIC_KEYWORDS[activeTopic] || [];
         if (keywords.length && !keywords.some((kw) => haystack.includes(kw))) return false;
       }
-
       return true;
     }
 
@@ -1789,7 +1195,6 @@
       const regionBadge = REGION_BADGE_MAP[normRegion] || "🌍 Global";
       const postLoved = likedPostIds.has(String(post.id));
       const postLikes = Number(post.likes_count) || 0;
-      const cleanSummary = cleanEditorialSummary(post.summary);
       const safeCtaUrl = safeHttpsUrl(post.cta_url);
       const safeSourceUrl = safeHttpsUrl(post.source_url);
       const rawMedia = safeHttpsUrl(post.media_url);
@@ -1798,55 +1203,29 @@
       const fallbackImg = REGION_FALLBACK_IMG[normRegion] || CONFIG.FALLBACK_NEWS_IMG;
 
       const takeawaysHtml = showTakeaways
-        ? `<div class="us-takeaways-box">
-             <div class="us-takeaways-title">Why It Matters</div>
-             <ul class="us-takeaways-list">
-               ${buildStoryTakeaways(post).map((b) => `<li>${escapeHtml(b)}</li>`).join("")}
-             </ul>
-           </div>`
+        ? `<div class="us-takeaways-box"><div class="us-takeaways-title">Why It Matters</div><ul class="us-takeaways-list">${buildStoryTakeaways(post).map((b) => `<li>${escapeHtml(b)}</li>`).join("")}</ul></div>`
         : "";
 
       const topLevel = comments.filter((c) => !c.parent_comment_id);
       const byParent = {};
       for (const c of comments) {
-        if (c.parent_comment_id) {
-          if (!byParent[c.parent_comment_id]) byParent[c.parent_comment_id] = [];
-          byParent[c.parent_comment_id].push(c);
-        }
+        if (c.parent_comment_id) (byParent[c.parent_comment_id] = byParent[c.parent_comment_id] || []).push(c);
       }
-
       const orderedComments = [];
       for (const parent of topLevel) {
         orderedComments.push({ ...parent, isReply: false });
-        for (const child of (byParent[parent.id] || [])) {
-          orderedComments.push({ ...child, isReply: true });
-        }
+        for (const child of (byParent[parent.id] || [])) orderedComments.push({ ...child, isReply: true });
       }
-
       const commentsHtml = orderedComments.length
         ? orderedComments.map((c) => {
             const cLoved = likedCommentIds.has(String(c.id));
-            const cLikes = Number(c.likes_count) || 0;
-            return `
-              <div class="comment-node ${c.isReply ? "comment-reply" : ""}">
-                <div class="comment-top">
-                  <span class="comment-user">${escapeHtml(c.author_name)}</span>
-                  <div class="comment-actions">
-                    <button type="button" class="reply-link ${cLoved ? "loved" : ""}" onclick="toggleCommentLove('${escapeJs(post.id)}', '${escapeJs(c.id)}')">${cLoved ? "♥" : "♡"} ${cLikes}</button>
-                    <button type="button" class="reply-link" onclick="setReplyTarget('${escapeJs(post.id)}', '${escapeJs(c.isReply ? c.parent_comment_id : c.id)}', '${escapeJs(c.author_name)}')">Reply</button>
-                  </div>
-                </div>
-                <div>${escapeHtml(c.comment_text)}</div>
-              </div>
-            `;
+            return `<div class="comment-node ${c.isReply ? "comment-reply" : ""}"><div class="comment-top"><span class="comment-user">${escapeHtml(c.author_name)}</span><div class="comment-actions"><button type="button" class="reply-link ${cLoved ? "loved" : ""}" onclick="toggleCommentLove('${escapeJs(post.id)}', '${escapeJs(c.id)}')">${cLoved ? "♥" : "♡"} ${Number(c.likes_count) || 0}</button><button type="button" class="reply-link" onclick="setReplyTarget('${escapeJs(post.id)}', '${escapeJs(c.isReply ? c.parent_comment_id : c.id)}', '${escapeJs(c.author_name)}')">Reply</button></div></div><div>${escapeHtml(c.comment_text)}</div></div>`;
           }).join("")
         : `<div style="font-size:0.78rem;color:var(--muted);">No replies yet.</div>`;
 
       const readLinkHtml = safeCtaUrl
         ? `<a class="btn btn-sponsor" href="${escapeHtml(safeCtaUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(post.cta_label || "Read ↗")}</a>`
-        : (safeSourceUrl
-            ? `<a class="action-btn" href="${escapeHtml(safeSourceUrl)}" target="_blank" rel="noopener noreferrer">Read ↗</a>`
-            : "");
+        : (safeSourceUrl ? `<a class="action-btn" href="${escapeHtml(safeSourceUrl)}" target="_blank" rel="noopener noreferrer">Read ↗</a>` : "");
 
       return `
         <article class="post-card ${isPromo ? "sponsored" : ""} ${isFocused ? "highlighted" : ""}">
@@ -1860,55 +1239,31 @@
             </div>
             ${getLaneBadge(post)}
           </div>
-
           <div class="story-main">
             <div class="story-copy">
               <div class="post-title">${escapeHtml(post.title)}</div>
-              <div class="post-body">${escapeHtml(cleanSummary)}</div>
+              <div class="post-body">${escapeHtml(cleanEditorialSummary(post.summary))}</div>
             </div>
-            ${!isVideo
-              ? `<img class="story-thumb" src="${escapeHtml(thumbUrl)}" alt="${escapeHtml(post.title)}" loading="lazy" onload="window.handleNewsImageLoad(this, '${escapeJs(fallbackImg)}')" onerror="window.handleNewsImageError(this, '${escapeJs(fallbackImg)}')" />`
-              : ""
-            }
+            ${!isVideo ? `<img class="story-thumb" src="${escapeHtml(thumbUrl)}" alt="${escapeHtml(post.title)}" loading="lazy" onload="window.handleNewsImageLoad(this, '${escapeJs(fallbackImg)}')" onerror="window.handleNewsImageError(this, '${escapeJs(fallbackImg)}')" />` : ""}
           </div>
-
           ${takeawaysHtml}
-
-          ${isVideo
-            ? `<video class="post-media-video" src="${escapeHtml(rawMedia)}" controls playsinline preload="metadata"></video>`
-            : ""
-          }
-
+          ${isVideo ? `<video class="post-media-video" src="${escapeHtml(rawMedia)}" controls playsinline preload="metadata"></video>` : ""}
           <div class="post-actions-wrap">
             <div class="post-actions-meta">
-              <button type="button" class="action-btn heart-btn ${postLoved ? "loved" : ""}" onclick="togglePostLove('${escapeJs(post.id)}')">
-                ${postLoved ? "♥" : "♡"} ${postLikes}
-              </button>
-              <button type="button" class="action-btn" onclick="toggleComments('${escapeJs(post.id)}')">
-                💬 ${comments.length}
-              </button>
-              <button type="button" class="action-btn ${isSaved ? "bookmarked" : ""}" onclick="toggleSavePost('${escapeJs(post.id)}')">
-                ${isSaved ? "Saved" : "Save"}
-              </button>
-              <button type="button" class="action-btn" onclick="toggleTakeaways('${escapeJs(post.id)}')">
-                ${showTakeaways ? "Hide" : "Brief"}
-              </button>
+              <button type="button" class="action-btn heart-btn ${postLoved ? "loved" : ""}" onclick="togglePostLove('${escapeJs(post.id)}')">${postLoved ? "♥" : "♡"} ${postLikes}</button>
+              <button type="button" class="action-btn" onclick="toggleComments('${escapeJs(post.id)}')">💬 ${comments.length}</button>
+              <button type="button" class="action-btn ${isSaved ? "bookmarked" : ""}" onclick="toggleSavePost('${escapeJs(post.id)}')">${isSaved ? "Saved" : "Save"}</button>
+              <button type="button" class="action-btn" onclick="toggleTakeaways('${escapeJs(post.id)}')">${showTakeaways ? "Hide" : "Brief"}</button>
             </div>
             <div class="post-actions-cta">
-              <button type="button" class="action-btn share-card-btn" data-share-post-id="${escapeHtml(post.id)}">
-                📤 Share
-              </button>
+              <button type="button" class="action-btn share-card-btn" data-share-post-id="${escapeHtml(post.id)}">📤 Share</button>
               ${readLinkHtml}
             </div>
           </div>
-
           <div id="drawer-${escapeHtml(post.id)}" class="comments-drawer ${isOpen ? "open" : ""}">
             ${commentsHtml}
             <form id="form-${escapeHtml(post.id)}" class="comment-form" onsubmit="submitPostComment(event, '${escapeJs(post.id)}')">
-              <div class="replying-banner ${replyTarget ? "active" : ""}">
-                <span>Replying to <strong>@${replyTarget ? escapeHtml(replyTarget.authorName) : ""}</strong></span>
-                <button type="button" class="reply-link" onclick="clearReplyTarget('${escapeJs(post.id)}')">✕ Cancel</button>
-              </div>
+              <div class="replying-banner ${replyTarget ? "active" : ""}"><span>Replying to <strong>@${replyTarget ? escapeHtml(replyTarget.authorName) : ""}</strong></span><button type="button" class="reply-link" onclick="clearReplyTarget('${escapeJs(post.id)}')">✕ Cancel</button></div>
               <input type="text" name="author" placeholder="Your name (optional)" maxlength="45" />
               <textarea name="text" rows="2" placeholder="Write a reply..." required maxlength="1000"></textarea>
               <button type="submit" class="btn btn-primary" style="align-self:flex-start;">Reply</button>
@@ -1918,18 +1273,13 @@
       `;
     }
 
-    const timelineEl = document.getElementById("timeline");
-    if (timelineEl) {
-      timelineEl.addEventListener("click", (e) => {
-        const shareBtn = e.target.closest("[data-share-post-id]");
-        if (!shareBtn) return;
-        const postId = shareBtn.getAttribute("data-share-post-id");
-        const postObj = allPosts.find((p) => String(p.id) === String(postId)) || null;
-        const title = postObj ? postObj.title : "DTP Global Breaking Update";
-        const shareUrl = getPostShareUrl(postObj || { id: postId });
-        window.sharePost(shareBtn, title, shareUrl, postId);
-      });
-    }
+    document.getElementById("timeline")?.addEventListener("click", (e) => {
+      const shareBtn = e.target.closest("[data-share-post-id]");
+      if (!shareBtn) return;
+      const postId = shareBtn.getAttribute("data-share-post-id");
+      const postObj = allPosts.find((p) => String(p.id) === String(postId)) || null;
+      window.sharePost(shareBtn, postObj ? postObj.title : "DTP Global Breaking Update", getPostShareUrl(postObj || { id: postId }), postId);
+    });
 
     function sortBySelectedRegion(posts, regionCode, minLocalCount = 3) {
       if (!regionCode || regionCode === "ALL") return posts;
@@ -1937,372 +1287,148 @@
       if (regionCode === "US") return local;
       if (local.length >= minLocalCount) return local;
       const localIds = new Set(local.map((p) => p.id));
-      const others = posts.filter((p) => !localIds.has(p.id));
-      return [...local, ...others];
+      return [...local, ...posts.filter((p) => !localIds.has(p.id))];
     }
 
     function renderTimeline() {
       const timeline = document.getElementById("timeline");
       updateSavedCounterUi();
-
       const laneFiltered = allPosts.filter((p) => {
         if (focusedPostId && String(p.id) === String(focusedPostId)) return true;
         if (savedOnly && !savedPostIds.has(String(p.id))) return false;
         if (activeLane !== "all" && !p.is_pinned && p.feed_lane !== activeLane) return false;
-        if (!matchesTopicAndSearch(p)) return false;
-        return true;
+        return matchesTopicAndSearch(p);
       });
-
       const filtered = [...sortBySelectedRegion(laneFiltered, activeRegion)];
-
       if (focusedPostId) {
         const idx = filtered.findIndex((p) => String(p.id) === String(focusedPostId));
-        if (idx > 0) {
-          const [matched] = filtered.splice(idx, 1);
-          filtered.unshift(matched);
-        }
+        if (idx > 0) { const [matched] = filtered.splice(idx, 1); filtered.unshift(matched); }
       }
-
       if (!filtered.length) {
-        const emptyMsg = savedOnly
-          ? "No saved stories match this filter yet."
-          : (activeRegion === "US"
-              ? "No US stories match this filter right now."
-              : "No stories match this filter right now.");
-        timeline.innerHTML = `
-          <div class="status-box">
-            <div>${escapeHtml(emptyMsg)}</div>
-            <div class="status-actions">
-              <button type="button" class="btn btn-primary" onclick="resetFiltersToAllUs()">Show All US Stories</button>
-              <button type="button" class="action-btn" style="flex:0 0 auto;padding:6px 12px;" onclick="resetFiltersToAllRegions()">Show All Regions</button>
-            </div>
-          </div>
-        `;
+        const emptyMsg = savedOnly ? "No saved stories match this filter yet." : (activeRegion === "US" ? "No US stories match this filter right now." : "No stories match this filter right now.");
+        timeline.innerHTML = `<div class="status-box"><div>${escapeHtml(emptyMsg)}</div><div class="status-actions"><button type="button" class="btn btn-primary" onclick="resetFiltersToAllUs()">Show All US Stories</button><button type="button" class="action-btn" style="flex:0 0 auto;padding:6px 12px;" onclick="resetFiltersToAllRegions()">Show All Regions</button></div></div>`;
         return;
       }
-
       timeline.innerHTML = filtered.map((post) => renderPostCard(post)).join("");
     }
 
     function syncFilterUi() {
-      document.querySelectorAll("#regionBar .region-pill").forEach((pill) => {
-        pill.classList.toggle("active", pill.dataset.region === activeRegion);
-      });
-      document.querySelectorAll("#laneTabs .lane-tab").forEach((tab) => {
-        tab.classList.toggle("active", tab.dataset.lane === activeLane);
-      });
-      document.querySelectorAll("#usTopicChips .us-topic-chip").forEach((chip) => {
-        chip.classList.toggle("active", chip.dataset.topic === activeTopic);
-      });
+      document.querySelectorAll("#regionBar .region-pill").forEach((pill) => pill.classList.toggle("active", pill.dataset.region === activeRegion));
+      document.querySelectorAll("#laneTabs .lane-tab").forEach((tab) => tab.classList.toggle("active", tab.dataset.lane === activeLane));
+      document.querySelectorAll("#usTopicChips .us-topic-chip").forEach((chip) => chip.classList.toggle("active", chip.dataset.topic === activeTopic));
       const subRegionEl = document.getElementById("dtpSubRegion");
-      if (subRegionEl && REGION_TO_BREVO[activeRegion]) {
-        subRegionEl.value = REGION_TO_BREVO[activeRegion];
-      }
+      if (subRegionEl && REGION_TO_BREVO[activeRegion]) subRegionEl.value = REGION_TO_BREVO[activeRegion];
     }
 
     async function loadFeed() {
-      let combinedPosts = [];
-      let sbError = null;
-      staticShareIds = new Set();
-      staticMap = new Map();
-
+      let combinedPosts = []; let sbError = null;
+      staticShareIds = new Set(); staticMap = new Map();
       try {
-        const staticPosts = await loadStaticFallbackPosts();
-        for (const sp of staticPosts) {
-          if (sp.id) {
-            staticMap.set(String(sp.id), sp);
-            staticShareIds.add(String(sp.id));
-          }
+        for (const sp of await loadStaticFallbackPosts()) {
+          if (sp.id) { staticMap.set(String(sp.id), sp); staticShareIds.add(String(sp.id)); }
           if (sp.source_url) staticMap.set(String(sp.source_url), sp);
         }
       } catch {}
-
       try {
         const sbPosts = await sbFetch("feed_posts?status=eq.published&order=is_pinned.desc,created_at.desc&limit=160");
         if (Array.isArray(sbPosts) && sbPosts.length) {
           combinedPosts = sbPosts.map((row, idx) => {
             const norm = normalizeFeedItem(row, idx);
             const staticMatch = staticMap.get(String(norm.id)) || (norm.source_url ? staticMap.get(String(norm.source_url)) : null);
-            if (staticMatch && staticMatch.share_url) {
-              norm.share_url = staticMatch.share_url;
-              staticShareIds.add(String(norm.id));
-            } else {
-              norm.share_url = "";
-            }
+            if (staticMatch && staticMatch.share_url) { norm.share_url = staticMatch.share_url; staticShareIds.add(String(norm.id)); }
+            else norm.share_url = "";
             return norm;
           });
         }
-      } catch (err) {
-        sbError = err;
-      }
-
-      if (!combinedPosts.length && staticMap.size) {
-        combinedPosts = Array.from(new Set(staticMap.values()));
-      }
-
+      } catch (err) { sbError = err; }
+      if (!combinedPosts.length && staticMap.size) combinedPosts = Array.from(new Set(staticMap.values()));
       if (!combinedPosts.length && sbError) {
-        document.getElementById("timeline").innerHTML =
-          `<div class="status-box">Could not load timeline: ${escapeHtml(sbError.message)}</div>`;
+        document.getElementById("timeline").innerHTML = `<div class="status-box">Could not load timeline: ${escapeHtml(sbError.message)}</div>`;
         return;
       }
-
-      combinedPosts.sort((a, b) => {
-        if (Boolean(b.is_pinned) !== Boolean(a.is_pinned)) return b.is_pinned ? 1 : -1;
-        return new Date(b.created_at || 0).getTime() - new Date(a.created_at || 0).getTime();
-      });
-
-      const params = new URLSearchParams(window.location.search);
-      const targetPostId = params.get("post");
+      combinedPosts.sort((a, b) => (Boolean(b.is_pinned) !== Boolean(a.is_pinned) ? (b.is_pinned ? 1 : -1) : new Date(b.created_at || 0).getTime() - new Date(a.created_at || 0).getTime()));
+      const targetPostId = new URLSearchParams(window.location.search).get("post");
       if (targetPostId) {
-        focusedPostId = String(targetPostId);
-        openPostIds.add(focusedPostId);
+        focusedPostId = String(targetPostId); openPostIds.add(focusedPostId);
         const idx = combinedPosts.findIndex((p) => String(p.id) === focusedPostId);
-        if (idx > 0) {
-          const [matched] = combinedPosts.splice(idx, 1);
-          combinedPosts.unshift(matched);
-        }
+        if (idx > 0) { const [matched] = combinedPosts.splice(idx, 1); combinedPosts.unshift(matched); }
       }
-
       allPosts = combinedPosts;
-
       try {
         const comments = await sbFetch("post_comments?status=eq.approved&order=created_at.asc&limit=1000");
         const grouped = {};
-        for (const c of (comments || [])) {
-          if (!grouped[c.post_id]) grouped[c.post_id] = [];
-          grouped[c.post_id].push(c);
-        }
+        for (const c of (comments || [])) (grouped[c.post_id] = grouped[c.post_id] || []).push(c);
         commentsByPost = grouped;
-      } catch {
-        commentsByPost = {};
-      }
-
+      } catch { commentsByPost = {}; }
       renderTimeline();
     }
 
-    document.querySelectorAll("#laneTabs .lane-tab").forEach((tab) => {
-      tab.addEventListener("click", () => {
-        activeLane = tab.dataset.lane;
-        syncFilterUi();
-        renderTimeline();
-      });
-    });
+    document.querySelectorAll("#laneTabs .lane-tab").forEach((tab) => tab.addEventListener("click", () => { activeLane = tab.dataset.lane; syncFilterUi(); renderTimeline(); }));
+    document.querySelectorAll("#regionBar .region-pill").forEach((pill) => pill.addEventListener("click", () => { activeRegion = pill.dataset.region; localStorage.setItem(CONFIG.REGION_STORAGE_KEY, activeRegion); syncFilterUi(); renderTimeline(); }));
+    document.querySelectorAll("#usTopicChips .us-topic-chip").forEach((chip) => chip.addEventListener("click", () => { activeTopic = chip.dataset.topic; syncFilterUi(); renderTimeline(); }));
+    document.getElementById("usSearchInput")?.addEventListener("input", (e) => { searchQuery = e.target.value.trim(); renderTimeline(); });
+    document.getElementById("usSavedToggleBtn")?.addEventListener("click", () => { savedOnly = !savedOnly; renderTimeline(); });
 
-    document.querySelectorAll("#regionBar .region-pill").forEach((pill) => {
-      pill.addEventListener("click", () => {
-        activeRegion = pill.dataset.region;
-        localStorage.setItem(CONFIG.REGION_STORAGE_KEY, activeRegion);
-        syncFilterUi();
-        renderTimeline();
-      });
-    });
-
-    document.querySelectorAll("#usTopicChips .us-topic-chip").forEach((chip) => {
-      chip.addEventListener("click", () => {
-        activeTopic = chip.dataset.topic;
-        syncFilterUi();
-        renderTimeline();
-      });
-    });
-
-    const usSearchInput = document.getElementById("usSearchInput");
-    if (usSearchInput) {
-      usSearchInput.addEventListener("input", (e) => {
-        searchQuery = e.target.value.trim();
-        renderTimeline();
-      });
-    }
-
-    const usSavedToggleBtn = document.getElementById("usSavedToggleBtn");
-    if (usSavedToggleBtn) {
-      usSavedToggleBtn.addEventListener("click", () => {
-        savedOnly = !savedOnly;
-        renderTimeline();
-      });
-    }
-
-    syncFilterUi();
-    updateSavedCounterUi();
-    loadMarketsStrip();
-    loadFeed();
+    syncFilterUi(); updateSavedCounterUi(); loadMarketsStrip(); loadFeed();
     setInterval(loadMarketsStrip, 5 * 60 * 1000);
     setInterval(loadFeed, 2 * 60 * 1000);
   </script>
 
   <script>
     (function () {
-      const DTP_AI_ENDPOINT = "";
-
       const drawer = document.getElementById("dtpAiDrawer");
       const toggleBtn = document.getElementById("dtpAiToggleBtn");
       const closeBtn = document.getElementById("dtpAiCloseBtn");
       const form = document.getElementById("dtpAiForm");
       const input = document.getElementById("dtpAiInput");
       const messagesEl = document.getElementById("dtpAiMessages");
-      const chatHistory = [];
 
       function appendMessage(role, text) {
         const div = document.createElement("div");
-        div.className = `dtp-ai-msg ${role}`;
-        div.textContent = text;
-        messagesEl.appendChild(div);
-        messagesEl.scrollTop = messagesEl.scrollHeight;
+        div.className = `dtp-ai-msg ${role}`; div.textContent = text;
+        messagesEl.appendChild(div); messagesEl.scrollTop = messagesEl.scrollHeight;
       }
 
       function captureScreenContext() {
-        const visibleCards = Array.from(document.querySelectorAll("#timeline .post-card")).slice(0, 12);
-        const visibleStories = visibleCards.map((card, idx) => {
+        const visibleStories = Array.from(document.querySelectorAll("#timeline .post-card")).slice(0, 12).map((card, idx) => {
           const source = card.querySelector(".author-name")?.textContent?.trim() || "";
           const meta = card.querySelector(".author-sub")?.textContent?.trim() || "";
           const title = card.querySelector(".post-title")?.textContent?.trim() || "";
           const summary = card.querySelector(".post-body")?.textContent?.trim() || "";
           return `${idx + 1}. [${source} | ${meta}] ${title} — ${summary}`;
         });
-
-        return {
-          active_lane: activeLane,
-          active_region: activeRegion,
-          active_topic: activeTopic,
-          saved_count: savedPostIds.size,
-          total_loaded_posts: allPosts.length,
-          visible_stories: visibleStories
-        };
+        return { active_lane: activeLane, active_region: activeRegion, active_topic: activeTopic, visible_stories: visibleStories };
       }
 
       function executeLocalTask(promptText) {
         const q = promptText.toLowerCase();
-
-        const regionMap = {
-          us: "US", usa: "US", america: "US",
-          nigeria: "NG", ng: "NG",
-          uk: "UK", britain: "UK",
-          europe: "EU", eu: "EU",
-          russia: "RU", ru: "RU",
-          iran: "IR", ir: "IR",
-          israel: "IL", il: "IL",
-          australia: "AU", au: "AU",
-          global: "GLOBAL", all: "ALL"
-        };
-
-        const laneMap = {
-          breaking: "breaking",
-          trending: "trending",
-          football: "football",
-          soccer: "football",
-          community: "community",
-          "for you": "all"
-        };
-
-        let acted = [];
-
-        if (/\b(open|show|toggle)\b.*\b(repl(y|ies)|comment|comments)\b/.test(q)) {
-          const firstCard = document.querySelector("#timeline .post-card");
-          const replyBtn = firstCard?.querySelector(".post-actions-meta button:nth-child(2)");
-          if (replyBtn) {
-            replyBtn.click();
-            firstCard.scrollIntoView({ behavior: "smooth", block: "center" });
-            acted.push("opened top story replies");
-          }
-        }
-
-        if (/\b(top|first)\b.*\b(story|headline|news|card)\b/.test(q) || /\bscroll to top\b/.test(q)) {
-          const firstCard = document.querySelector("#timeline .post-card");
-          if (firstCard) {
-            firstCard.scrollIntoView({ behavior: "smooth", block: "center" });
-            acted.push("scrolled to top story");
-          }
-        }
-
+        const regionMap = { us: "US", usa: "US", america: "US", nigeria: "NG", ng: "NG", uk: "UK", europe: "EU", eu: "EU", russia: "RU", iran: "IR", israel: "IL", australia: "AU", global: "GLOBAL", all: "ALL" };
+        const laneMap = { breaking: "breaking", trending: "trending", football: "football", soccer: "football", community: "community", "for you": "all" };
+        const acted = [];
         if (/\b(show|switch|filter|open|go to)\b/.test(q)) {
           for (const [word, code] of Object.entries(regionMap)) {
-            if (new RegExp(`\\b${word}\\b`, "i").test(q)) {
-              const pill = document.querySelector(`#regionBar .region-pill[data-region="${code}"]`);
-              if (pill) {
-                pill.click();
-                acted.push(`region set to ${code}`);
-              }
-              break;
-            }
+            if (new RegExp(`\\b${word}\\b`, "i").test(q)) { document.querySelector(`#regionBar .region-pill[data-region="${code}"]`)?.click(); acted.push(`region set to ${code}`); break; }
           }
           for (const [word, lane] of Object.entries(laneMap)) {
-            if (new RegExp(`\\b${word}\\b`, "i").test(q)) {
-              const tab = document.querySelector(`#laneTabs .lane-tab[data-lane="${lane}"]`);
-              if (tab) {
-                tab.click();
-                acted.push(`tab switched to ${lane}`);
-              }
-              break;
-            }
+            if (new RegExp(`\\b${word}\\b`, "i").test(q)) { document.querySelector(`#laneTabs .lane-tab[data-lane="${lane}"]`)?.click(); acted.push(`tab switched to ${lane}`); break; }
           }
         }
-
-        if (acted.length) {
-          const ctx = captureScreenContext();
-          const topHeadlines = ctx.visible_stories.slice(0, 3).join("\n");
-          return `Done (${acted.join(", ")}). Top stories on screen:\n\n${topHeadlines || "No stories in this filter yet."}`;
-        }
-
+        const ctx = captureScreenContext();
+        if (acted.length) return `Done (${acted.join(", ")}). Top stories on screen:\n\n${ctx.visible_stories.slice(0, 3).join("\n") || "No stories in this filter yet."}`;
         if (/\b(read|screen|summarize|summary|what is on|headlines|news)\b/.test(q)) {
-          const ctx = captureScreenContext();
-          if (!ctx.visible_stories.length) {
-            return "No visible stories under this filter right now.";
-          }
-          return `On screen (${ctx.active_region} · ${ctx.active_lane} · ${ctx.active_topic}):\n\n${ctx.visible_stories.slice(0, 5).join("\n\n")}`;
+          return ctx.visible_stories.length ? `On screen (${ctx.active_region} · ${ctx.active_lane} · ${ctx.active_topic}):\n\n${ctx.visible_stories.slice(0, 5).join("\n\n")}` : "No visible stories under this filter right now.";
         }
-
         return null;
       }
 
-      toggleBtn.addEventListener("click", () => {
-        drawer.classList.toggle("open");
-        if (drawer.classList.contains("open")) input.focus();
-      });
-
+      toggleBtn.addEventListener("click", () => { drawer.classList.toggle("open"); if (drawer.classList.contains("open")) input.focus(); });
       closeBtn.addEventListener("click", () => drawer.classList.remove("open"));
-
-      form.addEventListener("submit", async (e) => {
+      form.addEventListener("submit", (e) => {
         e.preventDefault();
-        const userText = input.value.trim();
-        if (!userText) return;
-        input.value = "";
-        appendMessage("user", userText);
-        chatHistory.push({ role: "user", content: userText });
-
-        const localReply = executeLocalTask(userText);
-        if (localReply) {
-          appendMessage("bot", localReply);
-          chatHistory.push({ role: "assistant", content: localReply });
-          return;
-        }
-
-        if (!DTP_AI_ENDPOINT) {
-          const ctx = captureScreenContext();
-          appendMessage(
-            "bot",
-            `I can read your feed (${ctx.visible_stories.length} visible stories) and switch filters.\nTry: "Show US breaking", "Open first replies", or "Read my screen".`
-          );
-          return;
-        }
-
-        appendMessage("bot", "Thinking...");
-        const thinkingEl = messagesEl.lastElementChild;
-
-        try {
-          const res = await fetch(DTP_AI_ENDPOINT, {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({
-              messages: chatHistory.slice(-10),
-              screen_context: captureScreenContext()
-            })
-          });
-          const data = await res.json();
-          const reply = data.reply || "No response received.";
-          thinkingEl.textContent = reply;
-          chatHistory.push({ role: "assistant", content: reply });
-        } catch (err) {
-          thinkingEl.textContent = "Could not reach DTP AI backend: " + err.message;
-        }
+        const userText = input.value.trim(); if (!userText) return;
+        input.value = ""; appendMessage("user", userText);
+        const reply = executeLocalTask(userText) || `Try "Show US breaking", "Switch to all", or "Read my screen".`;
+        appendMessage("bot", reply);
       });
     })();
   </script>
