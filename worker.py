@@ -83,6 +83,11 @@ HOTLINK_OR_HTTP_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
+BBC_WIDTH_RE = re.compile(
+    r"(ichef\.bbci\.co\.uk/(?:ace/standard|news)/)\d+/",
+    re.IGNORECASE,
+)
+
 OG_IMAGE_META_RE = re.compile(
     r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\'](https?://[^"\']+)["\']',
     re.IGNORECASE,
@@ -294,7 +299,7 @@ def sanitize_share_image_url(raw_url: str, width: int = 1200) -> str:
     default_img = f"{SITE_BASE_URL}/logo.jpg"
     if not is_clean_article_image_url(raw_url):
         return default_img
-    clean = raw_url.strip()
+    clean = BBC_WIDTH_RE.sub(r"\g<1>1024/", raw_url.strip())
     if HOTLINK_OR_HTTP_PATTERN.search(clean):
         stripped = re.sub(r"^https?://", "", clean, flags=re.IGNORECASE)
         return f"https://wsrv.nl/?url={urllib.parse.quote(stripped, safe='')}&w={width}&output=jpg"
@@ -448,7 +453,7 @@ def get_all_rss_articles():
     return all_articles
 
 
-def generate_share_pages(articles: list, max_pages: int = 120) -> int:
+def generate_share_pages(articles: list, max_pages: int = 250, max_age_days: int = 7) -> int:
     """Write static HTML share pages under /s/<id>.html with per-story Open Graph tags."""
     os.makedirs(SHARE_PAGES_DIR, exist_ok=True)
     written = 0
@@ -497,9 +502,10 @@ def generate_share_pages(articles: list, max_pages: int = 120) -> int:
   <meta name="twitter:title" content="{title_attr}" />
   <meta name="twitter:description" content="{desc_attr}" />
   <meta name="twitter:image" content="{og_img_attr}" />
-  <meta http-equiv="refresh" content="0;url={target_html}" />
   <script>
-    window.location.replace({target_js});
+    if (!/bot|facebookexternalhit|facebot|twitterbot|linkedinbot|whatsapp|telegrambot/i.test(navigator.userAgent)) {{
+      window.location.replace({target_js});
+    }}
   </script>
 </head>
 <body style="background:#0b0f14;color:#f3f6fa;font-family:sans-serif;padding:24px;">
@@ -517,10 +523,13 @@ def generate_share_pages(articles: list, max_pages: int = 120) -> int:
         except Exception as exc:
             print(f"[WARN] Could not write share page {out_path}: {exc}", flush=True)
 
+    cutoff_ts = (datetime.now(timezone.utc) - timedelta(days=max_age_days)).timestamp()
     for existing in os.listdir(SHARE_PAGES_DIR):
         if existing.endswith(".html") and existing not in active_filenames:
+            existing_path = os.path.join(SHARE_PAGES_DIR, existing)
             try:
-                os.remove(os.path.join(SHARE_PAGES_DIR, existing))
+                if os.path.getmtime(existing_path) < cutoff_ts:
+                    os.remove(existing_path)
             except OSError:
                 pass
 
@@ -641,7 +650,7 @@ def main():
     )
 
     save_static_feeds(articles)
-    share_count = generate_share_pages(articles, max_pages=120)
+    share_count = generate_share_pages(articles, max_pages=250, max_age_days=7)
     pushed_count = push_to_supabase(articles)
 
     os.makedirs("data", exist_ok=True)
