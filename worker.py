@@ -1,16 +1,13 @@
-import csv
 import os
 import re
 import json
 import html
-import random
 import hashlib
 import urllib.parse
 from datetime import datetime, timezone, timedelta
 
 import requests
 import feedparser
-from requests_oauthlib import OAuth1
 
 RSS_HEADERS = {
     "User-Agent": (
@@ -26,51 +23,16 @@ RSS_HEADERS = {
 }
 
 SOCCER_KEYWORDS = (
-    "football",
-    "soccer",
-    "premier league",
-    "champions league",
-    "europa league",
-    "la liga",
-    "serie a",
-    "bundesliga",
-    "ligue 1",
-    "mls",
-    "world cup",
-    "transfer",
-    "goal",
-    "striker",
-    "midfielder",
-    "goalkeeper",
-    "manager",
-    "fc ",
-    " arsenal",
-    "chelsea",
-    "liverpool",
-    "manchester",
-    "real madrid",
-    "barcelona",
-    "juventus",
-    "bayern",
-    "psg",
-    "super eagles",
+    "football", "soccer", "premier league", "champions league", "europa league",
+    "la liga", "serie a", "bundesliga", "ligue 1", "mls", "world cup",
+    "transfer", "goal", "striker", "midfielder", "goalkeeper", "manager",
+    "fc ", " arsenal", "chelsea", "liverpool", "manchester", "real madrid",
+    "barcelona", "juventus", "bayern", "psg", "super eagles",
 )
 
 NON_SOCCER_SPORTS_KEYWORDS = (
-    "darts",
-    "snooker",
-    "golf",
-    "tennis",
-    "cricket",
-    "rugby",
-    "boxing",
-    "ufc",
-    "formula 1",
-    "f1",
-    "nba",
-    "nfl",
-    "mlb",
-    "nhl",
+    "darts", "snooker", "golf", "tennis", "cricket", "rugby", "boxing",
+    "ufc", "formula 1", "f1", "nba", "nfl", "mlb", "nhl",
 )
 
 JUNK_IMAGE_PATTERN = re.compile(
@@ -110,7 +72,6 @@ def fetch_rss_entries(url: str, timeout: int = 10):
         return []
 
 
-# 1. Environment Secrets & Inputs (from GitHub Actions)
 RAW_SUPABASE_URL = os.environ.get("SUPABASE_URL", "").strip()
 SUPABASE_KEY = (
     os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "").strip()
@@ -118,24 +79,8 @@ SUPABASE_KEY = (
     or os.environ.get("SUPABASE_ANON_KEY", "").strip()
 )
 SUPABASE_TABLE = os.environ.get("SUPABASE_NEWS_TABLE", "").strip()
-TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-TELEGRAM_CHANNEL_ID = os.environ.get("TELEGRAM_CHANNEL_ID", "").strip()
-FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "").strip()
-FB_PAGE_ACCESS_TOKEN = os.environ.get("FB_PAGE_ACCESS_TOKEN", "").strip()
-LINKEDIN_ACCESS_TOKEN = os.environ.get("LINKEDIN_ACCESS_TOKEN", "").strip()
-LINKEDIN_AUTHOR_URN = os.environ.get("LINKEDIN_AUTHOR_URN", "").strip()
-X_API_KEY = os.environ.get("X_API_KEY", "").strip()
-X_API_SECRET = os.environ.get("X_API_SECRET", "").strip()
-X_ACCESS_TOKEN = os.environ.get("X_ACCESS_TOKEN", "").strip()
-X_ACCESS_SECRET = os.environ.get("X_ACCESS_SECRET", "").strip()
-SOCIAL_WEBHOOK_URL = os.environ.get("SOCIAL_WEBHOOK_URL", "").strip()
 BOOKMAKER_NAME = os.environ.get("BOOKMAKER_NAME", "DTP Global").strip() or "DTP Global"
-SMART_SLIP_JSON_PATH = (
-    os.environ.get("SMART_SLIP_JSON_PATH", "data/smart_combo_slip.json").strip()
-    or "data/smart_combo_slip.json"
-)
 
-# Markets Index Config (Twelve Data free-tier quote snapshot -> data/markets.json)
 TWELVEDATA_API_KEY = os.environ.get("TWELVEDATA_API_KEY", "").strip()
 MARKETS_JSON_PATH = (
     os.environ.get("MARKETS_JSON_PATH", "data/markets.json").strip()
@@ -150,44 +95,16 @@ MARKET_SYMBOLS = [
     ("EUR/USD", "EUR/USD"),
 ]
 
-# Optional VAPID keys for Web Push alerts (e.g. pywebpush if installed)
-VAPID_PRIVATE_KEY = os.environ.get("VAPID_PRIVATE_KEY", "").strip()
-VAPID_CLAIMS_EMAIL = (
-    os.environ.get("VAPID_CLAIMS_EMAIL", "mailto:admin@dtp-global.github.io").strip()
+WEATHER_JSON_PATH = (
+    os.environ.get("WEATHER_JSON_PATH", "data/weather.json").strip()
+    or "data/weather.json"
 )
-
-# Temu Marketplace Automation Config (supports either TEMU_CATALOG_CSV_URL or TEMU_SHEET_CSV_URL)
-TEMU_SHEET_CSV_URL = (
-    os.environ.get("TEMU_CATALOG_CSV_URL", "").strip()
-    or os.environ.get("TEMU_SHEET_CSV_URL", "").strip()
-)
-TEMU_MASTER_JSON_PATH = (
-    os.environ.get("TEMU_MASTER_JSON_PATH", "data/temu_master_catalog.json").strip()
-    or "data/temu_master_catalog.json"
-)
-TEMU_PRODUCTS_JSON_PATH = (
-    os.environ.get("TEMU_PRODUCTS_JSON_PATH", "data/temu_products.json").strip()
-    or "data/temu_products.json"
-)
-TEMU_PROMO_CODE = os.environ.get("TEMU_PROMO_CODE", "alf241562").strip() or "alf241562"
-TEMU_DEFAULT_LINK = (
-    os.environ.get("TEMU_DEFAULT_LINK", "https://temu.to/k/earc11ebo1j").strip()
-    or "https://temu.to/k/earc11ebo1j"
-)
-TEMU_TG_STATE_PATH = (
-    os.environ.get("TEMU_TG_STATE_PATH", "data/.last_temu_tg_post.txt").strip()
-    or "data/.last_temu_tg_post.txt"
-)
-try:
-    TEMU_ROTATE_LIMIT = max(1, int(os.environ.get("TEMU_ROTATE_LIMIT", "8").strip()))
-except Exception:
-    TEMU_ROTATE_LIMIT = 8
-try:
-    TEMU_TG_DEAL_INTERVAL_HOURS = max(
-        0, int(os.environ.get("TEMU_TG_DEAL_INTERVAL_HOURS", "24").strip())
-    )
-except Exception:
-    TEMU_TG_DEAL_INTERVAL_HOURS = 24
+WEATHER_LOCATIONS = [
+    ("Lagos", "NG", 6.5244, 3.3792),
+    ("Abuja", "NG", 9.0765, 7.3986),
+    ("London", "UK", 51.5072, -0.1276),
+    ("New York", "US", 40.7128, -74.0060),
+]
 
 
 def normalize_supabase_url(raw_url: str) -> str:
@@ -202,75 +119,38 @@ def normalize_supabase_url(raw_url: str) -> str:
 
 
 SUPABASE_URL = normalize_supabase_url(RAW_SUPABASE_URL)
-
 WAT_TZ = timezone(timedelta(hours=1))
-
 SITE_BASE_URL = (
     os.environ.get("SITE_BASE_URL", "https://dtp-global.github.io").strip().rstrip("/")
 )
-SITE_URL = f"{SITE_BASE_URL}/"
-JOBS_URL = f"{SITE_BASE_URL}/jobs.html"
 SHARE_PAGES_DIR = "s"
 
-# 2. Direct Publisher RSS Feeds (every feed carries real per-article photos)
 FEEDS = [
-    # Nigeria (NG)
     {"url": "https://rss.punchng.com/v1/category/latest_news", "source": "Punch NG", "lane": "trending", "region": "NG"},
     {"url": "https://pmnewsnigeria.com/feed/", "source": "P.M. News", "lane": "breaking", "region": "NG"},
-
-    # United States (US)
     {"url": "https://feeds.npr.org/1001/rss.xml", "source": "NPR News", "lane": "trending", "region": "US"},
     {"url": "https://www.cbsnews.com/latest/rss/main", "source": "CBS News", "lane": "breaking", "region": "US"},
     {"url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "source": "CNBC US", "lane": "trending", "region": "US"},
     {"url": "https://www.pbs.org/newshour/feeds/rss/headlines", "source": "PBS NewsHour", "lane": "breaking", "region": "US"},
     {"url": "https://abcnews.go.com/abcnews/topstories", "source": "ABC News US", "lane": "breaking", "region": "US"},
-
-    # United Kingdom (UK)
     {"url": "https://feeds.bbci.co.uk/news/uk/rss.xml", "source": "BBC News UK", "lane": "trending", "region": "UK"},
     {"url": "https://feeds.skynews.com/feeds/rss/uk.xml", "source": "Sky News UK", "lane": "breaking", "region": "UK"},
-
-    # Europe (EU)
     {"url": "https://www.politico.eu/feed/", "source": "Politico Europe", "lane": "trending", "region": "EU"},
     {"url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml", "source": "BBC Europe", "lane": "breaking", "region": "EU"},
-
-    # Russia (RU)
     {"url": "https://www.themoscowtimes.com/rss/news", "source": "The Moscow Times", "lane": "breaking", "region": "RU"},
     {"url": "https://tass.com/rss/v2.xml", "source": "TASS", "lane": "breaking", "region": "RU"},
-
-    # Iran (IR)
     {"url": "https://www.tehrantimes.com/rss", "source": "Tehran Times", "lane": "breaking", "region": "IR"},
     {"url": "https://en.mehrnews.com/rss", "source": "Mehr News", "lane": "breaking", "region": "IR"},
-
-    # Israel (IL)
     {"url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx", "source": "The Jerusalem Post", "lane": "breaking", "region": "IL"},
     {"url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml", "source": "BBC Middle East", "lane": "breaking", "region": "IL"},
-
-    # Australia (AU)
     {"url": "https://www.abc.net.au/news/feed/45910/rss.xml", "source": "ABC News Australia", "lane": "trending", "region": "AU"},
-
-    # Football Breaking & Transfer News (feeds with native per-story photos)
     {"url": "https://feeds.bbci.co.uk/sport/football/rss.xml", "source": "BBC Football", "lane": "football", "region": "GLOBAL"},
     {"url": "https://www.skysports.com/rss/0,20514,11095,00.xml", "source": "Sky Sports Football", "lane": "football", "region": "GLOBAL"},
     {"url": "https://feeds.bbci.co.uk/sport/rss.xml", "source": "BBC Sport", "lane": "football", "region": "GLOBAL"},
-
-    # High-Intent Tech, AI & Business (GLOBAL)
     {"url": "https://techcrunch.com/feed/", "source": "TechCrunch", "lane": "trending", "region": "GLOBAL"},
     {"url": "https://www.theverge.com/rss/index.xml", "source": "The Verge", "lane": "trending", "region": "GLOBAL"},
     {"url": "https://feeds.businessinsider.com/custom/all", "source": "Business Insider", "lane": "trending", "region": "GLOBAL"},
     {"url": "https://feeds.bbci.co.uk/news/world/rss.xml", "source": "BBC World", "lane": "trending", "region": "GLOBAL"},
-]
-
-SOCCER_LEAGUES = [
-    ("eng.1", "Premier League"),
-    ("esp.1", "La Liga"),
-    ("ita.1", "Serie A"),
-    ("ger.1", "Bundesliga"),
-    ("fra.1", "Ligue 1"),
-    ("uefa.champions", "Champions League"),
-    ("uefa.europa", "Europa League"),
-    ("eng.2", "Championship"),
-    ("ned.1", "Eredivisie"),
-    ("por.1", "Primeira Liga"),
 ]
 
 
@@ -310,7 +190,6 @@ def is_clean_article_image_url(url: str) -> bool:
 
 
 def sanitize_share_image_url(raw_url: str, width: int = 1200) -> str:
-    """Return a clean, social-crawler-friendly HTTPS image URL, falling back to site logo."""
     default_img = f"{SITE_BASE_URL}/logo.jpg"
     if not is_clean_article_image_url(raw_url):
         return default_img
@@ -344,7 +223,6 @@ def extract_image_url(entry) -> str:
 
 
 def fetch_article_og_image(article_url: str, timeout: int = 10) -> str:
-    """Fetch an article's HTML page and extract og:image / twitter:image when RSS has no photo."""
     u = (article_url or "").strip()
     if not u.startswith(("http://", "https://")):
         return ""
@@ -383,11 +261,7 @@ def parse_published_iso(entry) -> str:
 def normalize_entry(entry) -> dict:
     title = clean_text(getattr(entry, "title", ""), max_len=200)
     link = (getattr(entry, "link", "") or "").strip()
-    raw_summary = (
-        getattr(entry, "summary", "")
-        or getattr(entry, "description", "")
-        or title
-    )
+    raw_summary = getattr(entry, "summary", "") or getattr(entry, "description", "") or title
     summary = clean_text(raw_summary, max_len=240) or title
     source = entry.get("_source", "DTP Global")
     lane = resolve_lane(entry.get("_lane", "trending"), title, summary, link)
@@ -406,30 +280,16 @@ def normalize_entry(entry) -> dict:
     share_url = f"{SITE_BASE_URL}/{SHARE_PAGES_DIR}/{article_id}.html"
 
     return {
-        "id": article_id,
-        "status": "published",
-        "title": title,
-        "summary": summary,
-        "source_name": source,
-        "source_url": link,
-        "share_url": share_url,
-        "media_url": image_url,
-        "media_type": "image" if image_url else "none",
-        "feed_lane": lane,
-        "region": region,
-        "is_pinned": False,
-        "likes_count": 0,
-        "created_at": published_at,
-        "url": link,
-        "image_url": image_url,
-        "source": source,
-        "lane": lane,
-        "published_at": published_at,
+        "id": article_id, "status": "published", "title": title, "summary": summary,
+        "source_name": source, "source_url": link, "share_url": share_url,
+        "media_url": image_url, "media_type": "image" if image_url else "none",
+        "feed_lane": lane, "region": region, "is_pinned": False, "likes_count": 0,
+        "created_at": published_at, "url": link, "image_url": image_url,
+        "source": source, "lane": lane, "published_at": published_at,
     }
 
 
 def enrich_missing_article_images(articles: list, max_fetches: int = 120) -> int:
-    """Populate per-story images for top articles that lacked a photo in the RSS feed."""
     fetched = 0
     for item in articles:
         if fetched >= max_fetches:
@@ -468,7 +328,7 @@ def get_all_rss_articles():
     return all_articles
 
 
-def _load_cached_markets(path: str) -> dict:
+def _load_cached_json(path: str) -> dict:
     if not os.path.exists(path):
         return {}
     try:
@@ -480,9 +340,8 @@ def _load_cached_markets(path: str) -> dict:
 
 
 def update_markets_snapshot() -> dict:
-    """Fetch US market snapshots into data/markets.json with safe cached fallback."""
     os.makedirs(os.path.dirname(MARKETS_JSON_PATH) or "data", exist_ok=True)
-    cached = _load_cached_markets(MARKETS_JSON_PATH)
+    cached = _load_cached_json(MARKETS_JSON_PATH)
     cached_items = {
         str(row.get("symbol") or "").upper(): row
         for row in (cached.get("items") or [])
@@ -491,7 +350,6 @@ def update_markets_snapshot() -> dict:
 
     items = []
     live_updates = 0
-
     if TWELVEDATA_API_KEY:
         symbols_csv = ",".join(sym for sym, _ in MARKET_SYMBOLS)
         try:
@@ -504,22 +362,13 @@ def update_markets_snapshot() -> dict:
             payload = resp.json()
             if isinstance(payload, dict) and "symbol" in payload:
                 payload = {payload["symbol"]: payload}
-
             for sym, label in MARKET_SYMBOLS:
                 row = payload.get(sym) if isinstance(payload, dict) else None
                 if isinstance(row, dict) and row.get("close") is not None:
                     try:
                         price = round(float(row["close"]), 4 if "/" in sym else 2)
                         pct = round(float(row.get("percent_change") or 0.0), 2)
-                        items.append(
-                            {
-                                "symbol": sym,
-                                "label": label,
-                                "price": price,
-                                "percent_change": pct,
-                                "source": "twelvedata",
-                            }
-                        )
+                        items.append({"symbol": sym, "label": label, "price": price, "percent_change": pct, "source": "twelvedata"})
                         live_updates += 1
                         continue
                     except Exception:
@@ -543,19 +392,74 @@ def update_markets_snapshot() -> dict:
         "note": "Delayed market snapshot for editorial context only.",
         "items": items,
     }
-
     if items or not cached:
         with open(MARKETS_JSON_PATH, "w", encoding="utf-8") as fh:
             json.dump(snapshot, fh, ensure_ascii=False, indent=2)
         print(f"[INFO] Wrote {len(items)} market items to {MARKETS_JSON_PATH} (live={live_updates}).", flush=True)
-    else:
-        print(f"[INFO] Kept existing {MARKETS_JSON_PATH} snapshot.", flush=True)
+    return snapshot
 
+
+def update_weather_snapshot() -> dict:
+    """Fetch weather into data/weather.json via Open-Meteo with safe cached fallback."""
+    os.makedirs(os.path.dirname(WEATHER_JSON_PATH) or "data", exist_ok=True)
+    cached = _load_cached_json(WEATHER_JSON_PATH)
+    cached_by_city = {
+        str(row.get("city") or "").lower(): row
+        for row in (cached.get("locations") or [])
+        if isinstance(row, dict) and row.get("city")
+    }
+
+    locations = []
+    live_updates = 0
+    for city, region, lat, lon in WEATHER_LOCATIONS:
+        try:
+            resp = requests.get(
+                "https://api.open-meteo.com/v1/forecast",
+                params={
+                    "latitude": lat,
+                    "longitude": lon,
+                    "current": "temperature_2m,weather_code,wind_speed_10m",
+                    "timezone": "auto",
+                },
+                timeout=12,
+            )
+            resp.raise_for_status()
+            cur = (resp.json() or {}).get("current") or {}
+            if "temperature_2m" in cur:
+                locations.append({
+                    "city": city,
+                    "region": region,
+                    "temp_c": cur.get("temperature_2m"),
+                    "weather_code": cur.get("weather_code"),
+                    "wind_kmh": cur.get("wind_speed_10m"),
+                    "source": "open-meteo",
+                })
+                live_updates += 1
+                continue
+        except Exception as exc:
+            print(f"[WARN] Weather fetch failed for {city}: {exc}", flush=True)
+        if city.lower() in cached_by_city:
+            locations.append(cached_by_city[city.lower()])
+
+    now_iso = datetime.now(WAT_TZ).isoformat()
+    snapshot = {
+        "updated_at": now_iso,
+        "provider": "open-meteo" if live_updates else (cached.get("provider") or "cache"),
+        "status": "live" if live_updates == len(WEATHER_LOCATIONS) else ("partial" if live_updates else "cached_fallback"),
+        "live_locations": live_updates,
+        "locations": locations,
+    }
+    if locations or not cached:
+        with open(WEATHER_JSON_PATH, "w", encoding="utf-8") as fh:
+            json.dump(snapshot, fh, ensure_ascii=False, indent=2)
+    print(
+        f"[INFO] Weather snapshot: live={live_updates}/{len(WEATHER_LOCATIONS)} -> {WEATHER_JSON_PATH}",
+        flush=True,
+    )
     return snapshot
 
 
 def generate_share_pages(articles: list, max_pages: int = 250, max_age_days: int = 7) -> int:
-    """Write static HTML share pages under /s/<id>.html with per-story Open Graph tags."""
     os.makedirs(SHARE_PAGES_DIR, exist_ok=True)
     written = 0
     active_filenames = set()
@@ -567,18 +471,9 @@ def generate_share_pages(articles: list, max_pages: int = 250, max_age_days: int
 
         title_plain = clean_text(item.get("title") or "DTP Global Story", max_len=120)
         desc_plain = clean_text(item.get("summary") or title_plain, max_len=180)
-        raw_img = item.get("media_url") or item.get("image_url") or ""
-        og_img = sanitize_share_image_url(raw_img, width=1200)
-
+        og_img = sanitize_share_image_url(item.get("media_url") or item.get("image_url") or "", width=1200)
         target_app_url = f"{SITE_BASE_URL}/?post={urllib.parse.quote(art_id)}"
         page_url = f"{SITE_BASE_URL}/{SHARE_PAGES_DIR}/{art_id}.html"
-
-        title_attr = html.escape(title_plain, quote=True)
-        desc_attr = html.escape(desc_plain, quote=True)
-        og_img_attr = html.escape(og_img, quote=True)
-        page_url_attr = html.escape(page_url, quote=True)
-        target_js = json.dumps(target_app_url)
-        target_html = html.escape(target_app_url, quote=True)
 
         share_html = f"""<!DOCTYPE html>
 <html lang="en">
@@ -586,31 +481,22 @@ def generate_share_pages(articles: list, max_pages: int = 250, max_age_days: int
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{html.escape(title_plain)} — DTP Global</title>
-  <meta name="description" content="{desc_attr}" />
-  <link rel="canonical" href="{page_url_attr}" />
+  <meta name="description" content="{html.escape(desc_plain, quote=True)}" />
+  <link rel="canonical" href="{html.escape(page_url, quote=True)}" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="DTP Global" />
-  <meta property="og:title" content="{title_attr}" />
-  <meta property="og:description" content="{desc_attr}" />
-  <meta property="og:url" content="{page_url_attr}" />
-  <meta property="og:image" content="{og_img_attr}" />
-  <meta property="og:image:secure_url" content="{og_img_attr}" />
-  <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:site" content="@Damian6pvp" />
-  <meta name="twitter:title" content="{title_attr}" />
-  <meta name="twitter:description" content="{desc_attr}" />
-  <meta name="twitter:image" content="{og_img_attr}" />
+  <meta property="og:title" content="{html.escape(title_plain, quote=True)}" />
+  <meta property="og:description" content="{html.escape(desc_plain, quote=True)}" />
+  <meta property="og:url" content="{html.escape(page_url, quote=True)}" />
+  <meta property="og:image" content="{html.escape(og_img, quote=True)}" />
   <script>
     if (!/bot|facebookexternalhit|facebot|twitterbot|linkedinbot|whatsapp|telegrambot/i.test(navigator.userAgent)) {{
-      window.location.replace({target_js});
+      window.location.replace({json.dumps(target_app_url)});
     }}
   </script>
 </head>
 <body style="background:#0b0f14;color:#f3f6fa;font-family:sans-serif;padding:24px;">
-  <p>Opening story on DTP Global... <a href="{target_html}" style="color:#58a6ff;">Continue</a></p>
+  <p>Opening story on DTP Global... <a href="{html.escape(target_app_url, quote=True)}" style="color:#58a6ff;">Continue</a></p>
 </body>
 </html>
 """
@@ -663,22 +549,11 @@ def push_to_supabase(articles: list) -> int:
         "Content-Type": "application/json",
         "Prefer": "resolution=merge-duplicates,return=minimal",
     }
-
     target_table = SUPABASE_TABLE or "feed_posts"
     feed_posts_columns = {
-        "id",
-        "status",
-        "title",
-        "summary",
-        "source_name",
-        "source_url",
-        "media_url",
-        "media_type",
-        "feed_lane",
-        "region",
-        "is_pinned",
-        "likes_count",
-        "created_at",
+        "id", "status", "title", "summary", "source_name", "source_url",
+        "media_url", "media_type", "feed_lane", "region", "is_pinned",
+        "likes_count", "created_at",
     }
 
     seen_urls = set()
@@ -701,57 +576,33 @@ def push_to_supabase(articles: list) -> int:
             break
 
     if not rows:
-        print(
-            f"[WARN] No unique articles with valid media_url to upsert into '{target_table}' (skipped {skipped_no_media} without media).",
-            flush=True,
-        )
         return 0
-
-    if skipped_no_media:
-        print(
-            f"[INFO] Filtered out {skipped_no_media} articles without media for '{target_table}' (chk_news_requires_media).",
-            flush=True,
-        )
 
     for conflict_col in ("source_url", "id"):
         endpoint = f"{SUPABASE_URL}/rest/v1/{target_table}?on_conflict={conflict_col}"
         try:
             resp = requests.post(endpoint, headers=headers, json=rows, timeout=15)
             if resp.status_code in (200, 201, 204):
-                print(
-                    f"[INFO] Upserted {len(rows)} articles into Supabase table '{target_table}' (on_conflict={conflict_col}).",
-                    flush=True,
-                )
+                print(f"[INFO] Upserted {len(rows)} articles into Supabase table '{target_table}' (on_conflict={conflict_col}).", flush=True)
                 return len(rows)
             if "42P10" in resp.text and conflict_col == "source_url":
                 continue
-            print(
-                f"[WARN] Supabase upsert to '{target_table}' returned HTTP {resp.status_code}: {resp.text[:300]}",
-                flush=True,
-            )
+            print(f"[WARN] Supabase upsert to '{target_table}' returned HTTP {resp.status_code}: {resp.text[:300]}", flush=True)
             break
         except Exception as exc:
             print(f"[WARN] Supabase request error for '{target_table}': {exc}", flush=True)
             break
-
     return 0
-
-
-def post_telegram_top_headline(articles: list):
-    # Telegram news posting disabled — focus exclusively on the DTP Global page.
-    return
 
 
 def main():
     print(f"[{datetime.now(WAT_TZ)}] Starting DTP Global Worker execution (Bookmaker: {BOOKMAKER_NAME})...", flush=True)
     articles = get_all_rss_articles()
-    print(
-        f"[{datetime.now(WAT_TZ)}] Fetched {len(articles)} unique articles across {len(FEEDS)} feeds.",
-        flush=True,
-    )
+    print(f"[{datetime.now(WAT_TZ)}] Fetched {len(articles)} unique articles across {len(FEEDS)} feeds.", flush=True)
 
     save_static_feeds(articles)
     markets = update_markets_snapshot()
+    weather = update_weather_snapshot()
     share_count = generate_share_pages(articles, max_pages=250, max_age_days=7)
     pushed_count = push_to_supabase(articles)
 
@@ -762,16 +613,16 @@ def main():
         "bookmaker": BOOKMAKER_NAME,
         "articles_fetched": len(articles),
         "markets_items": len(markets.get("items") or []),
+        "weather_status": weather.get("status"),
+        "weather_live_locations": weather.get("live_locations"),
+        "weather_updated_at": weather.get("updated_at"),
         "share_pages_generated": share_count,
         "supabase_upserted": pushed_count,
         "feeds_processed": len(FEEDS),
     }
     with open(summary_path, "w", encoding="utf-8") as sf:
         json.dump(summary_data, sf, indent=2)
-    print(
-        f"[{datetime.now(WAT_TZ)}] Worker run completed successfully. Summary saved to {summary_path}.",
-        flush=True,
-    )
+    print(f"[{datetime.now(WAT_TZ)}] Worker run completed successfully. Summary saved to {summary_path}.", flush=True)
 
 
 if __name__ == "__main__":
