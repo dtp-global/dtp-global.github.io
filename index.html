@@ -190,6 +190,55 @@
     .nav-chip-scores { border-color: rgba(63, 185, 80, 0.45); background: rgba(63, 185, 80, 0.12); color: #dcfce7; }
     .nav-chip-trends { border-color: rgba(240, 136, 62, 0.45); background: rgba(240, 136, 62, 0.12); color: #ffedd5; }
 
+    /* Markets Index Strip */
+    .markets-strip {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 5px 0 6px;
+      margin-bottom: 4px;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .markets-strip.visible { display: flex; }
+    .markets-strip::-webkit-scrollbar { display: none; }
+
+    .markets-meta {
+      flex: 0 0 auto;
+      font-size: 0.66rem;
+      font-weight: 700;
+      color: var(--muted);
+      white-space: nowrap;
+      padding-right: 2px;
+    }
+
+    .market-pill {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .market-pill:hover {
+      border-color: var(--blue);
+      background: var(--card-elevated);
+    }
+
+    .market-chg-up { color: var(--accent); }
+    .market-chg-down { color: var(--breaking); }
+    .market-chg-flat { color: var(--muted); }
+
     /* Lane Tabs */
     .lane-tabs {
       display: flex;
@@ -851,6 +900,12 @@
         <button type="button" class="nav-chip nav-chip-share" id="topBarShareBtn">📤 Share Site</button>
       </nav>
 
+      <!-- Slim US Markets Index Strip (from ./data/markets.json) -->
+      <div class="markets-strip" id="marketsStrip" aria-label="US Markets Index">
+        <span class="markets-meta" id="marketsMeta">Markets · Delayed</span>
+        <div id="marketsPills" style="display:flex;align-items:center;gap:6px;"></div>
+      </div>
+
       <!-- Daily Digest Bar (Connected to Brevo) -->
       <div id="dtpSubscribeCard" style="margin:5px 0;padding:6px 8px;border-radius:9px;background:#0f172a;border:1px solid rgba(59,130,246,0.35);">
         <form id="dtpSubscribeForm" style="display:flex;align-items:center;gap:5px;">
@@ -1015,12 +1070,13 @@
       LIKED_POSTS_KEY: "dtp_global_liked_posts",
       LIKED_COMMENTS_KEY: "dtp_global_liked_comments",
       SAVED_POSTS_KEY: "dtp_global_saved_posts",
-      STATIC_FEED_PATHS: ["./data/articles.json", "./data/news.json", "./data/feed.json"]
+      STATIC_FEED_PATHS: ["./data/articles.json", "./data/news.json", "./data/feed.json"],
+      MARKETS_JSON_PATH: "./data/markets.json"
     };
 
     const TOPIC_KEYWORDS = {
       tech_ai: ["ai", "artificial intelligence", "tech", "technology", "apple", "google", "openai", "nvidia", "chip", "chips", "cyber", "software", "app", "meta", "microsoft", "robot", "robotics"],
-      markets: ["market", "markets", "stock", "stocks", "wall street", "fed", "federal reserve", "economy", "economic", "inflation", "dollar", "billion", "million", "trade", "tariff", "tariffs", "oil", "treasury", "earnings", "gdp"],
+      markets: ["market", "markets", "stock", "stocks", "wall street", "fed", "federal reserve", "economy", "economic", "inflation", "dollar", "billion", "million", "trade", "tariff", "tariffs", "oil", "treasury", "earnings", "gdp", "spy", "qqq", "dia", "nvda", "aapl"],
       politics: ["us", "u.s.", "washington", "white house", "congress", "senate", "house", "supreme court", "trump", "biden", "election", "court", "law", "justice", "bill", "veto", "indicted", "capitol"],
       world: ["global", "world", "europe", "uk", "britain", "russia", "ukraine", "middle east", "israel", "iran", "china", "africa", "nigeria", "un", "diplomacy"],
       football: ["football", "soccer", "premier league", "champions league", "la liga", "serie a", "bundesliga", "ligue 1", "cup", "match", "league", "transfer", "goal", "fifa", "uefa"]
@@ -1293,6 +1349,65 @@
       if (!btn) return;
       btn.textContent = `Saved (${savedPostIds.size})`;
       btn.classList.toggle("active", savedOnly);
+    }
+
+    async function loadMarketsStrip() {
+      const stripEl = document.getElementById("marketsStrip");
+      const pillsEl = document.getElementById("marketsPills");
+      const metaEl = document.getElementById("marketsMeta");
+      if (!stripEl || !pillsEl) return;
+
+      try {
+        const res = await fetch(`${CONFIG.MARKETS_JSON_PATH}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        const items = Array.isArray(data.items) ? data.items : [];
+        if (!items.length) return;
+
+        if (metaEl) {
+          const modeLabel = data.status === "cached_fallback" ? "Cached" : "Delayed";
+          metaEl.textContent = `Markets · ${modeLabel}`;
+        }
+
+        pillsEl.innerHTML = items.map((item) => {
+          const sym = String(item.symbol || "").trim();
+          const price = Number(item.price);
+          const pct = Number(item.percent_change);
+          const priceText = Number.isFinite(price)
+            ? price.toLocaleString("en-US", { minimumFractionDigits: sym.includes("/") ? 4 : 2, maximumFractionDigits: sym.includes("/") ? 4 : 2 })
+            : "—";
+          const pctClass = Number.isFinite(pct) && pct > 0 ? "market-chg-up" : (Number.isFinite(pct) && pct < 0 ? "market-chg-down" : "market-chg-flat");
+          const pctText = Number.isFinite(pct) ? `${pct > 0 ? "+" : ""}${pct.toFixed(2)}%` : "0.00%";
+          return `
+            <button type="button" class="market-pill" data-market-symbol="${escapeHtml(sym)}" title="${escapeHtml(item.label || sym)}">
+              <span>${escapeHtml(sym)}</span>
+              <span>${escapeHtml(priceText)}</span>
+              <span class="${pctClass}">${escapeHtml(pctText)}</span>
+            </button>
+          `;
+        }).join("");
+
+        stripEl.classList.add("visible");
+      } catch {}
+    }
+
+    const marketsPillsEl = document.getElementById("marketsPills");
+    if (marketsPillsEl) {
+      marketsPillsEl.addEventListener("click", (e) => {
+        const pill = e.target.closest("[data-market-symbol]");
+        if (!pill) return;
+        const sym = pill.getAttribute("data-market-symbol") || "";
+        trackEvent("market_pill_click", { symbol: sym, region: activeRegion });
+        activeTopic = "markets";
+        const searchEl = document.getElementById("usSearchInput");
+        if (searchEl) {
+          searchEl.value = sym;
+          searchQuery = sym;
+        }
+        syncFilterUi();
+        renderTimeline();
+        showToast(`Filtered feed for ${sym} & Markets`);
+      });
     }
 
     window.toggleSavePost = function(postId) {
@@ -1952,7 +2067,9 @@
 
     syncFilterUi();
     updateSavedCounterUi();
+    loadMarketsStrip();
     loadFeed();
+    setInterval(loadMarketsStrip, 5 * 60 * 1000);
     setInterval(loadFeed, 2 * 60 * 1000);
   </script>
 
