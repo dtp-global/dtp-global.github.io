@@ -1105,6 +1105,8 @@
     }
 
     let allPosts = [];
+    let staticShareIds = new Set();
+    let staticMap = new Map();
     let commentsByPost = {};
     let openPostIds = new Set();
     let openTakeawayIds = new Set();
@@ -1177,6 +1179,20 @@
       }
     };
 
+    function isUuidLikeId(id) {
+      return /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(String(id || "").trim());
+    }
+
+    function hasGeneratedSharePage(post) {
+      if (!post || !post.id) return false;
+      const id = String(post.id).trim();
+      if (staticShareIds.has(id)) return true;
+      if (post.share_url && safeHttpsUrl(post.share_url).includes(`${SITE_BASE_URL}/s/`)) {
+        return isUuidLikeId(id);
+      }
+      return false;
+    }
+
     function getPostShareUrl(post, explicitUrl) {
       const safeExplicit = safeHttpsUrl(explicitUrl);
       if (safeExplicit && safeExplicit.includes(`${SITE_BASE_URL}/s/`)) {
@@ -1186,9 +1202,13 @@
         const safeShare = safeHttpsUrl(post.share_url);
         if (safeShare && safeShare.includes(`${SITE_BASE_URL}/s/`)) return safeShare;
       }
-      if (post && post.id) {
+      if (post && post.id && hasGeneratedSharePage(post)) {
         const safeId = String(post.id).trim().replace(/[^A-Za-z0-9._-]/g, "_");
         return `${SITE_BASE_URL}/s/${encodeURIComponent(safeId)}.html`;
+      }
+      if (post && post.source_url) {
+        const safeSource = safeHttpsUrl(post.source_url);
+        if (safeSource) return safeSource;
       }
       return `${SITE_BASE_URL}/`;
     }
@@ -1373,14 +1393,16 @@
       const id = String(item.id || item.slug || `static-${index}`);
       const createdAt = item.created_at || item.published_at || item.updated_at || new Date().toISOString();
       const region = normalizeRegionCode(item.region);
+      const sourceUrl = item.source_url || item.url || item.link || "";
+      const hasStaticShare = Boolean(item.share_url) || isUuidLikeId(id);
       return {
         ...item,
         id,
         title: item.title || "Untitled Story",
         summary: item.summary || item.description || "",
         source_name: item.source_name || item.source || item.author_name || "DTP Global",
-        source_url: item.source_url || item.url || item.link || "",
-        share_url: item.share_url || `${SITE_BASE_URL}/s/${encodeURIComponent(id)}.html`,
+        source_url: sourceUrl,
+        share_url: item.share_url || (hasStaticShare ? `${SITE_BASE_URL}/s/${encodeURIComponent(id)}.html` : ""),
         media_url: pickBestImageField(item),
         feed_lane: (item.feed_lane || item.lane || "trending").toLowerCase(),
         region,
@@ -1810,12 +1832,16 @@
     async function loadFeed() {
       let combinedPosts = [];
       let sbError = null;
-      let staticMap = new Map();
+      staticShareIds = new Set();
+      staticMap = new Map();
 
       try {
         const staticPosts = await loadStaticFallbackPosts();
         for (const sp of staticPosts) {
-          if (sp.id) staticMap.set(String(sp.id), sp);
+          if (sp.id) {
+            staticMap.set(String(sp.id), sp);
+            staticShareIds.add(String(sp.id));
+          }
           if (sp.source_url) staticMap.set(String(sp.source_url), sp);
         }
       } catch {}
@@ -1828,6 +1854,9 @@
             const staticMatch = staticMap.get(String(norm.id)) || (norm.source_url ? staticMap.get(String(norm.source_url)) : null);
             if (staticMatch && staticMatch.share_url) {
               norm.share_url = staticMatch.share_url;
+              staticShareIds.add(String(norm.id));
+            } else {
+              norm.share_url = "";
             }
             return norm;
           });
