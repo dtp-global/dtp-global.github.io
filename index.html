@@ -77,7 +77,7 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
-      padding: 0 12px 76px;
+      padding: 0 12px 88px;
       font-variant-numeric: tabular-nums;
     }
 
@@ -416,9 +416,15 @@
     .us-money-note { font-size: 0.73rem; color: var(--secondary); }
 
     .us-money-actions {
-      display: flex;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 6px;
-      flex-wrap: wrap;
+    }
+
+    .us-money-actions .btn {
+      min-width: 0;
+      padding: 5px 6px;
+      font-size: 0.7rem;
     }
 
     .us-takeaways-box {
@@ -718,7 +724,7 @@
       <div class="us-money-actions">
         <a class="btn btn-primary" href="https://temu.to/k/earc11ebo1j" target="_blank" rel="noopener noreferrer" onclick="trackEvent('temu_deal_click', { placement: 'top_us_card' })">Shop Temu Deal ↗</a>
         <button type="button" class="btn btn-ghost" id="copyTemuCodeBtn">Copy Code: alf241562</button>
-        <a class="btn btn-ghost" href="https://gumroad.com" target="_blank" rel="noopener noreferrer" onclick="trackEvent('gumroad_click', { placement: 'top_us_card' })">E-Books (USD) ↗</a>
+        <a class="btn btn-ghost" id="gumroadCtaLink" href="https://gumroad.com" target="_blank" rel="noopener noreferrer" onclick="trackEvent('gumroad_click', { placement: 'top_us_card' })">E-Books (USD) ↗</a>
       </div>
     </section>
 
@@ -753,6 +759,7 @@
       FALLBACK_NEWS_IMG: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=480&q=80",
       ULTIMATE_FALLBACK_IMG: "./logo.jpg",
       DONATION_URL: "https://selar.com/showlove/dtpglobal",
+      GUMROAD_URL: "https://gumroad.com",
       TEMU_CODE: "alf241562",
       SUPABASE_URL: "https://pzaavnfswisvosgdfbgl.supabase.co",
       SUPABASE_ANON_KEY: "sb_publishable_He61GsY9EO5I6Pf8D8pUZw_jgscYPNp",
@@ -763,6 +770,9 @@
       STATIC_FEED_PATHS: ["./data/articles.json", "./data/news.json", "./data/feed.json"],
       MARKETS_JSON_PATH: "./data/markets.json"
     };
+
+    const gumroadLinkEl = document.getElementById("gumroadCtaLink");
+    if (gumroadLinkEl && CONFIG.GUMROAD_URL) gumroadLinkEl.href = CONFIG.GUMROAD_URL;
 
     const TOPIC_KEYWORDS = {
       tech_ai: ["ai", "artificial intelligence", "tech", "technology", "apple", "google", "openai", "nvidia", "chip", "chips", "cyber", "software", "app", "meta", "microsoft", "robot", "robotics"],
