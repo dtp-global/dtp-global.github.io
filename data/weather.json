@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:04:03.565188+01:00",
+  "updated_at": "2026-12-20T00:18:53.960813+01:00",
   "provider": "open-meteo",
   "status": "live",
   "live_locations": 4,
@@ -7,33 +7,33 @@
     {
       "city": "Lagos",
       "region": "NG",
-      "temp_c": 28.4,
+      "temp_c": 27.0,
       "weather_code": 0,
-      "wind_kmh": 4.1,
+      "wind_kmh": 3.9,
       "source": "open-meteo"
     },
     {
       "city": "Abuja",
       "region": "NG",
-      "temp_c": 27.4,
-      "weather_code": 0,
-      "wind_kmh": 4.4,
+      "temp_c": 24.2,
+      "weather_code": 1,
+      "wind_kmh": 6.5,
       "source": "open-meteo"
     },
     {
       "city": "London",
       "region": "UK",
-      "temp_c": 8.4,
-      "weather_code": 61,
-      "wind_kmh": 10.4,
+      "temp_c": 9.1,
+      "weather_code": 53,
+      "wind_kmh": 6.1,
       "source": "open-meteo"
     },
     {
       "city": "New York",
       "region": "US",
-      "temp_c": 4.2,
-      "weather_code": 1,
-      "wind_kmh": 11.9,
+      "temp_c": 1.5,
+      "weather_code": 3,
+      "wind_kmh": 6.4,
       "source": "open-meteo"
     }
   ]
