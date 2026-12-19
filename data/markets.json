@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:57:58.612574+01:00",
+  "updated_at": "2026-12-19T01:14:41.869518+01:00",
   "provider": "twelvedata",
   "status": "delayed_live",
   "note": "Delayed market snapshot for editorial context only.",
@@ -7,43 +7,43 @@
     {
       "symbol": "SPY",
       "label": "S&P 500 ETF",
-      "price": 726.61,
-      "percent_change": 1.04,
+      "price": 727.39,
+      "percent_change": 1.15,
       "source": "twelvedata"
     },
     {
       "symbol": "QQQ",
       "label": "Nasdaq 100",
-      "price": 677.22,
-      "percent_change": 1.47,
+      "price": 677.9,
+      "percent_change": 1.57,
       "source": "twelvedata"
     },
     {
       "symbol": "DIA",
       "label": "Dow ETF",
-      "price": 495.28,
-      "percent_change": 1.03,
+      "price": 495.34,
+      "percent_change": 1.04,
       "source": "twelvedata"
     },
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 141.04,
-      "percent_change": 2.38,
+      "price": 141.22,
+      "percent_change": 2.5,
       "source": "twelvedata"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 336.82,
-      "percent_change": 2.46,
+      "price": 337.76,
+      "percent_change": 2.75,
       "source": "twelvedata"
     },
     {
       "symbol": "EUR/USD",
       "label": "EUR/USD",
-      "price": 1.0669,
-      "percent_change": -0.15,
+      "price": 1.0667,
+      "percent_change": -0.17,
       "source": "twelvedata"
     }
   ]
