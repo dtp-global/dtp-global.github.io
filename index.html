@@ -417,14 +417,14 @@
 
     .us-money-actions {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 6px;
     }
 
     .us-money-actions .btn {
       min-width: 0;
-      padding: 5px 6px;
-      font-size: 0.7rem;
+      padding: 6px 8px;
+      font-size: 0.72rem;
     }
 
     .us-takeaways-box {
@@ -725,6 +725,7 @@
         <a class="btn btn-primary" href="https://temu.to/k/earc11ebo1j" target="_blank" rel="noopener noreferrer" onclick="trackEvent('temu_deal_click', { placement: 'top_us_card' })">Shop Temu Deal ↗</a>
         <button type="button" class="btn btn-ghost" id="copyTemuCodeBtn">Copy Code: alf241562</button>
         <a class="btn btn-ghost" id="gumroadCtaLink" href="https://gumroad.com" target="_blank" rel="noopener noreferrer" onclick="trackEvent('gumroad_click', { placement: 'top_us_card' })">E-Books (USD) ↗</a>
+        <a class="btn nav-chip-donate" id="donateCardLink" href="https://selar.com/showlove/dtpglobal" target="_blank" rel="noopener noreferrer" onclick="trackEvent('donate_click', { placement: 'top_us_card' })">❤️ Donate ↗</a>
       </div>
     </section>
 
@@ -773,6 +774,9 @@
 
     const gumroadLinkEl = document.getElementById("gumroadCtaLink");
     if (gumroadLinkEl && CONFIG.GUMROAD_URL) gumroadLinkEl.href = CONFIG.GUMROAD_URL;
+
+    const donateCardLinkEl = document.getElementById("donateCardLink");
+    if (donateCardLinkEl && CONFIG.DONATION_URL) donateCardLinkEl.href = CONFIG.DONATION_URL;
 
     const TOPIC_KEYWORDS = {
       tech_ai: ["ai", "artificial intelligence", "tech", "technology", "apple", "google", "openai", "nvidia", "chip", "chips", "cyber", "software", "app", "meta", "microsoft", "robot", "robotics"],
