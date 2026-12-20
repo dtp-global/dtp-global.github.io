@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-20T20:29:07.984098+01:00",
+  "timestamp": "2026-12-20T23:43:41.849273+01:00",
   "bookmaker": "DTP Global",
-  "articles_fetched": 685,
+  "articles_fetched": 692,
   "markets_items": 6,
-  "weather_status": "live",
-  "weather_live_locations": 4,
-  "weather_updated_at": "2026-12-20T20:29:06.799647+01:00",
+  "weather_status": "cached_fallback",
+  "weather_live_locations": 0,
+  "weather_updated_at": "2026-12-20T23:43:40.119146+01:00",
   "share_pages_generated": 250,
   "supabase_upserted": 160,
   "feeds_processed": 25

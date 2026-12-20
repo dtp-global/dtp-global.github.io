@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T20:29:06.799647+01:00",
+  "updated_at": "2026-12-20T23:43:40.119146+01:00",
   "provider": "open-meteo",
-  "status": "live",
-  "live_locations": 4,
+  "status": "cached_fallback",
+  "live_locations": 0,
   "locations": [
     {
       "city": "Lagos",
