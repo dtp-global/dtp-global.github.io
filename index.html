@@ -597,7 +597,7 @@
           </svg>
           <span class="brand-name">DTP Global</span>
         </div>
-        <span class="live-pill"><span class="live-dot"></span>US First</span>
+        <span class="live-pill"><span class="live-dot"></span>🇺🇸 US First</span>
       </div>
 
       <nav class="nav-strip-scroll" aria-label="Primary actions">
@@ -609,18 +609,18 @@
         <button type="button" class="nav-chip nav-chip-share" id="topBarShareBtn">📤 Share Site</button>
       </nav>
 
-      <div class="markets-strip" id="marketsStrip" aria-label="US Markets Index">
+      <div class="markets-strip" id="marketsStrip" aria-label="🇺🇸 US Markets Index">
         <span class="markets-indicator" id="marketsIndicator">
           <span class="markets-dot" id="marketsDot"></span>
           <span id="marketsStatusText">SYNCING</span>
         </span>
-        <span class="markets-meta" id="marketsMeta">Markets · Delayed</span>
+        <span class="markets-meta" id="marketsMeta">🇺🇸 Markets · Delayed</span>
         <div id="marketsPills" style="display:flex;align-items:center;gap:6px;"></div>
       </div>
 
       <div id="dtpSubscribeCard" style="margin:5px 0;padding:6px 8px;border-radius:9px;background:#0f172a;border:1px solid rgba(59,130,246,0.35);">
         <form id="dtpSubscribeForm" style="display:flex;align-items:center;gap:5px;">
-          <input id="dtpSubEmail" type="email" required placeholder="📩 US daily brief email..." style="flex:1;min-width:0;padding:5px 8px;border-radius:7px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;" />
+          <input id="dtpSubEmail" type="email" required placeholder="📩 🇺🇸 US daily brief email..." style="flex:1;min-width:0;padding:5px 8px;border-radius:7px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;" />
           <select id="dtpSubRegion" aria-label="Subscriber Region" style="padding:5px 4px;border-radius:7px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;">
             <option value="US" selected>🇺🇸</option>
             <option value="UK">🇬🇧</option>
@@ -664,9 +664,19 @@
             formData.append("REGION", region);
             await fetch(BREVO_FORM_URL, { method: "POST", mode: "no-cors", body: formData });
             msgEl.style.display = "block"; msgEl.style.color = "#4ade80";
-            msgEl.textContent = "✅ Subscribed! You'll receive the next DTP Global US Briefing.";
+            msgEl.textContent = "✅ Subscribed! You'll receive the next DTP Global 🇺🇸 US Briefing.";
             emailEl.value = "";
-            if (typeof window.gtag === "function") window.gtag("event", "newsletter_subscribe", { region, provider: "brevo" });
+            if (typeof window.trackEvent === "function") {
+              window.trackEvent("newsletter_subscribe", { region, provider: "brevo" });
+            } else if (typeof window.gtag === "function") {
+              const isDebug = new URLSearchParams(window.location.search).get("ga_debug") === "1";
+              window.gtag("event", "newsletter_subscribe", {
+                transport_type: "beacon",
+                ...(isDebug ? { debug_mode: true } : {}),
+                region,
+                provider: "brevo"
+              });
+            }
           } catch {
             msgEl.style.display = "block"; msgEl.style.color = "#f87171";
             msgEl.textContent = "⚠️ Could not subscribe right now.";
@@ -702,7 +712,7 @@
 
     <section class="us-pulse-bar" id="usPulseBar" aria-label="Search and topic filters">
       <div class="us-pulse-top">
-        <input type="search" id="usSearchInput" class="us-search-input" placeholder="Search US stories, AI, markets, traffic..." aria-label="Search stories" />
+        <input type="search" id="usSearchInput" class="us-search-input" placeholder="Search 🇺🇸 US stories, AI, markets, traffic..." aria-label="Search stories" />
         <button type="button" id="usSavedToggleBtn" class="us-saved-pill">Saved (0)</button>
       </div>
       <div class="us-topic-chips" id="usTopicChips">
@@ -710,7 +720,7 @@
         <button type="button" class="us-topic-chip" data-topic="tech_ai">AI &amp; Tech</button>
         <button type="button" class="us-topic-chip" data-topic="markets">Markets</button>
         <button type="button" class="us-topic-chip" data-topic="traffic">🚦 Traffic</button>
-        <button type="button" class="us-topic-chip" data-topic="politics">US Politics</button>
+        <button type="button" class="us-topic-chip" data-topic="politics">🇺🇸 US Politics</button>
         <button type="button" class="us-topic-chip" data-topic="world">World</button>
         <button type="button" class="us-topic-chip" data-topic="football">Football</button>
       </div>
@@ -722,17 +732,17 @@
         <span class="us-money-note">New app users: redeem code <strong>alf241562</strong> within 1 hr</span>
       </div>
       <div class="us-money-actions">
-        <a class="btn btn-primary" href="https://temu.to/k/earc11ebo1j" target="_blank" rel="noopener noreferrer" onclick="trackEvent('temu_deal_click', { placement: 'top_us_card' })">Shop Temu Deal ↗</a>
+        <a class="btn btn-primary" href="https://temu.to/k/earc11ebo1j" target="_blank" rel="noopener noreferrer" onclick="trackEvent('temu_deal_click', { placement: 'top_us_card', region: 'US' })">Shop Temu Deal ↗</a>
         <button type="button" class="btn btn-ghost" id="copyTemuCodeBtn">Copy Code: alf241562</button>
-        <a class="btn btn-ghost" id="gumroadCtaLink" href="https://chukwuma448.gumroad.com" target="_blank" rel="noopener noreferrer" onclick="trackEvent('gumroad_click', { placement: 'top_us_card' })">E-Books (USD) ↗</a>
-        <a class="btn nav-chip-donate" id="donateCardLink" href="https://selar.com/showlove/dtpglobal" target="_blank" rel="noopener noreferrer" onclick="trackEvent('donate_click', { placement: 'top_us_card' })">❤️ Donate ↗</a>
+        <a class="btn btn-ghost" id="gumroadCtaLink" href="https://chukwuma448.gumroad.com" target="_blank" rel="noopener noreferrer" onclick="trackEvent('gumroad_click', { placement: 'top_us_card', region: 'US' })">E-Books (USD) ↗</a>
+        <a class="btn nav-chip-donate" id="donateCardLink" href="https://selar.com/showlove/dtpglobal" target="_blank" rel="noopener noreferrer" onclick="trackEvent('donate_click', { placement: 'top_us_card', region: 'US' })">❤️ Donate ↗</a>
       </div>
     </section>
 
     <div id="toast" class="toast"></div>
 
     <main id="timeline">
-      <div class="status-box">Loading live US breaking news &amp; trending feed...</div>
+      <div class="status-box">Loading live 🇺🇸 US breaking news &amp; trending feed...</div>
     </main>
   </div>
 
@@ -744,7 +754,7 @@
       <button type="button" class="reply-link" id="dtpAiCloseBtn">✕</button>
     </div>
     <div class="dtp-ai-messages" id="dtpAiMessages">
-      <div class="dtp-ai-msg bot">Ask me to summarize visible headlines or switch filters (e.g., "Show US breaking", "Read my screen").</div>
+      <div class="dtp-ai-msg bot">Ask me to summarize visible headlines or switch filters (e.g., "Show 🇺🇸 US breaking", "Read my screen").</div>
     </div>
     <form class="dtp-ai-form" id="dtpAiForm">
       <input type="text" id="dtpAiInput" placeholder="Ask about screen news..." required />
@@ -820,7 +830,16 @@
     }
 
     function trackEvent(eventName, params = {}) {
-      try { if (typeof window.gtag === "function") window.gtag("event", eventName, params); } catch {}
+      try {
+        if (typeof window.gtag === "function") {
+          const isDebug = new URLSearchParams(window.location.search).get("ga_debug") === "1";
+          window.gtag("event", eventName, {
+            transport_type: "beacon",
+            ...(isDebug ? { debug_mode: true } : {}),
+            ...params
+          });
+        }
+      } catch {}
     }
 
     function loadIdSet(storageKey) {
@@ -920,7 +939,7 @@
     const copyTemuCodeBtn = document.getElementById("copyTemuCodeBtn");
     if (copyTemuCodeBtn) {
       copyTemuCodeBtn.addEventListener("click", () => {
-        trackEvent("temu_code_copy", { code: CONFIG.TEMU_CODE });
+        trackEvent("temu_code_copy", { code: CONFIG.TEMU_CODE, region: activeRegion });
         copyTextWithFallback(CONFIG.TEMU_CODE, `Copied Temu code: ${CONFIG.TEMU_CODE}`);
       });
     }
@@ -983,7 +1002,7 @@
         if (!items.length) { setMarketsIndicator("offline", "NO DATA"); return; }
         const isCached = data.status === "cached_fallback";
         setMarketsIndicator(isCached ? "cached" : "live", isCached ? "CACHED" : "LIVE");
-        if (metaEl) metaEl.textContent = `Markets · ${isCached ? "Cached" : "Delayed"}`;
+        if (metaEl) metaEl.textContent = `🇺🇸 Markets · ${isCached ? "Cached" : "Delayed"}`;
         pillsEl.innerHTML = items.map((item) => {
           const sym = String(item.symbol || "").trim();
           const price = Number(item.price);
@@ -1319,8 +1338,8 @@
         if (idx > 0) { const [matched] = filtered.splice(idx, 1); filtered.unshift(matched); }
       }
       if (!filtered.length) {
-        const emptyMsg = savedOnly ? "No saved stories match this filter yet." : (activeRegion === "US" ? "No US stories match this filter right now." : "No stories match this filter right now.");
-        timeline.innerHTML = `<div class="status-box"><div>${escapeHtml(emptyMsg)}</div><div class="status-actions"><button type="button" class="btn btn-primary" onclick="resetFiltersToAllUs()">Show All US Stories</button><button type="button" class="action-btn" style="flex:0 0 auto;padding:6px 12px;" onclick="resetFiltersToAllRegions()">Show All Regions</button></div></div>`;
+        const emptyMsg = savedOnly ? "No saved stories match this filter yet." : (activeRegion === "US" ? "No 🇺🇸 US stories match this filter right now." : "No stories match this filter right now.");
+        timeline.innerHTML = `<div class="status-box"><div>${escapeHtml(emptyMsg)}</div><div class="status-actions"><button type="button" class="btn btn-primary" onclick="resetFiltersToAllUs()">Show All 🇺🇸 US Stories</button><button type="button" class="action-btn" style="flex:0 0 auto;padding:6px 12px;" onclick="resetFiltersToAllRegions()">Show All Regions</button></div></div>`;
         return;
       }
       timeline.innerHTML = filtered.map((post) => renderPostCard(post)).join("");
@@ -1441,7 +1460,7 @@
         e.preventDefault();
         const userText = input.value.trim(); if (!userText) return;
         input.value = ""; appendMessage("user", userText);
-        const reply = executeLocalTask(userText) || `Try "Show US breaking", "Switch to all", or "Read my screen".`;
+        const reply = executeLocalTask(userText) || `Try "Show 🇺🇸 US breaking", "Switch to all", or "Read my screen".`;
         appendMessage("bot", reply);
       });
     })();
