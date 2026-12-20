@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:11:55.458789+01:00",
+  "updated_at": "2026-12-20T09:38:09.295248+01:00",
   "provider": "twelvedata",
   "status": "delayed_live",
   "note": "Delayed market snapshot for editorial context only.",
@@ -42,8 +42,8 @@
     {
       "symbol": "EUR/USD",
       "label": "EUR/USD",
-      "price": 1.067,
-      "percent_change": 0.02,
+      "price": 1.0672,
+      "percent_change": 0.03,
       "source": "twelvedata"
     }
   ]
