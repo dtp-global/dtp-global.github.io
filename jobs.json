@@ -1,7 +1,205 @@
 {
-  "updated_at": "2026-12-20T05:10:28Z",
+  "updated_at": "2026-12-20T12:27:22Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "3dc08ae1-3ce5-41ff-bd75-17ffcb688876",
+      "dedupe_key": "aa6939782fc9e72b425d4230",
+      "title": "Azure Cloud Engineer I",
+      "summary": "Rackspace — Job Summary: We are seeking a resource with 2-3 yearsâ experience, skilled L1 Engineer with good experience in Windows & Linux Server Operations and Microsoft Azure . The candidate will support day-to-day…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/azure-cloud-engineer-i-aa693978.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "4852e8d6-c2c8-4979-8ce3-58fa96007594",
+      "dedupe_key": "4caeffd5588f9fdceda7bdda",
+      "title": "People & Organisation Development (POD) Lead",
+      "summary": "Unisys — What success looks like in this role: Unisys is a global technology solutions company that powers breakthroughs for the worldâs leading organizations. We specialize in delivering secure, cutting-edge digital…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/people-organisation-development-pod-lead-4caeffd5.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-people-organisation-development-pod-lead-unisys-1139283",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "2596f348-4b96-4f94-828f-615a435cbd5c",
+      "dedupe_key": "98c99c03b137b5fa8a268564",
+      "title": "Principal Security Engineer â Threat Detection & Response",
+      "summary": "CDW — Job Summary The Principal Security Engineer â Threat Detection & Response is a senior, hands-on technical leadership role within CDWâs Threat Detection & Response (TDR) team. The role has two primary areas…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-security-engineer-threat-detection-response-98c99c03.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "d60caeb9-167c-4e9b-8a9c-fe4bd6f34e62",
+      "dedupe_key": "52d3b40c55386d4d237d074e",
+      "title": "Onboarding Engineer - MEXICO",
+      "summary": "CDW — At CDW, we make it happen, together. Trust, connection, and commitment are at the heart of how we work together to deliver for our customers. Itâs why weâre coworkers, not just employees. Coworkers who…",
+      "source_name": "RemoteOK",
+      "location_or_type": "North America",
+      "hub_url": "https://dtp-global.github.io/jobs/onboarding-engineer-mexico-52d3b40c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "9720b917-e999-4e4c-92f2-d7e5b6817ab2",
+      "dedupe_key": "3d64bb476ef73bde13aba156",
+      "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/software-engineer-iii-ai-sdlc-engineer-remote-3d64bb47.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "9856cd6b-315d-4fd7-a0a4-43ccf70d06e8",
+      "dedupe_key": "1662de088ba558541cc3801d",
+      "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-product-operations-manager-falcon-complete-remote-1662de08.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "94fb88d2-d8b6-4da4-b9e3-776739d04e40",
+      "dedupe_key": "9758f2f372888dc32889066d",
+      "title": "People Operations Lead",
+      "summary": "HighLevel — About HighLevel HighLevel is the AI-powered business operating system that has served about 1 million businesses worldwide. We started in 2018 with one conviction: help small businesses get more customers…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/people-operations-lead-9758f2f3.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-people-operations-lead-highlevel-1139271",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "7ee8dfd2-3556-4f53-80a0-994a47a2f0c4",
+      "dedupe_key": "f7384dbfbb3c92b625231051",
+      "title": "AI Solutions Specialist Editor",
+      "summary": "Thomson Reuters — AI Solutions Specialist Editor Job Description We are seeking a passionate tax professional who thrives at the intersection of tax advisory expertise and applied AI. The ideal candidate is a lifelong…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/ai-solutions-specialist-editor-f7384dbf.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "8e8da3fe-5650-420b-b6a0-041d5a596722",
+      "dedupe_key": "9eaf1989fee26d16e7b08ac1",
+      "title": "Senior Recruiter",
+      "summary": "Directive — Directive Consulting is the leading B2B marketing agency for brands that are serious about the metrics that matter most. With over a decade of expertise and 420+ B2B brands under our belt, we've earned our…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Toronto",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-recruiter-9eaf1989.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-directive-1139270",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "33170d92-9306-4527-93df-1048ab524209",
+      "dedupe_key": "7f44cfce73c37b72693c82d2",
+      "title": "Product Manager",
+      "summary": "Super Dispatch — Super Dispatch is looking for a Product Manager to lead our Payments products, which move money between shippers, brokers, and carriers across the Super Dispatch ecosystem. The portfolio includes…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/product-manager-7f44cfce.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-super-dispatch-1139266",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "948c2a57-1244-40af-8c54-d1a3214a358e",
+      "dedupe_key": "ba5ee1f7d21ec1ee6ff88fee",
+      "title": "Senior Manager, Technical Accounting",
+      "summary": "NielsenIQ — Company Description Location: US-Remote, must be based in US at time of application R26_0030153 #LI-Remote Job Description NielsenIQ is a global measurement and data analytics company that provides the most…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-manager-technical-accounting-ba5ee1f7.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-manager-technical-accounting-nielseniq-1139263",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "ab841ebf-80b9-42a5-af87-695d735c02fe",
+      "dedupe_key": "e66c8961bc7429bfe9f0d1d8",
+      "title": "Principal Software Security Architect",
+      "summary": "BeyondTrust — Headquarters: Remote Canada | Remote United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cyber security SaaS…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-software-security-architect-e66c8961.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/beyondtrust-principal-software-security-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "99a3557a-9682-47f1-bcf1-d65f20d35ec7",
+      "dedupe_key": "a5d1c1338f08dfec2ec393cb",
+      "title": "Senior Manager, Network Medical Economics",
+      "summary": "Oscar Health — Headquarters: Remote URL: Hi, we're Oscar. We're hiring a Senior Manager, Network Medical Economics to join our Actuarial team. Oscar is the first health insurance company built around a full stack…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-manager-network-medical-economics-a5d1c133.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/oscar-health-senior-manager-network-medical-economics?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "c456521b-7cc8-4495-b796-84abfe3d4f03",
+      "dedupe_key": "a703e904ce5da0a22a5dfc23",
+      "title": "Senior Commercial Account Manager",
+      "summary": "Salesloft — Headquarters: United States, Remote Job Title: Senior Commercial Account Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-commercial-account-manager-a703e904.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/salesloft-senior-commercial-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "92c6f1a5-2897-40ab-9a7e-0f946bd6b273",
+      "dedupe_key": "d0c7bb34082c7e53b6c785c8",
+      "title": "Senior Product Builder - Talent Pool",
+      "summary": "Wrike — Headquarters: European Union - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-product-builder-talent-pool-d0c7bb34.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/wrike-senior-product-builder-talent-pool?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "7efd28fd-fca7-4c81-b931-4d095b3e52b8",
+      "dedupe_key": "3ad9cd4ec26d4676fc5a1b04",
+      "title": "Growth Engineer",
+      "summary": "Ritual — Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/growth-engineer-3ad9cd4e.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/ritual-growth-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "b9fe19ca-8fe7-4f74-bf66-f938d95b2a90",
+      "dedupe_key": "2e737baf93504872dcba8ce8",
+      "title": "Frontend Engineer",
+      "summary": "Ritual — Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/frontend-engineer-2e737baf.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "2e94fabc-9002-45ff-aff1-32bf5411ec9f",
+      "dedupe_key": "460189cb21e92b8458885c2d",
+      "title": "Software Engineer II - Full Stack (Remote Eligible)",
+      "summary": "Smartsheet — Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/software-engineer-ii-full-stack-remote-eligible-460189cb.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-20"
+    },
     {
       "id": "80ccbadd-b013-4442-b411-3f25c50dace9",
       "dedupe_key": "63fe82435545c142653ed200",
@@ -22,28 +220,6 @@
       "location_or_type": "UK Only",
       "hub_url": "https://dtp-global.github.io/jobs/strategic-account-executive-united-kingdom-e4146feb.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-united-kingdom-clickhouse-1139257",
-      "date_posted": "2026-12-20"
-    },
-    {
-      "id": "4a3aa0d9-0a23-47a3-b5ef-c676ded04a52",
-      "dedupe_key": "19d232e793f8b3e813e9f38d",
-      "title": "Enterprise Account Executive - Netherlands",
-      "summary": "ClickHouse — ClickHouse is on a mission to grow a vibrant global user community and accelerate our journey as a cloud first company . Weâre looking for a seasoned Account Executive to help expand our customer base and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/enterprise-account-executive-netherlands-19d232e7.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-netherlands-clickhouse-1139256",
-      "date_posted": "2026-12-20"
-    },
-    {
-      "id": "bacbee74-31a1-4e4a-9fe3-e41bffc5aaae",
-      "dedupe_key": "515c2f318e618be082cfb42a",
-      "title": "Senior Business Engineer - Ads",
-      "summary": "Reddit — Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-business-engineer-ads-515c2f31.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255",
       "date_posted": "2026-12-20"
     },
     {
@@ -124,147 +300,26 @@
       "date_posted": "2026-12-20"
     },
     {
-      "id": "0eeb5e3f-bc33-4d91-9f69-ee9d261818e1",
-      "dedupe_key": "78a55cf30379390f2bbd5696",
-      "title": "Strategist, Customer Advocacy Programs",
-      "summary": "Zoom — What You Can Expect As Strategist, Customer Advocacy Programs, you will lead Zoom's end-to-end customer reviews strategy across Gartner Peer Insights, TrustRadius, and G2, building a sustainable, always-on…",
+      "id": "4a3aa0d9-0a23-47a3-b5ef-c676ded04a52",
+      "dedupe_key": "19d232e793f8b3e813e9f38d",
+      "title": "Enterprise Account Executive - Netherlands",
+      "summary": "ClickHouse — ClickHouse is on a mission to grow a vibrant global user community and accelerate our journey as a cloud first company . Weâre looking for a seasoned Account Executive to help expand our customer base and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/enterprise-account-executive-netherlands-19d232e7.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-netherlands-clickhouse-1139256",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "bacbee74-31a1-4e4a-9fe3-e41bffc5aaae",
+      "dedupe_key": "515c2f318e618be082cfb42a",
+      "title": "Senior Business Engineer - Ads",
+      "summary": "Reddit — Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and…",
       "source_name": "RemoteOK",
       "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/strategist-customer-advocacy-programs-78a55cf3.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-strategist-customer-advocacy-programs-zoom-1139235",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "12c2e40c-afd2-4984-8c38-66b6ea65f1e7",
-      "dedupe_key": "ccd9e553e0e5bf8de5066ac2",
-      "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
-      "summary": "BrowserStack — Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/sde-customer-engineering-automation-testing-selenium-pre-sales-po-ccd9e553.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "bdc8fc19-ab91-4c4e-83d7-40b6dd09cfa4",
-      "dedupe_key": "3e60d265fca7ccc2aff68026",
-      "title": "Developer Relations Manager - WDK",
-      "summary": "Tether Operations Limited — Join Tether and Shape the Future of Digital Finance At Tether, weâre not just building products, weâre pioneering a global financial revolution. Our cutting-edge solutions empower…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/developer-relations-manager-wdk-3e60d265.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "60f2b11e-ff7c-41dd-8cce-fe616d61dd36",
-      "dedupe_key": "d8d915ab5cefbcc9054ba38d",
-      "title": "Enterprise Account Executive",
-      "summary": "Zoom — Job Profile Purpose This job drives revenue growth through consultative selling and strategic engagement with sophisticated upmarket technology customers. It develops comprehensive account strategies while…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/enterprise-account-executive-d8d915ab.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "47ea26ce-fbe8-47b2-a1ee-0e6080a1aac6",
-      "dedupe_key": "0ff4ff20ed13587a498cfb85",
-      "title": "Sr. Corporate Account Executive (Remote, NZD)",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Oceania",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-corporate-account-executive-remote-nzd-0ff4ff20.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-corporate-account-executive-remote-nzd-crowdstrike-1139238",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "6d6fc190-7f0b-4762-a303-cc91643c454d",
-      "dedupe_key": "1f6396f81142263adb5f04de",
-      "title": "Full Stack Engineer III - Infrastructure team (Remote)",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/full-stack-engineer-iii-infrastructure-team-remote-1f6396f8.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "d8ef985c-492f-4ecb-9e72-0f64c06866c2",
-      "dedupe_key": "2fa59ec50b3dcda4f1e50c12",
-      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
-      "summary": "Motorola Solutions — Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Latin America",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-full-stack-software-engineer-c-net-and-angular-2fa59ec5.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "7313a5e1-f950-48b1-8822-2ea128d872c4",
-      "dedupe_key": "6a82175aff6cfa1daa8e94aa",
-      "title": "Member of Technical Staff (Storage)",
-      "summary": "Cockroach Labs — Headquarters: New York, NY; Remote, United States; San Mateo, CA; Toronto, Canada Category-defining tech. Career-defining work. For more than a decade, Cockroach Labs has built database technology…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/member-of-technical-staff-storage-6a82175a.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/cockroach-labs-member-of-technical-staff-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "5c48192d-cac9-4bcc-868f-71c55489c93f",
-      "dedupe_key": "16df343967c99011ea3610ca",
-      "title": "Senior Data Scientist, People Analytics & Research",
-      "summary": "Airbnb — Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-data-scientist-people-analytics-research-16df3439.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-senior-data-scientist-people-analytics-research?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "9e65c170-b0e4-4389-a087-26ee609da437",
-      "dedupe_key": "2080b0a6cf31f5f7354c38b4",
-      "title": "Principal, Key Accounts",
-      "summary": "Elation Health — Headquarters: US- Remote At Elation, our team is committed to enhancing physician and patient quality of life. We are a SaaS cloud-based clinical platform on a mission to enable every patient to receive…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-key-accounts-2080b0a6.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/elation-health-principal-key-accounts?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "7e93a079-c820-4ba6-85f9-dce2e70edb34",
-      "dedupe_key": "ee0c38c230f8abf96e8692b8",
-      "title": "Staff Software Engineer, AI Engineering",
-      "summary": "Tebra — Headquarters: United States - Remote Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-ai-engineering-ee0c38c2.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "ea2ddcb7-4107-44ef-ab03-f2b2342da50f",
-      "dedupe_key": "bc99e94bd5fc29485e88459d",
-      "title": "Country Manager",
-      "summary": "Bybit — Headquarters: Europe - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 80 million users across more than 200…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/country-manager-bc99e94b.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/bybit-country-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "a2960e55-2995-4722-ba96-44e4894988d5",
-      "dedupe_key": "95dbaefece0fa592fb9e0673",
-      "title": "Affirm Bank Strategic Finance Lead",
-      "summary": "Affirm — Headquarters: Remote US At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/affirm-bank-strategic-finance-lead-95dbaefe.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/affirm-affirm-bank-strategic-finance-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-19"
+      "hub_url": "https://dtp-global.github.io/jobs/senior-business-engineer-ads-515c2f31.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255",
+      "date_posted": "2026-12-20"
     },
     {
       "id": "83e997ad-b2a9-4255-91da-4d9a5afdaa8e",
@@ -275,61 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/ecosystem-engineer-5f41de96.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/ritual-ecosystem-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "b5ad1cbd-4730-4ba9-b1c3-70b40816c70b",
-      "dedupe_key": "940fb4ae36bcf726361bcc96",
-      "title": "Compliance Program Manager",
-      "summary": "PlanetScale — Headquarters: Remote - US Please note that all communications regarding this position will be sent exclusively from an email address ending in @planetscale.com Any correspondence relating to this role will…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/compliance-program-manager-940fb4ae.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/planetscale-compliance-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "995df1ca-6073-4406-bb62-81f78f02f116",
-      "dedupe_key": "329522c3dfa7e9deb770cc8c",
-      "title": "WordPress Developer",
-      "summary": "SiteCare — Headquarters: United States URL: ROLE OVERVIEW We’re looking for an experienced WordPress Developer to support ongoing development, optimization, and troubleshooting across a portfolio of complex WordPress…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/wordpress-developer-329522c3.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/sitecare-wordpress-developer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "e10d5eb9-8eff-49e6-881b-58a93b3986e5",
-      "dedupe_key": "9235d28b761d3543d0cd13f6",
-      "title": "Global Deal Enablement Architect",
-      "summary": "Siemens — Headquarters: United Kingdom URL: Siemens Digital Industries Software is a leading provider of solutions for the design, simulation, and manufacture of products across many different industries. Formula 1…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/global-deal-enablement-architect-9235d28b.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/siemens-global-deal-enablement-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "ff78abe5-5af9-4a37-9ab6-334d87b1175e",
-      "dedupe_key": "b8176315f8c1ed4ee1e43dae",
-      "title": "Engineering Manager (Player-Coach)",
-      "summary": "Freestar — Headquarters: URL: Engineering Manager (Player-Coach) We're hiring an engineering manager to lead a team of 5 and still ship code. You'll set technical direction, take on hard tickets and projects yourself…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-player-coach-b8176315.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/freestar-engineering-manager-player-coach?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-19"
-    },
-    {
-      "id": "a8c26af6-ece6-48c2-ba18-020229e89a58",
-      "dedupe_key": "3ccb5c80ea59aec7daed71d8",
-      "title": "Project Manager - Business Strategy (CONTRACT)",
-      "summary": "Intermedia — Project Manager - ALSO Intermedia Remote, United States Full Time Contractor - 40 hours per week 6 months starting contract upto 12 months About Intermedia Are you looking for a company where YOUR VOICE is…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/project-manager-business-strategy-contract-3ccb5c80.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208",
       "date_posted": "2026-12-19"
     }
   ]
