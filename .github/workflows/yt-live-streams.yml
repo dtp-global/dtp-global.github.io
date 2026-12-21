@@ -61,6 +61,10 @@ def _utc_now_iso() -> str:
     return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 
 
+def _payload_without_updated_at(obj: dict) -> dict:
+    return {k: v for k, v in (obj or {}).items() if k != "updated_at"}
+
+
 def get_latest_us_breaking(channel_name: str, channel_id: str):
     url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
     xml_text = fetch_text(url)
@@ -71,7 +75,6 @@ def get_latest_us_breaking(channel_name: str, channel_id: str):
     }
     entries = root.findall("atom:entry", ns)
     fallback_entry = None
-    now_iso = _utc_now_iso()
 
     for entry in entries:
         vid_el = entry.find("yt:videoId", ns)
@@ -92,7 +95,6 @@ def get_latest_us_breaking(channel_name: str, channel_id: str):
             "title": title,
             "source": channel_name,
             "published_at": (pub_el.text or "").strip() if pub_el is not None else "",
-            "updated_at": now_iso,
         }
         if fallback_entry is None:
             fallback_entry = item
@@ -126,7 +128,6 @@ def main():
                 "title": str(cached.get("title") or "US Breaking News Updates"),
                 "source": str(cached.get("source") or "US Breaking TV"),
                 "published_at": str(cached.get("published_at") or ""),
-                "updated_at": now_iso,
             }
         else:
             fallback_vid = (
@@ -139,15 +140,20 @@ def main():
                 "title": "US Breaking News Updates",
                 "source": "US Breaking TV",
                 "published_at": "",
-                "updated_at": now_iso,
             }
 
-    payload = json.dumps(picked, indent=2) + "\n"
-    if cached != picked:
-        OUT_PATH.write_text(payload, encoding="utf-8")
-        print(f"[INFO] Wrote {OUT_PATH}: {picked['source']} -> {picked['video_id']}", flush=True)
+    if _payload_without_updated_at(cached) != picked:
+        final_payload = {**picked, "updated_at": now_iso}
+        OUT_PATH.write_text(json.dumps(final_payload, indent=2) + "\n", encoding="utf-8")
+        print(
+            f"[INFO] Wrote {OUT_PATH}: {final_payload['source']} -> {final_payload['video_id']}",
+            flush=True,
+        )
     else:
-        print(f"[INFO] No change for {OUT_PATH}: {picked['source']} -> {picked['video_id']}", flush=True)
+        print(
+            f"[INFO] No change for {OUT_PATH}: {picked['source']} -> {picked['video_id']}",
+            flush=True,
+        )
 
 
 if __name__ == "__main__":
