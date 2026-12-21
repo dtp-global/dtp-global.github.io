@@ -29,7 +29,6 @@ BREAKING_KEYWORDS = (
 
 OUT_PATH = Path(os.getenv("LIVE_TV_OUT_PATH", "data/live_tv.json"))
 FALLBACK_VIDEO_ID = os.getenv("LIVE_TV_FALLBACK_ID", "D4WODdR5VsM")
-
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; DTPGlobalUSBreaking/1.0)"}
 
 
