@@ -427,6 +427,82 @@
       font-size: 0.72rem;
     }
 
+    /* Live TV Card + Rotating Ad Strip */
+    #live-tv-card {
+      max-width: 100%;
+      margin: 0 0 10px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #0b1120;
+      border: 1px solid #1e293b;
+    }
+
+    .tv-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 12px;
+      color: #f8fafc;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .tv-expand-btn {
+      background: #ef4444;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .tv-frame-wrap {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .tv-frame-wrap iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    #tv-ad-strip {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 12px;
+      background: #111827;
+      border-top: 1px solid #1e293b;
+      color: #e2e8f0;
+      font-size: 0.75rem;
+    }
+
+    #tv-ad-title { color: #fbbf24; font-weight: 800; }
+    #tv-ad-sub { color: #94a3b8; font-size: 0.7rem; }
+
+    #tv-ad-btn {
+      white-space: nowrap;
+      background: #fbbf24;
+      color: #0b1120;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 0.72rem;
+    }
+
     .us-takeaways-box {
       margin-top: 8px;
       padding: 8px 10px;
@@ -734,8 +810,38 @@
       <div class="us-money-actions">
         <a class="btn btn-primary" href="https://temu.to/k/earc11ebo1j" target="_blank" rel="noopener noreferrer" onclick="trackEvent('temu_deal_click', { placement: 'top_us_card', region: 'US' })">Shop Temu Deal ↗</a>
         <button type="button" class="btn btn-ghost" id="copyTemuCodeBtn">Copy Code: alf241562</button>
-        <a class="btn btn-ghost" id="gumroadCtaLink" href="https://chukwuma448.gumroad.com" target="_blank" rel="noopener noreferrer" onclick="trackEvent('gumroad_click', { placement: 'top_us_card', region: 'US' })">E-Books (USD) ↗</a>
+        <a class="btn btn-ghost" id="gumroadCtaLink" href="https://chukwuma448.gumroad.com/l/xpxdtu" target="_blank" rel="noopener noreferrer" onclick="trackEvent('gumroad_click', { placement: 'top_us_card', region: 'US' })">E-Books (USD) ↗</a>
         <a class="btn nav-chip-donate" id="donateCardLink" href="https://selar.com/showlove/dtpglobal" target="_blank" rel="noopener noreferrer" onclick="trackEvent('donate_click', { placement: 'top_us_card', region: 'US' })">❤️ Donate ↗</a>
+      </div>
+    </section>
+
+    <!-- Live TV Card + Auto-Rotating Monetization Strip -->
+    <section id="live-tv-card" aria-label="US Breaking TV">
+      <div class="tv-head">
+        <span>📺 US BREAKING TV</span>
+        <button type="button" class="tv-expand-btn" id="tvExpandBtn">Expand</button>
+      </div>
+      <div class="tv-frame-wrap">
+        <iframe
+          id="live-tv-frame"
+          src="https://www.youtube.com/embed/D4WODdR5VsM?autoplay=1&mute=1&loop=1&playlist=D4WODdR5VsM&playsinline=1&rel=0&modestbranding=1"
+          title="US Breaking News Updates"
+          allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <div id="tv-ad-strip">
+        <div style="line-height:1.3;min-width:0;">
+          <div id="tv-ad-title">$0 US News Feed Blueprint</div>
+          <div id="tv-ad-sub">Automate &amp; monetize without AdSense</div>
+        </div>
+        <a
+          id="tv-ad-btn"
+          href="https://chukwuma448.gumroad.com/l/xpxdtu"
+          target="_blank"
+          rel="noopener noreferrer">
+          Get Guide ($19+)
+        </a>
       </div>
     </section>
 
@@ -770,7 +876,7 @@
       FALLBACK_NEWS_IMG: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=480&q=80",
       ULTIMATE_FALLBACK_IMG: "./logo.jpg",
       DONATION_URL: "https://selar.com/showlove/dtpglobal",
-      GUMROAD_URL: "https://chukwuma448.gumroad.com",
+      GUMROAD_URL: "https://chukwuma448.gumroad.com/l/xpxdtu",
       TEMU_CODE: "alf241562",
       SUPABASE_URL: "https://pzaavnfswisvosgdfbgl.supabase.co",
       SUPABASE_ANON_KEY: "sb_publishable_He61GsY9EO5I6Pf8D8pUZw_jgscYPNp",
@@ -841,6 +947,71 @@
         }
       } catch {}
     }
+
+    // Live TV Expand + Rotating Ad Strip
+    (function initLiveTvCard() {
+      const tvAds = [
+        {
+          title: "$0 US News Feed Blueprint",
+          sub: "Automate & monetize without AdSense",
+          btn: "Get Guide ($19+)",
+          url: "https://chukwuma448.gumroad.com/l/xpxdtu",
+          event: "gumroad_click",
+          slot: "tv_ad_blueprint"
+        },
+        {
+          title: "21-Day Zero-Follower X Sprint",
+          sub: "Turn daily replies into USD sales",
+          btn: "Get It ($9)",
+          url: "https://chukwuma448.gumroad.com",
+          event: "gumroad_click",
+          slot: "tv_ad_x_sprint"
+        },
+        {
+          title: "Holiday Deals & Coupons",
+          sub: "New users: code alf241562",
+          btn: "Shop Deals",
+          url: "https://temu.to/k/earc11ebo1j",
+          event: "temu_deal_click",
+          slot: "tv_ad_deals"
+        }
+      ];
+
+      let currentAd = 0;
+      const titleEl = document.getElementById("tv-ad-title");
+      const subEl = document.getElementById("tv-ad-sub");
+      const btnEl = document.getElementById("tv-ad-btn");
+      const expandBtn = document.getElementById("tvExpandBtn");
+      const frameEl = document.getElementById("live-tv-frame");
+
+      function renderTvAd() {
+        const ad = tvAds[currentAd];
+        if (titleEl) titleEl.textContent = ad.title;
+        if (subEl) subEl.textContent = ad.sub;
+        if (btnEl) {
+          btnEl.textContent = ad.btn;
+          btnEl.href = ad.url;
+        }
+      }
+
+      btnEl?.addEventListener("click", () => {
+        const ad = tvAds[currentAd];
+        trackEvent(ad.event, { placement: ad.slot, region: activeRegion });
+      });
+
+      expandBtn?.addEventListener("click", () => {
+        trackEvent("tv_expand_click", { region: activeRegion });
+        if (!frameEl) return;
+        if (frameEl.requestFullscreen) frameEl.requestFullscreen().catch(() => {});
+        else if (frameEl.webkitRequestFullscreen) frameEl.webkitRequestFullscreen();
+      });
+
+      renderTvAd();
+      setInterval(() => {
+        currentAd = (currentAd + 1) % tvAds.length;
+        renderTvAd();
+      }, 8000);
+    })();
 
     function loadIdSet(storageKey) {
       try {
