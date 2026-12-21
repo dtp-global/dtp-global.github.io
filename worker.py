@@ -79,7 +79,11 @@ SUPABASE_KEY = (
     or os.environ.get("SUPABASE_KEY", "").strip()
     or os.environ.get("SUPABASE_ANON_KEY", "").strip()
 )
-SUPABASE_TABLE = os.environ.get("SUPABASE_NEWS_TABLE", "").strip()
+SUPABASE_TABLE = (
+    os.environ.get("SUPABASE_NEWS_TABLE", "").strip()
+    or os.environ.get("SUPABASE_TABLE", "").strip()
+    or "articles"
+)
 BOOKMAKER_NAME = os.environ.get("BOOKMAKER_NAME", "DTP Global").strip() or "DTP Global"
 
 TWELVEDATA_API_KEY = os.environ.get("TWELVEDATA_API_KEY", "").strip()
@@ -358,6 +362,68 @@ def get_all_rss_articles():
     return all_articles
 
 
+def write_news_snapshot(articles: list, out_path: str = "data/news.json") -> None:
+    os.makedirs(os.path.dirname(out_path) or "data", exist_ok=True)
+    payload = {
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "count": len(articles),
+        "articles": articles[:200],
+    }
+    with open(out_path, "w", encoding="utf-8") as fh:
+        json.dump(payload, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
+    print(f"[INFO] Wrote {len(payload['articles'])} news items -> {out_path}", flush=True)
+
+
+def upsert_articles_to_supabase(articles: list) -> int:
+    if not SUPABASE_URL or not SUPABASE_KEY or not articles:
+        print("[WARN] Skipping Supabase upsert (missing URL/KEY or 0 articles).", flush=True)
+        return 0
+
+    endpoint = f"{SUPABASE_URL}/rest/v1/{SUPABASE_TABLE}?on_conflict=id"
+    headers = {
+        "apikey": SUPABASE_KEY,
+        "Authorization": f"Bearer {SUPABASE_KEY}",
+        "Content-Type": "application/json",
+        "Prefer": "resolution=merge-duplicates,return=minimal",
+    }
+
+    rows = [
+        {
+            "id": a["id"],
+            "status": a["status"],
+            "title": a["title"],
+            "summary": a["summary"],
+            "source_name": a["source_name"],
+            "source_url": a["source_url"],
+            "share_url": a["share_url"],
+            "media_url": a["media_url"],
+            "media_type": a["media_type"],
+            "feed_lane": a["feed_lane"],
+            "region": a["region"],
+            "is_pinned": a["is_pinned"],
+            "created_at": a["created_at"],
+        }
+        for a in articles[:250]
+    ]
+
+    upserted = 0
+    chunk_size = 50
+    for i in range(0, len(rows), chunk_size):
+        chunk = rows[i : i + chunk_size]
+        try:
+            resp = requests.post(endpoint, headers=headers, json=chunk, timeout=20)
+            if resp.status_code in (200, 201, 204):
+                upserted += len(chunk)
+            else:
+                print(f"[WARN] Supabase upsert chunk {i // chunk_size} status {resp.status_code}: {resp.text[:240]}", flush=True)
+        except Exception as exc:
+            print(f"[WARN] Supabase upsert chunk {i // chunk_size} failed: {exc}", flush=True)
+
+    print(f"[INFO] Supabase upsert completed: {upserted}/{len(rows)} rows", flush=True)
+    return upserted
+
+
 def _load_cached_json(path: str) -> dict:
     if not os.path.exists(path):
         return {}
@@ -477,3 +543,16 @@ def update_live_tv_snapshot() -> dict:
         flush=True,
     )
     return {**picked, "updated_at": str(cached.get("updated_at") or now_iso)}
+
+
+def main() -> None:
+    print("[INFO] Fetching RSS articles...", flush=True)
+    articles = get_all_rss_articles()
+    print(f"[INFO] Collected {len(articles)} unique articles.", flush=True)
+    write_news_snapshot(articles, "data/news.json")
+    upsert_articles_to_supabase(articles)
+    update_live_tv_snapshot()
+
+
+if __name__ == "__main__":
+    main()
