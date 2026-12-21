@@ -11,29 +11,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0b0f14" />
-  <meta name="description" content="DTP Global — Real-time US and global breaking news, markets, AI and tech updates, and trending stories." />
+  <meta name="description" content="DTP Global — Real-time US breaking news, markets, AI and tech updates, and trending stories." />
   <link rel="canonical" href="https://dtp-global.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DTP Global" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="DTP Global — US &amp; Global Breaking News" />
-  <meta property="og:description" content="Real-time US and global breaking news, markets, tech, and trending updates." />
+  <meta property="og:title" content="DTP Global — US Breaking News" />
+  <meta property="og:description" content="Real-time US breaking news, markets, tech, and trending updates." />
   <meta property="og:url" content="https://dtp-global.github.io/" />
   <meta property="og:image" content="https://dtp-global.github.io/logo.jpg" />
   <meta property="og:image:secure_url" content="https://dtp-global.github.io/logo.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:alt" content="DTP Global US &amp; Global Breaking News" />
+  <meta property="og:image:alt" content="DTP Global US Breaking News" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://dtp-global.github.io/" />
-  <meta name="twitter:title" content="DTP Global — US &amp; Global Breaking News" />
-  <meta name="twitter:description" content="Real-time US and global breaking news, markets, tech, and trending updates." />
+  <meta name="twitter:title" content="DTP Global — US Breaking News" />
+  <meta name="twitter:description" content="Real-time US breaking news, markets, tech, and trending updates." />
   <meta name="twitter:image" content="https://dtp-global.github.io/logo.jpg" />
-  <meta name="twitter:image:alt" content="DTP Global US &amp; Global Breaking News" />
+  <meta name="twitter:image:alt" content="DTP Global US Breaking News" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/jpeg" href="./logo.jpg" />
   <link rel="apple-touch-icon" href="./logo.jpg" />
   <link rel="alternate" type="application/rss+xml" title="DTP Global RSS" href="./feed.xml" />
-  <title>DTP Global — US &amp; Global Breaking News</title>
+  <title>DTP Global — US Breaking News</title>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -45,7 +45,7 @@
       "@type": "Organization",
       "name": "Divine Thanksgiving and Praising"
     },
-    "description": "Real-time US and global breaking news, markets, tech, and trending stories."
+    "description": "Real-time US breaking news, markets, tech, and trending stories."
   }
   </script>
   <style>
@@ -147,7 +147,7 @@
       flex-shrink: 0;
     }
 
-    /* Lean Nav Strip */
+    /* Lean Single-Row Nav Strip */
     .nav-strip-scroll {
       display: flex;
       align-items: center;
@@ -441,6 +441,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
       padding: 8px 12px;
       color: #f8fafc;
       font-size: 0.8rem;
@@ -448,6 +449,25 @@
       background: var(--surface);
       border-bottom: 1px solid var(--border-subtle);
     }
+
+    .tv-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tv-sound-btn {
+      background: #16a34a;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .tv-sound-btn.unmuted { background: #2563eb; }
 
     .tv-expand-btn {
       background: #ef4444;
@@ -676,16 +696,18 @@
         <span class="live-pill"><span class="live-dot"></span>🇺🇸 US First</span>
       </div>
 
+      <!-- Deduplicated single-row navigation -->
       <nav class="nav-strip-scroll" aria-label="Primary actions">
         <a class="nav-chip nav-chip-trends" href="./posts/latest-trends.html">📈 Trends</a>
         <a class="nav-chip nav-chip-traffic" href="./traffic.html" onclick="trackEvent('traffic_click', { location: 'header' })">🚦 Traffic</a>
-        <a class="nav-chip" href="./jobs.html">💼 Jobs &amp; Market</a>
-        <a class="nav-chip nav-chip-donate" href="https://selar.com/showlove/dtpglobal" target="_blank" rel="noopener noreferrer" onclick="trackEvent('donate_click', { location: 'header' })">❤️ Donate</a>
+        <a class="nav-chip" href="./jobs.html">💼 Jobs</a>
         <a class="nav-chip nav-chip-scores" href="./scores.html">⚽ Scores</a>
-        <button type="button" class="nav-chip nav-chip-share" id="topBarShareBtn">📤 Share Site</button>
+        <a class="nav-chip nav-chip-donate" href="https://selar.com/showlove/dtpglobal" target="_blank" rel="noopener noreferrer" onclick="trackEvent('donate_click', { location: 'header' })">❤️ Donate</a>
+        <button type="button" class="nav-chip nav-chip-share" id="topBarShareBtn">📤 Share</button>
       </nav>
 
-      <div class="markets-strip" id="marketsStrip" aria-label="🇺🇸 US Markets Index">
+      <!-- Markets ticker (owns Markets filtering) -->
+      <div class="markets-strip" id="marketsStrip" aria-label="US Markets Index">
         <span class="markets-indicator" id="marketsIndicator">
           <span class="markets-dot" id="marketsDot"></span>
           <span id="marketsStatusText">SYNCING</span>
@@ -696,7 +718,7 @@
 
       <div id="dtpSubscribeCard" style="margin:5px 0;padding:6px 8px;border-radius:9px;background:#0f172a;border:1px solid rgba(59,130,246,0.35);">
         <form id="dtpSubscribeForm" style="display:flex;align-items:center;gap:5px;">
-          <input id="dtpSubEmail" type="email" required placeholder="📩 🇺🇸 US daily brief email..." style="flex:1;min-width:0;padding:5px 8px;border-radius:7px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;" />
+          <input id="dtpSubEmail" type="email" required placeholder="📩 US daily brief email..." style="flex:1;min-width:0;padding:5px 8px;border-radius:7px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;" />
           <select id="dtpSubRegion" aria-label="Subscriber Region" style="padding:5px 4px;border-radius:7px;border:1px solid #334155;background:#0b1120;color:#fff;font-size:12px;">
             <option value="US" selected>🇺🇸</option>
             <option value="UK">🇬🇧</option>
@@ -740,7 +762,7 @@
             formData.append("REGION", region);
             await fetch(BREVO_FORM_URL, { method: "POST", mode: "no-cors", body: formData });
             msgEl.style.display = "block"; msgEl.style.color = "#4ade80";
-            msgEl.textContent = "✅ Subscribed! You'll receive the next DTP Global 🇺🇸 US Briefing.";
+            msgEl.textContent = "✅ Subscribed! You'll receive the next DTP Global US Briefing.";
             emailEl.value = "";
             if (typeof window.trackEvent === "function") {
               window.trackEvent("newsletter_subscribe", { region, provider: "brevo" });
@@ -788,20 +810,20 @@
 
     <section class="us-pulse-bar" id="usPulseBar" aria-label="Search and topic filters">
       <div class="us-pulse-top">
-        <input type="search" id="usSearchInput" class="us-search-input" placeholder="Search 🇺🇸 US stories, AI, markets, traffic..." aria-label="Search stories" />
+        <input type="search" id="usSearchInput" class="us-search-input" placeholder="Search US stories, AI, markets..." aria-label="Search stories" />
         <button type="button" id="usSavedToggleBtn" class="us-saved-pill">Saved (0)</button>
       </div>
+      <!-- Removed duplicate Traffic, Markets, and US chips -->
       <div class="us-topic-chips" id="usTopicChips">
         <button type="button" class="us-topic-chip active" data-topic="all">All Topics</button>
         <button type="button" class="us-topic-chip" data-topic="tech_ai">AI &amp; Tech</button>
-        <button type="button" class="us-topic-chip" data-topic="markets">Markets</button>
-        <button type="button" class="us-topic-chip" data-topic="traffic">🚦 Traffic</button>
-        <button type="button" class="us-topic-chip" data-topic="politics">🇺🇸 US Politics</button>
+        <button type="button" class="us-topic-chip" data-topic="politics">Politics</button>
         <button type="button" class="us-topic-chip" data-topic="world">World</button>
         <button type="button" class="us-topic-chip" data-topic="football">Football</button>
       </div>
     </section>
 
+    <!-- Removed duplicate Donate button; E-Books spans full width on row 2 -->
     <section class="us-money-card" id="usMonetizeCard" aria-label="Featured US deals and books">
       <div class="us-money-top">
         <span class="us-money-title">🇺🇸 US Deals &amp; Digital Reads</span>
@@ -810,21 +832,23 @@
       <div class="us-money-actions">
         <a class="btn btn-primary" href="https://temu.to/k/earc11ebo1j" target="_blank" rel="noopener noreferrer" onclick="trackEvent('temu_deal_click', { placement: 'top_us_card', region: 'US' })">Shop Temu Deal ↗</a>
         <button type="button" class="btn btn-ghost" id="copyTemuCodeBtn">Copy Code: alf241562</button>
-        <a class="btn btn-ghost" id="gumroadCtaLink" href="https://chukwuma448.gumroad.com/l/xpxdtu" target="_blank" rel="noopener noreferrer" onclick="trackEvent('gumroad_click', { placement: 'top_us_card', region: 'US' })">E-Books (USD) ↗</a>
-        <a class="btn nav-chip-donate" id="donateCardLink" href="https://selar.com/showlove/dtpglobal" target="_blank" rel="noopener noreferrer" onclick="trackEvent('donate_click', { placement: 'top_us_card', region: 'US' })">❤️ Donate ↗</a>
+        <a class="btn btn-ghost" id="gumroadCtaLink" style="grid-column: 1 / -1;" href="https://chukwuma448.gumroad.com/l/xpxdtu" target="_blank" rel="noopener noreferrer" onclick="trackEvent('gumroad_click', { placement: 'top_us_card', region: 'US' })">E-Books &amp; Guides (USD) ↗</a>
       </div>
     </section>
 
-    <!-- Live TV Card + Auto-Rotating Monetization Strip -->
+    <!-- Live TV Card + 1-Tap Sound + Rotating Ad Strip -->
     <section id="live-tv-card" aria-label="US Breaking TV">
       <div class="tv-head">
         <span>📺 US BREAKING TV</span>
-        <button type="button" class="tv-expand-btn" id="tvExpandBtn">Expand</button>
+        <div class="tv-controls">
+          <button type="button" class="tv-sound-btn" id="tvSoundBtn">Sound On</button>
+          <button type="button" class="tv-expand-btn" id="tvExpandBtn">Expand</button>
+        </div>
       </div>
       <div class="tv-frame-wrap">
         <iframe
           id="live-tv-frame"
-          src="https://www.youtube.com/embed/D4WODdR5VsM?autoplay=1&mute=1&loop=1&playlist=D4WODdR5VsM&playsinline=1&rel=0&modestbranding=1"
+          src="https://www.youtube.com/embed/D4WODdR5VsM?autoplay=1&mute=1&loop=1&playlist=D4WODdR5VsM&playsinline=1&enablejsapi=1&rel=0&modestbranding=1"
           title="US Breaking News Updates"
           allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
           allowfullscreen>
@@ -860,7 +884,7 @@
       <button type="button" class="reply-link" id="dtpAiCloseBtn">✕</button>
     </div>
     <div class="dtp-ai-messages" id="dtpAiMessages">
-      <div class="dtp-ai-msg bot">Ask me to summarize visible headlines or switch filters (e.g., "Show 🇺🇸 US breaking", "Read my screen").</div>
+      <div class="dtp-ai-msg bot">Ask me to summarize visible headlines or switch filters (e.g., "Show US breaking", "Read my screen").</div>
     </div>
     <form class="dtp-ai-form" id="dtpAiForm">
       <input type="text" id="dtpAiInput" placeholder="Ask about screen news..." required />
@@ -890,9 +914,6 @@
 
     const gumroadLinkEl = document.getElementById("gumroadCtaLink");
     if (gumroadLinkEl && CONFIG.GUMROAD_URL) gumroadLinkEl.href = CONFIG.GUMROAD_URL;
-
-    const donateCardLinkEl = document.getElementById("donateCardLink");
-    if (donateCardLinkEl && CONFIG.DONATION_URL) donateCardLinkEl.href = CONFIG.DONATION_URL;
 
     const TOPIC_KEYWORDS = {
       tech_ai: ["ai", "artificial intelligence", "tech", "technology", "apple", "google", "openai", "nvidia", "chip", "chips", "cyber", "software", "app", "meta", "microsoft", "robot", "robotics"],
@@ -948,7 +969,7 @@
       } catch {}
     }
 
-    // Live TV Expand + Rotating Ad Strip
+    // Live TV Expand + 1-Tap Sound + Rotating Ad Strip
     (function initLiveTvCard() {
       const tvAds = [
         {
@@ -978,11 +999,74 @@
       ];
 
       let currentAd = 0;
+      let tvPlayer = null;
+      let isSoundOn = false;
+
       const titleEl = document.getElementById("tv-ad-title");
       const subEl = document.getElementById("tv-ad-sub");
       const btnEl = document.getElementById("tv-ad-btn");
+      const soundBtn = document.getElementById("tvSoundBtn");
       const expandBtn = document.getElementById("tvExpandBtn");
       const frameEl = document.getElementById("live-tv-frame");
+
+      function syncSoundButton() {
+        if (!soundBtn) return;
+        soundBtn.textContent = isSoundOn ? "Muted" : "Sound On";
+        soundBtn.classList.toggle("unmuted", isSoundOn);
+      }
+
+      function sendPlayerCommand(func, args = []) {
+        try {
+          frameEl?.contentWindow?.postMessage(
+            JSON.stringify({ event: "command", func, args }),
+            "*"
+          );
+        } catch {}
+      }
+
+      function initYtApi() {
+        if (window.YT && typeof window.YT.Player === "function") {
+          tvPlayer = new window.YT.Player("live-tv-frame", {
+            events: {
+              onReady: (ev) => {
+                ev.target.mute();
+                ev.target.setVolume(100);
+              }
+            }
+          });
+        }
+      }
+
+      const prevReady = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = function () {
+        if (typeof prevReady === "function") prevReady();
+        initYtApi();
+      };
+
+      const ytScript = document.createElement("script");
+      ytScript.src = "https://www.youtube.com/iframe_api";
+      ytScript.async = true;
+      document.head.appendChild(ytScript);
+
+      soundBtn?.addEventListener("click", () => {
+        isSoundOn = !isSoundOn;
+        trackEvent("tv_sound_toggle", { enabled: isSoundOn, region: activeRegion });
+        if (isSoundOn) {
+          if (tvPlayer && typeof tvPlayer.unMute === "function") {
+            tvPlayer.unMute();
+            tvPlayer.setVolume(100);
+            tvPlayer.playVideo();
+          } else {
+            sendPlayerCommand("unMute");
+            sendPlayerCommand("setVolume", [100]);
+            sendPlayerCommand("playVideo");
+          }
+        } else {
+          if (tvPlayer && typeof tvPlayer.mute === "function") tvPlayer.mute();
+          else sendPlayerCommand("mute");
+        }
+        syncSoundButton();
+      });
 
       function renderTvAd() {
         const ad = tvAds[currentAd];
@@ -1006,6 +1090,7 @@
         else if (frameEl.webkitRequestFullscreen) frameEl.webkitRequestFullscreen();
       });
 
+      syncSoundButton();
       renderTvAd();
       setInterval(() => {
         currentAd = (currentAd + 1) % tvAds.length;
@@ -1223,7 +1308,7 @@
       const shareUrl = `${SITE_BASE_URL}/`;
       trackEvent("share_app_click", { region: activeRegion });
       if (navigator.share) {
-        try { await navigator.share({ title: "DTP Global — US & Global Breaking News", url: shareUrl }); return; }
+        try { await navigator.share({ title: "DTP Global — US Breaking News", url: shareUrl }); return; }
         catch (err) { if (err && err.name === "AbortError") return; }
       }
       await copyTextWithFallback(shareUrl, "Site link copied!");
@@ -1631,7 +1716,7 @@
         e.preventDefault();
         const userText = input.value.trim(); if (!userText) return;
         input.value = ""; appendMessage("user", userText);
-        const reply = executeLocalTask(userText) || `Try "Show 🇺🇸 US breaking", "Switch to all", or "Read my screen".`;
+        const reply = executeLocalTask(userText) || `Try "Show US breaking", "Switch to all", or "Read my screen".`;
         appendMessage("bot", reply);
       });
     })();
