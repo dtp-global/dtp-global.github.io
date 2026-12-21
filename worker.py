@@ -17,8 +17,8 @@ RSS_HEADERS = {
         "Chrome/124.0.0.0 Safari/537.36"
     ),
     "Accept": (
-        "text/html,application/xhtml+xml,application/xml;q=0.9,"
-        "application/rss+xml;q=0.8,*/*;q=0.7"
+        "application/rss+xml,application/atom+xml,application/xml;q=0.9,"
+        "text/xml;q=0.8,*/*;q=0.7"
     ),
     "Accept-Language": "en-US,en;q=0.9",
 }
@@ -108,10 +108,12 @@ WEATHER_LOCATIONS = [
 ]
 
 LIVE_TV_JSON_PATH = (
-    os.environ.get("LIVE_TV_JSON_PATH", "data/live_tv.json").strip()
+    os.environ.get("LIVE_TV_OUT_PATH", os.environ.get("LIVE_TV_JSON_PATH", "data/live_tv.json")).strip()
     or "data/live_tv.json"
 )
-LIVE_TV_FALLBACK_ID = os.environ.get("LIVE_TV_FALLBACK_ID", "D4WODdR5VsM").strip() or "D4WODdR5VsM"
+LIVE_TV_FALLBACK_ID = (
+    os.environ.get("LIVE_TV_FALLBACK_ID", "D4WODdR5VsM").strip() or "D4WODdR5VsM"
+)
 
 US_BREAKING_CHANNELS = [
     ("ABC News", "UCBi2mrWuNuyYy4gbM6fU18Q"),
@@ -367,6 +369,14 @@ def _load_cached_json(path: str) -> dict:
         return {}
 
 
+def _is_valid_video_id(value: str) -> bool:
+    return bool(re.fullmatch(r"[A-Za-z0-9_-]{11}", (value or "").strip()))
+
+
+def _payload_without_updated_at(obj: dict) -> dict:
+    return {k: v for k, v in (obj or {}).items() if k != "updated_at"}
+
+
 def _is_us_breaking_title(title: str) -> bool:
     t = (title or "").lower()
     return any(k in t for k in US_BREAKING_KEYWORDS)
@@ -391,15 +401,18 @@ def _get_latest_us_breaking_video(channel_name: str, channel_id: str):
         if vid_el is None or not vid_el.text:
             continue
         video_id = vid_el.text.strip()
-        if not re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id):
+        if not _is_valid_video_id(video_id):
             continue
-        title = clean_text((title_el.text or "US Breaking News").strip(), max_len=160) if title_el is not None else "US Breaking News"
+        title = (
+            clean_text((title_el.text or "US Breaking News").strip(), max_len=160)
+            if title_el is not None
+            else "US Breaking News"
+        )
         item = {
             "video_id": video_id,
             "title": title,
             "source": channel_name,
             "published_at": (pub_el.text or "").strip() if pub_el is not None else "",
-            "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         }
         if fallback_item is None:
             fallback_item = item
@@ -410,9 +423,10 @@ def _get_latest_us_breaking_video(channel_name: str, channel_id: str):
 
 
 def update_live_tv_snapshot() -> dict:
-    """Sync latest US breaking YouTube feed into data/live_tv.json with safe fallback."""
+    """Sync latest US breaking YouTube feed into data/live_tv.json with idempotent fallback."""
     os.makedirs(os.path.dirname(LIVE_TV_JSON_PATH) or "data", exist_ok=True)
     cached = _load_cached_json(LIVE_TV_JSON_PATH)
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     picked = None
 
     for name, cid in US_BREAKING_CHANNELS:
@@ -427,318 +441,39 @@ def update_live_tv_snapshot() -> dict:
 
     if not picked:
         cached_vid = str(cached.get("video_id") or "").strip()
-        if re.fullmatch(r"[A-Za-z0-9_-]{11}", cached_vid):
+        if _is_valid_video_id(cached_vid):
             picked = {
                 "video_id": cached_vid,
                 "title": str(cached.get("title") or "US Breaking News Updates"),
                 "source": str(cached.get("source") or "US Breaking TV"),
                 "published_at": str(cached.get("published_at") or ""),
-                "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             }
         else:
+            fallback_vid = (
+                LIVE_TV_FALLBACK_ID
+                if _is_valid_video_id(LIVE_TV_FALLBACK_ID)
+                else "D4WODdR5VsM"
+            )
             picked = {
-                "video_id": LIVE_TV_FALLBACK_ID,
+                "video_id": fallback_vid,
                 "title": "US Breaking News Updates",
                 "source": "US Breaking TV",
                 "published_at": "",
-                "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             }
 
-    with open(LIVE_TV_JSON_PATH, "w", encoding="utf-8") as fh:
-        json.dump(picked, fh, ensure_ascii=False, indent=2)
-        fh.write("\n")
-    print(f"[INFO] Live TV snapshot: {picked['source']} ({picked['video_id']}) -> {LIVE_TV_JSON_PATH}", flush=True)
-    return picked
+    if _payload_without_updated_at(cached) != picked:
+        final_payload = {**picked, "updated_at": now_iso}
+        with open(LIVE_TV_JSON_PATH, "w", encoding="utf-8") as fh:
+            json.dump(final_payload, fh, ensure_ascii=False, indent=2)
+            fh.write("\n")
+        print(
+            f"[INFO] Live TV snapshot updated: {final_payload['source']} ({final_payload['video_id']}) -> {LIVE_TV_JSON_PATH}",
+            flush=True,
+        )
+        return final_payload
 
-
-def update_markets_snapshot() -> dict:
-    os.makedirs(os.path.dirname(MARKETS_JSON_PATH) or "data", exist_ok=True)
-    cached = _load_cached_json(MARKETS_JSON_PATH)
-    cached_items = {
-        str(row.get("symbol") or "").upper(): row
-        for row in (cached.get("items") or [])
-        if isinstance(row, dict) and row.get("symbol")
-    }
-
-    items = []
-    live_updates = 0
-    if TWELVEDATA_API_KEY:
-        symbols_csv = ",".join(sym for sym, _ in MARKET_SYMBOLS)
-        try:
-            resp = requests.get(
-                "https://api.twelvedata.com/quote",
-                params={"symbol": symbols_csv, "apikey": TWELVEDATA_API_KEY},
-                timeout=12,
-            )
-            resp.raise_for_status()
-            payload = resp.json()
-            if isinstance(payload, dict) and "symbol" in payload:
-                payload = {payload["symbol"]: payload}
-            for sym, label in MARKET_SYMBOLS:
-                row = payload.get(sym) if isinstance(payload, dict) else None
-                if isinstance(row, dict) and row.get("close") is not None:
-                    try:
-                        price = round(float(row["close"]), 4 if "/" in sym else 2)
-                        pct = round(float(row.get("percent_change") or 0.0), 2)
-                        items.append({"symbol": sym, "label": label, "price": price, "percent_change": pct, "source": "twelvedata"})
-                        live_updates += 1
-                        continue
-                    except Exception:
-                        pass
-                if sym in cached_items:
-                    items.append(cached_items[sym])
-        except Exception as exc:
-            print(f"[WARN] Markets fetch failed, keeping cached snapshot: {exc}", flush=True)
-            for sym, _ in MARKET_SYMBOLS:
-                if sym in cached_items:
-                    items.append(cached_items[sym])
-    else:
-        for sym, _ in MARKET_SYMBOLS:
-            if sym in cached_items:
-                items.append(cached_items[sym])
-
-    snapshot = {
-        "updated_at": datetime.now(WAT_TZ).isoformat(),
-        "provider": "twelvedata" if live_updates else (cached.get("provider") or "cache"),
-        "status": "delayed_live" if live_updates else ("cached_fallback" if items else "unavailable"),
-        "note": "Delayed market snapshot for editorial context only.",
-        "items": items,
-    }
-    if items or not cached:
-        with open(MARKETS_JSON_PATH, "w", encoding="utf-8") as fh:
-            json.dump(snapshot, fh, ensure_ascii=False, indent=2)
-        print(f"[INFO] Wrote {len(items)} market items to {MARKETS_JSON_PATH} (live={live_updates}).", flush=True)
-    return snapshot
-
-
-def update_weather_snapshot() -> dict:
-    """Fetch weather into data/weather.json via Open-Meteo with safe cached fallback."""
-    os.makedirs(os.path.dirname(WEATHER_JSON_PATH) or "data", exist_ok=True)
-    cached = _load_cached_json(WEATHER_JSON_PATH)
-    cached_by_city = {
-        str(row.get("city") or "").lower(): row
-        for row in (cached.get("locations") or [])
-        if isinstance(row, dict) and row.get("city")
-    }
-
-    locations = []
-    live_updates = 0
-    for city, region, lat, lon in WEATHER_LOCATIONS:
-        try:
-            resp = requests.get(
-                "https://api.open-meteo.com/v1/forecast",
-                params={
-                    "latitude": lat,
-                    "longitude": lon,
-                    "current": "temperature_2m,weather_code,wind_speed_10m",
-                    "timezone": "auto",
-                },
-                timeout=12,
-            )
-            resp.raise_for_status()
-            cur = (resp.json() or {}).get("current") or {}
-            if "temperature_2m" in cur:
-                locations.append({
-                    "city": city,
-                    "region": region,
-                    "temp_c": cur.get("temperature_2m"),
-                    "weather_code": cur.get("weather_code"),
-                    "wind_kmh": cur.get("wind_speed_10m"),
-                    "source": "open-meteo",
-                })
-                live_updates += 1
-                continue
-        except Exception as exc:
-            print(f"[WARN] Weather fetch failed for {city}: {exc}", flush=True)
-        if city.lower() in cached_by_city:
-            locations.append(cached_by_city[city.lower()])
-
-    now_iso = datetime.now(WAT_TZ).isoformat()
-    snapshot = {
-        "updated_at": now_iso,
-        "provider": "open-meteo" if live_updates else (cached.get("provider") or "cache"),
-        "status": "live" if live_updates == len(WEATHER_LOCATIONS) else ("partial" if live_updates else "cached_fallback"),
-        "live_locations": live_updates,
-        "locations": locations,
-    }
-    if locations or not cached:
-        with open(WEATHER_JSON_PATH, "w", encoding="utf-8") as fh:
-            json.dump(snapshot, fh, ensure_ascii=False, indent=2)
     print(
-        f"[INFO] Weather snapshot: live={live_updates}/{len(WEATHER_LOCATIONS)} -> {WEATHER_JSON_PATH}",
+        f"[INFO] Live TV snapshot unchanged: {picked['source']} ({picked['video_id']}) -> {LIVE_TV_JSON_PATH}",
         flush=True,
     )
-    return snapshot
-
-
-def generate_share_pages(articles: list, max_pages: int = 250, max_age_days: int = 7) -> int:
-    os.makedirs(SHARE_PAGES_DIR, exist_ok=True)
-    written = 0
-    active_filenames = set()
-
-    for item in articles[:max_pages]:
-        art_id = re.sub(r"[^a-zA-Z0-9_-]", "", str(item.get("id") or ""))
-        if not art_id:
-            continue
-
-        title_plain = clean_text(item.get("title") or "DTP Global Story", max_len=120)
-        desc_plain = clean_text(item.get("summary") or title_plain, max_len=180)
-        og_img = sanitize_share_image_url(item.get("media_url") or item.get("image_url") or "", width=1200)
-        target_app_url = f"{SITE_BASE_URL}/?post={urllib.parse.quote(art_id)}"
-        page_url = f"{SITE_BASE_URL}/{SHARE_PAGES_DIR}/{art_id}.html"
-
-        share_html = f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{html.escape(title_plain)} — DTP Global</title>
-  <meta name="description" content="{html.escape(desc_plain, quote=True)}" />
-  <link rel="canonical" href="{html.escape(page_url, quote=True)}" />
-  <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="DTP Global" />
-  <meta property="og:title" content="{html.escape(title_plain, quote=True)}" />
-  <meta property="og:description" content="{html.escape(desc_plain, quote=True)}" />
-  <meta property="og:url" content="{html.escape(page_url, quote=True)}" />
-  <meta property="og:image" content="{html.escape(og_img, quote=True)}" />
-  <script>
-    if (!/bot|facebookexternalhit|facebot|twitterbot|linkedinbot|whatsapp|telegrambot/i.test(navigator.userAgent)) {{
-      window.location.replace({json.dumps(target_app_url)});
-    }}
-  </script>
-</head>
-<body style="background:#0b0f14;color:#f3f6fa;font-family:sans-serif;padding:24px;">
-  <p>Opening story on DTP Global... <a href="{html.escape(target_app_url, quote=True)}" style="color:#58a6ff;">Continue</a></p>
-</body>
-</html>
-"""
-        filename = f"{art_id}.html"
-        out_path = os.path.join(SHARE_PAGES_DIR, filename)
-        try:
-            with open(out_path, "w", encoding="utf-8") as fh:
-                fh.write(share_html)
-            written += 1
-            active_filenames.add(filename)
-        except Exception as exc:
-            print(f"[WARN] Could not write share page {out_path}: {exc}", flush=True)
-
-    cutoff_ts = (datetime.now(timezone.utc) - timedelta(days=max_age_days)).timestamp()
-    for existing in os.listdir(SHARE_PAGES_DIR):
-        if existing.endswith(".html") and existing not in active_filenames:
-            existing_path = os.path.join(SHARE_PAGES_DIR, existing)
-            try:
-                if os.path.getmtime(existing_path) < cutoff_ts:
-                    os.remove(existing_path)
-            except OSError:
-                pass
-
-    print(f"[INFO] Generated {written} social share pages in '{SHARE_PAGES_DIR}/'.", flush=True)
-    return written
-
-
-def save_static_feeds(articles: list):
-    os.makedirs("data", exist_ok=True)
-    payload = {
-        "updated_at": datetime.now(WAT_TZ).isoformat(),
-        "bookmaker": BOOKMAKER_NAME,
-        "count": len(articles),
-        "articles": articles[:250],
-    }
-    for filename in ("data/articles.json", "data/news.json", "data/feed.json"):
-        with open(filename, "w", encoding="utf-8") as fh:
-            json.dump(payload, fh, ensure_ascii=False, indent=2)
-    print(f"[INFO] Wrote {len(payload['articles'])} articles to data/articles.json, news.json, and feed.json.", flush=True)
-
-
-def push_to_supabase(articles: list) -> int:
-    if not SUPABASE_URL or not SUPABASE_KEY:
-        print("[WARN] SUPABASE_URL or SUPABASE_KEY missing; skipping Supabase upsert.", flush=True)
-        return 0
-
-    headers = {
-        "apikey": SUPABASE_KEY,
-        "Authorization": f"Bearer {SUPABASE_KEY}",
-        "Content-Type": "application/json",
-        "Prefer": "resolution=merge-duplicates,return=minimal",
-    }
-    target_table = SUPABASE_TABLE or "feed_posts"
-    feed_posts_columns = {
-        "id", "status", "title", "summary", "source_name", "source_url",
-        "media_url", "media_type", "feed_lane", "region", "is_pinned",
-        "likes_count", "created_at",
-    }
-
-    seen_urls = set()
-    rows = []
-    skipped_no_media = 0
-    for item in articles:
-        src_url = (item.get("source_url") or "").strip()
-        if not src_url or src_url in seen_urls:
-            continue
-        seen_urls.add(src_url)
-        clean_media = item.get("media_url") if is_clean_article_image_url(item.get("media_url") or "") else ""
-        if not clean_media:
-            skipped_no_media += 1
-            continue
-        row = {k: v for k, v in item.items() if k in feed_posts_columns}
-        row["media_url"] = clean_media
-        row["media_type"] = "image"
-        rows.append(row)
-        if len(rows) >= 160:
-            break
-
-    if not rows:
-        return 0
-
-    for conflict_col in ("source_url", "id"):
-        endpoint = f"{SUPABASE_URL}/rest/v1/{target_table}?on_conflict={conflict_col}"
-        try:
-            resp = requests.post(endpoint, headers=headers, json=rows, timeout=15)
-            if resp.status_code in (200, 201, 204):
-                print(f"[INFO] Upserted {len(rows)} articles into Supabase table '{target_table}' (on_conflict={conflict_col}).", flush=True)
-                return len(rows)
-            if "42P10" in resp.text and conflict_col == "source_url":
-                continue
-            print(f"[WARN] Supabase upsert to '{target_table}' returned HTTP {resp.status_code}: {resp.text[:300]}", flush=True)
-            break
-        except Exception as exc:
-            print(f"[WARN] Supabase request error for '{target_table}': {exc}", flush=True)
-            break
-    return 0
-
-
-def main():
-    print(f"[{datetime.now(WAT_TZ)}] Starting DTP Global Worker execution (Bookmaker: {BOOKMAKER_NAME})...", flush=True)
-    articles = get_all_rss_articles()
-    print(f"[{datetime.now(WAT_TZ)}] Fetched {len(articles)} unique articles across {len(FEEDS)} feeds.", flush=True)
-
-    save_static_feeds(articles)
-    live_tv = update_live_tv_snapshot()
-    markets = update_markets_snapshot()
-    weather = update_weather_snapshot()
-    share_count = generate_share_pages(articles, max_pages=250, max_age_days=7)
-    pushed_count = push_to_supabase(articles)
-
-    os.makedirs("data", exist_ok=True)
-    summary_path = "data/worker_summary.json"
-    summary_data = {
-        "timestamp": datetime.now(WAT_TZ).isoformat(),
-        "bookmaker": BOOKMAKER_NAME,
-        "articles_fetched": len(articles),
-        "live_tv_video_id": live_tv.get("video_id"),
-        "live_tv_source": live_tv.get("source"),
-        "markets_items": len(markets.get("items") or []),
-        "weather_status": weather.get("status"),
-        "weather_live_locations": weather.get("live_locations"),
-        "weather_updated_at": weather.get("updated_at"),
-        "share_pages_generated": share_count,
-        "supabase_upserted": pushed_count,
-        "feeds_processed": len(FEEDS),
-    }
-    with open(summary_path, "w", encoding="utf-8") as sf:
-        json.dump(summary_data, sf, indent=2)
-    print(f"[{datetime.now(WAT_TZ)}] Worker run completed successfully. Summary saved to {summary_path}.", flush=True)
-
-
-if __name__ == "__main__":
-    main()
+    return {**picked, "updated_at": str(cached.get("updated_at") or now_iso)}
