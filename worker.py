@@ -407,16 +407,40 @@ def upsert_articles_to_supabase(articles: list) -> int:
         for a in articles[:250]
     ]
 
+    include_feed_lane = True
     upserted = 0
     chunk_size = 50
+
     for i in range(0, len(rows), chunk_size):
         chunk = rows[i : i + chunk_size]
+        payload = (
+            chunk
+            if include_feed_lane
+            else [{k: v for k, v in r.items() if k != "feed_lane"} for r in chunk]
+        )
         try:
-            resp = requests.post(endpoint, headers=headers, json=chunk, timeout=20)
+            resp = requests.post(endpoint, headers=headers, json=payload, timeout=20)
             if resp.status_code in (200, 201, 204):
-                upserted += len(chunk)
-            else:
-                print(f"[WARN] Supabase upsert chunk {i // chunk_size} status {resp.status_code}: {resp.text[:240]}", flush=True)
+                upserted += len(payload)
+                continue
+
+            if include_feed_lane and resp.status_code == 400 and "feed_lane" in resp.text:
+                include_feed_lane = False
+                fallback_payload = [{k: v for k, v in r.items() if k != "feed_lane"} for r in chunk]
+                retry = requests.post(endpoint, headers=headers, json=fallback_payload, timeout=20)
+                if retry.status_code in (200, 201, 204):
+                    upserted += len(fallback_payload)
+                    print(
+                        f"[WARN] Dropped 'feed_lane' for Supabase upserts after PGRST204 (chunk {i // chunk_size} OK).",
+                        flush=True,
+                    )
+                    continue
+                resp = retry
+
+            print(
+                f"[WARN] Supabase upsert chunk {i // chunk_size} status {resp.status_code}: {resp.text[:240]}",
+                flush=True,
+            )
         except Exception as exc:
             print(f"[WARN] Supabase upsert chunk {i // chunk_size} failed: {exc}", flush=True)
 
