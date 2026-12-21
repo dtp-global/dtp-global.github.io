@@ -42,6 +42,7 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: "3.11"
+          cache: "pip"
 
       - name: Install Dependencies
         run: |
@@ -51,6 +52,7 @@ jobs:
 
       - name: Run DTP Global Worker
         env:
+          PYTHONUNBUFFERED: "1"
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
           TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
@@ -74,6 +76,8 @@ jobs:
           VAPID_CLAIMS_EMAIL: ${{ secrets.VAPID_CLAIMS_EMAIL }}
           SITE_BASE_URL: "https://dtp-global.github.io"
           DTP_GLOBAL_PORTAL_URL: "https://dtp-global.github.io/"
+          LIVE_TV_OUT_PATH: "data/live_tv.json"
+          LIVE_TV_FALLBACK_ID: "D4WODdR5VsM"
           BOOKMAKER_INPUT: ${{ inputs.bookmaker }}
           BOOKMAKER_SECRET: ${{ secrets.BOOKMAKER_NAME }}
           BOOKING_CODE_INPUT: ${{ inputs.booking_code }}
@@ -86,6 +90,7 @@ jobs:
           DAILY_BOOKING_CODE="${BOOKING_CODE_INPUT:-$BOOKING_CODE_SECRET}"
           FORCE_PROMO_BANNER="${FORCE_PROMO_INPUT:-$FORCE_PROMO_SECRET}"
           export BOOKMAKER_NAME DAILY_BOOKING_CODE FORCE_PROMO_BANNER
+          echo "Starting worker.py (SUPABASE_URL set: $([ -n "$SUPABASE_URL" ] && echo yes || echo no))"
           python -u worker.py
 
       - name: Commit & Push Updated AI Discovery, Marketplace & Slip Files
