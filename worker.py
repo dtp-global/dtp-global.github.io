@@ -4,6 +4,7 @@ import json
 import html
 import hashlib
 import urllib.parse
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
 import requests
@@ -105,6 +106,33 @@ WEATHER_LOCATIONS = [
     ("London", "UK", 51.5072, -0.1276),
     ("New York", "US", 40.7128, -74.0060),
 ]
+
+LIVE_TV_JSON_PATH = (
+    os.environ.get("LIVE_TV_JSON_PATH", "data/live_tv.json").strip()
+    or "data/live_tv.json"
+)
+LIVE_TV_FALLBACK_ID = os.environ.get("LIVE_TV_FALLBACK_ID", "D4WODdR5VsM").strip() or "D4WODdR5VsM"
+
+US_BREAKING_CHANNELS = [
+    ("ABC News", "UCBi2mrWuNuyYy4gbM6fU18Q"),
+    ("CBS News", "UC8p1vwRIWpg6htbUW4D8oXQ"),
+    ("NBC News", "UCeY0bbntWzzVIaj2z3QigXg"),
+]
+
+US_BREAKING_KEYWORDS = (
+    "breaking",
+    "live",
+    "special report",
+    "press briefing",
+    "white house",
+    "congress",
+    "senate",
+    "supreme court",
+    "developing",
+    "alert",
+    "us ",
+    "u.s.",
+)
 
 
 def normalize_supabase_url(raw_url: str) -> str:
@@ -337,6 +365,90 @@ def _load_cached_json(path: str) -> dict:
         return data if isinstance(data, dict) else {}
     except Exception:
         return {}
+
+
+def _is_us_breaking_title(title: str) -> bool:
+    t = (title or "").lower()
+    return any(k in t for k in US_BREAKING_KEYWORDS)
+
+
+def _get_latest_us_breaking_video(channel_name: str, channel_id: str):
+    url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
+    resp = requests.get(url, headers=RSS_HEADERS, timeout=12)
+    resp.raise_for_status()
+    root = ET.fromstring(resp.content)
+    ns = {
+        "atom": "http://www.w3.org/2005/Atom",
+        "yt": "http://www.youtube.com/xml/schemas/2015",
+    }
+    entries = root.findall("atom:entry", ns)
+    fallback_item = None
+
+    for entry in entries:
+        vid_el = entry.find("yt:videoId", ns)
+        title_el = entry.find("atom:title", ns)
+        pub_el = entry.find("atom:published", ns)
+        if vid_el is None or not vid_el.text:
+            continue
+        video_id = vid_el.text.strip()
+        if not re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id):
+            continue
+        title = clean_text((title_el.text or "US Breaking News").strip(), max_len=160) if title_el is not None else "US Breaking News"
+        item = {
+            "video_id": video_id,
+            "title": title,
+            "source": channel_name,
+            "published_at": (pub_el.text or "").strip() if pub_el is not None else "",
+            "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        }
+        if fallback_item is None:
+            fallback_item = item
+        if _is_us_breaking_title(title):
+            return item
+
+    return fallback_item
+
+
+def update_live_tv_snapshot() -> dict:
+    """Sync latest US breaking YouTube feed into data/live_tv.json with safe fallback."""
+    os.makedirs(os.path.dirname(LIVE_TV_JSON_PATH) or "data", exist_ok=True)
+    cached = _load_cached_json(LIVE_TV_JSON_PATH)
+    picked = None
+
+    for name, cid in US_BREAKING_CHANNELS:
+        try:
+            item = _get_latest_us_breaking_video(name, cid)
+            if item:
+                picked = item
+                break
+        except Exception as exc:
+            print(f"[WARN] Live TV feed failed for {name}: {exc}", flush=True)
+            continue
+
+    if not picked:
+        cached_vid = str(cached.get("video_id") or "").strip()
+        if re.fullmatch(r"[A-Za-z0-9_-]{11}", cached_vid):
+            picked = {
+                "video_id": cached_vid,
+                "title": str(cached.get("title") or "US Breaking News Updates"),
+                "source": str(cached.get("source") or "US Breaking TV"),
+                "published_at": str(cached.get("published_at") or ""),
+                "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            }
+        else:
+            picked = {
+                "video_id": LIVE_TV_FALLBACK_ID,
+                "title": "US Breaking News Updates",
+                "source": "US Breaking TV",
+                "published_at": "",
+                "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            }
+
+    with open(LIVE_TV_JSON_PATH, "w", encoding="utf-8") as fh:
+        json.dump(picked, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
+    print(f"[INFO] Live TV snapshot: {picked['source']} ({picked['video_id']}) -> {LIVE_TV_JSON_PATH}", flush=True)
+    return picked
 
 
 def update_markets_snapshot() -> dict:
@@ -601,6 +713,7 @@ def main():
     print(f"[{datetime.now(WAT_TZ)}] Fetched {len(articles)} unique articles across {len(FEEDS)} feeds.", flush=True)
 
     save_static_feeds(articles)
+    live_tv = update_live_tv_snapshot()
     markets = update_markets_snapshot()
     weather = update_weather_snapshot()
     share_count = generate_share_pages(articles, max_pages=250, max_age_days=7)
@@ -612,6 +725,8 @@ def main():
         "timestamp": datetime.now(WAT_TZ).isoformat(),
         "bookmaker": BOOKMAKER_NAME,
         "articles_fetched": len(articles),
+        "live_tv_video_id": live_tv.get("video_id"),
+        "live_tv_source": live_tv.get("source"),
         "markets_items": len(markets.get("items") or []),
         "weather_status": weather.get("status"),
         "weather_live_locations": weather.get("live_locations"),
