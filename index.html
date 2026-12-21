@@ -435,6 +435,7 @@
       overflow: hidden;
       background: #0b1120;
       border: 1px solid #1e293b;
+      position: relative;
     }
 
     .tv-head {
@@ -501,6 +502,90 @@
       padding: 6px 10px;
       border-radius: 6px;
       font-size: 0.72rem;
+    }
+
+    /* Fullscreen Ad-Only Mode */
+    #live-tv-card:fullscreen,
+    #live-tv-card:-webkit-full-screen,
+    #live-tv-card.tv-pseudo-fullscreen {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      max-width: none;
+      margin: 0;
+      border-radius: 0;
+      border: none;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      background: #000;
+    }
+
+    #live-tv-card:fullscreen .tv-head,
+    #live-tv-card:-webkit-full-screen .tv-head,
+    #live-tv-card.tv-pseudo-fullscreen .tv-head,
+    #live-tv-card:fullscreen .tv-frame-wrap,
+    #live-tv-card:-webkit-full-screen .tv-frame-wrap,
+    #live-tv-card.tv-pseudo-fullscreen .tv-frame-wrap {
+      display: none;
+    }
+
+    #live-tv-card:fullscreen #tv-ad-strip,
+    #live-tv-card:-webkit-full-screen #tv-ad-strip,
+    #live-tv-card.tv-pseudo-fullscreen #tv-ad-strip {
+      flex: 1;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+      padding: 28px 20px;
+      border-top: none;
+      background: radial-gradient(circle at top, #172554 0%, #0b1120 55%, #050811 100%);
+    }
+
+    #live-tv-card:fullscreen #tv-ad-title,
+    #live-tv-card:-webkit-full-screen #tv-ad-title,
+    #live-tv-card.tv-pseudo-fullscreen #tv-ad-title {
+      font-size: 1.55rem;
+      line-height: 1.25;
+      margin-bottom: 6px;
+    }
+
+    #live-tv-card:fullscreen #tv-ad-sub,
+    #live-tv-card:-webkit-full-screen #tv-ad-sub,
+    #live-tv-card.tv-pseudo-fullscreen #tv-ad-sub {
+      font-size: 1rem;
+      color: #cbd5e1;
+    }
+
+    #live-tv-card:fullscreen #tv-ad-btn,
+    #live-tv-card:-webkit-full-screen #tv-ad-btn,
+    #live-tv-card.tv-pseudo-fullscreen #tv-ad-btn {
+      font-size: 1rem;
+      padding: 12px 24px;
+      border-radius: 10px;
+    }
+
+    .tv-exit-btn {
+      display: none;
+      background: rgba(255, 255, 255, 0.12);
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    #live-tv-card:fullscreen .tv-exit-btn,
+    #live-tv-card:-webkit-full-screen .tv-exit-btn,
+    #live-tv-card.tv-pseudo-fullscreen .tv-exit-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .us-takeaways-box {
@@ -842,6 +927,7 @@
           rel="noopener noreferrer">
           Get Guide ($19+)
         </a>
+        <button type="button" class="tv-exit-btn" id="tvExitBtn">Exit Fullscreen</button>
       </div>
     </section>
 
@@ -948,7 +1034,7 @@
       } catch {}
     }
 
-    // Live TV Expand + Rotating Ad Strip
+    // Live TV Expand (Ad-Only Fullscreen) + Rotating Ad Strip
     (function initLiveTvCard() {
       const tvAds = [
         {
@@ -978,11 +1064,12 @@
       ];
 
       let currentAd = 0;
+      const cardEl = document.getElementById("live-tv-card");
       const titleEl = document.getElementById("tv-ad-title");
       const subEl = document.getElementById("tv-ad-sub");
       const btnEl = document.getElementById("tv-ad-btn");
       const expandBtn = document.getElementById("tvExpandBtn");
-      const frameEl = document.getElementById("live-tv-frame");
+      const exitBtn = document.getElementById("tvExitBtn");
 
       function renderTvAd() {
         const ad = tvAds[currentAd];
@@ -994,16 +1081,35 @@
         }
       }
 
+      function exitAdFullscreen() {
+        cardEl?.classList.remove("tv-pseudo-fullscreen");
+        if (document.fullscreenElement || document.webkitFullscreenElement) {
+          if (document.exitFullscreen) document.exitFullscreen().catch(() => {});
+          else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+        }
+      }
+
       btnEl?.addEventListener("click", () => {
         const ad = tvAds[currentAd];
         trackEvent(ad.event, { placement: ad.slot, region: activeRegion });
       });
 
-      expandBtn?.addEventListener("click", () => {
+      expandBtn?.addEventListener("click", async () => {
         trackEvent("tv_expand_click", { region: activeRegion });
-        if (!frameEl) return;
-        if (frameEl.requestFullscreen) frameEl.requestFullscreen().catch(() => {});
-        else if (frameEl.webkitRequestFullscreen) frameEl.webkitRequestFullscreen();
+        if (!cardEl) return;
+        try {
+          if (cardEl.requestFullscreen) await cardEl.requestFullscreen();
+          else if (cardEl.webkitRequestFullscreen) cardEl.webkitRequestFullscreen();
+          else cardEl.classList.add("tv-pseudo-fullscreen");
+        } catch {
+          cardEl.classList.add("tv-pseudo-fullscreen");
+        }
+      });
+
+      exitBtn?.addEventListener("click", exitAdFullscreen);
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") exitAdFullscreen();
       });
 
       renderTvAd();
