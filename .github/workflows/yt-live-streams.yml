@@ -21,7 +21,15 @@ jobs:
           python-version: "3.11"
 
       - name: Fetch US breaking TV feed
-        run: python scripts/fetch_live_tv.py
+        env:
+          LIVE_TV_OUT_PATH: data/live_tv.json
+          LIVE_TV_FALLBACK_ID: D4WODdR5VsM
+        run: |
+          if [ -f scripts/fetch_live_tv.py ]; then
+            python scripts/fetch_live_tv.py
+          else
+            python -c "import worker; worker.update_live_tv_snapshot()"
+          fi
 
       - name: Commit data/live_tv.json
         run: |
