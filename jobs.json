@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-20T19:22:20Z",
+  "updated_at": "2026-12-21T00:25:58Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "35643372-2ada-4baa-b44e-897a9ebf32b4",
+      "dedupe_key": "ef25af35e2b45ce26370ba76",
+      "title": "Senior Engineering Manager, GitLab Delivery",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "North America",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-engineering-manager-gitlab-delivery-ef25af35.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295",
+      "date_posted": "2026-12-21"
+    },
+    {
+      "id": "1c24c7d7-2b9c-4a70-8cd5-cce630d1e8a9",
+      "dedupe_key": "55bf81de4e8ecacfa4714704",
+      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "North America",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-backend-engineer-python-ai-platform-evaluations-55bf81de.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
+      "date_posted": "2026-12-21"
+    },
     {
       "id": "9dd97174-2f0f-435d-b786-d5b01a7b3008",
       "dedupe_key": "8bf4ea5f3edad348310ef2d1",
@@ -201,6 +223,72 @@
       "date_posted": "2026-12-20"
     },
     {
+      "id": "3dc08ae1-3ce5-41ff-bd75-17ffcb688876",
+      "dedupe_key": "aa6939782fc9e72b425d4230",
+      "title": "Azure Cloud Engineer I",
+      "summary": "Rackspace — Job Summary: We are seeking a resource with 2-3 yearsâ experience, skilled L1 Engineer with good experience in Windows & Linux Server Operations and Microsoft Azure . The candidate will support day-to-day…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/azure-cloud-engineer-i-aa693978.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "2596f348-4b96-4f94-828f-615a435cbd5c",
+      "dedupe_key": "98c99c03b137b5fa8a268564",
+      "title": "Principal Security Engineer â Threat Detection & Response",
+      "summary": "CDW — Job Summary The Principal Security Engineer â Threat Detection & Response is a senior, hands-on technical leadership role within CDWâs Threat Detection & Response (TDR) team. The role has two primary areas…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-security-engineer-threat-detection-response-98c99c03.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "d60caeb9-167c-4e9b-8a9c-fe4bd6f34e62",
+      "dedupe_key": "52d3b40c55386d4d237d074e",
+      "title": "Onboarding Engineer - MEXICO",
+      "summary": "CDW — At CDW, we make it happen, together. Trust, connection, and commitment are at the heart of how we work together to deliver for our customers. Itâs why weâre coworkers, not just employees. Coworkers who…",
+      "source_name": "RemoteOK",
+      "location_or_type": "North America",
+      "hub_url": "https://dtp-global.github.io/jobs/onboarding-engineer-mexico-52d3b40c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "9720b917-e999-4e4c-92f2-d7e5b6817ab2",
+      "dedupe_key": "3d64bb476ef73bde13aba156",
+      "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/software-engineer-iii-ai-sdlc-engineer-remote-3d64bb47.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "9856cd6b-315d-4fd7-a0a4-43ccf70d06e8",
+      "dedupe_key": "1662de088ba558541cc3801d",
+      "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-product-operations-manager-falcon-complete-remote-1662de08.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
+      "date_posted": "2026-12-20"
+    },
+    {
+      "id": "7ee8dfd2-3556-4f53-80a0-994a47a2f0c4",
+      "dedupe_key": "f7384dbfbb3c92b625231051",
+      "title": "AI Solutions Specialist Editor",
+      "summary": "Thomson Reuters — AI Solutions Specialist Editor Job Description We are seeking a passionate tax professional who thrives at the intersection of tax advisory expertise and applied AI. The ideal candidate is a lifelong…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/ai-solutions-specialist-editor-f7384dbf.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269",
+      "date_posted": "2026-12-20"
+    },
+    {
       "id": "8e8da3fe-5650-420b-b6a0-041d5a596722",
       "dedupe_key": "9eaf1989fee26d16e7b08ac1",
       "title": "Senior Recruiter",
@@ -242,94 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-manager-technical-accounting-ba5ee1f7.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-manager-technical-accounting-nielseniq-1139263",
-      "date_posted": "2026-12-20"
-    },
-    {
-      "id": "99a3557a-9682-47f1-bcf1-d65f20d35ec7",
-      "dedupe_key": "a5d1c1338f08dfec2ec393cb",
-      "title": "Senior Manager, Network Medical Economics",
-      "summary": "Oscar Health — Headquarters: Remote URL: Hi, we're Oscar. We're hiring a Senior Manager, Network Medical Economics to join our Actuarial team. Oscar is the first health insurance company built around a full stack…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-manager-network-medical-economics-a5d1c133.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/oscar-health-senior-manager-network-medical-economics?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-20"
-    },
-    {
-      "id": "c456521b-7cc8-4495-b796-84abfe3d4f03",
-      "dedupe_key": "a703e904ce5da0a22a5dfc23",
-      "title": "Senior Commercial Account Manager",
-      "summary": "Salesloft — Headquarters: United States, Remote Job Title: Senior Commercial Account Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-commercial-account-manager-a703e904.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/salesloft-senior-commercial-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-20"
-    },
-    {
-      "id": "92c6f1a5-2897-40ab-9a7e-0f946bd6b273",
-      "dedupe_key": "d0c7bb34082c7e53b6c785c8",
-      "title": "Senior Product Builder - Talent Pool",
-      "summary": "Wrike — Headquarters: European Union - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-builder-talent-pool-d0c7bb34.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/wrike-senior-product-builder-talent-pool?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-20"
-    },
-    {
-      "id": "7efd28fd-fca7-4c81-b931-4d095b3e52b8",
-      "dedupe_key": "3ad9cd4ec26d4676fc5a1b04",
-      "title": "Growth Engineer",
-      "summary": "Ritual — Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/growth-engineer-3ad9cd4e.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/ritual-growth-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-20"
-    },
-    {
-      "id": "b9fe19ca-8fe7-4f74-bf66-f938d95b2a90",
-      "dedupe_key": "2e737baf93504872dcba8ce8",
-      "title": "Frontend Engineer",
-      "summary": "Ritual — Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/frontend-engineer-2e737baf.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-20"
-    },
-    {
-      "id": "2e94fabc-9002-45ff-aff1-32bf5411ec9f",
-      "dedupe_key": "460189cb21e92b8458885c2d",
-      "title": "Software Engineer II - Full Stack (Remote Eligible)",
-      "summary": "Smartsheet — Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/software-engineer-ii-full-stack-remote-eligible-460189cb.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-20"
-    },
-    {
-      "id": "3dc08ae1-3ce5-41ff-bd75-17ffcb688876",
-      "dedupe_key": "aa6939782fc9e72b425d4230",
-      "title": "Azure Cloud Engineer I",
-      "summary": "Rackspace — Job Summary: We are seeking a resource with 2-3 yearsâ experience, skilled L1 Engineer with good experience in Windows & Linux Server Operations and Microsoft Azure . The candidate will support day-to-day…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/azure-cloud-engineer-i-aa693978.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
-      "date_posted": "2026-12-20"
-    },
-    {
-      "id": "2596f348-4b96-4f94-828f-615a435cbd5c",
-      "dedupe_key": "98c99c03b137b5fa8a268564",
-      "title": "Principal Security Engineer â Threat Detection & Response",
-      "summary": "CDW — Job Summary The Principal Security Engineer â Threat Detection & Response is a senior, hands-on technical leadership role within CDWâs Threat Detection & Response (TDR) team. The role has two primary areas…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-security-engineer-threat-detection-response-98c99c03.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
       "date_posted": "2026-12-20"
     }
   ]
