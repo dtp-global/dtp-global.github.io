@@ -53,6 +53,14 @@ def _load_cached_json(path: Path) -> dict:
         return {}
 
 
+def _is_valid_video_id(value: str) -> bool:
+    return bool(re.fullmatch(r"[A-Za-z0-9_-]{11}", (value or "").strip()))
+
+
+def _utc_now_iso() -> str:
+    return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+
+
 def get_latest_us_breaking(channel_name: str, channel_id: str):
     url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
     xml_text = fetch_text(url)
@@ -63,7 +71,7 @@ def get_latest_us_breaking(channel_name: str, channel_id: str):
     }
     entries = root.findall("atom:entry", ns)
     fallback_entry = None
-    now_iso = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    now_iso = _utc_now_iso()
 
     for entry in entries:
         vid_el = entry.find("yt:videoId", ns)
@@ -72,7 +80,7 @@ def get_latest_us_breaking(channel_name: str, channel_id: str):
         if vid_el is None or not vid_el.text:
             continue
         video_id = vid_el.text.strip()
-        if not re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id):
+        if not _is_valid_video_id(video_id):
             continue
         title = (
             (title_el.text or "US Breaking News").strip()
@@ -97,7 +105,7 @@ def get_latest_us_breaking(channel_name: str, channel_id: str):
 def main():
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     cached = _load_cached_json(OUT_PATH)
-    now_iso = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    now_iso = _utc_now_iso()
     picked = None
 
     for name, cid in US_BREAKING_CHANNELS:
@@ -112,7 +120,7 @@ def main():
 
     if not picked:
         cached_vid = str(cached.get("video_id") or "").strip()
-        if re.fullmatch(r"[A-Za-z0-9_-]{11}", cached_vid):
+        if _is_valid_video_id(cached_vid):
             picked = {
                 "video_id": cached_vid,
                 "title": str(cached.get("title") or "US Breaking News Updates"),
@@ -121,16 +129,25 @@ def main():
                 "updated_at": now_iso,
             }
         else:
+            fallback_vid = (
+                FALLBACK_VIDEO_ID.strip()
+                if _is_valid_video_id(FALLBACK_VIDEO_ID)
+                else "D4WODdR5VsM"
+            )
             picked = {
-                "video_id": FALLBACK_VIDEO_ID,
+                "video_id": fallback_vid,
                 "title": "US Breaking News Updates",
                 "source": "US Breaking TV",
                 "published_at": "",
                 "updated_at": now_iso,
             }
 
-    OUT_PATH.write_text(json.dumps(picked, indent=2) + "\n", encoding="utf-8")
-    print(f"[INFO] Wrote {OUT_PATH}: {picked['source']} -> {picked['video_id']}", flush=True)
+    payload = json.dumps(picked, indent=2) + "\n"
+    if cached != picked:
+        OUT_PATH.write_text(payload, encoding="utf-8")
+        print(f"[INFO] Wrote {OUT_PATH}: {picked['source']} -> {picked['video_id']}", flush=True)
+    else:
+        print(f"[INFO] No change for {OUT_PATH}: {picked['source']} -> {picked['video_id']}", flush=True)
 
 
 if __name__ == "__main__":
