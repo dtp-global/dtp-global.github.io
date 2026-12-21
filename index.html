@@ -533,6 +533,22 @@
       flex-shrink: 0;
     }
 
+    .tv-sync-badge {
+      display: none;
+      background: #f59e0b;
+      color: #0b1120;
+      border: none;
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .tv-sync-badge.visible { display: inline-flex; align-items: center; }
+
     #tv-ad-strip {
       display: flex;
       justify-content: space-between;
@@ -877,6 +893,7 @@
       <div class="tv-head">
         <span class="tv-head-label" id="tvHeadLabel">📺 US BREAKING TV</span>
         <div class="tv-controls">
+          <button type="button" class="tv-sync-badge" id="tvSyncBadge" title="Switch to the latest US breaking video">New Feed</button>
           <button type="button" class="tv-sound-btn" id="tvSoundBtn">Sound On</button>
           <button type="button" class="tv-expand-btn" id="tvExpandBtn">Expand</button>
         </div>
@@ -1048,7 +1065,7 @@
     let savedOnly = false;
     let focusedPostId = "";
 
-    // Live TV Expand + 1-Tap Sound + Automated US Breaking JSON Sync + Rotating Ad Strip
+    // Live TV Expand + 1-Tap Sound + Audio-Safe US Breaking JSON Sync + Rotating Ad Strip
     (function initLiveTvCard() {
       const tvAds = [
         {
@@ -1080,11 +1097,14 @@
       let currentAd = 0;
       let tvPlayer = null;
       let isSoundOn = false;
+      let hasInitialLoad = false;
       let activeVideoId = CONFIG.LIVE_TV_FALLBACK_ID;
+      let pendingFeed = null;
 
       const headLabelEl = document.getElementById("tvHeadLabel");
       const storyTitleEl = document.getElementById("tvStoryTitle");
       const sourceLinkEl = document.getElementById("tvSourceLink");
+      const syncBadgeEl = document.getElementById("tvSyncBadge");
       const titleEl = document.getElementById("tv-ad-title");
       const subEl = document.getElementById("tv-ad-sub");
       const btnEl = document.getElementById("tv-ad-btn");
@@ -1141,28 +1161,49 @@
         return `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1&loop=1&playlist=${videoId}&playsinline=1&enablejsapi=1&rel=0&modestbranding=1`;
       }
 
+      function applyFeedToPlayer(data, forceSwap = false) {
+        const videoId = String(data?.video_id || "").trim();
+        if (!/^[A-Za-z0-9_-]{11}$/.test(videoId) || !frameEl) return;
+
+        const sourceName = String(data?.source || "US Breaking TV").trim();
+        const headline = String(data?.title || "US Breaking News Updates").trim();
+        if (headLabelEl) headLabelEl.textContent = `📺 ${sourceName} · US BREAKING`;
+        if (storyTitleEl) storyTitleEl.textContent = headline;
+        if (sourceLinkEl) sourceLinkEl.href = `https://www.youtube.com/watch?v=${videoId}`;
+
+        const nextSrc = buildEmbedUrl(videoId);
+        if (videoId === activeVideoId && frameEl.getAttribute("src") === nextSrc) {
+          pendingFeed = null;
+          syncBadgeEl?.classList.remove("visible");
+          return;
+        }
+
+        if (!hasInitialLoad || forceSwap || !isSoundOn) {
+          activeVideoId = videoId;
+          hasInitialLoad = true;
+          pendingFeed = null;
+          isSoundOn = false;
+          syncSoundButton();
+          syncBadgeEl?.classList.remove("visible");
+          frameEl.setAttribute("src", nextSrc);
+          trackEvent("tv_feed_auto_sync", { video_id: videoId, source: sourceName });
+        } else {
+          pendingFeed = data;
+          syncBadgeEl?.classList.add("visible");
+        }
+      }
+
+      syncBadgeEl?.addEventListener("click", () => {
+        if (!pendingFeed) return;
+        applyFeedToPlayer(pendingFeed, true);
+      });
+
       async function syncAutomatedUsBreakingTv() {
         try {
           const res = await fetch(`${CONFIG.LIVE_TV_JSON_PATH}?t=${Date.now()}`, { cache: "no-store" });
           if (!res.ok) return;
           const data = await res.json();
-          const videoId = String(data?.video_id || "").trim();
-          if (!/^[A-Za-z0-9_-]{11}$/.test(videoId) || !frameEl) return;
-
-          const nextSrc = buildEmbedUrl(videoId);
-          if (videoId !== activeVideoId || frameEl.getAttribute("src") !== nextSrc) {
-            activeVideoId = videoId;
-            isSoundOn = false;
-            syncSoundButton();
-            frameEl.setAttribute("src", nextSrc);
-            trackEvent("tv_feed_auto_sync", { video_id: videoId, source: String(data?.source || "US Breaking TV") });
-          }
-
-          const sourceName = String(data?.source || "US Breaking TV").trim();
-          const headline = String(data?.title || "US Breaking News Updates").trim();
-          if (headLabelEl) headLabelEl.textContent = `📺 ${sourceName} · US BREAKING`;
-          if (storyTitleEl) storyTitleEl.textContent = headline;
-          if (sourceLinkEl) sourceLinkEl.href = `https://www.youtube.com/watch?v=${videoId}`;
+          applyFeedToPlayer(data, false);
         } catch {}
       }
 
