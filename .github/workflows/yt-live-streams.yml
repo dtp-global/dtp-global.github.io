@@ -1,4 +1,5 @@
 import json
+import os
 import re
 import time
 import urllib.request
@@ -9,7 +10,6 @@ US_BREAKING_CHANNELS = [
     ("ABC News", "UCBi2mrWuNuyYy4gbM6fU18Q"),
     ("CBS News", "UC8p1vwRIWpg6htbUW4D8oXQ"),
     ("NBC News", "UCeY0bbntWzzVIaj2z3QigXg"),
-    ("PBS NewsHour", "UC6ZFN9Sq6rESregular"),  # replace with verified channel ID if needed
 ]
 
 BREAKING_KEYWORDS = (
@@ -27,7 +27,8 @@ BREAKING_KEYWORDS = (
     "u.s.",
 )
 
-OUT_PATH = Path("data/live_tv.json")
+OUT_PATH = Path(os.getenv("LIVE_TV_OUT_PATH", "data/live_tv.json"))
+FALLBACK_VIDEO_ID = os.getenv("LIVE_TV_FALLBACK_ID", "D4WODdR5VsM")
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; DTPGlobalUSBreaking/1.0)"}
 
 
@@ -38,8 +39,18 @@ def fetch_text(url: str, timeout: int = 12) -> str:
 
 
 def is_us_breaking(title: str) -> bool:
-    t = title.lower()
+    t = (title or "").lower()
     return any(k in t for k in BREAKING_KEYWORDS)
+
+
+def _load_cached_json(path: Path) -> dict:
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
 
 
 def get_latest_us_breaking(channel_name: str, channel_id: str):
@@ -52,6 +63,7 @@ def get_latest_us_breaking(channel_name: str, channel_id: str):
     }
     entries = root.findall("atom:entry", ns)
     fallback_entry = None
+    now_iso = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 
     for entry in entries:
         vid_el = entry.find("yt:videoId", ns)
@@ -62,13 +74,17 @@ def get_latest_us_breaking(channel_name: str, channel_id: str):
         video_id = vid_el.text.strip()
         if not re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id):
             continue
-        title = (title_el.text or "US Breaking News").strip() if title_el is not None else "US Breaking News"
+        title = (
+            (title_el.text or "US Breaking News").strip()
+            if title_el is not None
+            else "US Breaking News"
+        )
         item = {
             "video_id": video_id,
             "title": title,
             "source": channel_name,
             "published_at": (pub_el.text or "").strip() if pub_el is not None else "",
-            "updated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            "updated_at": now_iso,
         }
         if fallback_entry is None:
             fallback_entry = item
@@ -80,6 +96,8 @@ def get_latest_us_breaking(channel_name: str, channel_id: str):
 
 def main():
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    cached = _load_cached_json(OUT_PATH)
+    now_iso = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     picked = None
 
     for name, cid in US_BREAKING_CHANNELS:
@@ -88,19 +106,31 @@ def main():
             if item:
                 picked = item
                 break
-        except Exception:
+        except Exception as exc:
+            print(f"[WARN] Skipped {name} ({cid}): {exc}", flush=True)
             continue
 
     if not picked:
-        picked = {
-            "video_id": "D4WODdR5VsM",
-            "title": "US Breaking News Updates",
-            "source": "US Breaking TV",
-            "published_at": "",
-            "updated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        }
+        cached_vid = str(cached.get("video_id") or "").strip()
+        if re.fullmatch(r"[A-Za-z0-9_-]{11}", cached_vid):
+            picked = {
+                "video_id": cached_vid,
+                "title": str(cached.get("title") or "US Breaking News Updates"),
+                "source": str(cached.get("source") or "US Breaking TV"),
+                "published_at": str(cached.get("published_at") or ""),
+                "updated_at": now_iso,
+            }
+        else:
+            picked = {
+                "video_id": FALLBACK_VIDEO_ID,
+                "title": "US Breaking News Updates",
+                "source": "US Breaking TV",
+                "published_at": "",
+                "updated_at": now_iso,
+            }
 
     OUT_PATH.write_text(json.dumps(picked, indent=2) + "\n", encoding="utf-8")
+    print(f"[INFO] Wrote {OUT_PATH}: {picked['source']} -> {picked['video_id']}", flush=True)
 
 
 if __name__ == "__main__":
