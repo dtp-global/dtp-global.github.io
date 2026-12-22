@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 01:30 WAT",
+  "updated_at": "2026-12-22 14:56 WAT",
   "source": "DTP Automated Daily Energy & Pump Sync",
   "regions": {
     "NG": {
@@ -47,23 +47,23 @@
       ]
     },
     "UK": {
-      "petrolDefault": 150.6,
-      "dieselDefault": 184.7,
+      "petrolDefault": 148.3,
+      "dieselDefault": 181.7,
       "presets": [
         {
-          "label": "Supermarket 146.1p",
+          "label": "Supermarket 143.8p",
           "grade": "petrol",
-          "price": 146.1
+          "price": 143.8
         },
         {
-          "label": "UK Avg Petrol 150.6p",
+          "label": "UK Avg Petrol 148.3p",
           "grade": "petrol",
-          "price": 150.6
+          "price": 148.3
         },
         {
-          "label": "UK Diesel 184.7p",
+          "label": "UK Diesel 181.7p",
           "grade": "diesel",
-          "price": 184.7
+          "price": 181.7
         }
       ],
       "tiers": [
