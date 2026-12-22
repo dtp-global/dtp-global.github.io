@@ -1289,14 +1289,19 @@
       if (!post || !post.id) return false;
       const id = String(post.id).trim();
       if (staticShareIds.has(id)) return true;
-      return Boolean(post.share_url && safeHttpsUrl(post.share_url).includes(`${SITE_BASE_URL}/s/`) && isUuidLikeId(id));
+      if (isUuidLikeId(id)) return true;
+      return Boolean(post.share_url && safeHttpsUrl(post.share_url).includes(`${SITE_BASE_URL}/s/`));
     }
     function getPostShareUrl(post, explicitUrl) {
       if (post && post.id) {
-        return `${SITE_BASE_URL}/?post=${encodeURIComponent(String(post.id).trim())}`;
+        const id = String(post.id).trim();
+        if (hasGeneratedSharePage(post)) {
+          return `${SITE_BASE_URL}/s/${encodeURIComponent(id)}.html`;
+        }
+        return `${SITE_BASE_URL}/?post=${encodeURIComponent(id)}`;
       }
       const safeExplicit = safeHttpsUrl(explicitUrl);
-      if (safeExplicit && !safeExplicit.includes(`${SITE_BASE_URL}/s/`)) return safeExplicit;
+      if (safeExplicit) return safeExplicit;
       if (post && post.source_url) return safeHttpsUrl(post.source_url) || `${SITE_BASE_URL}/`;
       return `${SITE_BASE_URL}/`;
     }
@@ -1465,7 +1470,7 @@
         summary: item.summary || item.description || "",
         source_name: item.source_name || item.source || item.author_name || "DTP Global",
         source_url: sourceUrl,
-        share_url: explicitShareUrl && !explicitShareUrl.includes(`${SITE_BASE_URL}/s/`) ? explicitShareUrl : "",
+        share_url: explicitShareUrl || (isUuidLikeId(id) ? `${SITE_BASE_URL}/s/${encodeURIComponent(id)}.html` : ""),
         media_url: pickBestImageField(item),
         feed_lane: (item.feed_lane || item.lane || "trending").toLowerCase(),
         region, is_pinned: Boolean(item.is_pinned),
