@@ -76,6 +76,8 @@ jobs:
           VAPID_CLAIMS_EMAIL: ${{ secrets.VAPID_CLAIMS_EMAIL }}
           SITE_BASE_URL: "https://dtp-global.github.io"
           DTP_GLOBAL_PORTAL_URL: "https://dtp-global.github.io/"
+          GENERATE_SHARE_PAGES: "1"
+          SHARE_PAGES_DIR: "s"
           LIVE_TV_OUT_PATH: "data/live_tv.json"
           LIVE_TV_FALLBACK_ID: "D4WODdR5VsM"
           BOOKMAKER_INPUT: ${{ inputs.bookmaker }}
