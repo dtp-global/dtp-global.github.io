@@ -158,6 +158,7 @@ SITE_BASE_URL = (
     os.environ.get("SITE_BASE_URL", "https://dtp-global.github.io").strip().rstrip("/")
 )
 SHARE_PAGES_DIR = "s"
+GENERATE_SHARE_PAGES = os.environ.get("GENERATE_SHARE_PAGES", "0").strip().lower() in ("1", "true", "yes")
 
 FEEDS = [
     {"url": "https://rss.punchng.com/v1/category/latest_news", "source": "Punch NG", "lane": "trending", "region": "NG"},
@@ -292,6 +293,10 @@ def parse_published_iso(entry) -> str:
     return datetime.now(WAT_TZ).isoformat()
 
 
+def build_post_share_url(article_id: str) -> str:
+    return f"{SITE_BASE_URL}/?post={urllib.parse.quote(str(article_id).strip())}"
+
+
 def normalize_entry(entry) -> dict:
     title = clean_text(getattr(entry, "title", ""), max_len=200)
     link = (getattr(entry, "link", "") or "").strip()
@@ -311,7 +316,7 @@ def normalize_entry(entry) -> dict:
         f"{digest_hex[0:8]}-{digest_hex[8:12]}-{digest_hex[12:16]}-"
         f"{digest_hex[16:20]}-{digest_hex[20:32]}"
     )
-    share_url = f"{SITE_BASE_URL}/{SHARE_PAGES_DIR}/{article_id}.html"
+    share_url = build_post_share_url(article_id)
 
     return {
         "id": article_id, "status": "published", "title": title, "summary": summary,
@@ -321,6 +326,39 @@ def normalize_entry(entry) -> dict:
         "created_at": published_at, "url": link, "image_url": image_url,
         "source": source, "lane": lane, "published_at": published_at,
     }
+
+
+def write_share_pages(articles: list, out_dir: str = SHARE_PAGES_DIR, limit: int = 200) -> int:
+    if not GENERATE_SHARE_PAGES or not articles:
+        return 0
+    os.makedirs(out_dir, exist_ok=True)
+    written = 0
+    for item in articles[:limit]:
+        article_id = str(item.get("id") or "").strip()
+        if not re.fullmatch(r"[0-9a-fA-F-]{36}", article_id):
+            continue
+        target_url = build_post_share_url(article_id)
+        title = html.escape(item.get("title") or "DTP Global Breaking Update")
+        summary = html.escape(item.get("summary") or "Real-time US breaking news and updates.")
+        img = html.escape(sanitize_share_image_url(item.get("media_url") or item.get("image_url") or ""))
+        page_html = (
+            "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"/>"
+            f"<title>{title} — DTP Global</title>"
+            f"<link rel=\"canonical\" href=\"{target_url}\"/>"
+            f"<meta property=\"og:type\" content=\"article\"/>"
+            f"<meta property=\"og:title\" content=\"{title}\"/>"
+            f"<meta property=\"og:description\" content=\"{summary}\"/>"
+            f"<meta property=\"og:url\" content=\"{target_url}\"/>"
+            f"<meta property=\"og:image\" content=\"{img}\"/>"
+            f"<meta http-equiv=\"refresh\" content=\"0;url={target_url}\"/>"
+            f"<script>location.replace({json.dumps(target_url)});</script>"
+            f"</head><body><a href=\"{target_url}\">Continue to DTP Global</a></body></html>\n"
+        )
+        with open(os.path.join(out_dir, f"{article_id}.html"), "w", encoding="utf-8") as fh:
+            fh.write(page_html)
+        written += 1
+    print(f"[INFO] Wrote {written} static share pages -> {out_dir}/", flush=True)
+    return written
 
 
 def enrich_missing_article_images(articles: list, max_fetches: int = 120) -> int:
@@ -396,7 +434,7 @@ def upsert_articles_to_supabase(articles: list) -> int:
             "summary": a["summary"],
             "source_name": a["source_name"],
             "source_url": a["source_url"],
-            "share_url": a["share_url"],
+            "share_url": build_post_share_url(a["id"]),
             "media_url": a["media_url"],
             "media_type": a["media_type"],
             "feed_lane": a["feed_lane"],
@@ -574,6 +612,7 @@ def main() -> None:
     articles = get_all_rss_articles()
     print(f"[INFO] Collected {len(articles)} unique articles.", flush=True)
     write_news_snapshot(articles, "data/news.json")
+    write_share_pages(articles, SHARE_PAGES_DIR)
     upsert_articles_to_supabase(articles)
     update_live_tv_snapshot()
 
