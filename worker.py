@@ -347,26 +347,35 @@ def write_share_pages(articles: list, out_dir: str = SHARE_PAGES_DIR, limit: int
             continue
         share_url = build_share_page_url(article_id)
         target_url = f"{SITE_BASE_URL}/?post={urllib.parse.quote(article_id)}"
-        title = html.escape(item.get("title") or "DTP Global Breaking Update")
-        summary = html.escape(item.get("summary") or "Real-time US breaking news and updates.")
-        img = html.escape(sanitize_share_image_url(item.get("media_url") or item.get("image_url") or ""))
+        share_url_attr = html.escape(share_url, quote=True)
+        target_url_attr = html.escape(target_url, quote=True)
+        title = html.escape(item.get("title") or "DTP Global Breaking Update", quote=True)
+        summary = html.escape(item.get("summary") or "Real-time US breaking news and updates.", quote=True)
+        img = html.escape(
+            sanitize_share_image_url(item.get("media_url") or item.get("image_url") or ""),
+            quote=True,
+        )
         page_html = (
             "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"/>"
             f"<title>{title} — DTP Global</title>"
-            f"<link rel=\"canonical\" href=\"{share_url}\"/>"
+            f"<link rel=\"canonical\" href=\"{share_url_attr}\"/>"
             "<meta property=\"og:type\" content=\"article\"/>"
             "<meta property=\"og:site_name\" content=\"DTP Global\"/>"
+            "<meta property=\"og:locale\" content=\"en_US\"/>"
             f"<meta property=\"og:title\" content=\"{title}\"/>"
             f"<meta property=\"og:description\" content=\"{summary}\"/>"
-            f"<meta property=\"og:url\" content=\"{share_url}\"/>"
+            f"<meta property=\"og:url\" content=\"{share_url_attr}\"/>"
             f"<meta property=\"og:image\" content=\"{img}\"/>"
+            f"<meta property=\"og:image:secure_url\" content=\"{img}\"/>"
+            "<meta property=\"og:image:type\" content=\"image/jpeg\"/>"
+            f"<meta property=\"og:image:alt\" content=\"{title}\"/>"
             "<meta name=\"twitter:card\" content=\"summary_large_image\"/>"
+            f"<meta name=\"twitter:url\" content=\"{share_url_attr}\"/>"
             f"<meta name=\"twitter:title\" content=\"{title}\"/>"
             f"<meta name=\"twitter:description\" content=\"{summary}\"/>"
             f"<meta name=\"twitter:image\" content=\"{img}\"/>"
-            f"<meta http-equiv=\"refresh\" content=\"0;url={target_url}\"/>"
-            f"<script>setTimeout(function(){{window.location.href={json.dumps(target_url)};}},120);</script>"
-            f"</head><body><p>Redirecting to <a href=\"{target_url}\">{title}</a>...</p></body></html>\n"
+            f"<script>window.location.replace({json.dumps(target_url)});</script>"
+            f"</head><body><p>Redirecting to <a href=\"{target_url_attr}\">{title}</a>...</p></body></html>\n"
         )
         with open(os.path.join(out_dir, f"{article_id}.html"), "w", encoding="utf-8") as fh:
             fh.write(page_html)
