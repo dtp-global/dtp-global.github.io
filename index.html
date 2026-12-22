@@ -703,6 +703,30 @@
     .status-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px 14px; text-align: center; color: var(--muted); font-size: 0.88rem; }
     .status-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
 
+    /* Article Reader Modal (for ?post=<id> deep links) */
+    .article-modal-backdrop {
+      position: fixed; inset: 0; z-index: 1200;
+      display: none; align-items: center; justify-content: center;
+      padding: 14px; background: rgba(2, 6, 12, 0.82); backdrop-filter: blur(4px);
+    }
+    .article-modal-backdrop.open { display: flex; }
+    .article-modal-card {
+      width: min(640px, 100%); max-height: 88vh; overflow-y: auto;
+      background: var(--surface); border: 1px solid var(--blue); border-radius: 14px;
+      padding: 16px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
+    }
+    .article-modal-top {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border-subtle);
+    }
+    .article-modal-img {
+      width: 100%; max-height: 280px; object-fit: cover; border-radius: 10px;
+      border: 1px solid var(--border); margin-bottom: 12px; display: block;
+    }
+    .article-modal-title { font-size: 1.15rem; font-weight: 800; color: #ffffff; line-height: 1.35; margin-bottom: 8px; }
+    .article-modal-body { font-size: 0.9rem; color: var(--secondary); line-height: 1.55; margin-bottom: 12px; white-space: pre-line; }
+    .article-modal-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
     /* Floating AI Button */
     .dtp-ai-fab {
       position: fixed; right: 14px; bottom: 14px; z-index: 999; display: inline-flex; align-items: center; gap: 5px;
@@ -928,6 +952,28 @@
     </main>
   </div>
 
+  <!-- Deep-Link Article Reader Modal -->
+  <div id="articleModal" class="article-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="articleModalTitle">
+    <div class="article-modal-card">
+      <div class="article-modal-top">
+        <span id="articleModalMeta" style="font-size:0.76rem;color:var(--muted);font-weight:700;">DTP Global Story</span>
+        <button type="button" class="btn btn-ghost" id="articleModalCloseBtn" style="min-height:28px;padding:3px 9px;">✕ Close</button>
+      </div>
+      <img id="articleModalImg" class="article-modal-img" src="./logo.jpg" alt="" />
+      <h2 id="articleModalTitle" class="article-modal-title"></h2>
+      <p id="articleModalBody" class="article-modal-body"></p>
+      <div class="us-takeaways-box" style="margin-bottom:12px;">
+        <div class="us-takeaways-title">Key Takeaways</div>
+        <ul id="articleModalTakeaways" class="us-takeaways-list"></ul>
+      </div>
+      <div class="article-modal-actions">
+        <a id="articleModalReadBtn" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Read Full Article ↗</a>
+        <button type="button" class="btn btn-ghost" id="articleModalShareBtn">📤 Share Story</button>
+        <button type="button" class="btn btn-ghost" id="articleModalCommentsBtn">💬 View in Feed</button>
+      </div>
+    </div>
+  </div>
+
   <button type="button" class="dtp-ai-fab" id="dtpAiToggleBtn">✨ DTP AI</button>
 
   <section class="dtp-ai-drawer" id="dtpAiDrawer" aria-label="DTP AI Assistant">
@@ -1004,6 +1050,10 @@
 
     const JUNK_IMAGE_PATTERN = /(logo|favicon|sprite|icon|avatar|badge|blank|spacer|pixel|1x1|placeholder|default[-_]?thumb|watermark)/i;
 
+    function normalizeId(raw) {
+      return String(raw || "").trim().toLowerCase();
+    }
+
     function normalizeRegionCode(raw) {
       const code = String(raw || "GLOBAL").trim().toUpperCase();
       if (code === "USA" || code === "U.S." || code === "UNITED STATES") return "US";
@@ -1026,7 +1076,7 @@
     function loadIdSet(storageKey) {
       try {
         const arr = JSON.parse(localStorage.getItem(storageKey) || "[]");
-        return new Set(Array.isArray(arr) ? arr.map(String) : []);
+        return new Set(Array.isArray(arr) ? arr.map(normalizeId) : []);
       } catch { return new Set(); }
     }
 
@@ -1059,6 +1109,8 @@
     let searchQuery = "";
     let savedOnly = false;
     let focusedPostId = "";
+    let modalShownForPostId = "";
+    let activeModalPost = null;
 
     // Live TV Expand + 1-Tap Sound + Audio-Safe US Breaking JSON Sync + Rotating Ad Strip
     (function initLiveTvCard() {
@@ -1287,7 +1339,7 @@
     function isUuidLikeId(id) { return /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(String(id || "").trim()); }
     function hasGeneratedSharePage(post) {
       if (!post || !post.id) return false;
-      const id = String(post.id).trim();
+      const id = normalizeId(post.id);
       if (staticShareIds.has(id)) return true;
       if (isUuidLikeId(id)) return true;
       return Boolean(post.share_url && safeHttpsUrl(post.share_url).includes(`${SITE_BASE_URL}/s/`));
@@ -1410,7 +1462,7 @@
     });
 
     window.toggleSavePost = function(postId) {
-      const key = String(postId);
+      const key = normalizeId(postId);
       if (savedPostIds.has(key)) { savedPostIds.delete(key); showToast("Removed from Saved."); }
       else { savedPostIds.add(key); showToast("Saved for later."); trackEvent("save_story_click", { region: activeRegion }); }
       saveIdSet(CONFIG.SAVED_POSTS_KEY, savedPostIds);
@@ -1418,7 +1470,7 @@
     };
 
     window.toggleTakeaways = function(postId) {
-      const key = String(postId);
+      const key = normalizeId(postId);
       if (openTakeawayIds.has(key)) openTakeawayIds.delete(key); else openTakeawayIds.add(key);
       renderTimeline();
     };
@@ -1429,6 +1481,65 @@
       const sourceLabel = post.source_name || post.author_name || "DTP Global";
       return [...sentences.slice(0, 2), `Source: ${sourceLabel} (${regionLabel})`].slice(0, 3);
     }
+
+    function openArticleModal(post) {
+      if (!post) return;
+      activeModalPost = post;
+      const modal = document.getElementById("articleModal");
+      if (!modal) return;
+      const normRegion = normalizeRegionCode(post.region);
+      const regionBadge = REGION_BADGE_MAP[normRegion] || "🌍 Global";
+      const sourceLabel = post.source_name || post.author_name || "DTP Global";
+      const imgEl = document.getElementById("articleModalImg");
+      const titleEl = document.getElementById("articleModalTitle");
+      const bodyEl = document.getElementById("articleModalBody");
+      const metaEl = document.getElementById("articleModalMeta");
+      const listEl = document.getElementById("articleModalTakeaways");
+      const readBtn = document.getElementById("articleModalReadBtn");
+
+      if (metaEl) metaEl.textContent = `${sourceLabel} · ${regionBadge} · ${timeAgo(post.created_at)}`;
+      if (titleEl) titleEl.textContent = cleanHeadlineText(post.title);
+      if (bodyEl) bodyEl.textContent = cleanEditorialSummary(post.summary) || cleanHeadlineText(post.title);
+      if (imgEl) {
+        const fallback = REGION_FALLBACK_IMG[normRegion] || CONFIG.FALLBACK_NEWS_IMG;
+        imgEl.dataset.fallbackApplied = "0";
+        imgEl.src = getCleanNewsImageUrl(post);
+        imgEl.alt = cleanHeadlineText(post.title);
+        imgEl.onerror = () => window.handleNewsImageError(imgEl, fallback);
+      }
+      if (listEl) {
+        listEl.innerHTML = buildStoryTakeaways(post).map((b) => `<li>${escapeHtml(b)}</li>`).join("");
+      }
+      const extUrl = safeHttpsUrl(post.cta_url || post.source_url);
+      if (readBtn) {
+        if (extUrl) { readBtn.href = extUrl; readBtn.style.display = "inline-flex"; }
+        else { readBtn.style.display = "none"; }
+      }
+      modal.classList.add("open");
+      trackEvent("deep_link_article_opened", { post_id: String(post.id || "") });
+    }
+
+    function closeArticleModal() {
+      document.getElementById("articleModal")?.classList.remove("open");
+      activeModalPost = null;
+    }
+
+    document.getElementById("articleModalCloseBtn")?.addEventListener("click", closeArticleModal);
+    document.getElementById("articleModal")?.addEventListener("click", (e) => {
+      if (e.target.id === "articleModal") closeArticleModal();
+    });
+    document.getElementById("articleModalShareBtn")?.addEventListener("click", () => {
+      if (!activeModalPost) return;
+      window.sharePost(null, activeModalPost.title, getPostShareUrl(activeModalPost), activeModalPost.id);
+    });
+    document.getElementById("articleModalCommentsBtn")?.addEventListener("click", () => {
+      if (!activeModalPost) return;
+      const pid = String(activeModalPost.id);
+      openPostIds.add(pid);
+      closeArticleModal();
+      renderTimeline();
+      document.getElementById(`drawer-${pid}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
 
     async function shareDtpGlobalApp() {
       const shareUrl = `${SITE_BASE_URL}/`;
@@ -1460,7 +1571,7 @@
     }
 
     function normalizeFeedItem(item, index = 0) {
-      const id = String(item.id || item.slug || `static-${index}`);
+      const id = String(item.id || item.slug || `static-${index}`).trim();
       const region = normalizeRegionCode(item.region);
       const sourceUrl = item.source_url || item.url || item.link || "";
       const explicitShareUrl = safeHttpsUrl(item.share_url);
@@ -1493,8 +1604,9 @@
     }
 
     window.togglePostLove = async function(postId) {
-      const key = String(postId);
-      const post = allPosts.find((p) => String(p.id) === key);
+      const rawKey = String(postId);
+      const key = normalizeId(postId);
+      const post = allPosts.find((p) => normalizeId(p.id) === key);
       if (!post) return;
       const currentlyLoved = likedPostIds.has(key);
       const nextCount = Math.max(0, (Number(post.likes_count) || 0) + (currentlyLoved ? -1 : 1));
@@ -1502,13 +1614,13 @@
       saveIdSet(CONFIG.LIKED_POSTS_KEY, likedPostIds);
       post.likes_count = nextCount; renderTimeline();
       try {
-        await sbFetch(`articles?id=eq.${encodeURIComponent(key)}`, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ likes_count: nextCount }) });
+        await sbFetch(`articles?id=eq.${encodeURIComponent(rawKey)}`, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ likes_count: nextCount }) });
       } catch {}
     };
 
     window.toggleCommentLove = async function(postId, commentId) {
-      const key = String(commentId);
-      const comment = (commentsByPost[postId] || []).find((c) => String(c.id) === key);
+      const key = normalizeId(commentId);
+      const comment = (commentsByPost[postId] || []).find((c) => normalizeId(c.id) === key);
       if (!comment) return;
       const currentlyLoved = likedCommentIds.has(key);
       const nextCount = Math.max(0, (Number(comment.likes_count) || 0) + (currentlyLoved ? -1 : 1));
@@ -1516,12 +1628,12 @@
       saveIdSet(CONFIG.LIKED_COMMENTS_KEY, likedCommentIds);
       comment.likes_count = nextCount; openPostIds.add(postId); renderTimeline();
       try {
-        await sbFetch(`post_comments?id=eq.${encodeURIComponent(key)}`, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ likes_count: nextCount }) });
+        await sbFetch(`post_comments?id=eq.${encodeURIComponent(String(commentId))}`, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ likes_count: nextCount }) });
       } catch {}
     };
 
     window.sharePost = async function(btn, title, url, postId) {
-      const postObj = allPosts.find((p) => String(p.id) === String(postId)) || null;
+      const postObj = allPosts.find((p) => normalizeId(p.id) === normalizeId(postId)) || null;
       const shareUrl = getPostShareUrl(postObj || { id: postId }, url);
       trackEvent("share_story_click", { region: activeRegion, post_id: String(postId || "") });
       if (navigator.share) {
@@ -1599,16 +1711,16 @@
     function renderPostCard(post) {
       const comments = commentsByPost[post.id] || [];
       const isOpen = openPostIds.has(post.id);
-      const isSaved = savedPostIds.has(String(post.id));
-      const showTakeaways = openTakeawayIds.has(String(post.id));
+      const isSaved = savedPostIds.has(normalizeId(post.id));
+      const showTakeaways = openTakeawayIds.has(normalizeId(post.id));
       const replyTarget = replyTargetByPost[post.id];
       const sourceOrAuthor = (post.source_name || post.author_name || "DTP Global").trim();
       const initials = sourceOrAuthor.replace(/[^a-zA-Z0-9]/g, "").slice(0, 2).toUpperCase() || "DG";
       const isPromo = Boolean(post.is_sponsored || post.is_pinned);
-      const isFocused = Boolean(focusedPostId && String(post.id) === String(focusedPostId));
+      const isFocused = Boolean(focusedPostId && normalizeId(post.id) === focusedPostId);
       const normRegion = normalizeRegionCode(post.region);
       const regionBadge = REGION_BADGE_MAP[normRegion] || "🌍 Global";
-      const postLoved = likedPostIds.has(String(post.id));
+      const postLoved = likedPostIds.has(normalizeId(post.id));
       const postLikes = Number(post.likes_count) || 0;
       const safeCtaUrl = safeHttpsUrl(post.cta_url);
       const safeSourceUrl = safeHttpsUrl(post.source_url);
@@ -1633,7 +1745,7 @@
       }
       const commentsHtml = orderedComments.length
         ? orderedComments.map((c) => {
-            const cLoved = likedCommentIds.has(String(c.id));
+            const cLoved = likedCommentIds.has(normalizeId(c.id));
             return `<div class="comment-node ${c.isReply ? "comment-reply" : ""}"><div class="comment-top"><span class="comment-user">${escapeHtml(c.author_name)}</span><div class="comment-actions"><button type="button" class="reply-link ${cLoved ? "loved" : ""}" onclick="toggleCommentLove('${escapeJs(post.id)}', '${escapeJs(c.id)}')">${cLoved ? "♥" : "♡"} ${Number(c.likes_count) || 0}</button><button type="button" class="reply-link" onclick="setReplyTarget('${escapeJs(post.id)}', '${escapeJs(c.isReply ? c.parent_comment_id : c.id)}', '${escapeJs(c.author_name)}')">Reply</button></div></div><div>${escapeHtml(c.comment_text)}</div></div>`;
           }).join("")
         : `<div style="font-size:0.78rem;color:var(--muted);">No replies yet.</div>`;
@@ -1692,7 +1804,7 @@
       const shareBtn = e.target.closest("[data-share-post-id]");
       if (!shareBtn) return;
       const postId = shareBtn.getAttribute("data-share-post-id");
-      const postObj = allPosts.find((p) => String(p.id) === String(postId)) || null;
+      const postObj = allPosts.find((p) => normalizeId(p.id) === normalizeId(postId)) || null;
       window.sharePost(shareBtn, postObj ? postObj.title : "DTP Global Breaking Update", getPostShareUrl(postObj || { id: postId }), postId);
     });
 
@@ -1709,14 +1821,14 @@
       const timeline = document.getElementById("timeline");
       updateSavedCounterUi();
       const laneFiltered = allPosts.filter((p) => {
-        if (focusedPostId && String(p.id) === String(focusedPostId)) return true;
-        if (savedOnly && !savedPostIds.has(String(p.id))) return false;
+        if (focusedPostId && normalizeId(p.id) === focusedPostId) return true;
+        if (savedOnly && !savedPostIds.has(normalizeId(p.id))) return false;
         if (activeLane !== "all" && !p.is_pinned && p.feed_lane !== activeLane) return false;
         return matchesTopicAndSearch(p);
       });
       const filtered = [...sortBySelectedRegion(laneFiltered, activeRegion)];
       if (focusedPostId) {
-        const idx = filtered.findIndex((p) => String(p.id) === String(focusedPostId));
+        const idx = filtered.findIndex((p) => normalizeId(p.id) === focusedPostId);
         if (idx > 0) { const [matched] = filtered.splice(idx, 1); filtered.unshift(matched); }
       }
       if (!filtered.length) {
@@ -1735,12 +1847,21 @@
       if (subRegionEl && REGION_TO_BREVO[activeRegion]) subRegionEl.value = REGION_TO_BREVO[activeRegion];
     }
 
+    async function fetchSingleArticleById(articleId) {
+      if (!articleId) return null;
+      try {
+        const rows = await sbFetch(`articles?id=eq.${encodeURIComponent(articleId)}&limit=1`);
+        if (Array.isArray(rows) && rows.length) return normalizeFeedItem(rows[0], 0);
+      } catch {}
+      return null;
+    }
+
     async function loadFeed() {
       let combinedPosts = []; let sbError = null;
       staticShareIds = new Set(); staticMap = new Map();
       try {
         for (const sp of await loadStaticFallbackPosts()) {
-          if (sp.id) { staticMap.set(String(sp.id), sp); staticShareIds.add(String(sp.id)); }
+          if (sp.id) { staticMap.set(normalizeId(sp.id), sp); staticShareIds.add(normalizeId(sp.id)); }
           if (sp.source_url) staticMap.set(String(sp.source_url), sp);
         }
       } catch {}
@@ -1749,8 +1870,8 @@
         if (Array.isArray(sbPosts) && sbPosts.length) {
           combinedPosts = sbPosts.map((row, idx) => {
             const norm = normalizeFeedItem(row, idx);
-            const staticMatch = staticMap.get(String(norm.id)) || (norm.source_url ? staticMap.get(String(norm.source_url)) : null);
-            if (staticMatch && staticMatch.share_url) { norm.share_url = staticMatch.share_url; staticShareIds.add(String(norm.id)); }
+            const staticMatch = staticMap.get(normalizeId(norm.id)) || (norm.source_url ? staticMap.get(String(norm.source_url)) : null);
+            if (staticMatch && staticMatch.share_url) { norm.share_url = staticMatch.share_url; staticShareIds.add(normalizeId(norm.id)); }
             return norm;
           });
         }
@@ -1760,7 +1881,7 @@
         const seenKeys = new Set();
         const merged = [];
         for (const p of [...combinedPosts, ...Array.from(new Set(staticMap.values()))]) {
-          const k = String(p.id || p.source_url || p.title);
+          const k = normalizeId(p.id) || String(p.source_url || p.title);
           if (seenKeys.has(k)) continue;
           seenKeys.add(k);
           merged.push(p);
@@ -1773,20 +1894,42 @@
         return;
       }
       combinedPosts.sort((a, b) => (Boolean(b.is_pinned) !== Boolean(a.is_pinned) ? (b.is_pinned ? 1 : -1) : new Date(b.created_at || 0).getTime() - new Date(a.created_at || 0).getTime()));
-      const targetPostId = new URLSearchParams(window.location.search).get("post");
-      if (targetPostId) {
-        focusedPostId = String(targetPostId); openPostIds.add(focusedPostId);
-        const idx = combinedPosts.findIndex((p) => String(p.id) === focusedPostId);
-        if (idx > 0) { const [matched] = combinedPosts.splice(idx, 1); combinedPosts.unshift(matched); }
+
+      const rawTargetPostId = (new URLSearchParams(window.location.search).get("post") || "").trim();
+      let matchedFocusedPost = null;
+      if (rawTargetPostId) {
+        focusedPostId = normalizeId(rawTargetPostId);
+        openPostIds.add(focusedPostId);
+        openTakeawayIds.add(focusedPostId);
+        const idx = combinedPosts.findIndex((p) => normalizeId(p.id) === focusedPostId);
+        if (idx >= 0) {
+          matchedFocusedPost = combinedPosts[idx];
+          if (idx > 0) { combinedPosts.splice(idx, 1); combinedPosts.unshift(matchedFocusedPost); }
+        } else {
+          matchedFocusedPost = await fetchSingleArticleById(rawTargetPostId);
+          if (matchedFocusedPost) combinedPosts.unshift(matchedFocusedPost);
+        }
       }
+
       allPosts = combinedPosts;
       try {
         const comments = await sbFetch("post_comments?status=eq.approved&order=created_at.asc&limit=1000");
         const grouped = {};
-        for (const c of (comments || [])) (grouped[c.post_id] = grouped[c.post_id] || []).push(c);
+        for (const c of (comments || [])) {
+          const pid = String(c.post_id);
+          (grouped[pid] = grouped[pid] || []).push(c);
+          const normPid = normalizeId(pid);
+          if (normPid !== pid) (grouped[normPid] = grouped[normPid] || []).push(c);
+        }
         commentsByPost = grouped;
       } catch { commentsByPost = {}; }
+
       renderTimeline();
+
+      if (matchedFocusedPost && modalShownForPostId !== focusedPostId) {
+        modalShownForPostId = focusedPostId;
+        openArticleModal(matchedFocusedPost);
+      }
     }
 
     document.querySelectorAll("#laneTabs .lane-tab").forEach((tab) => tab.addEventListener("click", () => { activeLane = tab.dataset.lane; syncFilterUi(); renderTimeline(); }));
