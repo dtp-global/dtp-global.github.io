@@ -1292,10 +1292,11 @@
       return Boolean(post.share_url && safeHttpsUrl(post.share_url).includes(`${SITE_BASE_URL}/s/`) && isUuidLikeId(id));
     }
     function getPostShareUrl(post, explicitUrl) {
+      if (post && post.id) {
+        return `${SITE_BASE_URL}/?post=${encodeURIComponent(String(post.id).trim())}`;
+      }
       const safeExplicit = safeHttpsUrl(explicitUrl);
-      if (safeExplicit && safeExplicit.includes(`${SITE_BASE_URL}/s/`)) return safeExplicit;
-      if (post && post.share_url && safeHttpsUrl(post.share_url).includes(`${SITE_BASE_URL}/s/`)) return safeHttpsUrl(post.share_url);
-      if (post && post.id && hasGeneratedSharePage(post)) return `${SITE_BASE_URL}/s/${encodeURIComponent(String(post.id).trim())}.html`;
+      if (safeExplicit && !safeExplicit.includes(`${SITE_BASE_URL}/s/`)) return safeExplicit;
       if (post && post.source_url) return safeHttpsUrl(post.source_url) || `${SITE_BASE_URL}/`;
       return `${SITE_BASE_URL}/`;
     }
@@ -1457,14 +1458,14 @@
       const id = String(item.id || item.slug || `static-${index}`);
       const region = normalizeRegionCode(item.region);
       const sourceUrl = item.source_url || item.url || item.link || "";
-      const hasStaticShare = Boolean(item.share_url) || isUuidLikeId(id);
+      const explicitShareUrl = safeHttpsUrl(item.share_url);
       return {
         ...item, id,
         title: item.title || "Untitled Story",
         summary: item.summary || item.description || "",
         source_name: item.source_name || item.source || item.author_name || "DTP Global",
         source_url: sourceUrl,
-        share_url: item.share_url || (hasStaticShare ? `${SITE_BASE_URL}/s/${encodeURIComponent(id)}.html` : ""),
+        share_url: explicitShareUrl && !explicitShareUrl.includes(`${SITE_BASE_URL}/s/`) ? explicitShareUrl : "",
         media_url: pickBestImageField(item),
         feed_lane: (item.feed_lane || item.lane || "trending").toLowerCase(),
         region, is_pinned: Boolean(item.is_pinned),
