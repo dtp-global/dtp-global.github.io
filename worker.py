@@ -157,7 +157,7 @@ WAT_TZ = timezone(timedelta(hours=1))
 SITE_BASE_URL = (
     os.environ.get("SITE_BASE_URL", "https://dtp-global.github.io").strip().rstrip("/")
 )
-SHARE_PAGES_DIR = "s"
+SHARE_PAGES_DIR = (os.environ.get("SHARE_PAGES_DIR", "s").strip().strip("/") or "s")
 GENERATE_SHARE_PAGES = os.environ.get("GENERATE_SHARE_PAGES", "0").strip().lower() in ("1", "true", "yes")
 
 FEEDS = [
@@ -293,8 +293,16 @@ def parse_published_iso(entry) -> str:
     return datetime.now(WAT_TZ).isoformat()
 
 
+def build_share_page_url(article_id: str) -> str:
+    clean_id = urllib.parse.quote(str(article_id).strip())
+    return f"{SITE_BASE_URL}/{SHARE_PAGES_DIR}/{clean_id}.html"
+
+
 def build_post_share_url(article_id: str) -> str:
-    return f"{SITE_BASE_URL}/?post={urllib.parse.quote(str(article_id).strip())}"
+    clean_id = urllib.parse.quote(str(article_id).strip())
+    if GENERATE_SHARE_PAGES:
+        return build_share_page_url(clean_id)
+    return f"{SITE_BASE_URL}/?post={clean_id}"
 
 
 def normalize_entry(entry) -> dict:
@@ -337,22 +345,28 @@ def write_share_pages(articles: list, out_dir: str = SHARE_PAGES_DIR, limit: int
         article_id = str(item.get("id") or "").strip()
         if not re.fullmatch(r"[0-9a-fA-F-]{36}", article_id):
             continue
-        target_url = build_post_share_url(article_id)
+        share_url = build_share_page_url(article_id)
+        target_url = f"{SITE_BASE_URL}/?post={urllib.parse.quote(article_id)}"
         title = html.escape(item.get("title") or "DTP Global Breaking Update")
         summary = html.escape(item.get("summary") or "Real-time US breaking news and updates.")
         img = html.escape(sanitize_share_image_url(item.get("media_url") or item.get("image_url") or ""))
         page_html = (
             "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"/>"
             f"<title>{title} — DTP Global</title>"
-            f"<link rel=\"canonical\" href=\"{target_url}\"/>"
-            f"<meta property=\"og:type\" content=\"article\"/>"
+            f"<link rel=\"canonical\" href=\"{share_url}\"/>"
+            "<meta property=\"og:type\" content=\"article\"/>"
+            "<meta property=\"og:site_name\" content=\"DTP Global\"/>"
             f"<meta property=\"og:title\" content=\"{title}\"/>"
             f"<meta property=\"og:description\" content=\"{summary}\"/>"
-            f"<meta property=\"og:url\" content=\"{target_url}\"/>"
+            f"<meta property=\"og:url\" content=\"{share_url}\"/>"
             f"<meta property=\"og:image\" content=\"{img}\"/>"
+            "<meta name=\"twitter:card\" content=\"summary_large_image\"/>"
+            f"<meta name=\"twitter:title\" content=\"{title}\"/>"
+            f"<meta name=\"twitter:description\" content=\"{summary}\"/>"
+            f"<meta name=\"twitter:image\" content=\"{img}\"/>"
             f"<meta http-equiv=\"refresh\" content=\"0;url={target_url}\"/>"
-            f"<script>location.replace({json.dumps(target_url)});</script>"
-            f"</head><body><a href=\"{target_url}\">Continue to DTP Global</a></body></html>\n"
+            f"<script>setTimeout(function(){{window.location.href={json.dumps(target_url)};}},120);</script>"
+            f"</head><body><p>Redirecting to <a href=\"{target_url}\">{title}</a>...</p></body></html>\n"
         )
         with open(os.path.join(out_dir, f"{article_id}.html"), "w", encoding="utf-8") as fh:
             fh.write(page_html)
