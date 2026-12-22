@@ -748,7 +748,6 @@
         <span class="live-pill"><span class="live-dot"></span>🇺🇸 US First</span>
       </div>
 
-      <!-- Deduplicated single-row navigation -->
       <nav class="nav-strip-scroll" aria-label="Primary actions">
         <a class="nav-chip nav-chip-trends" href="./posts/latest-trends.html">📈 Trends</a>
         <a class="nav-chip nav-chip-traffic" href="./traffic.html" onclick="trackEvent('traffic_click', { location: 'header' })">🚦 Traffic</a>
@@ -758,7 +757,6 @@
         <button type="button" class="nav-chip nav-chip-share" id="topBarShareBtn">📤 Share</button>
       </nav>
 
-      <!-- Markets ticker (owns Markets filtering) -->
       <div class="markets-strip" id="marketsStrip" aria-label="US Markets Index">
         <span class="markets-indicator" id="marketsIndicator">
           <span class="markets-dot" id="marketsDot"></span>
@@ -865,7 +863,6 @@
         <input type="search" id="usSearchInput" class="us-search-input" placeholder="Search US stories, AI, markets..." aria-label="Search stories" />
         <button type="button" id="usSavedToggleBtn" class="us-saved-pill">Saved (0)</button>
       </div>
-      <!-- Removed duplicate Traffic, Markets, and US chips -->
       <div class="us-topic-chips" id="usTopicChips">
         <button type="button" class="us-topic-chip active" data-topic="all">All Topics</button>
         <button type="button" class="us-topic-chip" data-topic="tech_ai">AI &amp; Tech</button>
@@ -875,7 +872,6 @@
       </div>
     </section>
 
-    <!-- Removed duplicate Donate button; E-Books spans full width on row 2 -->
     <section class="us-money-card" id="usMonetizeCard" aria-label="Featured US deals and books">
       <div class="us-money-top">
         <span class="us-money-title">🇺🇸 US Deals &amp; Digital Reads</span>
@@ -888,7 +884,6 @@
       </div>
     </section>
 
-    <!-- Live TV Card + Auto-Synced US Breaking Feed + 1-Tap Sound + Rotating Ad Strip -->
     <section id="live-tv-card" aria-label="US Breaking TV">
       <div class="tv-head">
         <span class="tv-head-label" id="tvHeadLabel">📺 US BREAKING TV</span>
@@ -1163,7 +1158,8 @@
 
       function applyFeedToPlayer(data, forceSwap = false) {
         const videoId = String(data?.video_id || "").trim();
-        if (!/^[A-Za-z0-9_-]{11}$/.test(videoId) || !frameEl) return;
+        const rawUrl = String(data?.url || "").toLowerCase();
+        if (!/^[A-Za-z0-9_-]{11}$/.test(videoId) || !frameEl || rawUrl.includes("/shorts/")) return;
 
         const sourceName = String(data?.source || "US Breaking TV").trim();
         const headline = String(data?.title || "US Breaking News Updates").trim();
@@ -1500,7 +1496,7 @@
       saveIdSet(CONFIG.LIKED_POSTS_KEY, likedPostIds);
       post.likes_count = nextCount; renderTimeline();
       try {
-        await sbFetch(`feed_posts?id=eq.${encodeURIComponent(key)}`, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ likes_count: nextCount }) });
+        await sbFetch(`articles?id=eq.${encodeURIComponent(key)}`, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ likes_count: nextCount }) });
       } catch {}
     };
 
@@ -1743,18 +1739,29 @@
         }
       } catch {}
       try {
-        const sbPosts = await sbFetch("feed_posts?status=eq.published&order=is_pinned.desc,created_at.desc&limit=160");
+        const sbPosts = await sbFetch("articles?status=eq.published&order=is_pinned.desc,created_at.desc&limit=250");
         if (Array.isArray(sbPosts) && sbPosts.length) {
           combinedPosts = sbPosts.map((row, idx) => {
             const norm = normalizeFeedItem(row, idx);
             const staticMatch = staticMap.get(String(norm.id)) || (norm.source_url ? staticMap.get(String(norm.source_url)) : null);
             if (staticMatch && staticMatch.share_url) { norm.share_url = staticMatch.share_url; staticShareIds.add(String(norm.id)); }
-            else norm.share_url = "";
             return norm;
           });
         }
       } catch (err) { sbError = err; }
-      if (!combinedPosts.length && staticMap.size) combinedPosts = Array.from(new Set(staticMap.values()));
+
+      if (staticMap.size) {
+        const seenKeys = new Set();
+        const merged = [];
+        for (const p of [...combinedPosts, ...Array.from(new Set(staticMap.values()))]) {
+          const k = String(p.id || p.source_url || p.title);
+          if (seenKeys.has(k)) continue;
+          seenKeys.add(k);
+          merged.push(p);
+        }
+        combinedPosts = merged;
+      }
+
       if (!combinedPosts.length && sbError) {
         document.getElementById("timeline").innerHTML = `<div class="status-box">Could not load timeline: ${escapeHtml(sbError.message)}</div>`;
         return;
