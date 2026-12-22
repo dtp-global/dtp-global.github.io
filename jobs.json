@@ -1,7 +1,73 @@
 {
-  "updated_at": "2026-12-21T21:07:09Z",
+  "updated_at": "2026-12-22T02:42:30Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "519abe93-bd07-4d03-9075-80a839ed8629",
+      "dedupe_key": "0ee6f864c70ecf5071642878",
+      "title": "Product Specialist",
+      "summary": "Thomson Reuters — Job Description In the role of Product Specialist, you will serve as a customer-facing legal-tech enablement expert, training and supporting customers on CoCounsel, Practical Law, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/product-specialist-0ee6f864.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-specialist-thomson-reuters-1139351",
+      "date_posted": "2026-12-22"
+    },
+    {
+      "id": "691c2e58-b15d-447f-8d99-438855eb656d",
+      "dedupe_key": "93b2ac30c812f160b00ce6b3",
+      "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/full-stack-engineer-ii-infrastructure-team-remote-93b2ac30.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
+      "date_posted": "2026-12-22"
+    },
+    {
+      "id": "fbc0fbf1-01ae-4729-9207-deddaf0b5216",
+      "dedupe_key": "15851cccf7ea01e6e39501af",
+      "title": "Senior UX Designer, Marketing",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "North America",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-ux-designer-marketing-15851ccc.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-ux-designer-marketing-gitlab-1139348",
+      "date_posted": "2026-12-22"
+    },
+    {
+      "id": "2506e3ad-0800-4d24-89b8-85e603c08995",
+      "dedupe_key": "1db890034525c1f87184fd9e",
+      "title": "Manager/Senior Manager, Forward Deployed Engineering",
+      "summary": "Databricks — CSQ427R331 About the Team Databricks' Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team. We work with our most strategic customers to design, build…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/manager-senior-manager-forward-deployed-engineering-1db89003.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346",
+      "date_posted": "2026-12-22"
+    },
+    {
+      "id": "ccf1a76d-24a0-4f03-88f0-1c071a07a431",
+      "dedupe_key": "37847e3209667d8210e4ced8",
+      "title": "Sr. Machine Learning Scientist (R14403)",
+      "summary": "Oportun — Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-machine-learning-scientist-r14403-37847e32.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344",
+      "date_posted": "2026-12-22"
+    },
+    {
+      "id": "ba7b9eb6-c6d6-427c-bcc1-18b795a2d5df",
+      "dedupe_key": "f4fa4b8f669582c817b1e99b",
+      "title": "Senior Manager, Software Engineering",
+      "summary": "Freenome — About this opportunity: As a Senior Manager, Software Engineering you will join our team to build and manage a team developing Freenomeâs engineering software platform that is part of our diagnostic…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Worldwide",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-manager-software-engineering-f4fa4b8f.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+      "date_posted": "2026-12-22"
+    },
     {
       "id": "9e4f8c52-337f-44cb-8df0-ffc0a3032e0e",
       "dedupe_key": "336430bdf403c6ba4e48b900",
@@ -264,72 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/compliance-international-investigations-associate-dddfd134.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-compliance-international-investigations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-21"
-    },
-    {
-      "id": "5927e97f-d87e-49d0-b319-34bcd097674e",
-      "dedupe_key": "a602fb5c6523463cfa255379",
-      "title": "ServiceNow Developer",
-      "summary": "General Dynamics Information Technology — Headquarters: Virginia, United States URL: Type of Requisition: Regular Clearance Level Must Currently Possess: None Clearance Level Must Be Able to Obtain: None Public…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/servicenow-developer-a602fb5c.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/general-dynamics-information-technology-servicenow-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-21"
-    },
-    {
-      "id": "f7ec778b-30c5-46d0-9dec-cc5a6fa9f0c4",
-      "dedupe_key": "e355de90f8fd13e5eb073319",
-      "title": "Data Engineer",
-      "summary": "Oddball — Headquarters: URL: Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/data-engineer-e355de90.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/oddball-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-21"
-    },
-    {
-      "id": "bbdc89ec-ae3a-451c-a677-41739a8bd0f6",
-      "dedupe_key": "924eb3b62a051473a4de2af3",
-      "title": "Nexthink Experience Delivery Lead",
-      "summary": "Unisys — What success looks like in this role: â¢ Overall accountability of a success of delivering experience as a service. Monitor automation progress, identify issues and risks, and create mitigation plans with…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/nexthink-experience-delivery-lead-924eb3b6.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-nexthink-experience-delivery-lead-unisys-1139326",
-      "date_posted": "2026-12-21"
-    },
-    {
-      "id": "9cddd163-152d-44d6-bdef-10cf3a830ff1",
-      "dedupe_key": "57d69e0c28a70e5661bd9409",
-      "title": "Sr. Manager, Transformation",
-      "summary": "CDW — A Senior Manager, Transformation will strengthen CDWâs ability to execute and sustain enterprise-wide transformation by driving cross-functional accountability, preserving institutional knowledge, and building…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-manager-transformation-57d69e0c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-manager-transformation-cdw-1139319",
-      "date_posted": "2026-12-21"
-    },
-    {
-      "id": "436933d3-f066-41ef-916a-fda9a4d36f16",
-      "dedupe_key": "f34193930015ac617b4c7ca8",
-      "title": "Associate Director, Systems and Process Excellence",
-      "summary": "Gilead — At Gilead, weâre creating a healthier world for all people. For more than 35 years, weâve tackled diseases such as HIV, viral hepatitis, COVID-19 and cancer â working relentlessly to develop therapies…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/associate-director-systems-and-process-excellence-f3419393.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-director-systems-and-process-excellence-gilead-1139317",
-      "date_posted": "2026-12-21"
-    },
-    {
-      "id": "9a1cd973-2c4b-43f7-9af3-c0ec277b6449",
-      "dedupe_key": "de946c28868da234d3b01f3b",
-      "title": "Senior Counsel II â Development Legal Business Partner",
-      "summary": "Gilead — At Gilead, weâre creating a healthier world for all people. For more than 35 years, weâve tackled diseases such as HIV, viral hepatitis, COVID-19 and cancer â working relentlessly to develop therapies…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-counsel-ii-development-legal-business-partner-de946c28.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-counsel-ii-development-legal-business-partner-gilead-1139315",
       "date_posted": "2026-12-21"
     }
   ]
