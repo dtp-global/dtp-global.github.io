@@ -460,8 +460,19 @@
     .tv-controls {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       flex-shrink: 0;
+    }
+
+    .tv-share-btn {
+      background: #1e293b;
+      color: #e0f2fe;
+      border: 1px solid rgba(88, 166, 255, 0.45);
+      border-radius: 6px;
+      padding: 4px 9px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
     }
 
     .tv-sound-btn {
@@ -913,6 +924,7 @@
         <span class="tv-head-label" id="tvHeadLabel">📺 US BREAKING TV</span>
         <div class="tv-controls">
           <button type="button" class="tv-sync-badge" id="tvSyncBadge" title="Switch to the latest US breaking video">New Feed</button>
+          <button type="button" class="tv-share-btn" id="tvShareBtn" onclick="shareTvCard()">📤 Share</button>
           <button type="button" class="tv-sound-btn" id="tvSoundBtn">Sound On</button>
           <button type="button" class="tv-expand-btn" id="tvExpandBtn">Expand</button>
         </div>
@@ -1112,7 +1124,7 @@
     let modalShownForPostId = "";
     let activeModalPost = null;
 
-    // Live TV Expand + 1-Tap Sound + Audio-Safe US Breaking JSON Sync + Rotating Ad Strip
+    // Live TV Expand + 1-Tap Sound + 1-Click Share + Audio-Safe US Breaking JSON Sync + Rotating Ad Strip
     (function initLiveTvCard() {
       const tvAds = [
         {
@@ -1155,9 +1167,34 @@
       const titleEl = document.getElementById("tv-ad-title");
       const subEl = document.getElementById("tv-ad-sub");
       const btnEl = document.getElementById("tv-ad-btn");
+      const shareBtn = document.getElementById("tvShareBtn");
       const soundBtn = document.getElementById("tvSoundBtn");
       const expandBtn = document.getElementById("tvExpandBtn");
       const frameEl = document.getElementById("live-tv-frame");
+
+      window.shareTvCard = async function shareTvCard() {
+        const shareUrl = `${SITE_BASE_URL}/?utm_source=tv_share&utm_medium=social&tv=${encodeURIComponent(activeVideoId)}`;
+        const headline = (storyTitleEl?.textContent || "US Breaking News Updates").trim();
+        const text = `${headline} — Watch live on DTP Global:`;
+        const method = navigator.share ? "native" : "copy";
+        trackEvent("tv_share_click", { method, video_id: activeVideoId, region: activeRegion });
+
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: "DTP Global Live TV", text, url: shareUrl });
+            return;
+          } catch (err) {
+            if (err && err.name === "AbortError") return;
+          }
+        }
+
+        const copied = await copyTextWithFallback(`${text} ${shareUrl}`, "TV link copied to share!");
+        if (copied && shareBtn) {
+          const prev = shareBtn.textContent;
+          shareBtn.textContent = "✓ Copied";
+          setTimeout(() => { shareBtn.textContent = prev; }, 1600);
+        }
+      };
 
       function syncSoundButton() {
         if (!soundBtn) return;
