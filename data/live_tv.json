@@ -1,16 +1,23 @@
 {
-  "video_id": "zvYpYcrQAqY",
-  "title": "LIVE: ABC News Live - Wednesday, December 23",
+  "video_id": "4aM8yAj2v3Q",
+  "title": "Good Morning America Full Broadcast — Wednesday, December 23, 2026",
   "source": "ABC News",
-  "url": "https://www.youtube.com/watch?v=zvYpYcrQAqY",
-  "published_at": "2026-12-15T23:43:23+00:00",
+  "url": "https://www.youtube.com/watch?v=4aM8yAj2v3Q",
+  "published_at": "2026-12-23T18:30:29+00:00",
   "items": [
     {
-      "video_id": "zvYpYcrQAqY",
-      "title": "LIVE: ABC News Live - Wednesday, December 23",
+      "video_id": "4aM8yAj2v3Q",
+      "title": "Good Morning America Full Broadcast — Wednesday, December 23, 2026",
       "source": "ABC News",
-      "url": "https://www.youtube.com/watch?v=zvYpYcrQAqY",
-      "published_at": "2026-12-15T23:43:23+00:00"
+      "url": "https://www.youtube.com/watch?v=4aM8yAj2v3Q",
+      "published_at": "2026-12-23T18:30:29+00:00"
+    },
+    {
+      "video_id": "-gT8EvYZdDM",
+      "title": "Hollywood legend Clint Eastwood dies at 96 & other top stories | Dec. 23",
+      "source": "ABC News",
+      "url": "https://www.youtube.com/watch?v=-gT8EvYZdDM",
+      "published_at": "2026-12-23T17:31:47+00:00"
     },
     {
       "video_id": "PrbfQAH9cuI",
@@ -34,5 +41,5 @@
       "published_at": ""
     }
   ],
-  "updated_at": "2026-12-23T15:57:43Z"
+  "updated_at": "2026-12-23T19:41:09Z"
 }
