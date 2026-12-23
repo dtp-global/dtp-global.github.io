@@ -53,6 +53,8 @@ jobs:
           out_path = Path(os.environ.get("LIVE_TV_OUT_PATH", "data/live_tv.json"))
           fallback_id = re.sub(r"[^a-zA-Z0-9_-]", "", os.environ.get("LIVE_TV_FALLBACK_ID", "D4WODdR5VsM")) or "D4WODdR5VsM"
           tv_path = Path("tv.html")
+          if not tv_path.exists():
+              raise SystemExit(0)
 
           vid = fallback_id
           title = "DTP Global Live TV"
@@ -72,37 +74,12 @@ jobs:
           safe_title = title.replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;").replace(">", "&gt;")
           thumb = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
 
-          html = f"""<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>{safe_title}</title>
-  <meta property="og:type" content="video.other" />
-  <meta property="og:title" content="{safe_title}" />
-  <meta property="og:description" content="Watch live breaking news and major European football streams on DTP Global." />
-  <meta id="ogImage" property="og:image" content="{thumb}" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta id="twImage" name="twitter:image" content="{thumb}" />
-</head>
-<body style="background:#090d16;color:#f8fafc;font-family:system-ui,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;">
-  <script>
-    (() => {{
-      const params = new URLSearchParams(window.location.search);
-      const rawId = (params.get("v") || "{vid}").replace(/[^a-zA-Z0-9_-]/g, "");
-      const activeVid = rawId || "{vid}";
-      const activeThumb = `https://i.ytimg.com/vi/${{activeVid}}/hqdefault.jpg`;
-      const og = document.getElementById("ogImage");
-      const tw = document.getElementById("twImage");
-      if (og) og.setAttribute("content", activeThumb);
-      if (tw) tw.setAttribute("content", activeThumb);
-      window.location.replace(`https://dtp-global.github.io/?tv=${{encodeURIComponent(activeVid)}}`);
-    }})();
-  </script>
-  <p>Redirecting to DTP Global Live TV…</p>
-</body>
-</html>
-"""
+          html = tv_path.read_text(encoding="utf-8")
+          html = re.sub(r"<title>.*?</title>", f"<title>{safe_title}</title>", html, flags=re.S)
+          html = re.sub(r'<meta property="og:title" content="[^"]*"', f'<meta property="og:title" content="{safe_title}"', html)
+          html = re.sub(r'content="https://i\.ytimg\.com/vi/[^"]+"', f'content="{thumb}"', html)
+          html = re.sub(r'v=[a-zA-Z0-9_-]+', f'v={vid}', html)
+          html = html.replace("tMeW9wRYUiI", vid).replace("D4WODdR5VsM", vid)
           tv_path.write_text(html, encoding="utf-8")
           print(f"[INFO] Synced tv.html -> {vid} ({title})")
           PY
