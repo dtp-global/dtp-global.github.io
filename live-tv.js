@@ -1,9 +1,8 @@
 (() => {
   const DATA_URL = "data/live_tv.json";
   const SHARE_BASE_URL = "https://dtp-global.github.io/tv.html";
-  const ROTATE_INTERVAL_MS = 45000; // 45s per item when multiple US streams exist
+  const ROTATE_INTERVAL_MS = 45000;
 
-  // Safe US breaking news fallback pool (used only if snapshot has 1 item or fetch fails)
   const US_FALLBACK_ITEMS = [
     {
       video_id: "tMeW9wRYUiI",
@@ -24,7 +23,10 @@
   let isExpanded = false;
 
   function cleanId(raw) {
-    const id = String(raw || "").replace(/^yt-/, "").replace(/[^a-zA-Z0-9_-]/g, "").trim();
+    const id = String(raw || "")
+      .replace(/^yt-/, "")
+      .replace(/[^a-zA-Z0-9_-]/g, "")
+      .trim();
     return id.length >= 6 ? id : "";
   }
 
@@ -56,6 +58,14 @@
       });
     }
 
+    // Ensure rotation always has >= 2 distinct US items even if snapshot is single-item
+    for (const fb of US_FALLBACK_ITEMS) {
+      if (items.length >= 2) break;
+      if (!items.some((x) => x.video_id === fb.video_id)) {
+        items.push({ ...fb });
+      }
+    }
+
     return items.length ? items : [...US_FALLBACK_ITEMS];
   }
 
@@ -66,20 +76,47 @@
       : SHARE_BASE_URL;
   }
 
+  function findPlayerNodes() {
+    const frameEl =
+      document.getElementById("dtpTvFrame") ||
+      document.querySelector('iframe[src*="youtube-nocookie.com/embed/"], iframe[src*="youtube.com/embed/"]');
+
+    const titleEl =
+      document.getElementById("dtpTvTitle") ||
+      frameEl?.closest("section, div, article")?.querySelector("[data-tv-title], .tv-title, h2, h3") ||
+      null;
+
+    const shareBtn =
+      document.getElementById("dtpTvShareBtn") ||
+      document.querySelector("[data-tv-share]") ||
+      null;
+
+    const muteBtn = document.getElementById("dtpTvMuteBtn") || null;
+    const expandBtn = document.getElementById("dtpTvExpandBtn") || null;
+    const nextBtn = document.getElementById("dtpTvNextBtn") || null;
+    const boxEl =
+      document.getElementById("dtpTvBox") ||
+      frameEl?.closest("section, div, article") ||
+      null;
+
+    return { frameEl, titleEl, shareBtn, muteBtn, expandBtn, nextBtn, boxEl };
+  }
+
   function renderPlayer(item, { lockFromQuery = false } = {}) {
     if (!item) return;
     const vid = cleanId(item.video_id) || "tMeW9wRYUiI";
-    const titleEl = document.getElementById("dtpTvTitle");
-    const frameEl = document.getElementById("dtpTvFrame");
-    const shareBtn = document.getElementById("dtpTvShareBtn");
+    const { frameEl, titleEl, shareBtn } = findPlayerNodes();
 
     if (titleEl) titleEl.textContent = item.title || "US Breaking Live";
 
     if (frameEl) {
       const muteParam = isMuted ? 1 : 0;
-      frameEl.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(
+      const nextSrc = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(
         vid
       )}?autoplay=1&mute=${muteParam}&playsinline=1&rel=0`;
+      if (frameEl.src !== nextSrc) {
+        frameEl.src = nextSrc;
+      }
     }
 
     if (shareBtn) {
@@ -87,7 +124,6 @@
       shareBtn.dataset.shareTitle = item.title || "US Breaking Live";
     }
 
-    // Only pin on initial shared-link visit; allow manual/timer rotation afterward
     if (!lockFromQuery) {
       scheduleRotation();
     }
@@ -109,10 +145,7 @@
   }
 
   function wireControls() {
-    const muteBtn = document.getElementById("dtpTvMuteBtn");
-    const expandBtn = document.getElementById("dtpTvExpandBtn");
-    const nextBtn = document.getElementById("dtpTvNextBtn");
-    const shareBtn = document.getElementById("dtpTvShareBtn");
+    const { muteBtn, expandBtn, nextBtn, shareBtn, boxEl } = findPlayerNodes();
 
     if (muteBtn) {
       muteBtn.onclick = () => {
@@ -125,8 +158,7 @@
     if (expandBtn) {
       expandBtn.onclick = () => {
         isExpanded = !isExpanded;
-        const box = document.getElementById("dtpTvBox");
-        if (box) box.classList.toggle("is-expanded", isExpanded);
+        if (boxEl) boxEl.classList.toggle("is-expanded", isExpanded);
         expandBtn.textContent = isExpanded ? "Collapse" : "Expand";
       };
     }
@@ -162,6 +194,8 @@
         }
       };
     }
+
+    window.dtpTvRotateNext = () => rotateNext(true);
   }
 
   async function init() {
@@ -192,7 +226,6 @@
         currentIndex = 0;
       }
       renderPlayer(playlist[currentIndex], { lockFromQuery: true });
-      // Start rotating after one interval so visitors aren't stuck forever on a shared link
       scheduleRotation();
       return;
     }
