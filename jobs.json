@@ -1,7 +1,172 @@
 {
-  "updated_at": "2026-12-22T19:23:51Z",
+  "updated_at": "2026-12-23T01:27:21Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "474236ee-35f7-4711-90aa-bd35b3fe01e1",
+      "dedupe_key": "03d2ddd190348a5eb71e6e61",
+      "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-go-security-platform-secrets-manager-03d2ddd1.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "59671c31-a911-41da-9c86-7aee5ab53a0b",
+      "dedupe_key": "bfae9a1e90b3b2abbdf066d1",
+      "title": "Staff Software Engineer - Procurement Integrations",
+      "summary": "agiloft — As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-procurement-integrations-bfae9a1e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "37091657-ab29-46b1-9acb-67da9615f579",
+      "dedupe_key": "1beb6fb0deffb9b58c506dc6",
+      "title": "Product Solutions Architect - Events Management",
+      "summary": "Veeva Systems — Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/product-solutions-architect-events-management-1beb6fb0.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-solutions-architect-events-management-veeva-systems-1139390",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "8f58fb73-8307-4d5d-bde5-e5ee116f8dc9",
+      "dedupe_key": "588a0139ffcd4cedb063d695",
+      "title": "Incident and Security Operations Lead",
+      "summary": "Xsolla — About You: We are looking for an Incident and Security Operations Lead who is operationally driven, collaborative, analytical, and a strong communicator to join our Global Technical Operations (GTO) team. The…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/incident-and-security-operations-lead-588a0139.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "74fd38af-da79-4962-914c-cb2dcf7cea55",
+      "dedupe_key": "c459ed9aff42ae7daa18d556",
+      "title": "Account Executive",
+      "summary": "-ASG- — Company Description Actabl delivers operational intelligence for hotel profitability, connecting finance, labor, service, and asset systems in one platform that closes the loop from data to decision to done…",
+      "source_name": "RemoteOK",
+      "location_or_type": "U.S.",
+      "hub_url": "https://dtp-global.github.io/jobs/account-executive-c459ed9a.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-asg-1139388",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "fe46611b-e5d6-4d06-a282-68696fba8f62",
+      "dedupe_key": "7f5acbfc5262f546111a3cc8",
+      "title": "Senior UX Researcher",
+      "summary": "Blink UX — Blink is the user experience firm for the worldâs leading companies. We use evidence-driven design to create products that people use, love and remember. With studios in Boston, New York, San Diego, San…",
+      "source_name": "RemoteOK",
+      "location_or_type": "All Locations",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-ux-researcher-7f5acbfc.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-ux-researcher-blink-ux-1139387",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "a035d818-5406-43a5-9722-9b95f035b6db",
+      "dedupe_key": "4eb52897ce07b019428a8457",
+      "title": "Salesforce Administrator",
+      "summary": "Absorb — \"The Marketing team is poised for unprecedented growth and opportunity. We're in a very unique position where we've experienced tremendous success but are far from exhausting the whitespace around us. There is…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Calgary",
+      "hub_url": "https://dtp-global.github.io/jobs/salesforce-administrator-4eb52897.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-salesforce-administrator-absorb-1139386",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "28d5f482-cadb-47eb-b1d8-1081d6201d46",
+      "dedupe_key": "162ffbbf3c8e26823c834bad",
+      "title": "Senior Account Executive - Higher Education",
+      "summary": "Everbridge — Everbridge seeks a Senior Account Executive (Sr. AE) with a demonstrated track record of achievement selling into Higher Education. The Sr. AE will be responsible for selling both new and growing businesses…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-account-executive-higher-education-162ffbbf.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-higher-education-everbridge-1139385",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "0dac118b-ca48-4bb9-8f97-610dbfdbb2af",
+      "dedupe_key": "0d455b868188c75c6823dc28",
+      "title": "Expansion Account Executive",
+      "summary": "Intermedia — About Intermedia Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/expansion-account-executive-0d455b86.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-expansion-account-executive-intermedia-1139384",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "6916ecc5-af34-4d63-8e62-2f4006b7445b",
+      "dedupe_key": "895e1deafc10f2fbb2ae6a13",
+      "title": "Senior Product Manager, Clinical Quality",
+      "summary": "Reveleer — Senior Product Manager, Clinical Quality US Remote About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-product-manager-clinical-quality-895e1dea.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "55d7b8fb-d543-4596-9848-dc9c6e7245d4",
+      "dedupe_key": "348ccb329675d82f20bb75ea",
+      "title": "DevOps Engineer (Remote Opportunity)",
+      "summary": "Mind Computing — Mind Computing is seeking a fulltime, 100% remote DevOps Engineer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will design, implement, and manage scalable…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/devops-engineer-remote-opportunity-348ccb32.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "492ed55f-177d-455a-9646-5ace11770407",
+      "dedupe_key": "4cfc2f60d7f5b028a96d2e23",
+      "title": "AWS Developer (Remote Opportunity)",
+      "summary": "Mind Computing — Mind Computing is seeking a fulltime, 100% remote AWS Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have hands on experience designing…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/aws-developer-remote-opportunity-4cfc2f60.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "1b331226-5d71-44f6-84f0-4ba0f23ec9e8",
+      "dedupe_key": "abd696f8777c9b950eb53425",
+      "title": "Pega Developer (Remote Opportunity)",
+      "summary": "Mind Computing — Mind Computing is seeking a fulltime, 100% remote Pega Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience with Pega PRPC…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/pega-developer-remote-opportunity-abd696f8.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "a44a1f0f-c7f9-47f1-a874-65a01e128b19",
+      "dedupe_key": "e96aae90c9e52c818902ed86",
+      "title": "Principal Analyst, Actuarial Services",
+      "summary": "Reveleer — Principal Analyst, Actuarial Services Remote Opportunity About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-analyst-actuarial-services-e96aae90.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-analyst-actuarial-services-reveleer-1139379",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "ff86f22d-d94b-485f-a3eb-9e43a0c86d02",
+      "dedupe_key": "f696663c472e7ad0ed421183",
+      "title": "Quality Engineer II",
+      "summary": "AllTrails — AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. Home to the worldâs largest outdoor community, with members and trails…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/quality-engineer-ii-f696663c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
+      "date_posted": "2026-12-23"
+    },
     {
       "id": "6e4b20dd-1ff3-4a62-8ee1-d5c38327bf13",
       "dedupe_key": "849b2d464228c94114c23c25",
@@ -80,6 +245,28 @@
       "date_posted": "2026-12-22"
     },
     {
+      "id": "c2a570d8-96e9-4e3d-970d-f71f56f94e6f",
+      "dedupe_key": "4bbeb26111d24b2d71be8a9f",
+      "title": "Adjunct Instructor- Cybersecurity- CTU Online",
+      "summary": "Perdoceo Education Corporation — Headquarters: United States URL: Consistent with and supportive of CTU's mission (to provide industry-relevant higher education to a diverse student population through innovative…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/adjunct-instructor-cybersecurity-ctu-online-4bbeb261.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-cybersecurity-ctu-online?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-22"
+    },
+    {
+      "id": "36604236-b4e7-4129-8bcb-b61d2cb78527",
+      "dedupe_key": "ca97377c384c539bdb383129",
+      "title": "Adjunct Instructor- Artificial Intelligence- CTU Online",
+      "summary": "Perdoceo Education Corporation — Headquarters: United States URL: Position Description Consistent with and supportive of CTU's mission (to provide industry-relevant higher education to a diverse student population…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/adjunct-instructor-artificial-intelligence-ctu-online-ca97377c.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-artificial-intelligence-ctu-online?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-22"
+    },
+    {
       "id": "7a4a04a7-4c02-4c3a-b6c1-be543ca654e3",
       "dedupe_key": "356bb2f4db0fb4625e44201e",
       "title": "Senior Fullstack Developer (React.js / Node.js)",
@@ -143,193 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/senior-employment-counsel-738d11bb.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-employment-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "c2a570d8-96e9-4e3d-970d-f71f56f94e6f",
-      "dedupe_key": "4bbeb26111d24b2d71be8a9f",
-      "title": "Adjunct Instructor- Cybersecurity- CTU Online",
-      "summary": "Perdoceo Education Corporation — Headquarters: United States URL: Consistent with and supportive of CTU's mission (to provide industry-relevant higher education to a diverse student population through innovative…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/adjunct-instructor-cybersecurity-ctu-online-4bbeb261.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-cybersecurity-ctu-online?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "36604236-b4e7-4129-8bcb-b61d2cb78527",
-      "dedupe_key": "ca97377c384c539bdb383129",
-      "title": "Adjunct Instructor- Artificial Intelligence- CTU Online",
-      "summary": "Perdoceo Education Corporation — Headquarters: United States URL: Position Description Consistent with and supportive of CTU's mission (to provide industry-relevant higher education to a diverse student population…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/adjunct-instructor-artificial-intelligence-ctu-online-ca97377c.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-artificial-intelligence-ctu-online?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "967953a4-1e94-48bb-9c0e-cd7d34f3aeb6",
-      "dedupe_key": "956d9a6860ad5f82e1fd1ee7",
-      "title": "Adjunct Instructor - Healthcare Information Technology - CTU Online",
-      "summary": "Perdoceo Education Corporation — Headquarters: United States URL: Position Description Consistent with and supportive of CTU's mission (to provide industry-relevant higher education to a diverse student population…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/adjunct-instructor-healthcare-information-technology-ctu-online-956d9a68.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-healthcare-information-technology-ctu-online?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "1869a04a-7fd4-450d-8b8f-fe9ad85dffce",
-      "dedupe_key": "1d17581206031fc2f740438d",
-      "title": "Plumeria - Voice Message Collection Project - India",
-      "summary": "TransPerfect — Headquarters: India URL: DataForce by TransPerfect is looking for people living in India to share existing WhatsApp voice messages for a short, remote project. If you use voice messages to chat in Hindi…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/plumeria-voice-message-collection-project-india-1d175812.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/transperfect-plumeria-voice-message-collection-project-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "22bf1c76-82ad-4473-b26b-6bdef736b94e",
-      "dedupe_key": "2dd1bdfa4f93a94d2be1c4f7",
-      "title": "Global Professional Services Partner Leader, Professional Services",
-      "summary": "Rubrik Job Board — Headquarters: Remote, US About the Role At Rubrik, we are seeking a leader for a strategic cross-functional role responsible for developing and managing the Global Professional Services Partner…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/global-professional-services-partner-leader-professional-services-2dd1bdfa.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-global-professional-services-partner-leader-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "5aeb5379-b95a-4f17-bc5e-cfa5ab16fcc8",
-      "dedupe_key": "5d854f3dc24cbbc83c47842a",
-      "title": "Manager, Payments & Reconciliation",
-      "summary": "Maven Clinic — Headquarters: Remote Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/manager-payments-reconciliation-5d854f3d.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-manager-payments-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "5053071f-c2c2-427b-a3cc-a3b3ccb158fb",
-      "dedupe_key": "f68e17fdba2587d5f1a281b3",
-      "title": "Regional HR Manager",
-      "summary": "Act — About ActAI There are over 5 billion users using basic applications today such email, notes, tasks, calendar and they're not AI-native. Our mission is to build proactive applications for anyone in the world, who…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Beijing",
-      "hub_url": "https://dtp-global.github.io/jobs/regional-hr-manager-f68e17fd.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-hr-manager-act-1139360",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "c0dd4407-12a7-40d2-84c2-49af4e91c948",
-      "dedupe_key": "3f06bb0785c3e196c37c3ab1",
-      "title": "Sr. Automation QA Engineer",
-      "summary": "Thomson Reuters — Job Description Are you passionate about the chance to bring your automation and quality assurance experience to a world class organization that is leading the way in both content and technology to…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-automation-qa-engineer-3f06bb07.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "a72da91f-ca65-464f-822a-f5b861a41cfd",
-      "dedupe_key": "a801aaf99eecf42c8ed8251b",
-      "title": "Cloud Incident Response Sr. Consultant (Remote)",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/cloud-incident-response-sr-consultant-remote-a801aaf9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "d6313283-8351-4751-8292-09defa9e8cd6",
-      "dedupe_key": "1ef2a21a30375f37dd2caa23",
-      "title": "Sales Product Specialist",
-      "summary": "Thomson Reuters — Job Description This Product Specialist role serves as the subject matter expert for assigned products in the Corporate Markets, training account managers and solution consultants, supporting sales…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sales-product-specialist-1ef2a21a.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-product-specialist-thomson-reuters-1139355",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "e6271dba-6728-44ea-a7ab-56da9c38b662",
-      "dedupe_key": "b9437de35f1a2805c135bdbb",
-      "title": "Senior Cybersecurity Engineer, Incident Commander",
-      "summary": "NVIDIA — NVIDIA is seeking a senior technical leader to command complex, high-impact security incidents across corporate, cloud, product, and AI environments. As part of the Cyber Defense & Response team, you will align…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-cybersecurity-engineer-incident-commander-b9437de3.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "a454406c-5ca2-4f51-9b9a-c94eabdb2149",
-      "dedupe_key": "a0001ace9e6740e9243b7e24",
-      "title": "Account Manager, Healthcare - MedTech",
-      "summary": "NVIDIA — NVIDIA is seeking an Account Manager to grow our Digital Devices business within General Accounts, with a focus on MedTech. In this full-time role, youâll work with medical device manufacturers and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/account-manager-healthcare-medtech-a0001ace.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-manager-healthcare-medtech-nvidia-1139353",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "c5f40b46-f2d7-4ffc-8f2b-bbb7c1fd209c",
-      "dedupe_key": "153b39824934efc20be4fc0c",
-      "title": "Sr. Director, Technical Program Management - AI Systems (Remote)",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-director-technical-program-management-ai-systems-remote-153b3982.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "55736c32-9434-47c6-ad2d-3fa67396d846",
-      "dedupe_key": "86947fc613c4e05f2bbe7c27",
-      "title": "Senior Mobile Software Engineer, Quality Engineering",
-      "summary": "Airbnb — Headquarters: Brazil - Remote Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-mobile-software-engineer-quality-engineering-86947fc6.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "131a4d5f-a80b-4840-b867-ad765da9126c",
-      "dedupe_key": "1d2edbf47f61896c187d5eb2",
-      "title": "Backend Engineer, Developer & End-user Experience Platform",
-      "summary": "Stripe — Headquarters: Toronto Canada, San Francisco, Remote in US, Remote in Canada Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/backend-engineer-developer-end-user-experience-platform-1d2edbf4.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "0193482a-0676-405c-b166-8ae3e7d65142",
-      "dedupe_key": "d2875b911e083dbcc3a28536",
-      "title": "Frontend Engineer, Ads Campaign Manager",
-      "summary": "Reddit — Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/frontend-engineer-ads-campaign-manager-d2875b91.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads-campaign-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-22"
-    },
-    {
-      "id": "8bf372bc-411c-4ed3-a723-494ba1c6c4f1",
-      "dedupe_key": "1ec17790fc9d256980f87726",
-      "title": "Corporate Development Senior Manager",
-      "summary": "Coinbase — Headquarters: Remote - USA Ready to do the most impactful work of your career? At Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/corporate-development-senior-manager-1ec17790.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-corporate-development-senior-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-22"
     }
   ]
