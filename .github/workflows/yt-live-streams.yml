@@ -41,11 +41,77 @@ jobs:
             python -c "import worker; worker.update_live_tv_snapshot()"
           fi
 
-      - name: Commit data/live_tv.json
+      - name: Sync tv.html share metadata
+        env:
+          LIVE_TV_OUT_PATH: data/live_tv.json
+          LIVE_TV_FALLBACK_ID: D4WODdR5VsM
+        run: |
+          python - <<'PY'
+          import json, os, re
+          from pathlib import Path
+
+          out_path = Path(os.environ.get("LIVE_TV_OUT_PATH", "data/live_tv.json"))
+          fallback_id = re.sub(r"[^a-zA-Z0-9_-]", "", os.environ.get("LIVE_TV_FALLBACK_ID", "D4WODdR5VsM")) or "D4WODdR5VsM"
+          tv_path = Path("tv.html")
+
+          vid = fallback_id
+          title = "DTP Global Live TV"
+          if out_path.exists():
+              try:
+                  data = json.loads(out_path.read_text(encoding="utf-8"))
+                  raw_vid = str(data.get("video_id") or data.get("youtube_id") or data.get("id") or "").replace("yt-", "")
+                  cleaned = re.sub(r"[^a-zA-Z0-9_-]", "", raw_vid)
+                  if cleaned:
+                      vid = cleaned
+                  raw_title = str(data.get("title") or data.get("channel") or "").strip()
+                  if raw_title:
+                      title = raw_title
+              except Exception:
+                  pass
+
+          safe_title = title.replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;").replace(">", "&gt;")
+          thumb = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
+
+          html = f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{safe_title}</title>
+  <meta property="og:type" content="video.other" />
+  <meta property="og:title" content="{safe_title}" />
+  <meta property="og:description" content="Watch live breaking news and major European football streams on DTP Global." />
+  <meta id="ogImage" property="og:image" content="{thumb}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta id="twImage" name="twitter:image" content="{thumb}" />
+</head>
+<body style="background:#090d16;color:#f8fafc;font-family:system-ui,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;">
+  <script>
+    (() => {{
+      const params = new URLSearchParams(window.location.search);
+      const rawId = (params.get("v") || "{vid}").replace(/[^a-zA-Z0-9_-]/g, "");
+      const activeVid = rawId || "{vid}";
+      const activeThumb = `https://i.ytimg.com/vi/${{activeVid}}/hqdefault.jpg`;
+      const og = document.getElementById("ogImage");
+      const tw = document.getElementById("twImage");
+      if (og) og.setAttribute("content", activeThumb);
+      if (tw) tw.setAttribute("content", activeThumb);
+      window.location.replace(`https://dtp-global.github.io/?tv=${{encodeURIComponent(activeVid)}}`);
+    }})();
+  </script>
+  <p>Redirecting to DTP Global Live TV…</p>
+</body>
+</html>
+"""
+          tv_path.write_text(html, encoding="utf-8")
+          print(f"[INFO] Synced tv.html -> {vid} ({title})")
+          PY
+
+      - name: Commit data/live_tv.json and tv.html
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/live_tv.json
+          git add data/live_tv.json tv.html
           git diff --staged --quiet || git commit -m "chore: sync US breaking TV"
           git pull --rebase --autostash origin main
           git push
