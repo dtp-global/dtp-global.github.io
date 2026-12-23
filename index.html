@@ -1124,7 +1124,7 @@
     let modalShownForPostId = "";
     let activeModalPost = null;
 
-    // Live TV Expand + 1-Tap Sound + 1-Click Share + Audio-Safe US Breaking JSON Sync + Rotating Ad Strip
+    // Live TV Expand + 1-Tap Sound + 1-Click Share + Audio-Safe US Breaking Rotation + Rotating Ad Strip
     (function initLiveTvCard() {
       const tvAds = [
         {
@@ -1153,12 +1153,31 @@
         }
       ];
 
+      const US_ROTATION_FALLBACKS = [
+        {
+          video_id: "D4WODdR5VsM",
+          source: "DTP Global",
+          title: "US Breaking News Updates",
+          url: "https://www.youtube.com/watch?v=D4WODdR5VsM"
+        },
+        {
+          video_id: "tMeW9wRYUiI",
+          source: "ABC News",
+          title: "US intelligence believes Russia was behind blast at Serbian munitions plant",
+          url: "https://www.youtube.com/watch?v=tMeW9wRYUiI"
+        }
+      ];
+
+      const ROTATE_MS = 60000;
+
       let currentAd = 0;
       let tvPlayer = null;
       let isSoundOn = false;
       let hasInitialLoad = false;
       let activeVideoId = CONFIG.LIVE_TV_FALLBACK_ID;
       let pendingFeed = null;
+      let rotationQueue = [...US_ROTATION_FALLBACKS];
+      let rotationIdx = 0;
 
       const headLabelEl = document.getElementById("tvHeadLabel");
       const storyTitleEl = document.getElementById("tvStoryTitle");
@@ -1173,7 +1192,7 @@
       const frameEl = document.getElementById("live-tv-frame");
 
       window.shareTvCard = async function shareTvCard() {
-        const shareUrl = `${SITE_BASE_URL}/?utm_source=tv_share&utm_medium=social&tv=${encodeURIComponent(activeVideoId)}`;
+        const shareUrl = `${SITE_BASE_URL}/tv.html?v=${encodeURIComponent(activeVideoId)}&utm_source=tv_share&utm_medium=social`;
         const headline = (storyTitleEl?.textContent || "US Breaking News Updates").trim();
         const text = `${headline} — Watch live on DTP Global:`;
         const method = navigator.share ? "native" : "copy";
@@ -1245,6 +1264,38 @@
         return `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1&loop=1&playlist=${videoId}&playsinline=1&enablejsapi=1&rel=0&modestbranding=1`;
       }
 
+      function buildQueueFromPayload(data) {
+        const list = [];
+        const rawItems = Array.isArray(data?.items) ? data.items : (Array.isArray(data?.streams) ? data.streams : []);
+        for (const item of rawItems) {
+          const vid = String(item?.video_id || "").trim();
+          const rawUrl = String(item?.url || "").toLowerCase();
+          if (/^[A-Za-z0-9_-]{11}$/.test(vid) && !rawUrl.includes("/shorts/") && !list.some((x) => x.video_id === vid)) {
+            list.push({
+              video_id: vid,
+              source: String(item?.source || data?.source || "US Breaking TV").trim(),
+              title: String(item?.title || "US Breaking News Updates").trim(),
+              url: item?.url || `https://www.youtube.com/watch?v=${vid}`
+            });
+          }
+        }
+        const primaryId = String(data?.video_id || "").trim();
+        const primaryUrl = String(data?.url || "").toLowerCase();
+        if (/^[A-Za-z0-9_-]{11}$/.test(primaryId) && !primaryUrl.includes("/shorts/") && !list.some((x) => x.video_id === primaryId)) {
+          list.unshift({
+            video_id: primaryId,
+            source: String(data?.source || "US Breaking TV").trim(),
+            title: String(data?.title || "US Breaking News Updates").trim(),
+            url: data?.url || `https://www.youtube.com/watch?v=${primaryId}`
+          });
+        }
+        for (const fb of US_ROTATION_FALLBACKS) {
+          if (list.length >= 2) break;
+          if (!list.some((x) => x.video_id === fb.video_id)) list.push(fb);
+        }
+        return list.length ? list : [...US_ROTATION_FALLBACKS];
+      }
+
       function applyFeedToPlayer(data, forceSwap = false) {
         const videoId = String(data?.video_id || "").trim();
         const rawUrl = String(data?.url || "").toLowerCase();
@@ -1288,7 +1339,9 @@
           const res = await fetch(`${CONFIG.LIVE_TV_JSON_PATH}?t=${Date.now()}`, { cache: "no-store" });
           if (!res.ok) return;
           const data = await res.json();
-          applyFeedToPlayer(data, false);
+          rotationQueue = buildQueueFromPayload(data);
+          rotationIdx = 0;
+          applyFeedToPlayer(rotationQueue[0], false);
         } catch {}
       }
 
@@ -1337,6 +1390,11 @@
       syncSoundButton();
       renderTvAd();
       syncAutomatedUsBreakingTv();
+      setInterval(() => {
+        if (document.hidden || isSoundOn || rotationQueue.length <= 1) return;
+        rotationIdx = (rotationIdx + 1) % rotationQueue.length;
+        applyFeedToPlayer(rotationQueue[rotationIdx], true);
+      }, ROTATE_MS);
       setInterval(syncAutomatedUsBreakingTv, 15 * 60 * 1000);
       setInterval(() => {
         currentAd = (currentAd + 1) % tvAds.length;
