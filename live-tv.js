@@ -1,6 +1,7 @@
 (() => {
   const SUPABASE_URL = "https://pzaavnfswisvosgdfbgl.supabase.co";
   const SUPABASE_KEY = "sb_publishable_He61GsY9EO5I6Pf8D8pUZw_jgscYPNp";
+  const SHARE_BASE_URL = "https://dtp-global.github.io/tv.html";
   const MAX_DISPLAY = 2;
 
   const MAJOR_KEYWORDS = [
@@ -64,10 +65,6 @@
     "[live score]",
     "scores 24/7",
     "stats & tables",
-    "stats",
-    "tables",
-    "table",
-    "group ",
     "bekazzone",
     "u18",
     "u19",
@@ -78,6 +75,8 @@
   let streamsList = [];
   let isHiddenByUser = false;
   let isModalOpen = false;
+  let currentShareUrl = SHARE_BASE_URL;
+  let currentShareTitle = "European Football TV";
 
   function isLandscape() {
     return window.innerWidth > window.innerHeight;
@@ -137,6 +136,44 @@
     }
   }
 
+  function getTvShareUrl(ytId) {
+    return ytId ? `${SHARE_BASE_URL}?v=${encodeURIComponent(ytId)}` : SHARE_BASE_URL;
+  }
+
+  async function shareCurrentStream(btn) {
+    const url = currentShareUrl || SHARE_BASE_URL;
+    const title = currentShareTitle || "European Football TV";
+
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "tv_share_click", {
+        event_category: "live_tv",
+        event_label: title,
+      });
+    }
+
+    try {
+      if (navigator.share) {
+        await navigator.share({ title, url });
+        return;
+      }
+    } catch (err) {
+      if (err && err.name === "AbortError") return;
+    }
+
+    try {
+      await navigator.clipboard.writeText(url);
+      if (btn) {
+        const prev = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(() => {
+          btn.textContent = prev || "📤 Share";
+        }, 1800);
+      }
+    } catch (_) {
+      window.prompt("Copy TV share link:", url);
+    }
+  }
+
   function ensurePlayerModal() {
     let modal = document.getElementById("dtpWatchLiveModal");
     if (modal) return modal;
@@ -171,14 +208,20 @@
         </div>
         <div id="dtpWatchStage" style="position:relative;width:100%;aspect-ratio:16/9;background:#000;display:flex;align-items:center;justify-content:center;"></div>
         <div id="dtpWatchFooter" style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 12px;background:#090d16;border-top:1px solid rgba(148,163,184,0.12);font-size:11px;color:#94a3b8;">
-          <span id="dtpWatchSub" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Rotate for full screen</span>
-          <a id="dtpWatchExternal" href="#" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;font-weight:700;text-decoration:none;white-space:nowrap;flex-shrink:0;">YouTube ↗</a>
+          <span id="dtpWatchSub" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;">Rotate for full screen</span>
+          <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;">
+            <button id="dtpWatchShareBtn" type="button" style="background:#1e293b;color:#f8fafc;border:1px solid rgba(148,163,184,0.25);border-radius:6px;padding:4px 8px;font-size:11px;font-weight:700;cursor:pointer;white-space:nowrap;">📤 Share</button>
+            <a id="dtpWatchExternal" href="#" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;font-weight:700;text-decoration:none;white-space:nowrap;">YouTube ↗</a>
+          </div>
         </div>
       </div>
     `;
 
     document.body.appendChild(modal);
     modal.querySelector("#dtpWatchClose").addEventListener("click", closePlayer);
+    modal.querySelector("#dtpWatchShareBtn").addEventListener("click", (e) => {
+      shareCurrentStream(e.currentTarget);
+    });
     modal.querySelector("#dtpWatchFullBtn").addEventListener("click", () => {
       const box = modal.querySelector("#dtpWatchBox");
       const target = box?.requestFullscreen ? box : modal;
@@ -242,6 +285,9 @@
     const ytWatchUrl = ytId
       ? `https://www.youtube.com/watch?v=${encodeURIComponent(ytId)}`
       : `https://www.youtube.com/results?search_query=${encodeURIComponent(title + " live")}`;
+
+    currentShareTitle = title;
+    currentShareUrl = getTvShareUrl(ytId);
 
     titleEl.textContent = title;
     subEl.textContent = `${competition} • Rotate for full screen`;
@@ -430,13 +476,15 @@
     init();
   }
 
+  let obsTimer = null;
   const observer = new MutationObserver(() => {
-    const hub = document.getElementById("dtpLiveTvHub");
-    if (!isHiddenByUser && !hub) {
-      renderTvHub();
-    } else if (!isHiddenByUser && hub) {
-      placeHubUnderMatchCenter(hub);
-    }
+    if (isHiddenByUser || isModalOpen) return;
+    clearTimeout(obsTimer);
+    obsTimer = setTimeout(() => {
+      const hub = document.getElementById("dtpLiveTvHub");
+      if (!hub) renderTvHub();
+      else placeHubUnderMatchCenter(hub);
+    }, 250);
   });
 
   if (document.body) {
