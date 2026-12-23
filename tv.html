@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DTP Global Live TV</title>
+  <meta property="og:type" content="video.other" />
+  <meta property="og:title" content="DTP Global Live TV" />
+  <meta property="og:description" content="Watch live breaking news and major European football streams on DTP Global." />
+  <meta id="ogImage" property="og:image" content="https://i.ytimg.com/vi/tMeW9wRYUiI/hqdefault.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta id="twImage" name="twitter:image" content="https://i.ytimg.com/vi/tMeW9wRYUiI/hqdefault.jpg" />
+</head>
+<body style="background:#090d16;color:#f8fafc;font-family:system-ui,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;">
+  <script>
+    (() => {
+      const params = new URLSearchParams(window.location.search);
+      const rawId = (params.get("v") || "tMeW9wRYUiI").replace(/[^a-zA-Z0-9_-]/g, "");
+      const vid = rawId || "tMeW9wRYUiI";
+      const thumb = `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`;
+      const og = document.getElementById("ogImage");
+      const tw = document.getElementById("twImage");
+      if (og) og.setAttribute("content", thumb);
+      if (tw) tw.setAttribute("content", thumb);
+      window.location.replace(`https://dtp-global.github.io/?tv=${encodeURIComponent(vid)}`);
+    })();
+  </script>
+  <p>Redirecting to DTP Global Live TV…</p>
+</body>
+</html>
