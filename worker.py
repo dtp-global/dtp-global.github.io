@@ -367,7 +367,7 @@ def write_share_pages(articles: list, out_dir: str = SHARE_PAGES_DIR, limit: int
             f"<meta property=\"og:url\" content=\"{share_url_attr}\"/>"
             f"<meta property=\"og:image\" content=\"{img}\"/>"
             f"<meta property=\"og:image:secure_url\" content=\"{img}\"/>"
-            "<meta property=\"og:image:type\" content=\"image/jpeg\"/>"
+            f"<meta property=\"og:image:type\" content=\"image/jpeg\"/>"
             f"<meta property=\"og:image:alt\" content=\"{title}\"/>"
             "<meta name=\"twitter:card\" content=\"summary_large_image\"/>"
             f"<meta name=\"twitter:url\" content=\"{share_url_attr}\"/>"
@@ -533,7 +533,15 @@ def _is_us_breaking_title(title: str) -> bool:
     return any(k in t for k in US_BREAKING_KEYWORDS)
 
 
-def _get_latest_us_breaking_video(channel_name: str, channel_id: str):
+def _is_shorts_entry(entry, ns: dict) -> bool:
+    for link_el in entry.findall("atom:link", ns):
+        href = (link_el.attrib.get("href") or "").lower()
+        if "/shorts/" in href:
+            return True
+    return False
+
+
+def _get_channel_breaking_videos(channel_name: str, channel_id: str, limit: int = 2) -> list:
     url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
     resp = requests.get(url, headers=RSS_HEADERS, timeout=12)
     resp.raise_for_status()
@@ -542,10 +550,13 @@ def _get_latest_us_breaking_video(channel_name: str, channel_id: str):
         "atom": "http://www.w3.org/2005/Atom",
         "yt": "http://www.youtube.com/xml/schemas/2015",
     }
-    entries = root.findall("atom:entry", ns)
-    fallback_item = None
 
-    for entry in entries:
+    breaking_items = []
+    fallback_items = []
+
+    for entry in root.findall("atom:entry", ns):
+        if _is_shorts_entry(entry, ns):
+            continue
         vid_el = entry.find("yt:videoId", ns)
         title_el = entry.find("atom:title", ns)
         pub_el = entry.find("atom:published", ns)
@@ -563,71 +574,91 @@ def _get_latest_us_breaking_video(channel_name: str, channel_id: str):
             "video_id": video_id,
             "title": title,
             "source": channel_name,
+            "url": f"https://www.youtube.com/watch?v={video_id}",
             "published_at": (pub_el.text or "").strip() if pub_el is not None else "",
         }
-        if fallback_item is None:
-            fallback_item = item
+        fallback_items.append(item)
         if _is_us_breaking_title(title):
-            return item
+            breaking_items.append(item)
 
-    return fallback_item
+    chosen = breaking_items or fallback_items
+    return chosen[:limit]
 
 
 def update_live_tv_snapshot() -> dict:
-    """Sync latest US breaking YouTube feed into data/live_tv.json with idempotent fallback."""
+    """Sync rotating US breaking YouTube feeds into data/live_tv.json with idempotent fallback."""
     os.makedirs(os.path.dirname(LIVE_TV_JSON_PATH) or "data", exist_ok=True)
     cached = _load_cached_json(LIVE_TV_JSON_PATH)
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    picked = None
+
+    collected = []
+    seen_ids = set()
 
     for name, cid in US_BREAKING_CHANNELS:
         try:
-            item = _get_latest_us_breaking_video(name, cid)
-            if item:
-                picked = item
-                break
+            for item in _get_channel_breaking_videos(name, cid, limit=2):
+                vid = item["video_id"]
+                if vid not in seen_ids:
+                    seen_ids.add(vid)
+                    collected.append(item)
         except Exception as exc:
             print(f"[WARN] Live TV feed failed for {name}: {exc}", flush=True)
             continue
 
-    if not picked:
-        cached_vid = str(cached.get("video_id") or "").strip()
-        if _is_valid_video_id(cached_vid):
-            picked = {
-                "video_id": cached_vid,
-                "title": str(cached.get("title") or "US Breaking News Updates"),
-                "source": str(cached.get("source") or "US Breaking TV"),
-                "published_at": str(cached.get("published_at") or ""),
-            }
-        else:
-            fallback_vid = (
-                LIVE_TV_FALLBACK_ID
-                if _is_valid_video_id(LIVE_TV_FALLBACK_ID)
-                else "D4WODdR5VsM"
-            )
-            picked = {
-                "video_id": fallback_vid,
-                "title": "US Breaking News Updates",
-                "source": "US Breaking TV",
-                "published_at": "",
-            }
+    fallback_vid = (
+        LIVE_TV_FALLBACK_ID
+        if _is_valid_video_id(LIVE_TV_FALLBACK_ID)
+        else "D4WODdR5VsM"
+    )
+    fallback_item = {
+        "video_id": fallback_vid,
+        "title": "US Breaking News Updates",
+        "source": "DTP Global",
+        "url": f"https://www.youtube.com/watch?v={fallback_vid}",
+        "published_at": "",
+    }
 
-    if _payload_without_updated_at(cached) != picked:
-        final_payload = {**picked, "updated_at": now_iso}
+    if not collected:
+        cached_items = cached.get("items") if isinstance(cached.get("items"), list) else []
+        for item in cached_items:
+            vid = str((item or {}).get("video_id") or "").strip()
+            if _is_valid_video_id(vid) and vid not in seen_ids:
+                seen_ids.add(vid)
+                collected.append({
+                    "video_id": vid,
+                    "title": str(item.get("title") or "US Breaking News Updates"),
+                    "source": str(item.get("source") or "US Breaking TV"),
+                    "url": str(item.get("url") or f"https://www.youtube.com/watch?v={vid}"),
+                    "published_at": str(item.get("published_at") or ""),
+                })
+
+    if fallback_vid not in seen_ids:
+        collected.append(fallback_item)
+
+    primary = collected[0]
+    candidate_payload = {
+        **primary,
+        "items": collected[:6],
+    }
+
+    if _payload_without_updated_at(cached) != candidate_payload:
+        final_payload = {**candidate_payload, "updated_at": now_iso}
         with open(LIVE_TV_JSON_PATH, "w", encoding="utf-8") as fh:
             json.dump(final_payload, fh, ensure_ascii=False, indent=2)
             fh.write("\n")
         print(
-            f"[INFO] Live TV snapshot updated: {final_payload['source']} ({final_payload['video_id']}) -> {LIVE_TV_JSON_PATH}",
+            f"[INFO] Live TV snapshot updated ({len(candidate_payload['items'])} items): "
+            f"{primary['source']} ({primary['video_id']}) -> {LIVE_TV_JSON_PATH}",
             flush=True,
         )
         return final_payload
 
     print(
-        f"[INFO] Live TV snapshot unchanged: {picked['source']} ({picked['video_id']}) -> {LIVE_TV_JSON_PATH}",
+        f"[INFO] Live TV snapshot unchanged ({len(candidate_payload['items'])} items): "
+        f"{primary['source']} ({primary['video_id']}) -> {LIVE_TV_JSON_PATH}",
         flush=True,
     )
-    return {**picked, "updated_at": str(cached.get("updated_at") or now_iso)}
+    return {**candidate_payload, "updated_at": str(cached.get("updated_at") or now_iso)}
 
 
 def main() -> None:
