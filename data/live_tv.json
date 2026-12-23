@@ -1,23 +1,16 @@
 {
-  "video_id": "4Ej7wWbLMBY",
-  "title": "ABC News Live Prime: December 22, 2026",
+  "video_id": "zvYpYcrQAqY",
+  "title": "LIVE: ABC News Live - Wednesday, December 23",
   "source": "ABC News",
-  "url": "https://www.youtube.com/watch?v=4Ej7wWbLMBY",
-  "published_at": "2026-12-23T05:39:57+00:00",
+  "url": "https://www.youtube.com/watch?v=zvYpYcrQAqY",
+  "published_at": "2026-12-15T23:43:23+00:00",
   "items": [
     {
-      "video_id": "4Ej7wWbLMBY",
-      "title": "ABC News Live Prime: December 22, 2026",
+      "video_id": "zvYpYcrQAqY",
+      "title": "LIVE: ABC News Live - Wednesday, December 23",
       "source": "ABC News",
-      "url": "https://www.youtube.com/watch?v=4Ej7wWbLMBY",
-      "published_at": "2026-12-23T05:39:57+00:00"
-    },
-    {
-      "video_id": "OZ1osDTT_N4",
-      "title": "LIVE: ABC News Live - Tuesday, December 22",
-      "source": "ABC News",
-      "url": "https://www.youtube.com/watch?v=OZ1osDTT_N4",
-      "published_at": "2026-12-23T04:20:41+00:00"
+      "url": "https://www.youtube.com/watch?v=zvYpYcrQAqY",
+      "published_at": "2026-12-15T23:43:23+00:00"
     },
     {
       "video_id": "PrbfQAH9cuI",
@@ -41,5 +34,5 @@
       "published_at": ""
     }
   ],
-  "updated_at": "2026-12-23T14:39:06Z"
+  "updated_at": "2026-12-23T15:57:43Z"
 }
