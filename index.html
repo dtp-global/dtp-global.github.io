@@ -464,17 +464,6 @@
       flex-shrink: 0;
     }
 
-    .tv-next-btn {
-      background: #334155;
-      color: #f8fafc;
-      border: 1px solid rgba(148, 163, 184, 0.35);
-      border-radius: 6px;
-      padding: 4px 8px;
-      font-size: 0.72rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
     .tv-share-btn {
       background: #1e293b;
       color: #e0f2fe;
@@ -935,7 +924,6 @@
         <span class="tv-head-label" id="tvHeadLabel">📺 US BREAKING TV</span>
         <div class="tv-controls">
           <button type="button" class="tv-sync-badge" id="tvSyncBadge" title="Switch to the latest US breaking video">New Feed</button>
-          <button type="button" class="tv-next-btn" id="tvNextBtn" title="Next US breaking stream">Next</button>
           <button type="button" class="tv-share-btn" id="tvShareBtn" onclick="shareTvCard()">📤 Share</button>
           <button type="button" class="tv-sound-btn" id="tvSoundBtn">Sound On</button>
           <button type="button" class="tv-expand-btn" id="tvExpandBtn">Expand</button>
@@ -1136,7 +1124,7 @@
     let modalShownForPostId = "";
     let activeModalPost = null;
 
-    // Live TV Expand + 1-Tap Sound + 1-Click Share + Rotating US Breaking Queue + Rotating Ad Strip
+    // Live TV Expand + 1-Tap Sound + 1-Click Share + Audio-Safe US Breaking JSON Sync + Rotating Ad Strip
     (function initLiveTvCard() {
       const tvAds = [
         {
@@ -1165,37 +1153,17 @@
         }
       ];
 
-      const FALLBACK_ITEMS = [
-        {
-          video_id: "D4WODdR5VsM",
-          source: "DTP Global",
-          title: "US Breaking News Updates",
-          url: "https://www.youtube.com/watch?v=D4WODdR5VsM"
-        },
-        {
-          video_id: "tMeW9wRYUiI",
-          source: "ABC News",
-          title: "US intelligence believes Russia was behind blast at Serbian munitions plant",
-          url: "https://www.youtube.com/watch?v=tMeW9wRYUiI"
-        }
-      ];
-
-      const ROTATE_MS = 45000;
-
       let currentAd = 0;
       let tvPlayer = null;
       let isSoundOn = false;
       let hasInitialLoad = false;
       let activeVideoId = CONFIG.LIVE_TV_FALLBACK_ID;
       let pendingFeed = null;
-      let rotationQueue = [...FALLBACK_ITEMS];
-      let rotationIdx = 0;
 
       const headLabelEl = document.getElementById("tvHeadLabel");
       const storyTitleEl = document.getElementById("tvStoryTitle");
       const sourceLinkEl = document.getElementById("tvSourceLink");
       const syncBadgeEl = document.getElementById("tvSyncBadge");
-      const nextBtn = document.getElementById("tvNextBtn");
       const titleEl = document.getElementById("tv-ad-title");
       const subEl = document.getElementById("tv-ad-sub");
       const btnEl = document.getElementById("tv-ad-btn");
@@ -1204,50 +1172,8 @@
       const expandBtn = document.getElementById("tvExpandBtn");
       const frameEl = document.getElementById("live-tv-frame");
 
-      function cleanId(raw) {
-        const id = String(raw || "").trim();
-        return /^[A-Za-z0-9_-]{11}$/.test(id) ? id : "";
-      }
-
-      function normalizePlaylist(data) {
-        const list = [];
-        const rawItems = Array.isArray(data?.items)
-          ? data.items
-          : (Array.isArray(data?.streams) ? data.streams : []);
-
-        for (const item of rawItems) {
-          const vid = cleanId(item?.video_id || item?.youtube_id || item?.id);
-          const url = String(item?.url || "").toLowerCase();
-          if (vid && !url.includes("/shorts/") && !list.some((x) => x.video_id === vid)) {
-            list.push({
-              video_id: vid,
-              source: String(item?.source || item?.channel || data?.source || "US Breaking TV").trim(),
-              title: String(item?.title || "US Breaking News Updates").trim(),
-              url: item?.url || `https://www.youtube.com/watch?v=${vid}`
-            });
-          }
-        }
-
-        const primaryId = cleanId(data?.video_id || data?.youtube_id || data?.id);
-        const primaryUrl = String(data?.url || "").toLowerCase();
-        if (primaryId && !primaryUrl.includes("/shorts/") && !list.some((x) => x.video_id === primaryId)) {
-          list.unshift({
-            video_id: primaryId,
-            source: String(data?.source || data?.channel || "US Breaking TV").trim(),
-            title: String(data?.title || "US Breaking News Updates").trim(),
-            url: data?.url || `https://www.youtube.com/watch?v=${primaryId}`
-          });
-        }
-
-        for (const fb of FALLBACK_ITEMS) {
-          if (list.length >= 2) break;
-          if (!list.some((x) => x.video_id === fb.video_id)) list.push(fb);
-        }
-        return list.length ? list : [...FALLBACK_ITEMS];
-      }
-
       window.shareTvCard = async function shareTvCard() {
-        const shareUrl = `${SITE_BASE_URL}/tv.html?v=${encodeURIComponent(activeVideoId)}&utm_source=tv_share&utm_medium=social`;
+        const shareUrl = `${SITE_BASE_URL}/?utm_source=tv_share&utm_medium=social&tv=${encodeURIComponent(activeVideoId)}`;
         const headline = (storyTitleEl?.textContent || "US Breaking News Updates").trim();
         const text = `${headline} — Watch live on DTP Global:`;
         const method = navigator.share ? "native" : "copy";
@@ -1320,9 +1246,9 @@
       }
 
       function applyFeedToPlayer(data, forceSwap = false) {
-        const videoId = cleanId(data?.video_id);
+        const videoId = String(data?.video_id || "").trim();
         const rawUrl = String(data?.url || "").toLowerCase();
-        if (!videoId || !frameEl || rawUrl.includes("/shorts/")) return;
+        if (!/^[A-Za-z0-9_-]{11}$/.test(videoId) || !frameEl || rawUrl.includes("/shorts/")) return;
 
         const sourceName = String(data?.source || "US Breaking TV").trim();
         const headline = String(data?.title || "US Breaking News Updates").trim();
@@ -1352,14 +1278,6 @@
         }
       }
 
-      function rotateNext(forceSwap = true) {
-        if (rotationQueue.length <= 1) return;
-        rotationIdx = (rotationIdx + 1) % rotationQueue.length;
-        applyFeedToPlayer(rotationQueue[rotationIdx], forceSwap);
-      }
-
-      nextBtn?.addEventListener("click", () => rotateNext(true));
-
       syncBadgeEl?.addEventListener("click", () => {
         if (!pendingFeed) return;
         applyFeedToPlayer(pendingFeed, true);
@@ -1370,9 +1288,7 @@
           const res = await fetch(`${CONFIG.LIVE_TV_JSON_PATH}?t=${Date.now()}`, { cache: "no-store" });
           if (!res.ok) return;
           const data = await res.json();
-          rotationQueue = normalizePlaylist(data);
-          rotationIdx = 0;
-          applyFeedToPlayer(rotationQueue[0], false);
+          applyFeedToPlayer(data, false);
         } catch {}
       }
 
@@ -1421,9 +1337,6 @@
       syncSoundButton();
       renderTvAd();
       syncAutomatedUsBreakingTv();
-      setInterval(() => {
-        if (!document.hidden && !isSoundOn) rotateNext(true);
-      }, ROTATE_MS);
       setInterval(syncAutomatedUsBreakingTv, 15 * 60 * 1000);
       setInterval(() => {
         currentAd = (currentAd + 1) % tvAds.length;
