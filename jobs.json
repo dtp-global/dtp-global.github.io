@@ -1,39 +1,160 @@
 {
-  "updated_at": "2026-12-23T19:03:30Z",
+  "updated_at": "2026-12-24T01:30:41Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
     {
-      "id": "32200391-c74f-42a7-a69a-d8970e1d3c6f",
-      "dedupe_key": "06a9d57d06f9ecbf3e04f072",
-      "title": "Senior Sales Engineer - FED",
-      "summary": "Datadog — Headquarters: District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote As a Senior Federal Enterprise Sales Engineer, you'll be a trusted technical advisor to federal customers and…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-sales-engineer-fed-06a9d57d.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-fed?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "c0a605f9-35ae-41c3-b078-f3f9d5f7350b",
-      "dedupe_key": "797bded4a8832e2d9ee69d04",
-      "title": "Sr. Statistician, Client Intelligence",
-      "summary": "Doximity — Headquarters: San Francisco, CA or Remote (U.S.) Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered workflow platform is trusted by over 85% of U.S…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-statistician-client-intelligence-797bded4.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/doximity-sr-statistician-client-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "6140fea8-ecfe-4e53-970e-aaee54ce32d7",
-      "dedupe_key": "bbff11d581b6e4d1f7ded32b",
-      "title": "Senior Data Scientist, Go-To-Market Strategy & Transformation",
-      "summary": "Red Hat — About the Job Red Hatâs Global Sales Go-To-Market (GTM) team is looking for a high-impact Senior Data Scientist to bridge the gap between complex data architecture and executive strategy. This isnât a…",
+      "id": "9d0400e1-9b63-4562-a74a-a951e27a2e39",
+      "dedupe_key": "ea82e855ca1221e7b9706f15",
+      "title": "New Business Account Executive - West",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
       "source_name": "RemoteOK",
       "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-data-scientist-go-to-market-strategy-transformation-bbff11d5.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424",
-      "date_posted": "2026-12-23"
+      "hub_url": "https://dtp-global.github.io/jobs/new-business-account-executive-west-ea82e855.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-new-business-account-executive-west-gitlab-1139443",
+      "date_posted": "2026-12-24"
+    },
+    {
+      "id": "2af76364-4fad-4b0b-a5fb-0ee1d9c95060",
+      "dedupe_key": "cb63eb8f15cf339053928479",
+      "title": "Regional Sales Manager, Enterprise Install Base (Remote, East)",
+      "summary": "Glean — About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industryâs most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/regional-sales-manager-enterprise-install-base-remote-east-cb63eb8f.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-enterprise-install-base-remote-east-glean-1139442",
+      "date_posted": "2026-12-24"
+    },
+    {
+      "id": "4212ea9e-57d9-4f2b-818f-4de14eaa00b0",
+      "dedupe_key": "4f9a7c79d525e850e7e8e1d7",
+      "title": "Staff Software Engineer - Backend",
+      "summary": "agiloft — As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-backend-4f9a7c79.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441",
+      "date_posted": "2026-12-24"
+    },
+    {
+      "id": "b5684d28-5423-4f67-96e9-118db81f6c7f",
+      "dedupe_key": "d66471f7dc23111df53c77b5",
+      "title": "Director, Corporate Strategy",
+      "summary": "Lyra Health — About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/director-corporate-strategy-d66471f7.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-corporate-strategy-lyra-health-1139440",
+      "date_posted": "2026-12-24"
+    },
+    {
+      "id": "cc408297-4d09-4596-9b4f-df086c280514",
+      "dedupe_key": "444dbdc09409138e9f194df1",
+      "title": "Senior Data Scientist, Marketing Analytics (copy)",
+      "summary": "TTEC Digital — At TTEC Digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process. Our vision is the same, a place where…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-data-scientist-marketing-analytics-copy-444dbdc0.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-marketing-analytics-copy-ttec-digital-1139439",
+      "date_posted": "2026-12-24"
+    },
+    {
+      "id": "bc2f4bcf-07b9-439d-8746-0e0d06fd913f",
+      "dedupe_key": "94dad5e8241de7f066d0de9b",
+      "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+      "summary": "Broadcom — Please Note: 1. If you are a first time user, please create your candidate login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/solutions-engineer-management-india-bangalore-remote-94dad5e8.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
+      "date_posted": "2026-12-24"
+    },
+    {
+      "id": "c5de6181-ebda-48f1-b73f-1a6de4dbc9d7",
+      "dedupe_key": "449d3e5cd1a56f94473aef90",
+      "title": "Video Editor",
+      "summary": "Awe Inspired — About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/video-editor-449d3e5c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436",
+      "date_posted": "2026-12-24"
+    },
+    {
+      "id": "2d3322bd-f964-4bd3-b526-e27aaa83300d",
+      "dedupe_key": "5be46f769099fa6cd2fdc49d",
+      "title": "Renewal Specialist - Europe",
+      "summary": "Graylog — Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/renewal-specialist-europe-5be46f76.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-renewal-specialist-europe-graylog-1139434",
+      "date_posted": "2026-12-24"
+    },
+    {
+      "id": "0f37b23a-607b-43a9-bfb0-cb6cf0917697",
+      "dedupe_key": "110f3605ca7655a542d79d79",
+      "title": "Sr. Product Marketing Manager",
+      "summary": "Super Dispatch — Super Dispatch is looking for a Senior Product Marketing Manager to be the connective tissue between Product, Sales, and Marketing and will be a pivotal part of driving awareness around new product and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-product-marketing-manager-110f3605.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-product-marketing-manager-super-dispatch-1139433",
+      "date_posted": "2026-12-24"
+    },
+    {
+      "id": "cd07517f-3bc7-44cb-b44b-af6da66a3f76",
+      "dedupe_key": "ebceec5149ea6828a39d3f40",
+      "title": "Renewal Specialist - North America",
+      "summary": "Graylog — Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/renewal-specialist-north-america-ebceec51.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-renewal-specialist-north-america-graylog-1139432",
+      "date_posted": "2026-12-24"
+    },
+    {
+      "id": "1b043bcb-6078-49e3-b766-3a6d70629959",
+      "dedupe_key": "7df629639f65a679a7a34721",
+      "title": "Audit/Accounting AI Solutions Specialist",
+      "summary": "Thomson Reuters — Audit/Accounting AI Solutions Specialist Job Description: We are building the next generation of AI-powered platforms for tax, audit, and accounting professionals, and we're looking tech-savvy auditors…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/audit-accounting-ai-solutions-specialist-7df62963.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431",
+      "date_posted": "2026-12-24"
+    },
+    {
+      "id": "ba8bccf4-c9ef-4a2d-ab9b-02909c37f011",
+      "dedupe_key": "765f816fb8e11ec024b90727",
+      "title": "Monitoring Engineer",
+      "summary": "Unisys — What success looks like in this role: Job Summary: We are seeking a motivated Monitoring Engineer with 3 years plus of experience, including 2 years plus administering Nagios XI, to join our team. The ideal…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/monitoring-engineer-765f816f.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-monitoring-engineer-unisys-1139430",
+      "date_posted": "2026-12-24"
+    },
+    {
+      "id": "1713b21c-e636-4cd1-886f-fca028a394da",
+      "dedupe_key": "b76dd209d4fa484626a9ef89",
+      "title": "GCP Cloud Administrator",
+      "summary": "Rackspace — Job Description â GCP Cloud Administrator Role Overview: Responsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/gcp-cloud-administrator-b76dd209.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429",
+      "date_posted": "2026-12-24"
+    },
+    {
+      "id": "744444f9-fe9f-47a8-81a4-95d249ae639c",
+      "dedupe_key": "ac89ac9294ca02fd3f2a5dda",
+      "title": "Job Profile Name Dir Transition Mgmt",
+      "summary": "Unisys — What success looks like in this role: â¢ Oversees Transition Management teams, leaders and processes. â¢ Provides direction and guidance to cross-functional teams that plan, direct, manage and evaluate…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/job-profile-name-dir-transition-mgmt-ac89ac92.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-job-profile-name-dir-transition-mgmt-unisys-1139426",
+      "date_posted": "2026-12-24"
     },
     {
       "id": "59e6c618-0d43-44fb-ad3d-6bb1ffadb8bc",
@@ -113,6 +234,17 @@
       "date_posted": "2026-12-23"
     },
     {
+      "id": "6140fea8-ecfe-4e53-970e-aaee54ce32d7",
+      "dedupe_key": "bbff11d581b6e4d1f7ded32b",
+      "title": "Senior Data Scientist, Go-To-Market Strategy & Transformation",
+      "summary": "Red Hat — About the Job Red Hatâs Global Sales Go-To-Market (GTM) team is looking for a high-impact Senior Data Scientist to bridge the gap between complex data architecture and executive strategy. This isnât a…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-data-scientist-go-to-market-strategy-transformation-bbff11d5.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424",
+      "date_posted": "2026-12-23"
+    },
+    {
       "id": "0a308b59-6956-4f79-8304-9cf62b6ade49",
       "dedupe_key": "18626330b7146df2716e302d",
       "title": "Senior Staff Machine Learning Engineer, Post Training",
@@ -121,6 +253,28 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/senior-staff-machine-learning-engineer-post-training-18626330.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-machine-learning-engineer-post-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "32200391-c74f-42a7-a69a-d8970e1d3c6f",
+      "dedupe_key": "06a9d57d06f9ecbf3e04f072",
+      "title": "Senior Sales Engineer - FED",
+      "summary": "Datadog — Headquarters: District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote As a Senior Federal Enterprise Sales Engineer, you'll be a trusted technical advisor to federal customers and…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-sales-engineer-fed-06a9d57d.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-fed?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-23"
+    },
+    {
+      "id": "c0a605f9-35ae-41c3-b078-f3f9d5f7350b",
+      "dedupe_key": "797bded4a8832e2d9ee69d04",
+      "title": "Sr. Statistician, Client Intelligence",
+      "summary": "Doximity — Headquarters: San Francisco, CA or Remote (U.S.) Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered workflow platform is trusted by over 85% of U.S…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-statistician-client-intelligence-797bded4.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/doximity-sr-statistician-client-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-23"
     },
     {
@@ -176,160 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/senior-software-platform-safety-architect-autonomous-vehicles-f651c617.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-platform-safety-architect-autonomous-vehicles-nvidia-1139399",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "60e0622a-5047-4629-b257-cef026d6f2f8",
-      "dedupe_key": "1f150dcb3732afabd381e6a9",
-      "title": "Senior Product Manager, Ads Ranking",
-      "summary": "Reddit — Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-manager-ads-ranking-1f150dcb.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ads-ranking-reddit-1139397",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "1fe0f78a-7051-4546-a45c-4339de4d56de",
-      "dedupe_key": "b4dcf1845ead20fe0e54abbe",
-      "title": "Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE)",
-      "summary": "Reddit — Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/trust-safety-policy-senior-user-rights-policy-senior-specialist-i-b4dcf184.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-trust-safety-policy-senior-user-rights-policy-senior-specialist-ie-reddit-1139395",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "49561222-ae12-427b-a262-7d5a41f331fc",
-      "dedupe_key": "906811f136377b2684aa44a4",
-      "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-data-scientist-ii-applied-ai-ml-remote-906811f1.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "4869c7ef-5440-4254-8c2c-6cd561401f2a",
-      "dedupe_key": "e0972449735352cc42eb320a",
-      "title": "Head of Compliance & MLRO - Nigeria",
-      "summary": "OKX — Headquarters: Nigeria (Remote) Who we are: At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/head-of-compliance-mlro-nigeria-e0972449.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/okx-head-of-compliance-mlro-nigeria?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "559906e2-f933-44cb-96b5-bc4975f19a24",
-      "dedupe_key": "5cc84b753152847927d18270",
-      "title": "Litigation Paralegal",
-      "summary": "Mercury — Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States Somewhere out there, a subpoena is being served. It has twenty-seven document requests, a Kafkaseque set of…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/litigation-paralegal-5cc84b75.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/mercury-litigation-paralegal?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "2ea7dbb0-8c23-4393-a0fa-2cac4bc29640",
-      "dedupe_key": "6bf0bd96351a9f0868cb591d",
-      "title": "Validator Engineer",
-      "summary": "Ritual — Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/validator-engineer-6bf0bd96.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/ritual-validator-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "55f4ce63-8e31-47fb-ab36-dbfcbd259094",
-      "dedupe_key": "bd9fa936606e02ba62521257",
-      "title": "Software Development Engineer",
-      "summary": "BeyondTrust — Headquarters: Remote United Kingdom BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/software-development-engineer-bd9fa936.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "0845679e-4b2d-48e8-b3b6-4f0f6518f007",
-      "dedupe_key": "7baa32512f39727a87b46f5d",
-      "title": "Principal Engineer, Big Data Platform",
-      "summary": "Pinterest — Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-engineer-big-data-platform-7baa3251.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/pinterest-principal-engineer-big-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "13ed7187-80c0-4961-904e-5dae8e9bca83",
-      "dedupe_key": "e7c51c095ae70129d3c872cc",
-      "title": "Principal Engineer, AI Platform",
-      "summary": "Pinterest — Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-engineer-ai-platform-e7c51c09.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/pinterest-principal-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "43fe7434-0e25-4bcd-8beb-75d0d67b5fa3",
-      "dedupe_key": "56839b3fa1ca03cb7559fff7",
-      "title": "TEE Specialist",
-      "summary": "Ritual — Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/tee-specialist-56839b3f.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/ritual-tee-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "6916ecc5-af34-4d63-8e62-2f4006b7445b",
-      "dedupe_key": "895e1deafc10f2fbb2ae6a13",
-      "title": "Senior Product Manager, Clinical Quality",
-      "summary": "Reveleer — Senior Product Manager, Clinical Quality US Remote About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-manager-clinical-quality-895e1dea.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "55d7b8fb-d543-4596-9848-dc9c6e7245d4",
-      "dedupe_key": "348ccb329675d82f20bb75ea",
-      "title": "DevOps Engineer (Remote Opportunity)",
-      "summary": "Mind Computing — Mind Computing is seeking a fulltime, 100% remote DevOps Engineer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will design, implement, and manage scalable…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/devops-engineer-remote-opportunity-348ccb32.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "492ed55f-177d-455a-9646-5ace11770407",
-      "dedupe_key": "4cfc2f60d7f5b028a96d2e23",
-      "title": "AWS Developer (Remote Opportunity)",
-      "summary": "Mind Computing — Mind Computing is seeking a fulltime, 100% remote AWS Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have hands on experience designing…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/aws-developer-remote-opportunity-4cfc2f60.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
-      "date_posted": "2026-12-23"
-    },
-    {
-      "id": "1b331226-5d71-44f6-84f0-4ba0f23ec9e8",
-      "dedupe_key": "abd696f8777c9b950eb53425",
-      "title": "Pega Developer (Remote Opportunity)",
-      "summary": "Mind Computing — Mind Computing is seeking a fulltime, 100% remote Pega Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience with Pega PRPC…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/pega-developer-remote-opportunity-abd696f8.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
       "date_posted": "2026-12-23"
     }
   ]
