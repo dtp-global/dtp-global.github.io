@@ -1,10 +1,17 @@
 {
-  "video_id": "zvYpYcrQAqY",
-  "title": "LIVE: ABC News Live - Wednesday, December 23",
+  "video_id": "yOk5zmaHtt0",
+  "title": "LIVE: ABC News Live - Thursday, December 24",
   "source": "ABC News",
-  "url": "https://www.youtube.com/watch?v=zvYpYcrQAqY",
-  "published_at": "2026-12-24T04:22:08+00:00",
+  "url": "https://www.youtube.com/watch?v=yOk5zmaHtt0",
+  "published_at": "2026-12-15T23:42:12+00:00",
   "items": [
+    {
+      "video_id": "yOk5zmaHtt0",
+      "title": "LIVE: ABC News Live - Thursday, December 24",
+      "source": "ABC News",
+      "url": "https://www.youtube.com/watch?v=yOk5zmaHtt0",
+      "published_at": "2026-12-15T23:42:12+00:00"
+    },
     {
       "video_id": "zvYpYcrQAqY",
       "title": "LIVE: ABC News Live - Wednesday, December 23",
@@ -13,11 +20,11 @@
       "published_at": "2026-12-24T04:22:08+00:00"
     },
     {
-      "video_id": "2OwqZcPXf6Y",
-      "title": "ABC News Live Prime: December 23, 2026",
-      "source": "ABC News",
-      "url": "https://www.youtube.com/watch?v=2OwqZcPXf6Y",
-      "published_at": "2026-12-24T04:14:39+00:00"
+      "video_id": "k54oR7xMh8w",
+      "title": "LIVE: NBC News NOW - Dec. 24",
+      "source": "NBC News",
+      "url": "https://www.youtube.com/watch?v=k54oR7xMh8w",
+      "published_at": "2026-12-23T22:56:09+00:00"
     },
     {
       "video_id": "zhAlkqUoF5k",
@@ -27,13 +34,6 @@
       "published_at": "2026-12-24T01:55:33+00:00"
     },
     {
-      "video_id": "kOLK6t3Er44",
-      "title": "Major winter storm disrupts peak U.S. holiday travel",
-      "source": "NBC News",
-      "url": "https://www.youtube.com/watch?v=kOLK6t3Er44",
-      "published_at": "2026-12-24T01:04:01+00:00"
-    },
-    {
       "video_id": "D4WODdR5VsM",
       "title": "US Breaking News Updates",
       "source": "DTP Global",
@@ -41,5 +41,5 @@
       "published_at": ""
     }
   ],
-  "updated_at": "2026-12-24T08:26:17Z"
+  "updated_at": "2026-12-24T14:45:28Z"
 }
