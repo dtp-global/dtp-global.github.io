@@ -1,23 +1,23 @@
 {
-  "video_id": "SjA0b3SuE3E",
-  "title": "Good Morning America Full Broadcast — Thursday, December 24, 2026",
+  "video_id": "Cl9Xvt6zXVQ",
+  "title": "Celebrate the holidays with the ABC News yule log",
   "source": "ABC News",
-  "url": "https://www.youtube.com/watch?v=SjA0b3SuE3E",
-  "published_at": "2026-12-24T18:30:37+00:00",
+  "url": "https://www.youtube.com/watch?v=Cl9Xvt6zXVQ",
+  "published_at": "2026-12-24T20:11:20+00:00",
   "items": [
+    {
+      "video_id": "Cl9Xvt6zXVQ",
+      "title": "Celebrate the holidays with the ABC News yule log",
+      "source": "ABC News",
+      "url": "https://www.youtube.com/watch?v=Cl9Xvt6zXVQ",
+      "published_at": "2026-12-24T20:11:20+00:00"
+    },
     {
       "video_id": "SjA0b3SuE3E",
       "title": "Good Morning America Full Broadcast — Thursday, December 24, 2026",
       "source": "ABC News",
       "url": "https://www.youtube.com/watch?v=SjA0b3SuE3E",
       "published_at": "2026-12-24T18:30:37+00:00"
-    },
-    {
-      "video_id": "gq4s_rvSXV8",
-      "title": "Astronauts conduct Christmas Eve spacewalk",
-      "source": "ABC News",
-      "url": "https://www.youtube.com/watch?v=gq4s_rvSXV8",
-      "published_at": "2026-12-24T17:32:17+00:00"
     },
     {
       "video_id": "k54oR7xMh8w",
@@ -34,5 +34,5 @@
       "published_at": ""
     }
   ],
-  "updated_at": "2026-12-24T18:58:45Z"
+  "updated_at": "2026-12-24T20:32:13Z"
 }
