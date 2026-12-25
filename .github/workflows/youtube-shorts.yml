@@ -3,7 +3,11 @@ name: YouTube Shorts Auto Publisher
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 14 * * *"
+    - cron: "7,37 * * * *" # Every ~30 mins (offset minutes avoid GitHub top-of-hour delays)
+
+concurrency:
+  group: youtube-shorts-publisher
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -11,6 +15,7 @@ permissions:
 jobs:
   publish-short:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -26,7 +31,7 @@ jobs:
           pip install requests google-api-python-client google-auth edge-tts pillow
           sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
 
-      - name: Pick fresh US story, image, and render branded Short MP4
+      - name: Pick fresh US story, image, and render sharp Short MP4
         run: |
           mkdir -p scripts data
           cat << 'PYEOF' > scripts/pick_us_headline.py
@@ -41,6 +46,10 @@ jobs:
               r"\b(u\.s\.|us|united states|america|american|washington|white house|"
               r"congress|senate|house|pentagon|supreme court|fed|federal reserve|"
               r"wall street|nyse|nasdaq|dow|dollar|new york|california|texas|florida)\b",
+              re.I,
+          )
+          BREAKING_RE = re.compile(
+              r"\b(breaking|urgent|alert|just in|live updates|live|attack|strike|crash|emergency|dead|killed|explosion)\b",
               re.I,
           )
           US_REGION_RE = re.compile(r"\b(us|usa|united states|america)\b", re.I)
@@ -61,14 +70,17 @@ jobs:
               except Exception:
                   return set()
 
-          def clean_summary(raw: str, headline: str) -> str:
+          def clean_summary(raw: str, headline: str, tag_label: str) -> str:
               text = re.sub(r"<[^>]+>", " ", str(raw or ""))
               text = re.sub(r"\s+", " ", text).strip()
+              text = re.sub(r"\s*\[\+\d+\s*chars\]\s*$", "", text, flags=re.I)
+              text = re.sub(r"\s*(Read more|Continue reading).*$", "", text, flags=re.I).strip()
               if not text:
                   return ""
+              intro = f"{tag_label} from DTP Global News. {headline}."
               if text.lower().startswith(headline.lower()[:30]):
-                  return text[:340].strip()
-              return f"{headline}. {text[:300]}".strip()
+                  return f"{tag_label} from DTP Global News. {text[:720].strip()}"
+              return f"{intro} {text[:680].strip()}"
 
           def download_image(url: str, out_path: str) -> bool:
               if not url or not url.startswith(("http://", "https://")):
@@ -89,7 +101,7 @@ jobs:
                       w, h = img.size
                       if w < 300 or h < 200:
                           return False
-                      img.save(out_path, "JPEG", quality=90)
+                      img.save(out_path, "JPEG", quality=95)
                   return True
               except Exception:
                   return False
@@ -161,18 +173,27 @@ jobs:
               else:
                   headline, summary, img_url = DEFAULT_HEADLINE, "", ""
 
+              tag_label = "BREAKING NEWS" if BREAKING_RE.search(headline) else "TRENDING NEWS NOW"
               title_headline = headline[:90].rstrip(" ,;:-") or DEFAULT_HEADLINE
-              wrapped = textwrap.fill(headline[:120], width=26).replace("\r", "")
-              voice_script = clean_summary(summary, title_headline) or (
-                  f"DTP Global News US Briefing. {title_headline}. Full coverage at dtp-global.github.io."
+              wrapped = textwrap.fill(headline[:125], width=24).replace("\r", "").strip()
+
+              voice_script = clean_summary(summary, title_headline, tag_label) or (
+                  f"{tag_label} from DTP Global News. {title_headline}. "
+                  "Follow DTP Global News for more breaking US updates."
               )
-              voice_script = voice_script[:420]
+              if len(voice_script) > 780:
+                  cut = voice_script[:780]
+                  last_dot = max(cut.rfind("."), cut.rfind("!"), cut.rfind("?"))
+                  voice_script = cut[: last_dot + 1] if last_dot > 120 else cut.rstrip(" ,;:-") + "."
+              voice_script = f"{voice_script} For full coverage, visit dtp-global.github.io."
 
               photo_path = "data/news_photo.jpg"
               if os.path.exists(photo_path):
                   os.remove(photo_path)
               has_photo = download_image(str(img_url).strip(), photo_path)
 
+              with open("data/tag_label.txt", "w", encoding="utf-8", newline="\n") as f:
+                  f.write(tag_label)
               with open("data/headline.txt", "w", encoding="utf-8", newline="\n") as f:
                   f.write(title_headline)
               with open("data/headline_wrapped.txt", "w", encoding="utf-8", newline="\n") as f:
@@ -184,6 +205,7 @@ jobs:
               with open("data/selected_headline_key.txt", "w", encoding="utf-8", newline="\n") as f:
                   f.write(norm_key(headline))
 
+              print("TAG:", tag_label)
               print("HEADLINE:", title_headline)
               print("HAS_PHOTO:", has_photo)
               print("VOICE_SCRIPT:", voice_script)
@@ -197,12 +219,12 @@ jobs:
           edge-tts --voice en-US-GuyNeural --text "$VOICE_TEXT" --write-media data/voice.mp3 || true
 
           FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-          DUR=22
+          DUR=25
           if [ -s data/voice.mp3 ]; then
             AUDIO_INPUT="-i data/voice.mp3"
             AUDIO_MAP="-map 0:v -map 1:a -c:a aac -b:a 128k"
-            DUR_RAW=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 data/voice.mp3 || echo "22")
-            DUR=$(python -c "import math; d=float('${DUR_RAW}'); print(max(12, min(58, math.ceil(d + 1.5))))")
+            DUR_RAW=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 data/voice.mp3 || echo "25")
+            DUR=$(python -c "import math; d=float('${DUR_RAW}'); print(max(14, min(58, math.ceil(d + 1.5))))")
           else
             AUDIO_INPUT="-f lavfi -i anullsrc=r=44100:cl=stereo"
             AUDIO_MAP="-map 0:v -map 1:a -c:a aac -shortest"
@@ -212,7 +234,10 @@ jobs:
           if [ "$HAS_PHOTO" = "1" ] && [ -s data/news_photo.jpg ]; then
             FRAMES=$(python -c "import math; print(max(25, int(math.ceil(float('${DUR}') * 25))))")
             VIDEO_INPUT="-loop 1 -i data/news_photo.jpg"
-            BG_FILTER="[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,zoompan=z='min(zoom+0.0008,1.15)':d=${FRAMES}:s=1080x1920:fps=25,eq=brightness=-0.18:contrast=1.08[bg]"
+            BG_FILTER="[0:v]split=2[bgraw][fgraw];\
+              [bgraw]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=25:5,eq=brightness=-0.35[bgblur];\
+              [fgraw]scale=1040:760:force_original_aspect_ratio=increase:flags=lanczos,crop=1040:760,unsharp=5:5:0.9:5:5:0.0,zoompan=z='min(zoom+0.0005,1.08)':d=${FRAMES}:s=1040x760:fps=25[fg];\
+              [bgblur][fg]overlay=(W-w)/2:265[bg]"
           else
             VIDEO_INPUT="-f lavfi -i color=c=0x0f172a:s=1080x1920:r=25:d=${DUR}"
             BG_FILTER="[0:v]null[bg]"
@@ -220,12 +245,13 @@ jobs:
 
           ffmpeg -y ${VIDEO_INPUT} ${AUDIO_INPUT} \
             -filter_complex "${BG_FILTER},\
-              [bg]drawbox=x=0:y=0:w=1080:h=210:color=0xdc2626@0.95:t=fill,\
-              drawbox=x=0:y=210:w='min(1080,1080*t/${DUR})':h=12:color=0x38bdf8@1:t=fill,\
-              drawtext=fontfile=${FONT}:text='DTP GLOBAL NEWS':fontcolor=white:fontsize=46:x=60:y=115,\
-              drawtext=fontfile=${FONT}:textfile=data/headline_wrapped.txt:fontcolor=white:fontsize=54:line_spacing=18:x=(w-text_w)/2:y=1120:box=1:boxcolor=0x0f172a@0.88:boxborderw=28,\
-              drawtext=fontfile=${FONT}:text='dtp-global.github.io  |  #USNews #Shorts':fontcolor=0xe2e8f0:fontsize=34:x=60:y=1760[vout]" \
-            -map "[vout]" -c:v libx264 -pix_fmt yuv420p -t "${DUR}" ${AUDIO_MAP} -movflags +faststart data/short.mp4
+              [bg]drawbox=x=0:y=0:w=1080:h=215:color=0xdc2626@0.98:t=fill,\
+              drawbox=x=0:y=215:w='min(1080,1080*t/${DUR})':h=10:color=0x38bdf8@1:t=fill,\
+              drawtext=fontfile=${FONT}:text='DTP GLOBAL NEWS':fontcolor=white:fontsize=42:x=60:y=102,\
+              drawtext=fontfile=${FONT}:textfile=data/tag_label.txt:fontcolor=0xfef08a:fontsize=30:x=60:y=158,\
+              drawtext=fontfile=${FONT}:textfile=data/headline_wrapped.txt:fontcolor=white:fontsize=44:line_spacing=16:x=60:y=1085:box=1:boxcolor=0x0f172a@0.92:boxborderw=26,\
+              drawtext=fontfile=${FONT}:text='dtp-global.github.io  |  #USNews #Shorts':fontcolor=0xe2e8f0:fontsize=30:x=60:y=1765[vout]" \
+            -map "[vout]" -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -t "${DUR}" ${AUDIO_MAP} -movflags +faststart data/short.mp4
 
       - name: Run YouTube Shorts worker
         env:
