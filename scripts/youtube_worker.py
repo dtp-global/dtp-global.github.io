@@ -38,6 +38,16 @@ def refresh_access_token(client_id: str, client_secret: str, refresh_token: str)
     return token
 
 
+def load_headline() -> str:
+    path = os.environ.get("SHORT_HEADLINE_FILE", "data/headline.txt").strip()
+    if path and os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            text = " ".join(f.read().split()).strip()
+            if text:
+                return text[:95]
+    return "US Breaking Briefing - Live Coverage"
+
+
 def find_video_file() -> str:
     candidates = sorted(
         glob.glob("data/*.mp4") + glob.glob("posts/*.mp4") + glob.glob("*.mp4")
@@ -57,6 +67,7 @@ def main() -> int:
 
     access_token = refresh_access_token(client_id, client_secret, refresh_token)
     video_path = find_video_file()
+    headline = load_headline()
 
     creds = Credentials(
         token=access_token,
@@ -69,14 +80,19 @@ def main() -> int:
 
     youtube = build("youtube", "v3", credentials=creds)
 
+    title = f"{headline} #Shorts"[:100]
+    description = (
+        f"{headline}\n\n"
+        "Automated US-first news briefing from DTP Global News "
+        "(https://dtp-global.github.io/).\n\n"
+        "#Shorts #USNews #BreakingNews #DTPGlobalNews"
+    )
+
     body = {
         "snippet": {
-            "title": "DTP Global News — US Briefing #Shorts",
-            "description": (
-                "Automated US-first news briefing from DTP Global News "
-                "(dtp-global.github.io). #Shorts #USNews #DTPGlobalNews"
-            ),
-            "tags": ["DTP Global News", "US News", "Shorts", "Breaking News"],
+            "title": title,
+            "description": description,
+            "tags": ["DTP Global News", "US News", "Shorts", "Breaking News", "Live Briefing"],
             "categoryId": "25",  # News & Politics
         },
         "status": {
@@ -97,6 +113,7 @@ def main() -> int:
         _, response = request.next_chunk()
 
     video_id = response.get("id")
+    print(f"TITLE: {title}")
     print(f"UPLOAD SUCCESS: https://www.youtube.com/shorts/{video_id} (id={video_id})")
     return 0
 
