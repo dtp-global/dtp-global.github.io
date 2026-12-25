@@ -91,12 +91,10 @@ jobs:
               main()
           PYEOF
           python scripts/pick_us_headline.py
-          RAW_HEADLINE="$(cat data/headline.txt)"
-          FF_TEXT="$(printf '%s' "$RAW_HEADLINE" | sed "s/'/\\\\'/g; s/:/ -/g")"
           FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
           ffmpeg -y -f lavfi -i color=c=0x0f172a:s=1080x1920:d=12 \
             -f lavfi -i anullsrc=r=44100:cl=stereo -t 12 \
-            -vf "drawbox=x=0:y=0:w=1080:h=180:color=0xdc2626@1:t=fill,drawtext=fontfile=${FONT}:text='DTP GLOBAL NEWS':fontcolor=white:fontsize=46:x=60:y=65,drawtext=fontfile=${FONT}:text='${FF_TEXT}':fontcolor=white:fontsize=52:x=60:y=780:box=1:boxcolor=0x1e293b@0.92:boxborderw=26,drawtext=fontfile=${FONT}:text='dtp-global.github.io  |  #USNews #Shorts':fontcolor=0x94a3b8:fontsize=34:x=60:y=1740" \
+            -vf "drawbox=x=0:y=0:w=1080:h=180:color=0xdc2626@1:t=fill,drawtext=fontfile=${FONT}:text='DTP GLOBAL NEWS':fontcolor=white:fontsize=46:x=60:y=65,drawtext=fontfile=${FONT}:textfile=data/headline.txt:fontcolor=white:fontsize=52:x=60:y=780:box=1:boxcolor=0x1e293b@0.92:boxborderw=26,drawtext=fontfile=${FONT}:text='dtp-global.github.io  |  #USNews #Shorts':fontcolor=0x94a3b8:fontsize=34:x=60:y=1740" \
             -c:v libx264 -pix_fmt yuv420p -c:a aac -shortest data/short.mp4
 
       - name: Run YouTube Shorts worker
