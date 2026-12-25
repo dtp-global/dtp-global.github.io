@@ -6,7 +6,7 @@ on:
     - cron: "0 14 * * *"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   publish-short:
@@ -23,14 +23,14 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests google-api-python-client google-auth
+          pip install requests google-api-python-client google-auth edge-tts
           sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
 
-      - name: Pick US headline and render branded Short MP4
+      - name: Pick fresh US headline and render branded Short MP4
         run: |
           mkdir -p scripts data
           cat << 'PYEOF' > scripts/pick_us_headline.py
-          import glob, json, os, re, textwrap
+          import glob, hashlib, json, os, re, textwrap
 
           NON_US_RE = re.compile(
               r"\b(osun|lagos|abuja|nigeria|nigerian|adeleke|kano|rivers|oyo|enugu|tinubu|buhari|naira|efcc|cbn)\b",
@@ -44,15 +44,36 @@ jobs:
           )
           US_REGION_RE = re.compile(r"\b(us|usa|united states|america)\b", re.I)
           DEFAULT_HEADLINE = "US Breaking Briefing - Live Coverage"
+          STATE_FILE = "data/posted_youtube_headlines.json"
+
+          def norm_key(text: str) -> str:
+              cleaned = re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+              return hashlib.sha256(cleaned.encode("utf-8")).hexdigest()[:16]
+
+          def load_posted() -> set[str]:
+              if not os.path.exists(STATE_FILE):
+                  return set()
+              try:
+                  with open(STATE_FILE, encoding="utf-8") as f:
+                      data = json.load(f)
+                  return set(data) if isinstance(data, list) else set()
+              except Exception:
+                  return set()
 
           def main() -> None:
               os.makedirs("data", exist_ok=True)
+              posted = load_posted()
               files = sorted(glob.glob("data/*.json"))
               us_files = [p for p in files if re.search(r"(us|usa|america|breaking)", p, re.I)]
               ordered = us_files + [p for p in files if p not in us_files]
-              best = None
-              fallback = DEFAULT_HEADLINE
+
+              best_fresh = None
+              fallback_fresh = None
+              any_candidate = None
+
               for path in ordered:
+                  if os.path.abspath(path) == os.path.abspath(STATE_FILE):
+                      continue
                   try:
                       with open(path, encoding="utf-8") as f:
                           data = json.load(f)
@@ -73,23 +94,32 @@ jobs:
                           clean = re.sub(r"\s+", " ", title.replace(":", " -")).strip()
                           if NON_US_RE.search(clean) or NON_US_RE.search(region):
                               continue
-                          if path in us_files or US_RE.search(clean) or US_REGION_RE.search(region):
-                              best = clean
-                              break
-                          if fallback == DEFAULT_HEADLINE:
-                              fallback = clean
-                      if best:
+                          if any_candidate is None:
+                              any_candidate = clean
+                          is_us = path in us_files or US_RE.search(clean) or US_REGION_RE.search(region)
+                          key = norm_key(clean)
+                          if key not in posted:
+                              if is_us and best_fresh is None:
+                                  best_fresh = clean
+                                  break
+                              if fallback_fresh is None:
+                                  fallback_fresh = clean
+                      if best_fresh:
                           break
                   except Exception:
                       continue
-              headline = best or fallback
-              title_headline = headline[:90].rstrip(" ,;:-") or DEFAULT_HEADLINE
-              wrapped = textwrap.fill(headline[:140], width=28)
 
-              with open("data/headline.txt", "w", encoding="utf-8") as f:
+              headline = best_fresh or fallback_fresh or any_candidate or DEFAULT_HEADLINE
+              title_headline = headline[:90].rstrip(" ,;:-") or DEFAULT_HEADLINE
+              wrapped = textwrap.fill(headline[:140], width=28).replace("\r", "")
+
+              with open("data/headline.txt", "w", encoding="utf-8", newline="\n") as f:
                   f.write(title_headline)
-              with open("data/headline_wrapped.txt", "w", encoding="utf-8") as f:
+              with open("data/headline_wrapped.txt", "w", encoding="utf-8", newline="\n") as f:
                   f.write(wrapped)
+              with open("data/selected_headline_key.txt", "w", encoding="utf-8", newline="\n") as f:
+                  f.write(norm_key(headline))
+
               print("HEADLINE:", title_headline)
               print("WRAPPED:\n" + wrapped)
 
@@ -97,11 +127,31 @@ jobs:
               main()
           PYEOF
           python scripts/pick_us_headline.py
+
+          HEADLINE_TEXT="$(cat data/headline.txt)"
+          VOICE_TEXT="DTP Global News US Briefing. ${HEADLINE_TEXT}."
+          edge-tts --voice en-US-GuyNeural --text "$VOICE_TEXT" --write-media data/voice.mp3 || true
+
           FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-          ffmpeg -y -f lavfi -i color=c=0x0f172a:s=1080x1920:d=12 \
-            -f lavfi -i anullsrc=r=44100:cl=stereo -t 12 \
-            -vf "drawbox=x=0:y=0:w=1080:h=180:color=0xdc2626@1:t=fill,drawtext=fontfile=${FONT}:text='DTP GLOBAL NEWS':fontcolor=white:fontsize=46:x=60:y=65,drawtext=fontfile=${FONT}:textfile=data/headline_wrapped.txt:fontcolor=white:fontsize=52:line_spacing=16:x=(w-text_w)/2:y=(h-text_h)/2:box=1:boxcolor=0x1e293b@0.92:boxborderw=26,drawtext=fontfile=${FONT}:text='dtp-global.github.io  |  #USNews #Shorts':fontcolor=0x94a3b8:fontsize=34:x=60:y=1740" \
-            -c:v libx264 -pix_fmt yuv420p -c:a aac -shortest data/short.mp4
+          DUR=14
+          if [ -s data/voice.mp3 ]; then
+            AUDIO_INPUT="-i data/voice.mp3"
+            AUDIO_MAP="-map 0:v -map 1:a -c:a aac -b:a 128k"
+            DUR_RAW=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 data/voice.mp3 || echo "14")
+            DUR=$(python -c "import math; d=float('${DUR_RAW}'); print(max(10, min(58, math.ceil(d + 1.5))))")
+          else
+            AUDIO_INPUT="-f lavfi -i anullsrc=r=44100:cl=stereo"
+            AUDIO_MAP="-map 0:v -map 1:a -c:a aac -shortest"
+          fi
+
+          ffmpeg -y -f lavfi -i "color=c=0x0f172a:s=1080x1920:d=${DUR}" \
+            ${AUDIO_INPUT} \
+            -vf "drawbox=x=0:y=0:w=1080:h=180:color=0xdc2626@1:t=fill,\
+                 drawbox=x=0:y=180:w='min(1080,1080*t/${DUR})':h=12:color=0x38bdf8@1:t=fill,\
+                 drawtext=fontfile=${FONT}:text='DTP GLOBAL NEWS':fontcolor=white:fontsize=46:x=60:y=65,\
+                 drawtext=fontfile=${FONT}:textfile=data/headline_wrapped.txt:fontcolor=white:fontsize=52:line_spacing=16:x=(w-text_w)/2:y=(h-text_h)/2:box=1:boxcolor=0x1e293b@0.92:boxborderw=26,\
+                 drawtext=fontfile=${FONT}:text='dtp-global.github.io  |  #USNews #Shorts':fontcolor=0x94a3b8:fontsize=34:x=60:y=1740" \
+            -c:v libx264 -pix_fmt yuv420p -t "${DUR}" ${AUDIO_MAP} -movflags +faststart data/short.mp4
 
       - name: Run YouTube Shorts worker
         env:
@@ -111,3 +161,34 @@ jobs:
           YOUTUBE_PRIVACY_STATUS: ${{ secrets.YOUTUBE_PRIVACY_STATUS }}
           SHORT_HEADLINE_FILE: data/headline.txt
         run: python scripts/youtube_worker.py
+
+      - name: Record posted headline to prevent duplicates
+        run: |
+          python - << 'PYEOF'
+          import json, os
+          state_path = "data/posted_youtube_headlines.json"
+          key_path = "data/selected_headline_key.txt"
+          if not os.path.exists(key_path):
+              raise SystemExit(0)
+          key = open(key_path, encoding="utf-8").read().strip()
+          posted = []
+          if os.path.exists(state_path):
+              try:
+                  posted = json.load(open(state_path, encoding="utf-8"))
+                  if not isinstance(posted, list):
+                      posted = []
+              except Exception:
+                  posted = []
+          if key and key not in posted:
+              posted.append(key)
+          posted = posted[-200:]
+          with open(state_path, "w", encoding="utf-8", newline="\n") as f:
+              json.dump(posted, f, indent=2)
+          PYEOF
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/posted_youtube_headlines.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: record posted YouTube Short headline"
+            git push
+          fi
