@@ -1,32 +1,77 @@
+name: YouTube Shorts Auto Publisher
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "0 14 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  publish-short:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           pip install requests google-api-python-client google-auth
           sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
 
-      - name: Render branded US News Short MP4
+      - name: Pick headline and render branded US News Short MP4
         run: |
           mkdir -p data
-          HEADLINE=$(python -c '
-          import glob, json
+          python - << 'PY'
+          import glob, json, re
+
+          headline = "US Breaking Briefing - Live Coverage"
           for p in sorted(glob.glob("data/*.json")):
               try:
-                  d = json.load(open(p, encoding="utf-8"))
-                  items = d if isinstance(d, list) else d.get("items") or d.get("articles") or d.get("news") or []
+                  with open(p, encoding="utf-8") as f:
+                      d = json.load(f)
+                  items = d if isinstance(d, list) else (
+                      d.get("items") or d.get("articles") or d.get("news") or []
+                  )
                   for it in items:
-                      t = (it.get("title") or it.get("headline") or "").strip()
-                      if t:
-                          print(t.replace(":", " -").replace("\n", " ")[:110])
-                          raise SystemExit
+                      if isinstance(it, dict):
+                          t = (it.get("title") or it.get("headline") or "").strip()
+                          if t:
+                              headline = re.sub(r"\s+", " ", t.replace(":", " -"))[:100]
+                              break
+                  if headline != "US Breaking Briefing - Live Coverage":
+                      break
               except Exception:
                   pass
-          print("US Breaking Briefing - Live Coverage")
-          ')
+
+          with open("data/headline.txt", "w", encoding="utf-8") as f:
+              f.write(headline)
+          print("HEADLINE:", headline)
+          PY
+
+          RAW_HEADLINE="$(cat data/headline.txt)"
+          FF_TEXT="$(printf '%s' "$RAW_HEADLINE" | sed "s/'/\\\\'/g; s/:/ -/g")"
           FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+
           ffmpeg -y -f lavfi -i color=c=0x0f172a:s=1080x1920:d=12 \
             -f lavfi -i anullsrc=r=44100:cl=stereo -t 12 \
             -vf "drawbox=x=0:y=0:w=1080:h=180:color=0xdc2626@1:t=fill,\
 drawtext=fontfile=${FONT}:text='DTP GLOBAL NEWS':fontcolor=white:fontsize=46:x=60:y=65,\
-drawtext=fontfile=${FONT}:text='${HEADLINE}':fontcolor=white:fontsize=54:x=60:y=760:box=1:boxcolor=0x1e293b@0.9:boxborderw=24,\
+drawtext=fontfile=${FONT}:text='${FF_TEXT}':fontcolor=white:fontsize=52:x=60:y=780:box=1:boxcolor=0x1e293b@0.92:boxborderw=26,\
 drawtext=fontfile=${FONT}:text='dtp-global.github.io  |  #USNews #Shorts':fontcolor=0x94a3b8:fontsize=34:x=60:y=1740" \
             -c:v libx264 -pix_fmt yuv420p -c:a aac -shortest data/short.mp4
+
+      - name: Run YouTube Shorts worker
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          SHORT_HEADLINE_FILE: data/headline.txt
+        run: python scripts/youtube_worker.py
