@@ -23,14 +23,15 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests google-api-python-client google-auth edge-tts
+          pip install requests google-api-python-client google-auth edge-tts pillow
           sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
 
-      - name: Pick fresh US headline and render branded Short MP4
+      - name: Pick fresh US story, image, and render branded Short MP4
         run: |
           mkdir -p scripts data
           cat << 'PYEOF' > scripts/pick_us_headline.py
-          import glob, hashlib, json, os, re, textwrap
+          import glob, hashlib, json, os, re, textwrap, requests
+          from PIL import Image
 
           NON_US_RE = re.compile(
               r"\b(osun|lagos|abuja|nigeria|nigerian|adeleke|kano|rivers|oyo|enugu|tinubu|buhari|naira|efcc|cbn)\b",
@@ -60,6 +61,39 @@ jobs:
               except Exception:
                   return set()
 
+          def clean_summary(raw: str, headline: str) -> str:
+              text = re.sub(r"<[^>]+>", " ", str(raw or ""))
+              text = re.sub(r"\s+", " ", text).strip()
+              if not text:
+                  return ""
+              if text.lower().startswith(headline.lower()[:30]):
+                  return text[:340].strip()
+              return f"{headline}. {text[:300]}".strip()
+
+          def download_image(url: str, out_path: str) -> bool:
+              if not url or not url.startswith(("http://", "https://")):
+                  return False
+              try:
+                  resp = requests.get(
+                      url,
+                      timeout=12,
+                      headers={"User-Agent": "Mozilla/5.0 (compatible; DTPGlobalBot/1.0)"},
+                  )
+                  if resp.status_code != 200 or len(resp.content) < 2048:
+                      return False
+                  tmp_path = out_path + ".raw"
+                  with open(tmp_path, "wb") as f:
+                      f.write(resp.content)
+                  with Image.open(tmp_path) as img:
+                      img = img.convert("RGB")
+                      w, h = img.size
+                      if w < 300 or h < 200:
+                          return False
+                      img.save(out_path, "JPEG", quality=90)
+                  return True
+              except Exception:
+                  return False
+
           def main() -> None:
               os.makedirs("data", exist_ok=True)
               posted = load_posted()
@@ -67,10 +101,7 @@ jobs:
               us_files = [p for p in files if re.search(r"(us|usa|america|breaking)", p, re.I)]
               ordered = us_files + [p for p in files if p not in us_files]
 
-              best_fresh = None
-              fallback_fresh = None
-              any_candidate = None
-
+              candidates = []
               for path in ordered:
                   if os.path.abspath(path) == os.path.abspath(STATE_FILE):
                       continue
@@ -94,64 +125,107 @@ jobs:
                           clean = re.sub(r"\s+", " ", title.replace(":", " -")).strip()
                           if NON_US_RE.search(clean) or NON_US_RE.search(region):
                               continue
-                          if any_candidate is None:
-                              any_candidate = clean
+                          summary = (
+                              item.get("summary")
+                              or item.get("description")
+                              or item.get("excerpt")
+                              or item.get("content")
+                              or ""
+                          )
+                          img_url = (
+                              item.get("image")
+                              or item.get("image_url")
+                              or item.get("urlToImage")
+                              or item.get("thumbnail")
+                              or item.get("photo")
+                              or ""
+                          )
                           is_us = path in us_files or US_RE.search(clean) or US_REGION_RE.search(region)
-                          key = norm_key(clean)
-                          if key not in posted:
-                              if is_us and best_fresh is None:
-                                  best_fresh = clean
-                                  break
-                              if fallback_fresh is None:
-                                  fallback_fresh = clean
-                      if best_fresh:
-                          break
+                          candidates.append((is_us, clean, summary, img_url))
                   except Exception:
                       continue
 
-              headline = best_fresh or fallback_fresh or any_candidate or DEFAULT_HEADLINE
+              chosen = None
+              for bucket in (
+                  [c for c in candidates if c[0] and norm_key(c[1]) not in posted],
+                  [c for c in candidates if norm_key(c[1]) not in posted],
+                  [c for c in candidates if c[0]],
+                  candidates,
+              ):
+                  if bucket:
+                      chosen = bucket[0]
+                      break
+
+              if chosen:
+                  _, headline, summary, img_url = chosen
+              else:
+                  headline, summary, img_url = DEFAULT_HEADLINE, "", ""
+
               title_headline = headline[:90].rstrip(" ,;:-") or DEFAULT_HEADLINE
-              wrapped = textwrap.fill(headline[:140], width=28).replace("\r", "")
+              wrapped = textwrap.fill(headline[:120], width=26).replace("\r", "")
+              voice_script = clean_summary(summary, title_headline) or (
+                  f"DTP Global News US Briefing. {title_headline}. Full coverage at dtp-global.github.io."
+              )
+              voice_script = voice_script[:420]
+
+              photo_path = "data/news_photo.jpg"
+              if os.path.exists(photo_path):
+                  os.remove(photo_path)
+              has_photo = download_image(str(img_url).strip(), photo_path)
 
               with open("data/headline.txt", "w", encoding="utf-8", newline="\n") as f:
                   f.write(title_headline)
               with open("data/headline_wrapped.txt", "w", encoding="utf-8", newline="\n") as f:
                   f.write(wrapped)
+              with open("data/voice_script.txt", "w", encoding="utf-8", newline="\n") as f:
+                  f.write(voice_script)
+              with open("data/has_photo.txt", "w", encoding="utf-8", newline="\n") as f:
+                  f.write("1" if has_photo else "0")
               with open("data/selected_headline_key.txt", "w", encoding="utf-8", newline="\n") as f:
                   f.write(norm_key(headline))
 
               print("HEADLINE:", title_headline)
-              print("WRAPPED:\n" + wrapped)
+              print("HAS_PHOTO:", has_photo)
+              print("VOICE_SCRIPT:", voice_script)
 
           if __name__ == "__main__":
               main()
           PYEOF
           python scripts/pick_us_headline.py
 
-          HEADLINE_TEXT="$(cat data/headline.txt)"
-          VOICE_TEXT="DTP Global News US Briefing. ${HEADLINE_TEXT}."
+          VOICE_TEXT="$(cat data/voice_script.txt)"
           edge-tts --voice en-US-GuyNeural --text "$VOICE_TEXT" --write-media data/voice.mp3 || true
 
           FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-          DUR=14
+          DUR=22
           if [ -s data/voice.mp3 ]; then
             AUDIO_INPUT="-i data/voice.mp3"
             AUDIO_MAP="-map 0:v -map 1:a -c:a aac -b:a 128k"
-            DUR_RAW=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 data/voice.mp3 || echo "14")
-            DUR=$(python -c "import math; d=float('${DUR_RAW}'); print(max(10, min(58, math.ceil(d + 1.5))))")
+            DUR_RAW=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 data/voice.mp3 || echo "22")
+            DUR=$(python -c "import math; d=float('${DUR_RAW}'); print(max(12, min(58, math.ceil(d + 1.5))))")
           else
             AUDIO_INPUT="-f lavfi -i anullsrc=r=44100:cl=stereo"
             AUDIO_MAP="-map 0:v -map 1:a -c:a aac -shortest"
           fi
 
-          ffmpeg -y -f lavfi -i "color=c=0x0f172a:s=1080x1920:d=${DUR}" \
-            ${AUDIO_INPUT} \
-            -vf "drawbox=x=0:y=0:w=1080:h=180:color=0xdc2626@1:t=fill,\
-                 drawbox=x=0:y=180:w='min(1080,1080*t/${DUR})':h=12:color=0x38bdf8@1:t=fill,\
-                 drawtext=fontfile=${FONT}:text='DTP GLOBAL NEWS':fontcolor=white:fontsize=46:x=60:y=65,\
-                 drawtext=fontfile=${FONT}:textfile=data/headline_wrapped.txt:fontcolor=white:fontsize=52:line_spacing=16:x=(w-text_w)/2:y=(h-text_h)/2:box=1:boxcolor=0x1e293b@0.92:boxborderw=26,\
-                 drawtext=fontfile=${FONT}:text='dtp-global.github.io  |  #USNews #Shorts':fontcolor=0x94a3b8:fontsize=34:x=60:y=1740" \
-            -c:v libx264 -pix_fmt yuv420p -t "${DUR}" ${AUDIO_MAP} -movflags +faststart data/short.mp4
+          HAS_PHOTO="$(cat data/has_photo.txt 2>/dev/null || echo 0)"
+          if [ "$HAS_PHOTO" = "1" ] && [ -s data/news_photo.jpg ]; then
+            FRAMES=$(python -c "import math; print(max(25, int(math.ceil(float('${DUR}') * 25))))")
+            VIDEO_INPUT="-loop 1 -i data/news_photo.jpg"
+            BG_FILTER="[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,zoompan=z='min(zoom+0.0008,1.15)':d=${FRAMES}:s=1080x1920:fps=25,eq=brightness=-0.18:contrast=1.08[bg]"
+          else
+            VIDEO_INPUT="-f lavfi -i color=c=0x0f172a:s=1080x1920:r=25:d=${DUR}"
+            BG_FILTER="[0:v]null[bg]"
+          fi
+
+          ffmpeg -y ${VIDEO_INPUT} ${AUDIO_INPUT} \
+            -filter_complex "${BG_FILTER},\
+              [bg]drawbox=x=0:y=0:w=1080:h=210:color=0xdc2626@0.95:t=fill,\
+              drawbox=x=0:y=210:w='min(1080,1080*t/${DUR})':h=12:color=0x38bdf8@1:t=fill,\
+              drawtext=fontfile=${FONT}:text='DTP GLOBAL NEWS':fontcolor=white:fontsize=46:x=60:y=115,\
+              drawtext=fontfile=${FONT}:textfile=data/headline_wrapped.txt:fontcolor=white:fontsize=54:line_spacing=18:x=(w-text_w)/2:y=1120:box=1:boxcolor=0x0f172a@0.88:boxborderw=28,\
+              drawtext=fontfile=${FONT}:text='dtp-global.github.io  |  #USNews #Shorts':fontcolor=0xe2e8f0:fontsize=34:x=60:y=1760[vout]" \
+            -map "[vout]" -c:v libx264 -pix_fmt yuv420p -t "${DUR}" ${AUDIO_MAP} -movflags +faststart data/short.mp4
 
       - name: Run YouTube Shorts worker
         env:
