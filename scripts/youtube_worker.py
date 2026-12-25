@@ -51,7 +51,7 @@ def load_headline() -> str:
         with open(path, encoding="utf-8") as f:
             text = re.sub(r"\s+", " ", f.read()).strip()
             if text and not NON_US_RE.search(text):
-                return text[:95]
+                return text[:90]
     return DEFAULT_US_HEADLINE
 
 
@@ -71,9 +71,15 @@ def main() -> int:
     client_secret = require_env("YOUTUBE_CLIENT_SECRET")
     refresh_token = require_env("YOUTUBE_REFRESH_TOKEN")
 
-    privacy_status = os.environ.get("YOUTUBE_PRIVACY_STATUS", "private").strip().lower()
-    if privacy_status not in {"private", "unlisted", "public"}:
+    raw_privacy = os.environ.get("YOUTUBE_PRIVACY_STATUS", "private").strip().lower()
+    if raw_privacy not in {"private", "unlisted", "public"}:
+        print(
+            f"WARNING: Invalid YOUTUBE_PRIVACY_STATUS='{raw_privacy}', defaulting to 'private'.",
+            file=sys.stderr,
+        )
         privacy_status = "private"
+    else:
+        privacy_status = raw_privacy
 
     access_token = refresh_access_token(client_id, client_secret, refresh_token)
     video_path = find_video_file()
@@ -129,6 +135,7 @@ def main() -> int:
         _, response = request.next_chunk()
 
     video_id = response.get("id")
+    print(f"VIDEO: {video_path}")
     print(f"TITLE: {title}")
     print(f"PRIVACY: {privacy_status}")
     print(f"UPLOAD SUCCESS: https://www.youtube.com/shorts/{video_id} (id={video_id})")
