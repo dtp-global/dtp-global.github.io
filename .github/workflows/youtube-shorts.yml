@@ -1,61 +1,47 @@
-      - name: Pick US headline
+name: YouTube Shorts Auto Publisher
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 14 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  publish-short:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
         run: |
-          python - << 'EOF'
-          import glob, json, os, re
+          python -m pip install --upgrade pip
+          pip install requests google-api-python-client google-auth
+          sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
 
-          os.makedirs("data", exist_ok=True)
-          files = sorted(glob.glob("data/*.json"))
-          us_files = [p for p in files if re.search(r"(us|usa|america|breaking)", p, re.I)]
-          ordered_files = us_files + [p for p in files if p not in us_files]
+      - name: Pick US headline and render branded Short MP4
+        run: |
+          python scripts/pick_us_headline.py
+          RAW_HEADLINE="$(cat data/headline.txt)"
+          FF_TEXT="$(printf '%s' "$RAW_HEADLINE" | sed "s/'/\\\\'/g; s/:/ -/g")"
+          FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+          ffmpeg -y -f lavfi -i color=c=0x0f172a:s=1080x1920:d=12 \
+            -f lavfi -i anullsrc=r=44100:cl=stereo -t 12 \
+            -vf "drawbox=x=0:y=0:w=1080:h=180:color=0xdc2626@1:t=fill,drawtext=fontfile=${FONT}:text='DTP GLOBAL NEWS':fontcolor=white:fontsize=46:x=60:y=65,drawtext=fontfile=${FONT}:text='${FF_TEXT}':fontcolor=white:fontsize=52:x=60:y=780:box=1:boxcolor=0x1e293b@0.92:boxborderw=26,drawtext=fontfile=${FONT}:text='dtp-global.github.io  |  #USNews #Shorts':fontcolor=0x94a3b8:fontsize=34:x=60:y=1740" \
+            -c:v libx264 -pix_fmt yuv420p -c:a aac -shortest data/short.mp4
 
-          non_us_terms = re.compile(
-              r"\b(osun|lagos|abuja|nigeria|adeleke|kano|rivers|oyo|enugu)\b", re.I
-          )
-          us_terms = re.compile(
-              r"\b(u\.s\.|us|united states|washington|white house|congress|senate|fed|wall street|nyse|new york|california|texas|florida)\b",
-              re.I,
-          )
-
-          best_headline = None
-          fallback_headline = "US Breaking Briefing - Live Coverage"
-
-          for path in ordered_files:
-              try:
-                  with open(path, encoding="utf-8") as f:
-                      data = json.load(f)
-                  items = (
-                      data
-                      if isinstance(data, list)
-                      else (data.get("items") or data.get("articles") or data.get("news") or [])
-                  )
-                  for item in items:
-                      if not isinstance(item, dict):
-                          continue
-                      title = (item.get("title") or item.get("headline") or "").strip()
-                      if not title:
-                          continue
-                      region = str(
-                          item.get("country") or item.get("region") or item.get("source") or ""
-                      )
-                      clean = re.sub(r"\s+", " ", title.replace(":", " -"))[:100]
-                      if non_us_terms.search(clean) or non_us_terms.search(region):
-                          continue
-                      if (
-                          path in us_files
-                          or us_terms.search(clean)
-                          or re.search(r"\b(us|usa)\b", region, re.I)
-                      ):
-                          best_headline = clean
-                          break
-                      if fallback_headline == "US Breaking Briefing - Live Coverage":
-                          fallback_headline = clean
-                  if best_headline:
-                      break
-              except Exception:
-                  continue
-
-          headline = best_headline or fallback_headline
-          with open("data/headline.txt", "w", encoding="utf-8") as f:
-              f.write(headline)
-          print("HEADLINE:", headline)
-          EOF
+      - name: Run YouTube Shorts worker
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_PRIVACY_STATUS: ${{ secrets.YOUTUBE_PRIVACY_STATUS }}
+          SHORT_HEADLINE_FILE: data/headline.txt
+        run: python scripts/youtube_worker.py
