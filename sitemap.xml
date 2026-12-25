@@ -2,373 +2,373 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dtp-global.github.io/jobs.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/index.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dtp-global.github.io/jobs/head-of-product-marketing-4c1ad35a.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <loc>https://dtp-global.github.io/jobs/program-manager-shop-builder-d62a1049.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/ai-ml-engineer-038fe131.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/cuda-python-technical-product-manager-04694b81.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/senior-incident-response-technical-program-manager-b3cb80b9.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/associate-general-counsel-global-trade-288f39e4.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/security-advisor-ii-falcon-complete-remote-de0b8542.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/sr-intel-public-relations-specialist-remote-bb7db84b.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/order-operations-analyst-9a4104a2.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/customer-reliability-engineer-1d50a5f6.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/outdoor-data-operations-contractor-6809e2a8.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/senior-customer-reliability-engineer-f365dbbd.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/resident-network-engineer-7fae1436.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/senior-account-executive-e37be503.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/account-executive-79e64326.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/senior-application-security-engineer-b12379bc.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/applied-scientist-foundation-models-9ab50df6.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/engineering-manager-analytics-28739a00.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/senior-database-engineer-8313d556.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/senior-staff-software-engineer-payments-0b335d26.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/senior-staff-software-engineer-marketing-technology-6f311bcd.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/senior-associate-network-operations-6f4ce6a8.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/deal-strategist-41dc5157.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/director-ai-solutions-strategy-planning-20d6748b.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/senior-sales-engineer-majors-west-2ebd4c3a.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/community-manager-c4371075.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/head-of-marketing-compliance-930ba4d8.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/creative-director-3869d4a6.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/senior-security-engineer-fe017f0c.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/solution-architect-us-5f18d1a7.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/order-management-specialist-fcdb9aef.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/senior-linux-security-engineer-ecabd835.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/senior-employee-relations-partner-c3d4a086.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/ibm-z-os-systems-administrator-a44f3675.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/associate-systems-admin-97761965.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/head-of-product-and-technology-finance-a0f4e4a8.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/associate-technical-program-manager-1981484f.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/senior-research-analyst-f2be88f1.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dtp-global.github.io/jobs/head-of-product-marketing-4c1ad35a.html</loc>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/it-security-lead-87aaf9fe.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/sr-product-marketing-manager-ced02afb.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/work-from-home-csr-needed-urgently-6k-monthly-d69bbbbb.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/trust-safety-legal-operations-specialist-us-remote-05971c93.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/sr-sales-commission-analyst-e1d9012f.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/market-unit-leader-insurance-f9f0db26.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/information-technology-services-support-specialist-69a2d02f.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/corporate-account-executive-0bdbd6dc.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/head-of-cx-sales-apac-2955c31f.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/pr-statistical-programmer-sdtm-adam-tlf-3e3cba57.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/coordinator-casino-lifecycle-crm-468ecab3.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/lakebase-associate-director-specialist-manufacturing-3b48f86b.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/lakebase-associate-director-financial-services-c011f68a.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/sr-editor-contract-temporary-d-d-universes-beyond-90eda396.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/principal-software-engineer-b67a05e0.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/principal-solutions-engineer-amazon-connect-944d4ac3.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/senior-people-operations-specialist-415fce54.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/sr-payroll-analyst-15edb9ef.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/project-manager-r01573664-db769d5e.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/compliance-manager-card-7c908531.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/compliance-manager-card-e19fa3f7.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/regional-vice-president-taft-hartley-labor-1bea3e28.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/transcriptionist-reviewer-telugu-freelance-f6552406.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/country-manager-germany-b6310725.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dtp-global.github.io/jobs/senior-ai-applied-value-architect-e4551c54.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/system-software-integration-and-ci-engineer-69b84d65.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/senior-contract-lifecycle-management-administrator-410d414c.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/vp-ai-safety-391a7c1b.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/implementation-engineer-identity-threat-detection-response-remote-518133d6.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/senior-forward-deployed-engineer-b5aed0fa.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/principal-software-engineer-cloud-networking-bfe70eae.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/fraud-ops-analyst-f3c7a28e.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/senior-staff-software-engineer-r14418-18927956.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/senior-sales-engineer-majors-central-fc8c71ea.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/senior-staff-machine-learning-engineer-trust-58fcb21b.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/summer-intern-quality-health-policy-economics-remote-7e99c32c.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/qa-test-engineer-67bfbee1.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/staff-software-engineer-cc6cfe9b.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/staff-software-engineer-0e5f8e71.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/new-business-account-executive-west-ea82e855.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/regional-sales-manager-enterprise-install-base-remote-east-cb63eb8f.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/staff-software-engineer-backend-4f9a7c79.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/director-corporate-strategy-d66471f7.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/senior-data-scientist-marketing-analytics-copy-444dbdc0.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/renewal-specialist-europe-5be46f76.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/sr-product-marketing-manager-110f3605.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/renewal-specialist-north-america-ebceec51.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dtp-global.github.io/jobs/audit-accounting-ai-solutions-specialist-7df62963.html</loc>
-    <lastmod>2026-12-25T01:23:35Z</lastmod>
+    <lastmod>2026-12-25T10:41:21Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
