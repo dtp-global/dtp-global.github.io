@@ -2,13 +2,15 @@ import glob
 import os
 import re
 import sys
+import time
 import requests
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
+from googleapiclient.errors import HttpError
 from googleapiclient.http import MediaFileUpload
 
 NON_US_RE = re.compile(
-    r"\b(osun|lagos|abuja|nigeria|adeleke|kano|rivers|oyo|enugu)\b",
+    r"\b(osun|lagos|abuja|nigeria|nigerian|adeleke|kano|rivers|oyo|enugu|tinubu|buhari|naira|efcc|cbn)\b",
     re.I,
 )
 DEFAULT_US_HEADLINE = "US Breaking Briefing - Live Coverage"
@@ -51,7 +53,8 @@ def load_headline() -> str:
         with open(path, encoding="utf-8") as f:
             text = re.sub(r"\s+", " ", f.read()).strip()
             if text and not NON_US_RE.search(text):
-                return text[:90]
+                trimmed = text[:90].rstrip(" ,;:-")
+                return trimmed or DEFAULT_US_HEADLINE
     return DEFAULT_US_HEADLINE
 
 
@@ -94,7 +97,7 @@ def main() -> int:
         scopes=["https://www.googleapis.com/auth/youtube.upload"],
     )
 
-    youtube = build("youtube", "v3", credentials=creds)
+    youtube = build("youtube", "v3", credentials=creds, cache_discovery=False)
 
     title = f"{headline} #Shorts"[:100]
     description = (
@@ -131,8 +134,23 @@ def main() -> int:
     )
 
     response = None
+    retries = 0
     while response is None:
-        _, response = request.next_chunk()
+        try:
+            _, response = request.next_chunk()
+        except HttpError as exc:
+            status = exc.resp.status if exc.resp is not None else 0
+            if status in {500, 502, 503, 504} and retries < 5:
+                retries += 1
+                time.sleep(2 ** retries)
+                continue
+            raise
+        except requests.RequestException:
+            if retries < 5:
+                retries += 1
+                time.sleep(2 ** retries)
+                continue
+            raise
 
     video_id = response.get("id")
     print(f"VIDEO: {video_path}")
