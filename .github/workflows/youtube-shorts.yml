@@ -1,7 +1,7 @@
 name: YouTube Shorts Auto Publisher
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: {}
   schedule:
     - cron: "0 14 * * *"
 
