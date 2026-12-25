@@ -1,33 +1,50 @@
-          python -c '
-          import glob, json, re
+      - name: Pick US headline
+        run: |
+          python - << 'EOF'
+          import glob, json, os, re
 
+          os.makedirs("data", exist_ok=True)
           files = sorted(glob.glob("data/*.json"))
           us_files = [p for p in files if re.search(r"(us|usa|america|breaking)", p, re.I)]
           ordered_files = us_files + [p for p in files if p not in us_files]
 
-          non_us_terms = re.compile(r"\b(osun|lagos|abuja|nigeria|adeleke|kano|rivers|oyo|enugu)\b", re.I)
-          us_terms = re.compile(r"\b(u\.s\.|us |united states|washington|white house|congress|senate|fed|wall street|nyse|new york|california|texas|florida)\b", re.I)
+          non_us_terms = re.compile(
+              r"\b(osun|lagos|abuja|nigeria|adeleke|kano|rivers|oyo|enugu)\b", re.I
+          )
+          us_terms = re.compile(
+              r"\b(u\.s\.|us|united states|washington|white house|congress|senate|fed|wall street|nyse|new york|california|texas|florida)\b",
+              re.I,
+          )
 
           best_headline = None
           fallback_headline = "US Breaking Briefing - Live Coverage"
 
-          for p in ordered_files:
+          for path in ordered_files:
               try:
-                  d = json.load(open(p, encoding="utf-8"))
-                  items = d if isinstance(d, list) else (
-                      d.get("items") or d.get("articles") or d.get("news") or []
+                  with open(path, encoding="utf-8") as f:
+                      data = json.load(f)
+                  items = (
+                      data
+                      if isinstance(data, list)
+                      else (data.get("items") or data.get("articles") or data.get("news") or [])
                   )
-                  for it in items:
-                      if not isinstance(it, dict):
+                  for item in items:
+                      if not isinstance(item, dict):
                           continue
-                      t = (it.get("title") or it.get("headline") or "").strip()
-                      if not t:
+                      title = (item.get("title") or item.get("headline") or "").strip()
+                      if not title:
                           continue
-                      region = str(it.get("country") or it.get("region") or it.get("source") or "")
-                      clean = re.sub(r"\s+", " ", t.replace(":", " -"))[:100]
+                      region = str(
+                          item.get("country") or item.get("region") or item.get("source") or ""
+                      )
+                      clean = re.sub(r"\s+", " ", title.replace(":", " -"))[:100]
                       if non_us_terms.search(clean) or non_us_terms.search(region):
                           continue
-                      if p in us_files or us_terms.search(clean) or "us" in region.lower():
+                      if (
+                          path in us_files
+                          or us_terms.search(clean)
+                          or re.search(r"\b(us|usa)\b", region, re.I)
+                      ):
                           best_headline = clean
                           break
                       if fallback_headline == "US Breaking Briefing - Live Coverage":
@@ -35,9 +52,10 @@
                   if best_headline:
                       break
               except Exception:
-                  pass
+                  continue
 
           headline = best_headline or fallback_headline
-          open("data/headline.txt", "w", encoding="utf-8").write(headline)
+          with open("data/headline.txt", "w", encoding="utf-8") as f:
+              f.write(headline)
           print("HEADLINE:", headline)
-          '
+          EOF
