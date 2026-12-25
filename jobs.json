@@ -1,7 +1,139 @@
 {
-  "updated_at": "2026-12-24T18:50:05Z",
+  "updated_at": "2026-12-25T01:23:35Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "31d5e415-b68a-4bf3-9000-7259269f954b",
+      "dedupe_key": "4c1ad35a15057fefe218c4a3",
+      "title": "Head of Product Marketing",
+      "summary": "Lattice — This is Marketing at Lattice We're looking for a Head of Product Marketing to accelerate Lattice's upmarket growth and establish Pace, our new AI-native business performance platform. You're an exceptional…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Worldwide",
+      "hub_url": "https://dtp-global.github.io/jobs/head-of-product-marketing-4c1ad35a.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "44caacdd-003f-4d18-b1d3-f0bb9170f1e4",
+      "dedupe_key": "3869d4a6ef28b265d88edda1",
+      "title": "Creative Director",
+      "summary": "Lattice — This is Marketing at Lattice We're looking for a Creative Director to shape Lattice's creative vision and expression as we redefine business performance for a world of people and AI. You'll bring our strategy…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Worldwide",
+      "hub_url": "https://dtp-global.github.io/jobs/creative-director-3869d4a6.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "7cc930e7-48e6-4d3b-9319-ab47620cb389",
+      "dedupe_key": "fe017f0cf5dd2955aebc1e04",
+      "title": "Senior Security Engineer",
+      "summary": "Think Ahead — AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-security-engineer-fe017f0c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "70ec37ab-b93b-4c51-9ca9-34659eafac56",
+      "dedupe_key": "5f18d1a755f998db11be6a7e",
+      "title": "Solution Architect - US",
+      "summary": "Stardog — Stardog, the leading Enterprise Knowledge Graph platform, turns data into knowledge to power more effective digital transformations. Industry leaders including Bosch, NASA, and Raytheon use Stardog to create a…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/solution-architect-us-5f18d1a7.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-solution-architect-us-stardog-1139488",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "a60b9afa-cb5d-4599-899c-51fda04cdc95",
+      "dedupe_key": "fcdb9aef2fee46bdfa7baec8",
+      "title": "Order Management Specialist",
+      "summary": "CDW — The Oder Management Specialist utilizes experience, applied to knowledge of standard practices and procedures, to balance a range of operational and vendor obligations that support and complement cloud…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/order-management-specialist-fcdb9aef.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-order-management-specialist-cdw-1139487",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "a37fbac5-36d5-46dc-b90a-02345250156c",
+      "dedupe_key": "ecabd835ada862cb9ad8707b",
+      "title": "Senior Linux Security Engineer",
+      "summary": "eBay — At eBay, we're more than a global ecommerce leader â weâre changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. Weâre…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-linux-security-engineer-ecabd835.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "07258776-d73e-4d35-9002-96bc3747f6df",
+      "dedupe_key": "c3d4a086f06232f69a25f8dd",
+      "title": "Senior Employee Relations Partner",
+      "summary": "Guidewire — Summary The Global People Relations team at Guidewire is seeking a senior Employee Relations practitioner to support our business and colleagues across AMER with critical employee lifecycle interventions…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-employee-relations-partner-c3d4a086.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-employee-relations-partner-guidewire-1139483",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "2b765585-af8b-4b63-8cc9-f27a79555c0d",
+      "dedupe_key": "a44f36750dd8fa16cf54fca2",
+      "title": "IBM z/OS Systems Administrator",
+      "summary": "Unisys — What success looks like in this role: Position Overview We are seeking an experienced Associate Principal Engineer, Systems Administration to provide senior-level technical leadership and hands-on support for…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/ibm-z-os-systems-administrator-a44f3675.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-ibm-z-os-systems-administrator-unisys-1139482",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "05c65155-edef-4791-9dfa-f2129b846072",
+      "dedupe_key": "9776196567cc5c8132788b65",
+      "title": "Associate Systems Admin",
+      "summary": "Unisys — What success looks like in this role: Systems Administration Familiarity : Gain familiarity with systems administration concepts, practices, and methodologies. Standard Duties : Perform standard systems…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/associate-systems-admin-97761965.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "d6241276-ed32-454a-b607-ed334826f565",
+      "dedupe_key": "a0f4e4a81088f620dd4aec79",
+      "title": "Head of Product and Technology Finance",
+      "summary": "Zoom — What You Can Expect As Head of Product & Technology Finance, you will shape how Zoom invests more than $1B each year across product, engineering, security, DevOps and infrastructure. Day to day, you will partner…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/head-of-product-and-technology-finance-a0f4e4a8.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-product-and-technology-finance-zoom-1139480",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "a3be5aa1-391c-48d2-95d0-918270b6f877",
+      "dedupe_key": "1981484f7eff27add2d9a5c1",
+      "title": "Associate Technical Program Manager",
+      "summary": "BrowserStack — Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/associate-technical-program-manager-1981484f.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "ede935ee-87db-4f6e-9ac8-a2f5384fd373",
+      "dedupe_key": "f2be88f159dd45fe741914e2",
+      "title": "Senior Research Analyst",
+      "summary": "NielsenIQ — Company Description Location: US-Remote, must be based in US at time of application. About this job Innovation matters. With best-in-class research and predictive analytical tools, BASES is at the core of…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-research-analyst-f2be88f1.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-research-analyst-nielseniq-1139477",
+      "date_posted": "2026-12-25"
+    },
     {
       "id": "38f6087e-0251-4b1d-a9db-0321cc50fe11",
       "dedupe_key": "87aaf9febc78003c3983e29b",
@@ -44,39 +176,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/trust-safety-legal-operations-specialist-us-remote-05971c93.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
-      "date_posted": "2026-12-24"
-    },
-    {
-      "id": "1419ea1a-c16b-4ee0-984d-1bb39359c1aa",
-      "dedupe_key": "944d4ac365b5e446760b9873",
-      "title": "Principal Solutions Engineer, Amazon Connect",
-      "summary": "CDW — Job Summary A Principal Field Solution Engineer is responsible for designing, implementing, and maintaining cloud-based contact center solutions using Amazon Connect, AWS's omnichannel contact center service. This…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-solutions-engineer-amazon-connect-944d4ac3.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-solutions-engineer-amazon-connect-cdw-1139476",
-      "date_posted": "2026-12-24"
-    },
-    {
-      "id": "00c48b62-9acd-4894-8da6-d9acb12fb3ae",
-      "dedupe_key": "415fce546a647c8dcfb1cffc",
-      "title": "Senior People Operations Specialist",
-      "summary": "Model N — Build What Matters at Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-people-operations-specialist-415fce54.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
-      "date_posted": "2026-12-24"
-    },
-    {
-      "id": "775dee30-e44c-4ee2-ae57-dcf62a2b53da",
-      "dedupe_key": "15edb9efbd016064fe193623",
-      "title": "Sr Payroll Analyst",
-      "summary": "CDW — The Senior Payroll Analyst will play a critical role in managing end-to-end payroll operations across the United States, Canada, and Mexico. This position requires deep expertise in Workday HCM, strong analytical…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-payroll-analyst-15edb9ef.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-payroll-analyst-cdw-1139474",
       "date_posted": "2026-12-24"
     },
     {
@@ -157,83 +256,6 @@
       "date_posted": "2026-12-24"
     },
     {
-      "id": "79fb4b09-418d-4d55-82e7-e469de1cfdd9",
-      "dedupe_key": "db769d5ef8f95543e8146cb4",
-      "title": "Project Manager - R01573664",
-      "summary": "Brillio — Headquarters: San Ramon, California, United States Project Manager Primary Skills Revenue Forecasting, SOW creation and scope tracking, P&L Management, Program Management, People Management, Project Analytics…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/project-manager-r01573664-db769d5e.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/brillio-project-manager-r01573664?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-24"
-    },
-    {
-      "id": "12109d48-0069-4bbf-b71c-b520a3a48c98",
-      "dedupe_key": "7c908531ee5369c2d6454fbe",
-      "title": "Compliance Manager, Card",
-      "summary": "Affirm — Headquarters: Remote Canada At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/compliance-manager-card-7c908531.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/affirm-compliance-manager-card-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-24"
-    },
-    {
-      "id": "4362d0c5-827c-4034-92db-1fe42fdc5ff0",
-      "dedupe_key": "e19fa3f7adec281045ce6bdf",
-      "title": "Compliance Manager, Card",
-      "summary": "Affirm — Headquarters: Remote US At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/compliance-manager-card-e19fa3f7.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/affirm-compliance-manager-card?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-24"
-    },
-    {
-      "id": "272008e6-b41d-4a8d-9cce-744587493294",
-      "dedupe_key": "1bea3e286d8061633c2b9406",
-      "title": "Regional Vice President, Taft-Hartley & Labor",
-      "summary": "Maven Clinic — Headquarters: Remote Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/regional-vice-president-taft-hartley-labor-1bea3e28.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-regional-vice-president-taft-hartley-labor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-24"
-    },
-    {
-      "id": "9fe37e9c-f158-40f3-abf1-1e8916a12d0e",
-      "dedupe_key": "f6552406a86369b96ef3448f",
-      "title": "Transcriptionist Reviewer - Telugu (Freelance)",
-      "summary": "Volga Partners — Headquarters: Singapore URL: Company Overview Volga Partners, a U.S.-based company, specializes in Artificial Intelligence and machine learning, catering to top technology giants and multinational…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/transcriptionist-reviewer-telugu-freelance-f6552406.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/volga-partners-transcriptionist-reviewer-telugu-freelance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-24"
-    },
-    {
-      "id": "b8cd6ce0-4b0b-4144-b570-09698828b640",
-      "dedupe_key": "b631072581d69ec304b68014",
-      "title": "Country Manager, Germany",
-      "summary": "Bybit — Headquarters: Germany - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/country-manager-germany-b6310725.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/bybit-country-manager-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-24"
-    },
-    {
-      "id": "5dfb9b36-838d-413b-964c-688b671765e5",
-      "dedupe_key": "e4551c54475f505cbfe7d29b",
-      "title": "Senior AI Applied Value Architect",
-      "summary": "Celonis — Headquarters: Remote, Canada Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-ai-applied-value-architect-e4551c54.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/celonis-senior-ai-applied-value-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-24"
-    },
-    {
       "id": "2f9ec475-cf70-409d-872d-36b5426f6147",
       "dedupe_key": "3b48f86bcedd106f033f4489",
       "title": "Lakebase Associate Director Specialist-Manufacturing",
@@ -278,58 +300,36 @@
       "date_posted": "2026-12-24"
     },
     {
-      "id": "97cde73e-0e42-49af-9756-d582f363b55a",
-      "dedupe_key": "69b84d6520f001438a9eecea",
-      "title": "System Software Integration and CI Engineer",
-      "summary": "NVIDIA — NVIDIAâs impact on computer graphics, personal computer gaming, and high-performance computing has been evolving for over 25 years. Itâs a distinctive heritage of innovation thatâs motivated by great…",
+      "id": "1419ea1a-c16b-4ee0-984d-1bb39359c1aa",
+      "dedupe_key": "944d4ac365b5e446760b9873",
+      "title": "Principal Solutions Engineer, Amazon Connect",
+      "summary": "CDW — Job Summary A Principal Field Solution Engineer is responsible for designing, implementing, and maintaining cloud-based contact center solutions using Amazon Connect, AWS's omnichannel contact center service. This…",
       "source_name": "RemoteOK",
       "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/system-software-integration-and-ci-engineer-69b84d65.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-solutions-engineer-amazon-connect-944d4ac3.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-solutions-engineer-amazon-connect-cdw-1139476",
       "date_posted": "2026-12-24"
     },
     {
-      "id": "bdb88625-8168-45bd-abfd-aff11c28fc31",
-      "dedupe_key": "410d414c8f23fd9cfd919782",
-      "title": "Senior Contract Lifecycle Management Administrator",
-      "summary": "NVIDIA — NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today…",
+      "id": "00c48b62-9acd-4894-8da6-d9acb12fb3ae",
+      "dedupe_key": "415fce546a647c8dcfb1cffc",
+      "title": "Senior People Operations Specialist",
+      "summary": "Model N — Build What Matters at Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for…",
       "source_name": "RemoteOK",
       "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-contract-lifecycle-management-administrator-410d414c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-people-operations-specialist-415fce54.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
       "date_posted": "2026-12-24"
     },
     {
-      "id": "06b78bc2-fd22-4bc3-9cd3-5ad95d681475",
-      "dedupe_key": "391a7c1b6d5f0bd20e5742fd",
-      "title": "VP, AI Safety",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "id": "775dee30-e44c-4ee2-ae57-dcf62a2b53da",
+      "dedupe_key": "15edb9efbd016064fe193623",
+      "title": "Sr Payroll Analyst",
+      "summary": "CDW — The Senior Payroll Analyst will play a critical role in managing end-to-end payroll operations across the United States, Canada, and Mexico. This position requires deep expertise in Workday HCM, strong analytical…",
       "source_name": "RemoteOK",
       "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/vp-ai-safety-391a7c1b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
-      "date_posted": "2026-12-24"
-    },
-    {
-      "id": "3f6cfeac-c383-475d-83be-d4e7668a5196",
-      "dedupe_key": "518133d608a9640deab2fbb8",
-      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/implementation-engineer-identity-threat-detection-response-remote-518133d6.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
-      "date_posted": "2026-12-24"
-    },
-    {
-      "id": "b41ad3e6-41be-4636-b7c9-4f852ec6bf2f",
-      "dedupe_key": "b5aed0fa942adc4b4259f7d8",
-      "title": "Senior Forward Deployed Engineer",
-      "summary": "Vultr — Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-forward-deployed-engineer-b5aed0fa.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-payroll-analyst-15edb9ef.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-payroll-analyst-cdw-1139474",
       "date_posted": "2026-12-24"
     }
   ]
