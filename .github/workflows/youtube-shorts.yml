@@ -24,6 +24,14 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install requests google-api-python-client google-auth
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Render test Short MP4
+        run: |
+          mkdir -p data
+          ffmpeg -y -f lavfi -i color=c=0x0f172a:s=1080x1920:d=10 \
+            -f lavfi -i anullsrc=r=44100:cl=stereo -t 10 \
+            -c:v libx264 -pix_fmt yuv420p -c:a aac -shortest data/short.mp4
 
       - name: Run YouTube Shorts worker
         env:
