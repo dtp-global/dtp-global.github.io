@@ -1,83 +1,143 @@
 import glob
-import json
 import os
 import re
+import sys
+import requests
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
 
 NON_US_RE = re.compile(
     r"\b(osun|lagos|abuja|nigeria|adeleke|kano|rivers|oyo|enugu)\b",
     re.I,
 )
-US_RE = re.compile(
-    r"\b(u\.s\.|us|united states|america|american|washington|white house|"
-    r"congress|senate|house|pentagon|supreme court|fed|federal reserve|"
-    r"wall street|nyse|nasdaq|dow|dollar|new york|california|texas|florida)\b",
-    re.I,
-)
-US_REGION_RE = re.compile(r"\b(us|usa|united states|america)\b", re.I)
-DEFAULT_HEADLINE = "US Breaking Briefing - Live Coverage"
+DEFAULT_US_HEADLINE = "US Breaking Briefing - Live Coverage"
 
 
-def main() -> None:
-    os.makedirs("data", exist_ok=True)
-    strict_us = os.environ.get("US_STRICT", "0").strip() in {"1", "true", "yes"}
+def require_env(name: str) -> str:
+    val = os.environ.get(name, "").strip()
+    if not val:
+        raise RuntimeError(f"Missing required environment variable: {name}")
+    return val
 
-    files = sorted(glob.glob("data/*.json"))
-    us_files = [p for p in files if re.search(r"(us|usa|america|breaking)", p, re.I)]
-    ordered_files = us_files + [p for p in files if p not in us_files]
 
-    best_headline = None
-    fallback_headline = DEFAULT_HEADLINE
+def refresh_access_token(client_id: str, client_secret: str, refresh_token: str) -> str:
+    resp = requests.post(
+        "https://oauth2.googleapis.com/token",
+        data={
+            "client_id": client_id,
+            "client_secret": client_secret,
+            "refresh_token": refresh_token,
+            "grant_type": "refresh_token",
+        },
+        timeout=30,
+    )
+    if resp.status_code != 200:
+        raise RuntimeError(
+            f"OAuth token refresh failed ({resp.status_code}): {resp.text}. "
+            "If this is invalid_grant, re-run get_token.py (Testing mode tokens expire every ~7 days) "
+            "and update YOUTUBE_REFRESH_TOKEN."
+        )
+    data = resp.json()
+    token = data.get("access_token")
+    if not token:
+        raise RuntimeError(f"Token response missing access_token: {data}")
+    return token
 
-    for path in ordered_files:
-        try:
-            with open(path, encoding="utf-8") as f:
-                data = json.load(f)
-            items = (
-                data
-                if isinstance(data, list)
-                else (data.get("items") or data.get("articles") or data.get("news") or [])
-            )
-            for item in items:
-                if not isinstance(item, dict):
-                    continue
-                title = (item.get("title") or item.get("headline") or "").strip()
-                if not title:
-                    continue
-                region = str(
-                    item.get("country") or item.get("region") or item.get("source") or ""
-                )
-                clean = re.sub(r"\s+", " ", title.replace(":", " -"))[:100]
 
-                if NON_US_RE.search(clean) or NON_US_RE.search(region):
-                    continue
+def load_headline() -> str:
+    path = os.environ.get("SHORT_HEADLINE_FILE", "data/headline.txt").strip()
+    if path and os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            text = re.sub(r"\s+", " ", f.read()).strip()
+            if text and not NON_US_RE.search(text):
+                return text[:95]
+    return DEFAULT_US_HEADLINE
 
-                if (
-                    path in us_files
-                    or US_RE.search(clean)
-                    or US_REGION_RE.search(region)
-                ):
-                    best_headline = clean
-                    break
 
-                if fallback_headline == DEFAULT_HEADLINE:
-                    fallback_headline = clean
-            if best_headline:
-                break
-        except Exception:
-            continue
+def find_video_file() -> str:
+    candidates = sorted(
+        glob.glob("data/*.mp4") + glob.glob("posts/*.mp4") + glob.glob("*.mp4")
+    )
+    if not candidates:
+        raise FileNotFoundError(
+            "No .mp4 video found in data/, posts/, or repo root."
+        )
+    return candidates[0]
 
-    if best_headline:
-        headline = best_headline
-    elif strict_us:
-        headline = DEFAULT_HEADLINE
-        print("NO_US_MATCH: using default US briefing headline")
-    else:
-        headline = fallback_headline
 
-    with open("data/headline.txt", "w", encoding="utf-8") as f:
-        f.write(headline)
-    print("HEADLINE:", headline)
+def main() -> int:
+    client_id = require_env("YOUTUBE_CLIENT_ID")
+    client_secret = require_env("YOUTUBE_CLIENT_SECRET")
+    refresh_token = require_env("YOUTUBE_REFRESH_TOKEN")
+
+    privacy_status = os.environ.get("YOUTUBE_PRIVACY_STATUS", "private").strip().lower()
+    if privacy_status not in {"private", "unlisted", "public"}:
+        privacy_status = "private"
+
+    access_token = refresh_access_token(client_id, client_secret, refresh_token)
+    video_path = find_video_file()
+    headline = load_headline()
+
+    creds = Credentials(
+        token=access_token,
+        refresh_token=refresh_token,
+        token_uri="https://oauth2.googleapis.com/token",
+        client_id=client_id,
+        client_secret=client_secret,
+        scopes=["https://www.googleapis.com/auth/youtube.upload"],
+    )
+
+    youtube = build("youtube", "v3", credentials=creds)
+
+    title = f"{headline} #Shorts"[:100]
+    description = (
+        f"{headline}\n\n"
+        "Automated US-first news briefing from DTP Global News "
+        "(https://dtp-global.github.io/).\n\n"
+        "#Shorts #USNews #BreakingNews #DTPGlobalNews"
+    )
+
+    body = {
+        "snippet": {
+            "title": title,
+            "description": description,
+            "tags": [
+                "DTP Global News",
+                "US News",
+                "Shorts",
+                "Breaking News",
+                "Live Briefing",
+            ],
+            "categoryId": "25",  # News & Politics
+        },
+        "status": {
+            "privacyStatus": privacy_status,
+            "selfDeclaredMadeForKids": False,
+        },
+    }
+
+    media = MediaFileUpload(video_path, mimetype="video/mp4", resumable=True)
+    request = youtube.videos().insert(
+        part="snippet,status",
+        body=body,
+        media_body=media,
+    )
+
+    response = None
+    while response is None:
+        _, response = request.next_chunk()
+
+    video_id = response.get("id")
+    print(f"TITLE: {title}")
+    print(f"PRIVACY: {privacy_status}")
+    print(f"UPLOAD SUCCESS: https://www.youtube.com/shorts/{video_id} (id={video_id})")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        sys.exit(main())
+    except Exception as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        sys.exit(1)
