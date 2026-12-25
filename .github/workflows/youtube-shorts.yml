@@ -3,7 +3,7 @@ name: YouTube Shorts Auto Publisher
 on:
   workflow_dispatch:
   schedule:
-    - cron: "7,37 * * * *" # Every ~30 mins (offset minutes avoid GitHub top-of-hour delays)
+    - cron: "7 */3 * * *" # Every 3 hours (8 Shorts/day) — safe for YouTube's daily upload cap
 
 concurrency:
   group: youtube-shorts-publisher
@@ -260,15 +260,30 @@ jobs:
             -map "[vout]" -c:v libx264 -crf 18 -preset veryfast -pix_fmt yuv420p -t "${DUR}" ${AUDIO_MAP} -movflags +faststart data/short.mp4
 
       - name: Run YouTube Shorts worker
+        id: upload
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_PRIVACY_STATUS: ${{ secrets.YOUTUBE_PRIVACY_STATUS }}
           SHORT_HEADLINE_FILE: data/headline.txt
-        run: python scripts/youtube_worker.py
+        run: |
+          set +e
+          OUTPUT=$(python scripts/youtube_worker.py 2>&1)
+          STATUS=$?
+          echo "$OUTPUT"
+          if [ $STATUS -ne 0 ]; then
+            if echo "$OUTPUT" | grep -q "uploadLimitExceeded"; then
+              echo "YouTube daily upload limit reached — skipping without marking headline as posted."
+              echo "uploaded=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            exit $STATUS
+          fi
+          echo "uploaded=true" >> "$GITHUB_OUTPUT"
 
       - name: Record posted headline to prevent duplicates
+        if: steps.upload.outputs.uploaded == 'true'
         run: |
           python - << 'PYEOF'
           import json, os
