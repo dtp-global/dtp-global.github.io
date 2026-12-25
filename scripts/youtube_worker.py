@@ -1,10 +1,17 @@
 import glob
 import os
+import re
 import sys
 import requests
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
+
+NON_US_RE = re.compile(
+    r"\b(osun|lagos|abuja|nigeria|adeleke|kano|rivers|oyo|enugu)\b",
+    re.I,
+)
+DEFAULT_US_HEADLINE = "US Breaking Briefing - Live Coverage"
 
 
 def require_env(name: str) -> str:
@@ -42,10 +49,10 @@ def load_headline() -> str:
     path = os.environ.get("SHORT_HEADLINE_FILE", "data/headline.txt").strip()
     if path and os.path.exists(path):
         with open(path, encoding="utf-8") as f:
-            text = " ".join(f.read().split()).strip()
-            if text:
+            text = re.sub(r"\s+", " ", f.read()).strip()
+            if text and not NON_US_RE.search(text):
                 return text[:95]
-    return "US Breaking Briefing - Live Coverage"
+    return DEFAULT_US_HEADLINE
 
 
 def find_video_file() -> str:
@@ -64,6 +71,10 @@ def main() -> int:
     client_id = require_env("YOUTUBE_CLIENT_ID")
     client_secret = require_env("YOUTUBE_CLIENT_SECRET")
     refresh_token = require_env("YOUTUBE_REFRESH_TOKEN")
+
+    privacy_status = os.environ.get("YOUTUBE_PRIVACY_STATUS", "private").strip().lower()
+    if privacy_status not in {"private", "unlisted", "public"}:
+        privacy_status = "private"
 
     access_token = refresh_access_token(client_id, client_secret, refresh_token)
     video_path = find_video_file()
@@ -92,11 +103,17 @@ def main() -> int:
         "snippet": {
             "title": title,
             "description": description,
-            "tags": ["DTP Global News", "US News", "Shorts", "Breaking News", "Live Briefing"],
+            "tags": [
+                "DTP Global News",
+                "US News",
+                "Shorts",
+                "Breaking News",
+                "Live Briefing",
+            ],
             "categoryId": "25",  # News & Politics
         },
         "status": {
-            "privacyStatus": "private",
+            "privacyStatus": privacy_status,
             "selfDeclaredMadeForKids": False,
         },
     }
@@ -114,6 +131,7 @@ def main() -> int:
 
     video_id = response.get("id")
     print(f"TITLE: {title}")
+    print(f"PRIVACY: {privacy_status}")
     print(f"UPLOAD SUCCESS: https://www.youtube.com/shorts/{video_id} (id={video_id})")
     return 0
 
