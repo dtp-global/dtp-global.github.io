@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-25T18:45:49Z",
+  "updated_at": "2026-12-26T01:15:33Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "3de073c8-2dd7-4608-b9b2-b886e39fcc03",
+      "dedupe_key": "6175fafe975a1d58f17f4c5f",
+      "title": "Senior Revenue Analytics Analyst",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-revenue-analytics-analyst-6175fafe.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "date_posted": "2026-12-26"
+    },
+    {
+      "id": "ef9f2c4b-5023-49e4-a99b-b354daa0a854",
+      "dedupe_key": "048554bb58d16af18a700e71",
+      "title": "Engineering Manager, Trigger and Catalogue",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-trigger-and-catalogue-048554bb.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521",
+      "date_posted": "2026-12-26"
+    },
+    {
+      "id": "4185e5a5-ff6f-4e58-be9d-164e19793670",
+      "dedupe_key": "4896dc0f0f7cf387afa64872",
+      "title": "New Business Account Executive - DACH",
+      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/new-business-account-executive-dach-4896dc0f.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-new-business-account-executive-dach-gitlab-1139520",
+      "date_posted": "2026-12-26"
+    },
     {
       "id": "f733423b-7faf-4166-b42d-e76b32825ef8",
       "dedupe_key": "ea4e7a34c226455936d31391",
@@ -267,61 +300,6 @@
       "date_posted": "2026-12-25"
     },
     {
-      "id": "02db784d-c46c-4201-8fc1-d392a126e94b",
-      "dedupe_key": "04694b81c4bef15f3b294a9d",
-      "title": "CUDA Python Technical Product Manager",
-      "summary": "NVIDIA — Are you passionate as we are about distributing software and build system in production environments? CUDA Distribution makes NVIDIAâs CUDA Toolkit, libraries, and developer tools available across operating…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/cuda-python-technical-product-manager-04694b81.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "1a65f1f3-e26a-4809-9edc-bfdae427b49a",
-      "dedupe_key": "b3cb80b99a61e7438cbe7ae0",
-      "title": "Senior Incident Response Technical Program Manager",
-      "summary": "NVIDIA — NVIDIA's Vulnerability Operations (VulnOps) team is searching for a passionate and innovative Principal Technical Program Manager to advance our product incident response program. In this role, you will manage…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-incident-response-technical-program-manager-b3cb80b9.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-incident-response-technical-program-manager-nvidia-1139506",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "8e9c3bd4-473b-4f37-9999-270a0c649603",
-      "dedupe_key": "288f39e463e0f785c2ca24a6",
-      "title": "Associate General Counsel, Global Trade",
-      "summary": "NVIDIA — NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/associate-general-counsel-global-trade-288f39e4.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-general-counsel-global-trade-nvidia-1139505",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "94aa6c02-0012-4da3-8331-5920dbc31f7b",
-      "dedupe_key": "de0b8542f442e41f608ed6c6",
-      "title": "Security Advisor II, Falcon Complete (Remote)",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/security-advisor-ii-falcon-complete-remote-de0b8542.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "87f492e0-2ea7-4223-8ebc-1734ff179664",
-      "dedupe_key": "bb7db84b1e388be3a7ff8078",
-      "title": "Sr. Intel Public Relations Specialist (Remote)",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-intel-public-relations-specialist-remote-bb7db84b.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502",
-      "date_posted": "2026-12-25"
-    },
-    {
       "id": "cdaca059-715a-4dee-85a9-06b3cf2f0425",
       "dedupe_key": "9a4104a2c756190b1b3bb57c",
       "title": "Order Operations Analyst",
@@ -330,6 +308,28 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/order-operations-analyst-9a4104a2.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "3d15cb66-cc3e-4c32-a7ce-ca0b954fa496",
+      "dedupe_key": "1d50a5f66f53a7366a4564fa",
+      "title": "Customer Reliability Engineer",
+      "summary": "Vultr — Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/customer-reliability-engineer-1d50a5f6.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "2df30bd1-2c74-432e-a9f0-d47517029829",
+      "dedupe_key": "6809e2a8d346b9aebbf35d03",
+      "title": "Outdoor Data Operations Contractor",
+      "summary": "AllTrails — About AllTrails AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the worldâs largest outdoor…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/outdoor-data-operations-contractor-6809e2a8.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499",
       "date_posted": "2026-12-25"
     }
   ]
