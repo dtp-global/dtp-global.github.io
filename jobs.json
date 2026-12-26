@@ -1,7 +1,84 @@
 {
-  "updated_at": "2026-12-26T01:15:33Z",
+  "updated_at": "2026-12-26T10:09:42Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "72b9d5e5-c6ea-4748-a31d-999fe5b590ae",
+      "dedupe_key": "1947699cf9e852d3dea0aafc",
+      "title": "Platform Professional Services Architect (Remote, MEX)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "North America",
+      "hub_url": "https://dtp-global.github.io/jobs/platform-professional-services-architect-remote-mex-1947699c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
+      "date_posted": "2026-12-26"
+    },
+    {
+      "id": "f871c521-0007-4b2c-8239-ca5dd97db0eb",
+      "dedupe_key": "4ce28d506e8301c163c13f96",
+      "title": "Subcontractor Manager - Incident Response Services (Remote)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/subcontractor-manager-incident-response-services-remote-4ce28d50.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-subcontractor-manager-incident-response-services-remote-crowdstrike-1139525",
+      "date_posted": "2026-12-26"
+    },
+    {
+      "id": "d6999d8a-f835-4362-9c1b-125ee7fe65d0",
+      "dedupe_key": "cd67b640db7e916725d250f5",
+      "title": "Senior Product Strategist (Freelance | Mat Leave)",
+      "summary": "Current — ABOUT THE ROLE Current is looking for a Senior Product Strategist to develop digital product strategies that connect client business objectives, audience needs, and technology capabilities. Working closely…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-product-strategist-freelance-mat-leave-cd67b640.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
+      "date_posted": "2026-12-26"
+    },
+    {
+      "id": "173016d1-d47f-4725-b3a7-1997308d6177",
+      "dedupe_key": "3d0651c5b792308c0400189e",
+      "title": "Institutional Relationship Management",
+      "summary": "OKX — Headquarters: Remote Roles - APAC Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/institutional-relationship-management-3d0651c5.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/okx-institutional-relationship-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "date_posted": "2026-12-26"
+    },
+    {
+      "id": "5e94a807-31d8-4bd4-8b68-c00aa4337644",
+      "dedupe_key": "bdd1a9fd3346283af2af590b",
+      "title": "Sr Director, Engineering",
+      "summary": "BeyondTrust — Headquarters: Remote Eastern Canada | Remote Eastern United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-director-engineering-bdd1a9fd.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-director-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-26"
+    },
+    {
+      "id": "7495ef92-0a61-47d9-8c2a-f827251928a7",
+      "dedupe_key": "185f8b7fa1eef091972ea941",
+      "title": "Head of Tax Information Reporting",
+      "summary": "OKX — Headquarters: EMEA; Remote Roles - EMEA Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/head-of-tax-information-reporting-185f8b7f.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "date_posted": "2026-12-26"
+    },
+    {
+      "id": "28634e58-fdd7-434c-bccf-cc8d94e4dcaf",
+      "dedupe_key": "b0807858e16ac0414f8d47dd",
+      "title": "Head of Tax Information Reporting",
+      "summary": "OKX — Headquarters: Remote Roles - EMEA Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/head-of-tax-information-reporting-b0807858.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "date_posted": "2026-12-26"
+    },
     {
       "id": "3de073c8-2dd7-4608-b9b2-b886e39fcc03",
       "dedupe_key": "6175fafe975a1d58f17f4c5f",
@@ -253,83 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/deal-strategist-41dc5157.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/stripe-deal-strategist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "6b19c689-8f8e-4032-b5a7-53eebb77f230",
-      "dedupe_key": "20d6748b98c2d56c714f747f",
-      "title": "Director, AI Solutions Strategy & Planning",
-      "summary": "Instacart — Headquarters: Canada - Remote (ON, AB, BC, or NS Only) We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/director-ai-solutions-strategy-planning-20d6748b.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/instacart-director-ai-solutions-strategy-planning?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "c2739541-587e-4469-af72-0de6dd1e5b88",
-      "dedupe_key": "2ebd4c3a73e61e86fcb9073e",
-      "title": "Senior Sales Engineer - Majors (West)",
-      "summary": "Datadog — Headquarters: California, USA, Remote As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-sales-engineer-majors-west-2ebd4c3a.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-majors-west?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "23cda678-80b4-4655-87f2-4041c73b7a7b",
-      "dedupe_key": "c4371075c67d7cfa1799a5ea",
-      "title": "Community Manager",
-      "summary": "OKX — Headquarters: Poland (Remote); Sliema, Malta Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/community-manager-c4371075.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/okx-community-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "07152d58-3740-4773-a5d2-611f3cb869fb",
-      "dedupe_key": "930ba4d889c588acd86f1425",
-      "title": "Head of Marketing Compliance",
-      "summary": "OKX — Headquarters: Remote Roles - EMEA Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/head-of-marketing-compliance-930ba4d8.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/okx-head-of-marketing-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "cdaca059-715a-4dee-85a9-06b3cf2f0425",
-      "dedupe_key": "9a4104a2c756190b1b3bb57c",
-      "title": "Order Operations Analyst",
-      "summary": "Juniper Square — About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. Weâre the…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/order-operations-analyst-9a4104a2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "3d15cb66-cc3e-4c32-a7ce-ca0b954fa496",
-      "dedupe_key": "1d50a5f66f53a7366a4564fa",
-      "title": "Customer Reliability Engineer",
-      "summary": "Vultr — Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/customer-reliability-engineer-1d50a5f6.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "2df30bd1-2c74-432e-a9f0-d47517029829",
-      "dedupe_key": "6809e2a8d346b9aebbf35d03",
-      "title": "Outdoor Data Operations Contractor",
-      "summary": "AllTrails — About AllTrails AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the worldâs largest outdoor…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/outdoor-data-operations-contractor-6809e2a8.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499",
       "date_posted": "2026-12-25"
     }
   ]
