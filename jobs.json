@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-26T17:42:56Z",
+  "updated_at": "2026-12-26T21:56:28Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "0e4bfb40-0476-48ff-9527-6e39c152def6",
+      "dedupe_key": "65296dab5219b45a6540ca51",
+      "title": "Staff Technical Program Manager (R14286)",
+      "summary": "Oportun — Headquarters: Remote - US Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-technical-program-manager-r14286-65296dab.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/oportun-staff-technical-program-manager-r14286?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-26"
+    },
+    {
+      "id": "52353e8a-e229-4c80-be38-1f74bbf5e4ab",
+      "dedupe_key": "a9693239f918efd54ab33e16",
+      "title": "Software Engineer II, EPD Ads",
+      "summary": "Pinterest — Headquarters: San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/software-engineer-ii-epd-ads-a9693239.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "date_posted": "2026-12-26"
+    },
+    {
+      "id": "02a0aba2-5e28-41f7-942f-bb3d322fec67",
+      "dedupe_key": "ed58fb1a71ebdfadc5c90b30",
+      "title": "Senior Value Engineer - Public Sector",
+      "summary": "Celonis — Headquarters: Remote, US, Virginia Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-value-engineer-public-sector-ed58fb1a.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-26"
+    },
+    {
+      "id": "99789ab7-9563-4e52-ab41-b1f5f2934ac2",
+      "dedupe_key": "70d541cf2c37aca7f61580b0",
+      "title": "Software Engineer II, AI Experience (Remote Eligible)",
+      "summary": "Smartsheet — Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/software-engineer-ii-ai-experience-remote-eligible-70d541cf.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "date_posted": "2026-12-26"
+    },
     {
       "id": "f929f0eb-0598-45a4-8dec-c0745fec64de",
       "dedupe_key": "5cb477349ab4cad0d4323668",
@@ -146,6 +190,28 @@
       "date_posted": "2026-12-26"
     },
     {
+      "id": "3effab44-b9a1-4f1c-9b76-1448bc464526",
+      "dedupe_key": "198324bee9642fbbac0f0851",
+      "title": "Principal Engineer, Network Software (Traffic & Modeling)",
+      "summary": "Vultr — Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-engineer-network-software-traffic-modeling-198324be.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-software-traffic-modeling?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-25"
+    },
+    {
+      "id": "42035f6a-b61e-4cf9-8552-97b2fa1fa52f",
+      "dedupe_key": "ac13f63be791ca21757a7a1b",
+      "title": "QA Automation Engineer",
+      "summary": "Sardine — Headquarters: Japan Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/qa-automation-engineer-ac13f63b.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-25"
+    },
+    {
       "id": "f733423b-7faf-4166-b42d-e76b32825ef8",
       "dedupe_key": "ea4e7a34c226455936d31391",
       "title": "Director, Account Management - Digital Partnerships & Fintech",
@@ -264,72 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/principal-engineer-network-security-9bfd0f08.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "3effab44-b9a1-4f1c-9b76-1448bc464526",
-      "dedupe_key": "198324bee9642fbbac0f0851",
-      "title": "Principal Engineer, Network Software (Traffic & Modeling)",
-      "summary": "Vultr — Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-engineer-network-software-traffic-modeling-198324be.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-software-traffic-modeling?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "42035f6a-b61e-4cf9-8552-97b2fa1fa52f",
-      "dedupe_key": "ac13f63be791ca21757a7a1b",
-      "title": "QA Automation Engineer",
-      "summary": "Sardine — Headquarters: Japan Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/qa-automation-engineer-ac13f63b.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "2fb46eb0-d4eb-4a24-802f-bbe9464aa937",
-      "dedupe_key": "d62a1049b33d0ef2d2b15632",
-      "title": "Program Manager, Shop Builder",
-      "summary": "Xsolla — Weâre hiring a Program Manager to own delivery planning and cross-team coordination across Shop Builder and every team that depends on it. Shop Builder is Xsollaâs platform for building web shops and pages…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/program-manager-shop-builder-d62a1049.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-program-manager-shop-builder-xsolla-1139509",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "9f11b2e8-a062-42bc-ade1-2fabc4320b39",
-      "dedupe_key": "038fe131ca20fb028f135869",
-      "title": "AI/ML Engineer",
-      "summary": "Solvative — AI/ML Engineer Company: Solvative Experience: 2â3 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2â3 years of experience…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/ai-ml-engineer-038fe131.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "b2885319-cbdc-4e8f-99dd-fff952b73257",
-      "dedupe_key": "f365dbbdbae0a92c1efa2760",
-      "title": "Senior Customer Reliability Engineer",
-      "summary": "Vultr — Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-customer-reliability-engineer-f365dbbd.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-customer-reliability-engineer-vultr-1139498",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "bbc01dd9-4df2-4ed4-9c8e-0b3b17132de3",
-      "dedupe_key": "7fae14360f0217ee2a084835",
-      "title": "Resident Network Engineer",
-      "summary": "Vultr — Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/resident-network-engineer-7fae1436.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-resident-network-engineer-vultr-1139497",
       "date_posted": "2026-12-25"
     }
   ]
