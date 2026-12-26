@@ -1,10 +1,17 @@
 {
-  "video_id": "BHadMcWZDm0",
-  "title": "Support grows for US chip export bill; Megaspeed faces potential charges in Singapore",
+  "video_id": "WcRSYQe81xw",
+  "title": "LIVE: ABC News Live - Friday, December 25",
   "source": "ABC News",
-  "url": "https://www.youtube.com/watch?v=BHadMcWZDm0",
-  "published_at": "2026-12-25T15:17:25+00:00",
+  "url": "https://www.youtube.com/watch?v=WcRSYQe81xw",
+  "published_at": "2026-12-25T22:19:10+00:00",
   "items": [
+    {
+      "video_id": "WcRSYQe81xw",
+      "title": "LIVE: ABC News Live - Friday, December 25",
+      "source": "ABC News",
+      "url": "https://www.youtube.com/watch?v=WcRSYQe81xw",
+      "published_at": "2026-12-25T22:19:10+00:00"
+    },
     {
       "video_id": "BHadMcWZDm0",
       "title": "Support grows for US chip export bill; Megaspeed faces potential charges in Singapore",
@@ -13,18 +20,11 @@
       "published_at": "2026-12-25T15:17:25+00:00"
     },
     {
-      "video_id": "WcRSYQe81xw",
-      "title": "LIVE: ABC News Live - Friday, December 25",
-      "source": "ABC News",
-      "url": "https://www.youtube.com/watch?v=WcRSYQe81xw",
-      "published_at": "2026-12-15T23:45:21+00:00"
-    },
-    {
-      "video_id": "2u1tIBwoSN0",
+      "video_id": "NgpfFUWr7Z0",
       "title": "LIVE: NBC News NOW - Dec. 25",
       "source": "NBC News",
-      "url": "https://www.youtube.com/watch?v=2u1tIBwoSN0",
-      "published_at": "2026-12-24T22:23:56+00:00"
+      "url": "https://www.youtube.com/watch?v=NgpfFUWr7Z0",
+      "published_at": "2026-12-25T13:02:29+00:00"
     },
     {
       "video_id": "WtGfbpF_kuU",
@@ -41,5 +41,5 @@
       "published_at": ""
     }
   ],
-  "updated_at": "2026-12-25T15:39:11Z"
+  "updated_at": "2026-12-26T00:53:59Z"
 }
