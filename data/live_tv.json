@@ -1,10 +1,17 @@
 {
-  "video_id": "5pJjip0QCSs",
-  "title": "US increasing pressure on Cuba",
+  "video_id": "J_mfgc30vzo",
+  "title": "LIVE: ABC News Live - Saturday, December 26",
   "source": "ABC News",
-  "url": "https://www.youtube.com/watch?v=5pJjip0QCSs",
-  "published_at": "2026-12-26T14:04:39+00:00",
+  "url": "https://www.youtube.com/watch?v=J_mfgc30vzo",
+  "published_at": "2026-12-26T22:20:33+00:00",
   "items": [
+    {
+      "video_id": "J_mfgc30vzo",
+      "title": "LIVE: ABC News Live - Saturday, December 26",
+      "source": "ABC News",
+      "url": "https://www.youtube.com/watch?v=J_mfgc30vzo",
+      "published_at": "2026-12-26T22:20:33+00:00"
+    },
     {
       "video_id": "5pJjip0QCSs",
       "title": "US increasing pressure on Cuba",
@@ -13,11 +20,11 @@
       "published_at": "2026-12-26T14:04:39+00:00"
     },
     {
-      "video_id": "J_mfgc30vzo",
-      "title": "LIVE: ABC News Live - Saturday, December 26",
-      "source": "ABC News",
-      "url": "https://www.youtube.com/watch?v=J_mfgc30vzo",
-      "published_at": "2026-12-15T23:46:43+00:00"
+      "video_id": "EGoP-ZCEscE",
+      "title": "Franklin: ‘I’ve never played dirty in my life’",
+      "source": "NBC News",
+      "url": "https://www.youtube.com/watch?v=EGoP-ZCEscE",
+      "published_at": "2026-12-26T20:06:25+00:00"
     },
     {
       "video_id": "khAtEHV4rzM",
@@ -27,13 +34,6 @@
       "published_at": "2026-12-26T18:24:17+00:00"
     },
     {
-      "video_id": "mkQdMBDScjY",
-      "title": "Virginia doctor shot in hospital parking lot by self-described ex-patient",
-      "source": "NBC News",
-      "url": "https://www.youtube.com/watch?v=mkQdMBDScjY",
-      "published_at": "2026-12-26T13:04:17+00:00"
-    },
-    {
       "video_id": "D4WODdR5VsM",
       "title": "US Breaking News Updates",
       "source": "DTP Global",
@@ -41,5 +41,5 @@
       "published_at": ""
     }
   ],
-  "updated_at": "2026-12-26T19:35:59Z"
+  "updated_at": "2026-12-26T23:26:36Z"
 }
