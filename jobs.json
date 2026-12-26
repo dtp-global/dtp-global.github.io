@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-26T10:09:42Z",
+  "updated_at": "2026-12-26T17:42:56Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "f929f0eb-0598-45a4-8dec-c0745fec64de",
+      "dedupe_key": "5cb477349ab4cad0d4323668",
+      "title": "Program Manager, Customer Data & AI Enablement",
+      "summary": "Thomson Reuters — Job Description: The Program Manager, Customer Data & AI Enablement will focus on marketing technology, marketing automation and marketing operations strategy, planning, development and support to…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Canada Only",
+      "hub_url": "https://dtp-global.github.io/jobs/program-manager-customer-data-ai-enablement-5cb47734.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529",
+      "date_posted": "2026-12-26"
+    },
+    {
+      "id": "1c284fb6-3501-4729-a1a7-cf2c69397595",
+      "dedupe_key": "7148771fb96690f75b3838e2",
+      "title": "CDA II",
+      "summary": "Syneos Health — CDA II Syneos Health ® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/cda-ii-7148771f.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-cda-ii-syneos-health-1139528",
+      "date_posted": "2026-12-26"
+    },
+    {
+      "id": "063fe411-874a-458a-91ab-400639a8bfa0",
+      "dedupe_key": "2c192930cbdfe052d86dec51",
+      "title": "MLRO, Indonesia",
+      "summary": "OKX — Headquarters: Indonesia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/mlro-indonesia-2c192930.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/okx-mlro-indonesia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "date_posted": "2026-12-26"
+    },
     {
       "id": "72b9d5e5-c6ea-4748-a31d-999fe5b590ae",
       "dedupe_key": "1947699cf9e852d3dea0aafc",
@@ -297,39 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/resident-network-engineer-7fae1436.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-resident-network-engineer-vultr-1139497",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "11992ee2-9f09-4704-ade1-b0984adcce54",
-      "dedupe_key": "e37be503f3ca257d95260eb9",
-      "title": "Senior Account Executive",
-      "summary": "Mixpanel — About Mixpanel Mixpanel gives product teams verified evidence on what customers do, why, and what to do next. Teams at more than 29,000 companies use it to decide what to build, ship big bets as experiments…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-account-executive-e37be503.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-mixpanel-1139495",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "fb4ccf24-695c-4295-8589-a8185ffeb214",
-      "dedupe_key": "79e6432616bd4a7cde9d11e1",
-      "title": "Account Executive",
-      "summary": "Mixpanel — About Mixpanel Mixpanel gives product teams verified evidence on what customers do, why, and what to do next. Teams at more than 29,000 companies use it to decide what to build, ship big bets as experiments…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/account-executive-79e64326.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-mixpanel-1139494",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "841da99a-2edc-43f6-a9a2-2b652b731dd2",
-      "dedupe_key": "41dc51577aa2822511923f73",
-      "title": "Deal Strategist",
-      "summary": "Stripe — Headquarters: US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/deal-strategist-41dc5157.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/stripe-deal-strategist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-25"
     }
   ]
