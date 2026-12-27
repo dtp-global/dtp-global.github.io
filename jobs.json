@@ -1,7 +1,73 @@
 {
-  "updated_at": "2026-12-26T21:56:28Z",
+  "updated_at": "2026-12-27T05:52:51Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "af7102fc-dafd-429c-a598-9fcb793370cd",
+      "dedupe_key": "6c1aa93c7be0ae17dcceac72",
+      "title": "Director, Federal PPS & Partner Delivery (Remote)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/director-federal-pps-partner-delivery-remote-6c1aa93c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "0f13d154-6c05-4bb5-9b9d-6208371e3e32",
+      "dedupe_key": "7eb523cd95ccf0628249e69d",
+      "title": "Professional Services Associate Project Manager (Remote)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/professional-services-associate-project-manager-remote-7eb523cd.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "178a236c-7c44-4abf-a5e6-45e88af19548",
+      "dedupe_key": "fbe016ed9032443f896f73ba",
+      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/professional-services-technical-operations-engineer-agentic-ai-re-fbe016ed.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "432eee35-9b4e-495d-9467-67f3d18c178a",
+      "dedupe_key": "d7d70b9d26c45cc8d4b6e5de",
+      "title": "Senior Marketing Orchestration Manager",
+      "summary": "Ping Identity — About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-marketing-orchestration-manager-d7d70b9d.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "bff98013-4e38-4069-9bb8-96e936625023",
+      "dedupe_key": "092bf3ef6f14d41228702f00",
+      "title": "Staff Machine Learning Scientist (R14406)",
+      "summary": "Oportun — Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Worldwide",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-machine-learning-scientist-r14406-092bf3ef.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "38bf47bc-b325-4ee1-9a3e-67bf16a9bf2c",
+      "dedupe_key": "d14751345b7f0fa956964b08",
+      "title": "Full Stack Software Engineer",
+      "summary": "SkyCell AG — Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/full-stack-software-engineer-d1475134.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "date_posted": "2026-12-27"
+    },
     {
       "id": "0e4bfb40-0476-48ff-9527-6e39c152def6",
       "dedupe_key": "65296dab5219b45a6540ca51",
@@ -212,17 +278,6 @@
       "date_posted": "2026-12-25"
     },
     {
-      "id": "f733423b-7faf-4166-b42d-e76b32825ef8",
-      "dedupe_key": "ea4e7a34c226455936d31391",
-      "title": "Director, Account Management - Digital Partnerships & Fintech",
-      "summary": "Mastercard — About Mastercard Mastercard is a trusted partner for the worldâs economies. Across payments, we build, power and secure solutions that move valueâfrom money and data to insights and digital assets, at…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/director-account-management-digital-partnerships-fintech-ea4e7a34.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-account-management-digital-partnerships-fintech-mastercard-1139518",
-      "date_posted": "2026-12-25"
-    },
-    {
       "id": "7ad8ac7f-8ea4-407d-a675-67fa4c31037f",
       "dedupe_key": "f0e7c6c718e99d5de358b5ec",
       "title": "Principal Biostatistician - Biomarker - Anywhere in Europe",
@@ -267,69 +322,14 @@
       "date_posted": "2026-12-25"
     },
     {
-      "id": "40f3bb04-41a1-46ea-800b-cd1f1e351f71",
-      "dedupe_key": "fa57ceb7d2c29745d6bca657",
-      "title": "Senior Client Success Manager",
-      "summary": "Maven Clinic — Headquarters: Remote Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-client-success-manager-fa57ceb7.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-client-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "f51307b7-e26c-4ad2-987b-fe5002e8e36a",
-      "dedupe_key": "475813759d5652078d5cc7e0",
-      "title": "VP of Engineering",
-      "summary": "Oscilar — Headquarters: Remote Vice President of Engineering Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/vp-of-engineering-47581375.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/oscilar-vp-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "cfbb81db-65f9-4fac-bcea-8e5a7cd9e549",
-      "dedupe_key": "8580526892960f4cd14432df",
-      "title": "Senior iOS Engineer",
-      "summary": "Tilt — Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-ios-engineer-85805268.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "12b3e64f-f580-44ff-871d-281b3ecc8fcb",
-      "dedupe_key": "9a2165c52682f967a5e8a37a",
-      "title": "Senior Product Partnerships Manager (Remote within USA or Canada)",
-      "summary": "DuckDuckGo — Headquarters: USA (Remote) Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-partnerships-manager-remote-within-usa-or-canada-9a2165c5.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/duckduckgo-senior-product-partnerships-manager-remote-within-usa-or-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "ad6687e3-6d37-4943-8789-6f9f4b233119",
-      "dedupe_key": "3f204350b13a5d7ffae55ef1",
-      "title": "Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)",
-      "summary": "Oscilar — Headquarters: Remote Engineering Manager - AI Agents (Agent Platform, LLMs, Evals) Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-ai-agents-agent-platform-llms-evals-3f204350.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/oscilar-engineering-manager-ai-agents-agent-platform-llms-evals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "98a394dd-9571-4c93-b0c7-ca9fd14554ee",
-      "dedupe_key": "9bfd0f088bbfec7173aea8a9",
-      "title": "Principal Engineer, Network Security",
-      "summary": "Vultr — Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-engineer-network-security-9bfd0f08.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "id": "f733423b-7faf-4166-b42d-e76b32825ef8",
+      "dedupe_key": "ea4e7a34c226455936d31391",
+      "title": "Director, Account Management - Digital Partnerships & Fintech",
+      "summary": "Mastercard — About Mastercard Mastercard is a trusted partner for the worldâs economies. Across payments, we build, power and secure solutions that move valueâfrom money and data to insights and digital assets, at…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/director-account-management-digital-partnerships-fintech-ea4e7a34.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-account-management-digital-partnerships-fintech-mastercard-1139518",
       "date_posted": "2026-12-25"
     }
   ]
