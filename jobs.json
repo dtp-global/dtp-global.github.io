@@ -1,7 +1,128 @@
 {
-  "updated_at": "2026-12-27T13:27:20Z",
+  "updated_at": "2026-12-27T19:50:51Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "a018e375-3e28-46b7-96c1-a9234a5655ff",
+      "dedupe_key": "237f08f9b3bb371d25a12499",
+      "title": "Sr Software Development Engineer",
+      "summary": "BeyondTrust — Headquarters: Remote Canada | Remote Unites States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-software-development-engineer-237f08f9.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "6fe4ad1e-1737-408e-ab7d-cf5e85e6f830",
+      "dedupe_key": "5593cb260d993321a4fad3ad",
+      "title": "Senior Data Scientist",
+      "summary": "Clover Health — Headquarters: Remote - USA At Counterpart Health, we are transforming healthcare and improving patient care with our innovative tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs)…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-data-scientist-5593cb26.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-senior-data-scientist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "10148d7b-a61b-481b-ba27-e498c72a5ced",
+      "dedupe_key": "f1c7ff782a8e941e215850df",
+      "title": "Senior Applied Scientist",
+      "summary": "Upstart — Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-applied-scientist-f1c7ff78.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/upstart-senior-applied-scientist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "2f319a58-72b3-4498-9c76-43665fa663d1",
+      "dedupe_key": "ada9f0cb892b4026e03c7c49",
+      "title": "BIOS Senior/Lead Software Engineer",
+      "summary": "Arista Networks — Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/bios-senior-lead-software-engineer-ada9f0cb.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/arista-networks-bios-senior-lead-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "cf5a527c-e7ac-4236-948f-91ad5c0e7300",
+      "dedupe_key": "1b0c87275714a6df8bcf9dc7",
+      "title": "Expert/Principal Software Engineer",
+      "summary": "Arista Networks — Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/expert-principal-software-engineer-1b0c8727.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/arista-networks-expert-principal-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "edb9d359-2186-4e11-9cb7-52060d089515",
+      "dedupe_key": "218c1d752a3531d06cfe6c51",
+      "title": "Senior/Lead Software Engineer (Packet Forwarding Engines)",
+      "summary": "Arista Networks — Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-lead-software-engineer-packet-forwarding-engines-218c1d75.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/arista-networks-senior-lead-software-engineer-packet-forwarding-engines?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "7c7a3cbd-9fb1-4835-81ff-f0dcd88ce476",
+      "dedupe_key": "8d4216c606aea4340f52d49a",
+      "title": "Entry-Level Account Manager",
+      "summary": "NoGigiddy — Headquarters: Atlanta, Georgia URL: NoGigiddy is seeking a proactive and customer-focused Entry-Level Account Manager to join our remote team. In this role, you will build and maintain relationships with our…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/entry-level-account-manager-8d4216c6.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/nogigiddy-entry-level-account-manager-4?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "fa01aa1c-d8f6-47ec-b059-4155f9e33e64",
+      "dedupe_key": "e2dd76af99bd760d84540f82",
+      "title": "Principal Consultant - SAP Service Delivery Manager",
+      "summary": "Nagarro — Headquarters: Remote, Remote, Canada Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-consultant-sap-service-delivery-manager-e2dd76af.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/nagarro-principal-consultant-sap-service-delivery-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "bf0db7bc-0eee-4e06-9146-2ff354cfe21f",
+      "dedupe_key": "71db8eb1ea7ccd59850b79c3",
+      "title": "Events Lead, Product & Financial Services",
+      "summary": "Stripe — Headquarters: South San Francisco, New York City, or Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/events-lead-product-financial-services-71db8eb1.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/stripe-events-lead-product-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "410a09c0-dad8-418b-9b87-a3ff6b15028b",
+      "dedupe_key": "cf94dd4df2f42dc4766f8bdf",
+      "title": "Senior Word Press / WooCommerce Engineer",
+      "summary": "HR à la carte — Headquarters: Kitchener, Ontario, Canada URL: Job Title Senior WordPress / WooCommerce Engineer Location Remote – Canada (EST Availability) Employment Type New, Full-Time Permanent position Compensation…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-word-press-woocommerce-engineer-cf94dd4d.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "f153fb86-ca47-4e63-9a0a-1e29fd9ef268",
+      "dedupe_key": "3fbe260d91053cadaa722498",
+      "title": "Senior Site Reliability Engineer - FedRAMP",
+      "summary": "Bitwarden — Headquarters: Remote, U.S. Bitwarden empowers enterprises, developers, and individuals to securely store and share sensitive data. With a transparent, open-source approach to password management, secrets…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-site-reliability-engineer-fedramp-3fbe260d.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-site-reliability-engineer-fedramp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
     {
       "id": "857b4f68-3db9-4b6d-b306-1bf6acfdf261",
       "dedupe_key": "890bd23eb019489d726baeec",
@@ -102,47 +223,14 @@
       "date_posted": "2026-12-27"
     },
     {
-      "id": "fa01aa1c-d8f6-47ec-b059-4155f9e33e64",
-      "dedupe_key": "e2dd76af99bd760d84540f82",
-      "title": "Principal Consultant - SAP Service Delivery Manager",
-      "summary": "Nagarro — Headquarters: Remote, Remote, Canada Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and…",
-      "source_name": "WeWorkRemotely",
+      "id": "38bf47bc-b325-4ee1-9a3e-67bf16a9bf2c",
+      "dedupe_key": "d14751345b7f0fa956964b08",
+      "title": "Full Stack Software Engineer",
+      "summary": "SkyCell AG — Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma…",
+      "source_name": "RemoteOK",
       "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-consultant-sap-service-delivery-manager-e2dd76af.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/nagarro-principal-consultant-sap-service-delivery-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "bf0db7bc-0eee-4e06-9146-2ff354cfe21f",
-      "dedupe_key": "71db8eb1ea7ccd59850b79c3",
-      "title": "Events Lead, Product & Financial Services",
-      "summary": "Stripe — Headquarters: South San Francisco, New York City, or Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/events-lead-product-financial-services-71db8eb1.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/stripe-events-lead-product-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "410a09c0-dad8-418b-9b87-a3ff6b15028b",
-      "dedupe_key": "cf94dd4df2f42dc4766f8bdf",
-      "title": "Senior Word Press / WooCommerce Engineer",
-      "summary": "HR à la carte — Headquarters: Kitchener, Ontario, Canada URL: Job Title Senior WordPress / WooCommerce Engineer Location Remote – Canada (EST Availability) Employment Type New, Full-Time Permanent position Compensation…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-word-press-woocommerce-engineer-cf94dd4d.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "f153fb86-ca47-4e63-9a0a-1e29fd9ef268",
-      "dedupe_key": "3fbe260d91053cadaa722498",
-      "title": "Senior Site Reliability Engineer - FedRAMP",
-      "summary": "Bitwarden — Headquarters: Remote, U.S. Bitwarden empowers enterprises, developers, and individuals to securely store and share sensitive data. With a transparent, open-source approach to password management, secrets…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-site-reliability-engineer-fedramp-3fbe260d.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-site-reliability-engineer-fedramp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "hub_url": "https://dtp-global.github.io/jobs/full-stack-software-engineer-d1475134.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
       "date_posted": "2026-12-27"
     },
     {
@@ -176,17 +264,6 @@
       "location_or_type": "Worldwide",
       "hub_url": "https://dtp-global.github.io/jobs/staff-machine-learning-scientist-r14406-092bf3ef.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "38bf47bc-b325-4ee1-9a3e-67bf16a9bf2c",
-      "dedupe_key": "d14751345b7f0fa956964b08",
-      "title": "Full Stack Software Engineer",
-      "summary": "SkyCell AG — Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/full-stack-software-engineer-d1475134.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
       "date_posted": "2026-12-27"
     },
     {
@@ -253,83 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/software-engineer-ii-ai-experience-remote-eligible-70d541cf.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "f929f0eb-0598-45a4-8dec-c0745fec64de",
-      "dedupe_key": "5cb477349ab4cad0d4323668",
-      "title": "Program Manager, Customer Data & AI Enablement",
-      "summary": "Thomson Reuters — Job Description: The Program Manager, Customer Data & AI Enablement will focus on marketing technology, marketing automation and marketing operations strategy, planning, development and support to…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Canada Only",
-      "hub_url": "https://dtp-global.github.io/jobs/program-manager-customer-data-ai-enablement-5cb47734.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "1c284fb6-3501-4729-a1a7-cf2c69397595",
-      "dedupe_key": "7148771fb96690f75b3838e2",
-      "title": "CDA II",
-      "summary": "Syneos Health — CDA II Syneos Health ® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Asia",
-      "hub_url": "https://dtp-global.github.io/jobs/cda-ii-7148771f.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-cda-ii-syneos-health-1139528",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "063fe411-874a-458a-91ab-400639a8bfa0",
-      "dedupe_key": "2c192930cbdfe052d86dec51",
-      "title": "MLRO, Indonesia",
-      "summary": "OKX — Headquarters: Indonesia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/mlro-indonesia-2c192930.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/okx-mlro-indonesia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "d6999d8a-f835-4362-9c1b-125ee7fe65d0",
-      "dedupe_key": "cd67b640db7e916725d250f5",
-      "title": "Senior Product Strategist (Freelance | Mat Leave)",
-      "summary": "Current — ABOUT THE ROLE Current is looking for a Senior Product Strategist to develop digital product strategies that connect client business objectives, audience needs, and technology capabilities. Working closely…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-strategist-freelance-mat-leave-cd67b640.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "72b9d5e5-c6ea-4748-a31d-999fe5b590ae",
-      "dedupe_key": "1947699cf9e852d3dea0aafc",
-      "title": "Platform Professional Services Architect (Remote, MEX)",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
-      "source_name": "RemoteOK",
-      "location_or_type": "North America",
-      "hub_url": "https://dtp-global.github.io/jobs/platform-professional-services-architect-remote-mex-1947699c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "f871c521-0007-4b2c-8239-ca5dd97db0eb",
-      "dedupe_key": "4ce28d506e8301c163c13f96",
-      "title": "Subcontractor Manager - Incident Response Services (Remote)",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/subcontractor-manager-incident-response-services-remote-4ce28d50.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-subcontractor-manager-incident-response-services-remote-crowdstrike-1139525",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "173016d1-d47f-4725-b3a7-1997308d6177",
-      "dedupe_key": "3d0651c5b792308c0400189e",
-      "title": "Institutional Relationship Management",
-      "summary": "OKX — Headquarters: Remote Roles - APAC Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/institutional-relationship-management-3d0651c5.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/okx-institutional-relationship-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "date_posted": "2026-12-26"
     }
   ]
