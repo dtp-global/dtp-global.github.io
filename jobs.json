@@ -1,27 +1,148 @@
 {
-  "updated_at": "2026-12-27T05:52:51Z",
+  "updated_at": "2026-12-27T13:27:20Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
     {
-      "id": "af7102fc-dafd-429c-a598-9fcb793370cd",
-      "dedupe_key": "6c1aa93c7be0ae17dcceac72",
-      "title": "Director, Federal PPS & Partner Delivery (Remote)",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/director-federal-pps-partner-delivery-remote-6c1aa93c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536",
+      "id": "857b4f68-3db9-4b6d-b306-1bf6acfdf261",
+      "dedupe_key": "890bd23eb019489d726baeec",
+      "title": "Senior Shopify Developer (Remote + Flexible)",
+      "summary": "Storetasker — Headquarters: Brooklyn, NY URL: Shopify developers love to freelance with Storetasker. Endless, quality clients: from well known DTC brands to top agencies. Fully remote, flexible: work as much or as…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-shopify-developer-remote-flexible-890bd23e.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-27"
     },
     {
-      "id": "0f13d154-6c05-4bb5-9b9d-6208371e3e32",
-      "dedupe_key": "7eb523cd95ccf0628249e69d",
-      "title": "Professional Services Associate Project Manager (Remote)",
-      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/professional-services-associate-project-manager-remote-7eb523cd.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
+      "id": "f6426d33-ffff-4d3f-a969-4d677384a456",
+      "dedupe_key": "e080ed8f99c5d2bf39dfca4f",
+      "title": "Head of Machine Learning",
+      "summary": "Playlab — Headquarters: United States URL: About Playlab Playlab is a tech non-profit dedicated to helping educators and students become critical consumers and creators of AI. We believe that an open-source…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/head-of-machine-learning-e080ed8f.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/playlab-head-of-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "2e845565-6138-4170-ba30-cc9ece701435",
+      "dedupe_key": "f792dbb82db6e613210a6b34",
+      "title": "Platform Security Engineer",
+      "summary": "Glean — Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/platform-security-engineer-f792dbb8.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/glean-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "52c2022a-dd90-455c-89bd-ff50b7232448",
+      "dedupe_key": "2356359aa700dd3db1690eb4",
+      "title": "Staff Software Engineer, Cloud Infrastructure",
+      "summary": "Airbnb — Headquarters: Remote, USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-cloud-infrastructure-2356359a.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "8be04023-d202-4461-a0b1-ad0743fb7ad5",
+      "dedupe_key": "d364cbe8f3bb601e9824abbf",
+      "title": "Staff Data Scientist - Martech Platform (ML/Algos)",
+      "summary": "Airbnb — Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-data-scientist-martech-platform-ml-algos-d364cbe8.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "95111b31-b66e-46a7-93c1-20145690f0e0",
+      "dedupe_key": "3ff553532cd0f20495f9a2ac",
+      "title": "Solutions Architect - Banking and Capital Markets (FINS)",
+      "summary": "Databricks — Headquarters: New Jersey; New York City, New York; Remote - New York Solutions Architect (L5) FEQ128R41 The Role As a Solutions Architect, you will lead the technical strategy for your customers — owning…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/solutions-architect-banking-and-capital-markets-fins-3ff55353.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-banking-and-capital-markets-fins?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "d3b87114-8249-491f-93ae-44b006c966fe",
+      "dedupe_key": "c7a27f13cd957f5872158e36",
+      "title": "Machine Learning Engineer (L3)",
+      "summary": "Twilio — Headquarters: Remote - India Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/machine-learning-engineer-l3-c7a27f13.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "a4126e8c-0135-4fc1-8af8-b17794dfe5c7",
+      "dedupe_key": "3a6b54d700a6bf23fa0d8da6",
+      "title": "Services Engineering Leader, Professional Services",
+      "summary": "Rubrik Job Board — Headquarters: USA , Remote About the Role Rubrik is seeking an innovative and strategic Services Engineering Leader to lead the lifecycle development of new Professional Services offerings. In this…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/services-engineering-leader-professional-services-3a6b54d7.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-services-engineering-leader-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "b75a0c18-f087-4d25-be53-d6ae38685664",
+      "dedupe_key": "d6c130f4ae6adc59571fa8f7",
+      "title": "Senior AI Creative Innovator (Paid Ads)",
+      "summary": "OKX — Headquarters: Remote Roles - APAC Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-ai-creative-innovator-paid-ads-d6c130f4.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "fa01aa1c-d8f6-47ec-b059-4155f9e33e64",
+      "dedupe_key": "e2dd76af99bd760d84540f82",
+      "title": "Principal Consultant - SAP Service Delivery Manager",
+      "summary": "Nagarro — Headquarters: Remote, Remote, Canada Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-consultant-sap-service-delivery-manager-e2dd76af.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/nagarro-principal-consultant-sap-service-delivery-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "bf0db7bc-0eee-4e06-9146-2ff354cfe21f",
+      "dedupe_key": "71db8eb1ea7ccd59850b79c3",
+      "title": "Events Lead, Product & Financial Services",
+      "summary": "Stripe — Headquarters: South San Francisco, New York City, or Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/events-lead-product-financial-services-71db8eb1.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/stripe-events-lead-product-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "410a09c0-dad8-418b-9b87-a3ff6b15028b",
+      "dedupe_key": "cf94dd4df2f42dc4766f8bdf",
+      "title": "Senior Word Press / WooCommerce Engineer",
+      "summary": "HR à la carte — Headquarters: Kitchener, Ontario, Canada URL: Job Title Senior WordPress / WooCommerce Engineer Location Remote – Canada (EST Availability) Employment Type New, Full-Time Permanent position Compensation…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-word-press-woocommerce-engineer-cf94dd4d.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "f153fb86-ca47-4e63-9a0a-1e29fd9ef268",
+      "dedupe_key": "3fbe260d91053cadaa722498",
+      "title": "Senior Site Reliability Engineer - FedRAMP",
+      "summary": "Bitwarden — Headquarters: Remote, U.S. Bitwarden empowers enterprises, developers, and individuals to securely store and share sensitive data. With a transparent, open-source approach to password management, secrets…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-site-reliability-engineer-fedramp-3fbe260d.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-site-reliability-engineer-fedramp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-27"
     },
     {
@@ -66,6 +187,28 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/full-stack-software-engineer-d1475134.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "af7102fc-dafd-429c-a598-9fcb793370cd",
+      "dedupe_key": "6c1aa93c7be0ae17dcceac72",
+      "title": "Director, Federal PPS & Partner Delivery (Remote)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/director-federal-pps-partner-delivery-remote-6c1aa93c.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "0f13d154-6c05-4bb5-9b9d-6208371e3e32",
+      "dedupe_key": "7eb523cd95ccf0628249e69d",
+      "title": "Professional Services Associate Project Manager (Remote)",
+      "summary": "CrowdStrike — As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/professional-services-associate-project-manager-remote-7eb523cd.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
       "date_posted": "2026-12-27"
     },
     {
@@ -146,6 +289,17 @@
       "date_posted": "2026-12-26"
     },
     {
+      "id": "d6999d8a-f835-4362-9c1b-125ee7fe65d0",
+      "dedupe_key": "cd67b640db7e916725d250f5",
+      "title": "Senior Product Strategist (Freelance | Mat Leave)",
+      "summary": "Current — ABOUT THE ROLE Current is looking for a Senior Product Strategist to develop digital product strategies that connect client business objectives, audience needs, and technology capabilities. Working closely…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-product-strategist-freelance-mat-leave-cd67b640.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
+      "date_posted": "2026-12-26"
+    },
+    {
       "id": "72b9d5e5-c6ea-4748-a31d-999fe5b590ae",
       "dedupe_key": "1947699cf9e852d3dea0aafc",
       "title": "Platform Professional Services Architect (Remote, MEX)",
@@ -168,17 +322,6 @@
       "date_posted": "2026-12-26"
     },
     {
-      "id": "d6999d8a-f835-4362-9c1b-125ee7fe65d0",
-      "dedupe_key": "cd67b640db7e916725d250f5",
-      "title": "Senior Product Strategist (Freelance | Mat Leave)",
-      "summary": "Current — ABOUT THE ROLE Current is looking for a Senior Product Strategist to develop digital product strategies that connect client business objectives, audience needs, and technology capabilities. Working closely…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-strategist-freelance-mat-leave-cd67b640.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
-      "date_posted": "2026-12-26"
-    },
-    {
       "id": "173016d1-d47f-4725-b3a7-1997308d6177",
       "dedupe_key": "3d0651c5b792308c0400189e",
       "title": "Institutional Relationship Management",
@@ -188,149 +331,6 @@
       "hub_url": "https://dtp-global.github.io/jobs/institutional-relationship-management-3d0651c5.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/okx-institutional-relationship-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "date_posted": "2026-12-26"
-    },
-    {
-      "id": "5e94a807-31d8-4bd4-8b68-c00aa4337644",
-      "dedupe_key": "bdd1a9fd3346283af2af590b",
-      "title": "Sr Director, Engineering",
-      "summary": "BeyondTrust — Headquarters: Remote Eastern Canada | Remote Eastern United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-director-engineering-bdd1a9fd.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-director-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "7495ef92-0a61-47d9-8c2a-f827251928a7",
-      "dedupe_key": "185f8b7fa1eef091972ea941",
-      "title": "Head of Tax Information Reporting",
-      "summary": "OKX — Headquarters: EMEA; Remote Roles - EMEA Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/head-of-tax-information-reporting-185f8b7f.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "28634e58-fdd7-434c-bccf-cc8d94e4dcaf",
-      "dedupe_key": "b0807858e16ac0414f8d47dd",
-      "title": "Head of Tax Information Reporting",
-      "summary": "OKX — Headquarters: Remote Roles - EMEA Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/head-of-tax-information-reporting-b0807858.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "3de073c8-2dd7-4608-b9b2-b886e39fcc03",
-      "dedupe_key": "6175fafe975a1d58f17f4c5f",
-      "title": "Senior Revenue Analytics Analyst",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-revenue-analytics-analyst-6175fafe.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "ef9f2c4b-5023-49e4-a99b-b354daa0a854",
-      "dedupe_key": "048554bb58d16af18a700e71",
-      "title": "Engineering Manager, Trigger and Catalogue",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "UK Only",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-trigger-and-catalogue-048554bb.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "4185e5a5-ff6f-4e58-be9d-164e19793670",
-      "dedupe_key": "4896dc0f0f7cf387afa64872",
-      "title": "New Business Account Executive - DACH",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/new-business-account-executive-dach-4896dc0f.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-new-business-account-executive-dach-gitlab-1139520",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "3effab44-b9a1-4f1c-9b76-1448bc464526",
-      "dedupe_key": "198324bee9642fbbac0f0851",
-      "title": "Principal Engineer, Network Software (Traffic & Modeling)",
-      "summary": "Vultr — Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-engineer-network-software-traffic-modeling-198324be.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-software-traffic-modeling?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "42035f6a-b61e-4cf9-8552-97b2fa1fa52f",
-      "dedupe_key": "ac13f63be791ca21757a7a1b",
-      "title": "QA Automation Engineer",
-      "summary": "Sardine — Headquarters: Japan Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/qa-automation-engineer-ac13f63b.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "7ad8ac7f-8ea4-407d-a675-67fa4c31037f",
-      "dedupe_key": "f0e7c6c718e99d5de358b5ec",
-      "title": "Principal Biostatistician - Biomarker - Anywhere in Europe",
-      "summary": "Syneos Health — Principal Biostatistician - Biomarker - Anywhere in Europe Syneos Health ® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-biostatistician-biomarker-anywhere-in-europe-f0e7c6c7.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-biostatistician-biomarker-anywhere-in-europe-syneos-health-1139514",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "5f370020-d17b-46ae-83b5-850b4a6e6fa0",
-      "dedupe_key": "d79500733380a5ac55bcdfdf",
-      "title": "Director - Sportsbook CRM",
-      "summary": "Hard Rock Digital — What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/director-sportsbook-crm-d7950073.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-sportsbook-crm-hard-rock-digital-1139512",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "bc49935c-ea9a-4568-b8da-d1c256c820c1",
-      "dedupe_key": "2cc11c60d8945bd617f9825f",
-      "title": "Manager - Conversion Rate Optimization",
-      "summary": "Hard Rock Digital — What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/manager-conversion-rate-optimization-2cc11c60.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-manager-conversion-rate-optimization-hard-rock-digital-1139511",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "5281ef12-d250-489c-b11c-3ac956155cd3",
-      "dedupe_key": "69f784b8de0654d1fcb14e98",
-      "title": "Manager - Casino Brand Marketing",
-      "summary": "Hard Rock Digital — What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/manager-casino-brand-marketing-69f784b8.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-manager-casino-brand-marketing-hard-rock-digital-1139510",
-      "date_posted": "2026-12-25"
-    },
-    {
-      "id": "f733423b-7faf-4166-b42d-e76b32825ef8",
-      "dedupe_key": "ea4e7a34c226455936d31391",
-      "title": "Director, Account Management - Digital Partnerships & Fintech",
-      "summary": "Mastercard — About Mastercard Mastercard is a trusted partner for the worldâs economies. Across payments, we build, power and secure solutions that move valueâfrom money and data to insights and digital assets, at…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/director-account-management-digital-partnerships-fintech-ea4e7a34.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-director-account-management-digital-partnerships-fintech-mastercard-1139518",
-      "date_posted": "2026-12-25"
     }
   ]
 }
