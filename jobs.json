@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-28T11:40:46Z",
+  "updated_at": "2026-12-28T22:34:25Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "15eb8272-e944-4ec6-a8d5-0b947ff6e0ed",
+      "dedupe_key": "2f9a0c9aee5e8f997fdcf539",
+      "title": "Principal Security Operation Engineer",
+      "summary": "Bybit — Headquarters: APAC - Remote; Kuala Lumpur, Malaysia About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-security-operation-engineer-2f9a0c9a.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/bybit-principal-security-operation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "date_posted": "2026-12-28"
+    },
+    {
+      "id": "1679961e-905e-43b4-b60d-224acda76b46",
+      "dedupe_key": "603024889f1292f546d88019",
+      "title": "Payment BD Lead",
+      "summary": "Bybit — Headquarters: APAC - Remote; LATAM - Remote; Middle East - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/payment-bd-lead-60302488.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/bybit-payment-bd-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "date_posted": "2026-12-28"
+    },
     {
       "id": "7adcee7f-db50-4267-836a-216f5474293f",
       "dedupe_key": "3708320b4e3903dffd06f7b2",
@@ -124,28 +146,6 @@
       "date_posted": "2026-12-27"
     },
     {
-      "id": "a018e375-3e28-46b7-96c1-a9234a5655ff",
-      "dedupe_key": "237f08f9b3bb371d25a12499",
-      "title": "Sr Software Development Engineer",
-      "summary": "BeyondTrust — Headquarters: Remote Canada | Remote Unites States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-software-development-engineer-237f08f9.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "10148d7b-a61b-481b-ba27-e498c72a5ced",
-      "dedupe_key": "f1c7ff782a8e941e215850df",
-      "title": "Senior Applied Scientist",
-      "summary": "Upstart — Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-applied-scientist-f1c7ff78.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/upstart-senior-applied-scientist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
       "id": "2f319a58-72b3-4498-9c76-43665fa663d1",
       "dedupe_key": "ada9f0cb892b4026e03c7c49",
       "title": "BIOS Senior/Lead Software Engineer",
@@ -176,6 +176,28 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/senior-lead-software-engineer-packet-forwarding-engines-218c1d75.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/arista-networks-senior-lead-software-engineer-packet-forwarding-engines?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "a018e375-3e28-46b7-96c1-a9234a5655ff",
+      "dedupe_key": "237f08f9b3bb371d25a12499",
+      "title": "Sr Software Development Engineer",
+      "summary": "BeyondTrust — Headquarters: Remote Canada | Remote Unites States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/sr-software-development-engineer-237f08f9.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-27"
+    },
+    {
+      "id": "10148d7b-a61b-481b-ba27-e498c72a5ced",
+      "dedupe_key": "f1c7ff782a8e941e215850df",
+      "title": "Senior Applied Scientist",
+      "summary": "Upstart — Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-applied-scientist-f1c7ff78.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/upstart-senior-applied-scientist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2026-12-27"
     },
     {
@@ -308,28 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/senior-ai-creative-innovator-paid-ads-d6c130f4.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "857b4f68-3db9-4b6d-b306-1bf6acfdf261",
-      "dedupe_key": "890bd23eb019489d726baeec",
-      "title": "Senior Shopify Developer (Remote + Flexible)",
-      "summary": "Storetasker — Headquarters: Brooklyn, NY URL: Shopify developers love to freelance with Storetasker. Endless, quality clients: from well known DTC brands to top agencies. Fully remote, flexible: work as much or as…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-shopify-developer-remote-flexible-890bd23e.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "38bf47bc-b325-4ee1-9a3e-67bf16a9bf2c",
-      "dedupe_key": "d14751345b7f0fa956964b08",
-      "title": "Full Stack Software Engineer",
-      "summary": "SkyCell AG — Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/full-stack-software-engineer-d1475134.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
       "date_posted": "2026-12-27"
     }
   ]
