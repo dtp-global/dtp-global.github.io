@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-27T19:50:51Z",
+  "updated_at": "2026-12-28T01:15:21Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "98158229-0e0b-4481-bdbb-043a93485bb0",
+      "dedupe_key": "c96e51532c0404d841cf018c",
+      "title": "Content Orchestrator",
+      "summary": "Mission Inbox — The Opportunity Mission Inbox gives companies their own dedicated email infrastructure, so their emails land in the inbox instead of spam. We check 50M+ emails every month, and our leadership team has…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/content-orchestrator-c96e5153.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
+      "date_posted": "2026-12-28"
+    },
     {
       "id": "a018e375-3e28-46b7-96c1-a9234a5655ff",
       "dedupe_key": "237f08f9b3bb371d25a12499",
@@ -319,17 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/senior-value-engineer-public-sector-ed58fb1a.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-26"
-    },
-    {
-      "id": "99789ab7-9563-4e52-ab41-b1f5f2934ac2",
-      "dedupe_key": "70d541cf2c37aca7f61580b0",
-      "title": "Software Engineer II, AI Experience (Remote Eligible)",
-      "summary": "Smartsheet — Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/software-engineer-ii-ai-experience-remote-eligible-70d541cf.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "date_posted": "2026-12-26"
     }
   ]
