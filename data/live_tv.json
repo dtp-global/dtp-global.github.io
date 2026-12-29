@@ -1,23 +1,23 @@
 {
-  "video_id": "nvlsWI8ijjo",
-  "title": "LIVE: ABC News Live - Monday, December 28",
+  "video_id": "zhBTkCjGvQM",
+  "title": "US lawmakers react to Cuba strikes",
   "source": "ABC News",
-  "url": "https://www.youtube.com/watch?v=nvlsWI8ijjo",
-  "published_at": "2026-12-15T23:49:06+00:00",
+  "url": "https://www.youtube.com/watch?v=zhBTkCjGvQM",
+  "published_at": "2026-12-29T02:57:26+00:00",
   "items": [
+    {
+      "video_id": "zhBTkCjGvQM",
+      "title": "US lawmakers react to Cuba strikes",
+      "source": "ABC News",
+      "url": "https://www.youtube.com/watch?v=zhBTkCjGvQM",
+      "published_at": "2026-12-29T02:57:26+00:00"
+    },
     {
       "video_id": "nvlsWI8ijjo",
       "title": "LIVE: ABC News Live - Monday, December 28",
       "source": "ABC News",
       "url": "https://www.youtube.com/watch?v=nvlsWI8ijjo",
-      "published_at": "2026-12-15T23:49:06+00:00"
-    },
-    {
-      "video_id": "j0KIV4YwaVg",
-      "title": "David Muir reports on the U.S. attack targeting Cuba's missile and drone program",
-      "source": "ABC News",
-      "url": "https://www.youtube.com/watch?v=j0KIV4YwaVg",
-      "published_at": "2026-12-29T01:07:55+00:00"
+      "published_at": "2026-12-29T02:52:55+00:00"
     },
     {
       "video_id": "Tvwim1yjP6M",
@@ -41,5 +41,5 @@
       "published_at": ""
     }
   ],
-  "updated_at": "2026-12-29T02:49:37Z"
+  "updated_at": "2026-12-29T03:57:01Z"
 }
