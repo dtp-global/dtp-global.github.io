@@ -1,7 +1,95 @@
 {
-  "updated_at": "2026-12-28T22:34:25Z",
+  "updated_at": "2026-12-29T07:16:16Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "ca3eb151-77fb-4e63-b1af-190d8cb145ec",
+      "dedupe_key": "38a6851aca54a9589591e280",
+      "title": "Staff Software Engineer, AI/ML",
+      "summary": "Maven Clinic — Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-ai-ml-38a6851a.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-29"
+    },
+    {
+      "id": "7a3b831d-8480-4c6a-9dab-56f8d12029bd",
+      "dedupe_key": "29ee7b8527d02a7319089174",
+      "title": "Director, Credit Risk, HELOC",
+      "summary": "Upgrade — Headquarters: Atlanta; United States (Remote) Upgrade helps customers move in the right direction with affordable and responsible financial products. Since 2017, we’ve helped over 7.5 million customers access…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/director-credit-risk-heloc-29ee7b85.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/upgrade-director-credit-risk-heloc?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-29"
+    },
+    {
+      "id": "54cee106-95f7-401c-8830-6f8d70aa4080",
+      "dedupe_key": "da0f678bcfc9cb68a495c7ee",
+      "title": "Internal Audit Senior Associate, Operations & Compliance",
+      "summary": "Coinbase — Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/internal-audit-senior-associate-operations-compliance-da0f678b.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-internal-audit-senior-associate-operations-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-29"
+    },
+    {
+      "id": "7c63c974-7f38-4384-8c96-dca64b6305a6",
+      "dedupe_key": "067b634920eab22bd51d5840",
+      "title": "Associate Principal Engineer - SAP FICO Consultant",
+      "summary": "Nagarro — Headquarters: Remote, Remote, Canada Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/associate-principal-engineer-sap-fico-consultant-067b6349.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/nagarro-associate-principal-engineer-sap-fico-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-29"
+    },
+    {
+      "id": "a0c5f6bd-4a1d-4eff-ab58-794052b9eaa8",
+      "dedupe_key": "65213af7894801c57db9ae23",
+      "title": "Email Marketing Operations Assistant - Salesforce Marketing Cloud experience REQUIRED - No 3rd party candidates",
+      "summary": "EVERSANA — Headquarters: Remote, OR, United States Company Description At EVERSANA, we are proud to be a Great Place to Work across the globe. We’re fueled by our vision to create a healthier world. How? Our global team…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/email-marketing-operations-assistant-salesforce-marketing-cloud-e-65213af7.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/eversana-email-marketing-operations-assistant-salesforce-marketing-cloud-experience-required-no-3rd-party?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-29"
+    },
+    {
+      "id": "3daf79c9-8be3-4bb8-9947-f3fe8b85ac45",
+      "dedupe_key": "ae285e48cb37aeb3463a7f6c",
+      "title": "Senior Staff Security Assurance Engineer - Public Sector",
+      "summary": "Databricks — Headquarters: Remote - Virginia; Remote - Washington D.C.; United States RDQ427R604 While candidates in the listed location(s) are encouraged for this role, candidates in other (US) locations will be…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-staff-security-assurance-engineer-public-sector-ae285e48.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/databricks-senior-staff-security-assurance-engineer-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-29"
+    },
+    {
+      "id": "a1346e59-02f1-4542-8a55-17aaed47db1d",
+      "dedupe_key": "617ee6e7a54debb9a586094f",
+      "title": "Insights Lead, Instacart Business",
+      "summary": "Instacart — Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/insights-lead-instacart-business-617ee6e7.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/instacart-insights-lead-instacart-business?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-29"
+    },
+    {
+      "id": "0903ddf3-782c-4d0f-86fd-5a07c3b859fa",
+      "dedupe_key": "b153b9daa8170131196f29bf",
+      "title": "Senior and Staff Data Scientist - Credit and Lending ML",
+      "summary": "Mercury — Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States About a week before Hurricane Sandy made landfall, the two leading forecast models flatly disagreed: the…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-and-staff-data-scientist-credit-and-lending-ml-b153b9da.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/mercury-senior-and-staff-data-scientist-credit-and-lending-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-29"
+    },
     {
       "id": "15eb8272-e944-4ec6-a8d5-0b947ff6e0ed",
       "dedupe_key": "2f9a0c9aee5e8f997fdcf539",
@@ -25,17 +113,6 @@
       "date_posted": "2026-12-28"
     },
     {
-      "id": "7adcee7f-db50-4267-836a-216f5474293f",
-      "dedupe_key": "3708320b4e3903dffd06f7b2",
-      "title": "Manager, Licensing and Credentialing",
-      "summary": "Galileo — Headquarters: Remote, United States About Us Galileo is a team-based medical practice working to improve the quality and affordability of health care for all. Operating across 50 states, Galileo offers…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/manager-licensing-and-credentialing-3708320b.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/galileo-manager-licensing-and-credentialing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-28"
-    },
-    {
       "id": "ad9a9dc3-c40e-4919-99c0-6375f3bc2d0d",
       "dedupe_key": "1287f19acb1931c7c819d2b3",
       "title": "Senior Software Engineer, Backend Engineering",
@@ -55,28 +132,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/inbound-specialist-ii-premium-wealth-a7219cdb.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-inbound-specialist-ii-premium-wealth?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-28"
-    },
-    {
-      "id": "d5d83f5f-67b4-4861-ada8-b58b8f663f6c",
-      "dedupe_key": "bb461915988d0d850814f30d",
-      "title": "Staff Site Reliability Engineer",
-      "summary": "BeyondTrust — Headquarters: Remote Canada | Remote United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-site-reliability-engineer-bb461915.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-28"
-    },
-    {
-      "id": "5450537c-4d82-4351-be8e-f882a2a24d00",
-      "dedupe_key": "adfe4242454ff67408ad9bde",
-      "title": "Senior Backend Software Engineer, Personal Loans",
-      "summary": "Upstart — Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-backend-software-engineer-personal-loans-adfe4242.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "date_posted": "2026-12-28"
     },
     {
@@ -110,6 +165,39 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/senior-compliance-analyst-f77c5cd1.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "date_posted": "2026-12-28"
+    },
+    {
+      "id": "7adcee7f-db50-4267-836a-216f5474293f",
+      "dedupe_key": "3708320b4e3903dffd06f7b2",
+      "title": "Manager, Licensing and Credentialing",
+      "summary": "Galileo — Headquarters: Remote, United States About Us Galileo is a team-based medical practice working to improve the quality and affordability of health care for all. Operating across 50 states, Galileo offers…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/manager-licensing-and-credentialing-3708320b.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/galileo-manager-licensing-and-credentialing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-28"
+    },
+    {
+      "id": "d5d83f5f-67b4-4861-ada8-b58b8f663f6c",
+      "dedupe_key": "bb461915988d0d850814f30d",
+      "title": "Staff Site Reliability Engineer",
+      "summary": "BeyondTrust — Headquarters: Remote Canada | Remote United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-site-reliability-engineer-bb461915.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-28"
+    },
+    {
+      "id": "5450537c-4d82-4351-be8e-f882a2a24d00",
+      "dedupe_key": "adfe4242454ff67408ad9bde",
+      "title": "Senior Backend Software Engineer, Personal Loans",
+      "summary": "Upstart — Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-backend-software-engineer-personal-loans-adfe4242.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "date_posted": "2026-12-28"
     },
     {
@@ -242,94 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/senior-site-reliability-engineer-fedramp-3fbe260d.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-site-reliability-engineer-fedramp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "f6426d33-ffff-4d3f-a969-4d677384a456",
-      "dedupe_key": "e080ed8f99c5d2bf39dfca4f",
-      "title": "Head of Machine Learning",
-      "summary": "Playlab — Headquarters: United States URL: About Playlab Playlab is a tech non-profit dedicated to helping educators and students become critical consumers and creators of AI. We believe that an open-source…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/head-of-machine-learning-e080ed8f.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/playlab-head-of-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "2e845565-6138-4170-ba30-cc9ece701435",
-      "dedupe_key": "f792dbb82db6e613210a6b34",
-      "title": "Platform Security Engineer",
-      "summary": "Glean — Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/platform-security-engineer-f792dbb8.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/glean-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "52c2022a-dd90-455c-89bd-ff50b7232448",
-      "dedupe_key": "2356359aa700dd3db1690eb4",
-      "title": "Staff Software Engineer, Cloud Infrastructure",
-      "summary": "Airbnb — Headquarters: Remote, USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-cloud-infrastructure-2356359a.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "8be04023-d202-4461-a0b1-ad0743fb7ad5",
-      "dedupe_key": "d364cbe8f3bb601e9824abbf",
-      "title": "Staff Data Scientist - Martech Platform (ML/Algos)",
-      "summary": "Airbnb — Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-data-scientist-martech-platform-ml-algos-d364cbe8.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "95111b31-b66e-46a7-93c1-20145690f0e0",
-      "dedupe_key": "3ff553532cd0f20495f9a2ac",
-      "title": "Solutions Architect - Banking and Capital Markets (FINS)",
-      "summary": "Databricks — Headquarters: New Jersey; New York City, New York; Remote - New York Solutions Architect (L5) FEQ128R41 The Role As a Solutions Architect, you will lead the technical strategy for your customers — owning…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/solutions-architect-banking-and-capital-markets-fins-3ff55353.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-banking-and-capital-markets-fins?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "d3b87114-8249-491f-93ae-44b006c966fe",
-      "dedupe_key": "c7a27f13cd957f5872158e36",
-      "title": "Machine Learning Engineer (L3)",
-      "summary": "Twilio — Headquarters: Remote - India Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/machine-learning-engineer-l3-c7a27f13.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "a4126e8c-0135-4fc1-8af8-b17794dfe5c7",
-      "dedupe_key": "3a6b54d700a6bf23fa0d8da6",
-      "title": "Services Engineering Leader, Professional Services",
-      "summary": "Rubrik Job Board — Headquarters: USA , Remote About the Role Rubrik is seeking an innovative and strategic Services Engineering Leader to lead the lifecycle development of new Professional Services offerings. In this…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/services-engineering-leader-professional-services-3a6b54d7.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-services-engineering-leader-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-27"
-    },
-    {
-      "id": "b75a0c18-f087-4d25-be53-d6ae38685664",
-      "dedupe_key": "d6c130f4ae6adc59571fa8f7",
-      "title": "Senior AI Creative Innovator (Paid Ads)",
-      "summary": "OKX — Headquarters: Remote Roles - APAC Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-ai-creative-innovator-paid-ads-d6c130f4.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "date_posted": "2026-12-27"
     }
   ]
