@@ -1,7 +1,84 @@
 {
-  "updated_at": "2026-12-30T06:39:08Z",
+  "updated_at": "2026-12-30T17:04:37Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "24963e52-17ea-47f6-afa7-b2d3a5fc4068",
+      "dedupe_key": "26f29b2856a0bd6283a9fddd",
+      "title": "Principal Enterprise Strategist - Services Engagement",
+      "summary": "CDW — As a Principal Enterprise Strategist, you serve as the foremost authority in Pre-Sales - Services Engagement, defining strategic vision and advising senior leadership. This role engages executive clients to…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-enterprise-strategist-services-engagement-26f29b28.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "7a912a6c-1b48-4c42-a5dc-72403bd719c0",
+      "dedupe_key": "b6d347e379762bfadbb8f711",
+      "title": "Founding Software Engineer",
+      "summary": "Neuroscale AI — About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/founding-software-engineer-b6d347e3.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "e201c49b-4069-4886-a324-37ba46398622",
+      "dedupe_key": "8a62c3790913abe0f65bf2e9",
+      "title": "Staff DevOps Eng",
+      "summary": "Ad Hoc — Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Mc Lean",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-devops-eng-8a62c379.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "3fb785f9-f4ca-4584-a8fd-a7e1731e3391",
+      "dedupe_key": "7c0005c0aae4c9abaee5f302",
+      "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+      "summary": "NVIDIA — Sr Software Engineer - Distributed Systems Engineer, EDA Infrastructure NVIDIA is hiring engineers to build and scale the infrastructure that supports our Electronic Design Automation (EDA) workloads. We are…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-distributed-systems-engineer-eda-infrast-7c0005c0.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "fbf3d259-260e-4b44-a5f9-85985484efaa",
+      "dedupe_key": "13cc3ba9a2ffa02a06af76c6",
+      "title": "Senior Compliance & Risk Advisor, EMEA",
+      "summary": "Fiserv — Calling all innovators â find your future at Fiserv. Weâre Fiserv, a global leader in Fintech and payments, and we move money and information in a way that moves the world. We connect financial…",
+      "source_name": "RemoteOK",
+      "location_or_type": "UK Only",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-compliance-risk-advisor-emea-13cc3ba9.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-compliance-risk-advisor-emea-fiserv-1139575",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "d50c30a9-1828-43c2-8c3e-d60f34416be4",
+      "dedupe_key": "33624ad3c88375dc00899c6d",
+      "title": "System Software Engineer",
+      "summary": "NVIDIA — NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/system-software-engineer-33624ad3.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "5aa5e252-a3be-449d-b29c-f07a9336473d",
+      "dedupe_key": "e18c26877aaf17867df8b9cb",
+      "title": "Accountant- Netsuite",
+      "summary": "Uvation — Job Summary Uvation is looking for an Accountant with strong hands-on NetSuite experience to manage day-to-day accounting across Accounts Receivable, Accounts Payable and the General Ledger. The role covers…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Asia",
+      "hub_url": "https://dtp-global.github.io/jobs/accountant-netsuite-e18c2687.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
+      "date_posted": "2026-12-30"
+    },
     {
       "id": "e6e26328-fc92-42ac-9d52-e0521ab384c7",
       "dedupe_key": "4319990e7755be8d845ae434",
@@ -179,28 +256,6 @@
       "date_posted": "2026-12-29"
     },
     {
-      "id": "06212ad5-cb78-4203-8649-9faca7c8c8cd",
-      "dedupe_key": "f6dd8770eb4ce697b5fbd23c",
-      "title": "Cloud Services Software Engineer",
-      "summary": "NVIDIA — Joining NVIDIA's DGX Cloud Team means contributing to the infrastructure that powers our innovative AI research. This team focuses on optimizing efficiency and resiliency of ML workloads, as well as developing…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/cloud-services-software-engineer-f6dd8770.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "002dcf9e-e268-4637-9d82-923cb4b70862",
-      "dedupe_key": "069d75334ad044b21c45307c",
-      "title": "Staff Software Engineer, Identity Platform",
-      "summary": "Maven Clinic — Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-identity-platform-069d7533.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-29"
-    },
-    {
       "id": "6a9bebc6-cd62-43b8-ad25-38beb11fbb6e",
       "dedupe_key": "6c509fbfbffa46b62cb15beb",
       "title": "Staff Software Engineer, Backend Engineering",
@@ -245,6 +300,28 @@
       "date_posted": "2026-12-29"
     },
     {
+      "id": "06212ad5-cb78-4203-8649-9faca7c8c8cd",
+      "dedupe_key": "f6dd8770eb4ce697b5fbd23c",
+      "title": "Cloud Services Software Engineer",
+      "summary": "NVIDIA — Joining NVIDIA's DGX Cloud Team means contributing to the infrastructure that powers our innovative AI research. This team focuses on optimizing efficiency and resiliency of ML workloads, as well as developing…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/cloud-services-software-engineer-f6dd8770.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+      "date_posted": "2026-12-29"
+    },
+    {
+      "id": "002dcf9e-e268-4637-9d82-923cb4b70862",
+      "dedupe_key": "069d75334ad044b21c45307c",
+      "title": "Staff Software Engineer, Identity Platform",
+      "summary": "Maven Clinic — Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-identity-platform-069d7533.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-29"
+    },
+    {
       "id": "698aa8d9-9648-4bb8-a8e4-e2164fb058eb",
       "dedupe_key": "26258c9cf06b2cf9d7713049",
       "title": "Customer Experience Manager",
@@ -253,83 +330,6 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/customer-experience-manager-26258c9c.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-experience-manager-protective-life-1139547",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "ce874f1a-f7a1-4d1d-a8c1-5198c7feae48",
-      "dedupe_key": "d4cab39c32cbeccee9c81ea1",
-      "title": "Staff Developer Advocate – Content",
-      "summary": "LiveKit — Headquarters: United States (Remote) About LiveKit LiveKit makes the infrastructure developers use to build voice AI agents. Our platform covers building, testing, deploying, scaling, and monitoring agents in…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-developer-advocate-content-d4cab39c.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/livekit-staff-developer-advocate-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "9ee8da23-5db7-4416-8951-b721cac1c1b2",
-      "dedupe_key": "afcaaa4066c8e85ed2662f2e",
-      "title": "Staff Software Development Engineer - Windows Endpoint",
-      "summary": "BeyondTrust — Headquarters: Remote Canada | Remote United States Diversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-software-development-engineer-windows-endpoint-afcaaa40.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "f6090d7f-90e0-43c4-b7ff-70d42afef085",
-      "dedupe_key": "d75df71e32fdb7f6b2b7ae5a",
-      "title": "Senior Software Developer - Canada",
-      "summary": "Clover Health — Headquarters: Remote - Canada This posting is for an existing vacancy. At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-developer-canada-d75df71e.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "0420c3f7-3a51-4577-849c-930e4f279051",
-      "dedupe_key": "e6e7d88c6a7aac95441c6b71",
-      "title": "Senior Software Developer, Agentic AI - Canada",
-      "summary": "Clover Health — Headquarters: Remote - Canada Clover is reinventing health insurance by working to keep people healthier. We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-developer-agentic-ai-canada-e6e7d88c.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "408249b6-3f94-408d-b35b-65fc0a2190ee",
-      "dedupe_key": "60bcbfa023c45ab67781a58c",
-      "title": "Senior HPC Networking Engineer",
-      "summary": "Mirantis — Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-hpc-networking-engineer-60bcbfa0.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "6d193a50-36ae-4528-93ec-444242ff893b",
-      "dedupe_key": "45f259e25503339006c18c4d",
-      "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
-      "summary": "Zscaler — Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/principal-specialist-sales-engineer-zero-trust-branch-south-east-45f259e2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "ed429e42-6c2f-4a95-9f96-7516f044af02",
-      "dedupe_key": "ab6ae52ed719376be729f97b",
-      "title": "Senior Manager of Public Sector, Professional Services",
-      "summary": "GitLab — GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-manager-of-public-sector-professional-services-ab6ae52e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-public-sector-professional-services-gitlab-1139545",
       "date_posted": "2026-12-29"
     }
   ]
