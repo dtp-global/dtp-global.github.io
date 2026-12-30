@@ -1,7 +1,117 @@
 {
-  "updated_at": "2026-12-30T17:04:37Z",
+  "updated_at": "2026-12-30T23:41:20Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "5883b8c3-b2b5-4b59-800b-bbdd0a105e07",
+      "dedupe_key": "e416f92dede79c64ef423d85",
+      "title": "Solutions Architect - Digital Native Business (Healthtech)",
+      "summary": "Databricks — Headquarters: Remote - California; San Francisco, California The Role As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/solutions-architect-digital-native-business-healthtech-e416f92d.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-healthtech?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "abd6d855-1286-425e-ad55-cdd1b830d869",
+      "dedupe_key": "c7d9571de73a9b936a5516ba",
+      "title": "Solutions Architect - Digital Native Business (Geo)",
+      "summary": "Databricks — Headquarters: Connecticut; Remote - Massachusetts; Remote - New York; Remote - Pennsylvania As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/solutions-architect-digital-native-business-geo-c7d9571d.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-geo?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "d1b3de3b-0652-4aa1-a065-e8bbad7a285b",
+      "dedupe_key": "5742c27f4755112e0b621341",
+      "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+      "summary": "GitLab — Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/backend-engineer-go-primitives-workflow-engine-5742c27f.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "a6e4e3d4-00fc-4ca8-bafa-57254bb15dd7",
+      "dedupe_key": "cb8feda26b37f171b87739fa",
+      "title": "Engineering Manager - Government Cloud",
+      "summary": "Tines — Headquarters: United States - Central (Remote); United States - East (Remote) Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-government-cloud-cb8feda2.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/tines-engineering-manager-government-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "f0dc95fc-ddc7-4604-98a5-50c28fc00e76",
+      "dedupe_key": "222b8cf65b880dff1de5a570",
+      "title": "VIP Relationship Manager, Emerging Markets",
+      "summary": "OKX — Headquarters: South Africa (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/vip-relationship-manager-emerging-markets-222b8cf6.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-emerging-markets?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "a60376fe-3699-46f3-ac63-fb6f204938dc",
+      "dedupe_key": "955b9b4287e3e70e380a0ca7",
+      "title": "Basque (Euskara) & English | Remote Customer Support | Phone & Email",
+      "summary": "Modsquad — Headquarters: USA URL: We Could Use Someone Like You in Our Crew. Note: Candidates may reside in any country, provided they are legally authorized to work in their country of residence. ModSquad has partnered…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/basque-euskara-english-remote-customer-support-phone-email-955b9b42.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/modsquad-basque-euskara-english-remote-customer-support-phone-email?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "1070e0ca-3dac-471f-9156-0a87a3eb20a3",
+      "dedupe_key": "cd724807ab191e616f8de477",
+      "title": "Senior Technical Consultant - Front-end Development",
+      "summary": "Veeva Systems — Headquarters: New Jersey - Princeton Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-technical-consultant-front-end-development-cd724807.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/veeva-systems-senior-technical-consultant-front-end-development?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "b0695345-14e9-4b62-91f4-184d4c1deaf3",
+      "dedupe_key": "a41debd9569c1fc057d69eeb",
+      "title": "AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)",
+      "summary": "Bounteous — Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/ai-application-architect-engineer-ai-lead-backend-architecture-co-a41debd9.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "b558364d-9546-4179-856c-7da39551bbb6",
+      "dedupe_key": "7f30e1f9a0718e307e3c6064",
+      "title": "Staff Software Engineer, Infrastructure",
+      "summary": "Maven Clinic — Headquarters: New York, New York, United States; San Francisco, CA; Remote, US; Seattle, Washington, United States Maven Clinic is the world's largest virtual clinic for women and families on a mission to…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-infrastructure-7f30e1f9.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "131191a2-deb0-4da2-827a-d7b5259ed930",
+      "dedupe_key": "0ce28b8d25c58ee5ed46acbe",
+      "title": "Principal Data Scientist, User Ecosystem",
+      "summary": "Reddit — Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-data-scientist-user-ecosystem-0ce28b8d.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/reddit-principal-data-scientist-user-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2026-12-30"
+    },
     {
       "id": "24963e52-17ea-47f6-afa7-b2d3a5fc4068",
       "dedupe_key": "26f29b2856a0bd6283a9fddd",
@@ -80,50 +190,6 @@
       "date_posted": "2026-12-30"
     },
     {
-      "id": "e6e26328-fc92-42ac-9d52-e0521ab384c7",
-      "dedupe_key": "4319990e7755be8d845ae434",
-      "title": "Marketing Analytics Manager",
-      "summary": "Keeper Security — Keeper Security is hiring a driven Marketing Analytics Manager who is passionate about data, insights and performance measurement to drive pipeline and revenue growth. This is a 100% remote position…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/marketing-analytics-manager-4319990e.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
-      "date_posted": "2026-12-30"
-    },
-    {
-      "id": "d9747c41-aa81-424b-9f37-68c9d8fcca95",
-      "dedupe_key": "69c71e5dbb0bfe6a40605a69",
-      "title": "Analyst Relations Manager",
-      "summary": "Rubrik Job Board — Analyst Relations Manager, Identity & Agentic Our focus is on people who produce extraordinary results. We need individuals who are comfortable in ambiguity and energized by a challenge. If you have…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/analyst-relations-manager-69c71e5d.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
-      "date_posted": "2026-12-30"
-    },
-    {
-      "id": "2d1ce8f4-9848-4a14-9feb-e8102722e28f",
-      "dedupe_key": "48fa51f530bf25bf47ab6c1f",
-      "title": "Product Manager - AI Inference & Model Serving",
-      "summary": "Mirantis — Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/product-manager-ai-inference-model-serving-48fa51f5.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
-      "date_posted": "2026-12-30"
-    },
-    {
-      "id": "ba4cc531-cbf8-418d-b2fa-0fe396531781",
-      "dedupe_key": "7560a9056ebd35dbf29051f5",
-      "title": "Product Manager, AI Inference Infrastructure",
-      "summary": "Mirantis — Company Description About Mirantis & the Role Mirantis builds k0rdent AI , a Kubernetes-native control plane for operating GPU infrastructure and distributed AI workloads across on-premises, cloud, edge, and…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/product-manager-ai-inference-infrastructure-7560a905.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
-      "date_posted": "2026-12-30"
-    },
-    {
       "id": "706ca07d-030f-48b6-8b43-65402e3c246f",
       "dedupe_key": "a0fa5995e37ff2bae0f9aa7c",
       "title": "Manager, SEC Reporting",
@@ -190,6 +256,28 @@
       "date_posted": "2026-12-30"
     },
     {
+      "id": "e6e26328-fc92-42ac-9d52-e0521ab384c7",
+      "dedupe_key": "4319990e7755be8d845ae434",
+      "title": "Marketing Analytics Manager",
+      "summary": "Keeper Security — Keeper Security is hiring a driven Marketing Analytics Manager who is passionate about data, insights and performance measurement to drive pipeline and revenue growth. This is a 100% remote position…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/marketing-analytics-manager-4319990e.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
+      "date_posted": "2026-12-30"
+    },
+    {
+      "id": "d9747c41-aa81-424b-9f37-68c9d8fcca95",
+      "dedupe_key": "69c71e5dbb0bfe6a40605a69",
+      "title": "Analyst Relations Manager",
+      "summary": "Rubrik Job Board — Analyst Relations Manager, Identity & Agentic Our focus is on people who produce extraordinary results. We need individuals who are comfortable in ambiguity and energized by a challenge. If you have…",
+      "source_name": "RemoteOK",
+      "location_or_type": "US Only",
+      "hub_url": "https://dtp-global.github.io/jobs/analyst-relations-manager-69c71e5d.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
+      "date_posted": "2026-12-30"
+    },
+    {
       "id": "f8ddc649-3810-405a-9237-d32e9e31d581",
       "dedupe_key": "8ef1985a5034bbc5d806a2d4",
       "title": "TradFi Solution Expert",
@@ -234,103 +322,15 @@
       "date_posted": "2026-12-30"
     },
     {
-      "id": "9f4685c6-b81b-4918-ace4-662384e4c88e",
-      "dedupe_key": "161d6b2dd053ca67ab4a209d",
-      "title": "Senior Software Developer (R&D) - Canada",
-      "summary": "Clover Health — Headquarters: Remote - Canada At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&D organization operates with high autonomy, fast…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-developer-r-d-canada-161d6b2d.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-r-d-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "15a28786-df2c-4d5e-89a3-62bc0d163140",
-      "dedupe_key": "ff39704963114bbf22cb7cc1",
-      "title": "Specialist Adoption Architect",
-      "summary": "Red Hat — The Specialist Adoption Architect works independently to resolve complex adoption challenges through creative solutioning, ensuring successful product deployment and consumption growth. This role assesses…",
+      "id": "2d1ce8f4-9848-4a14-9feb-e8102722e28f",
+      "dedupe_key": "48fa51f530bf25bf47ab6c1f",
+      "title": "Product Manager - AI Inference & Model Serving",
+      "summary": "Mirantis — Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and…",
       "source_name": "RemoteOK",
       "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/specialist-adoption-architect-ff397049.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "6a9bebc6-cd62-43b8-ad25-38beb11fbb6e",
-      "dedupe_key": "6c509fbfbffa46b62cb15beb",
-      "title": "Staff Software Engineer, Backend Engineering",
-      "summary": "Maven Clinic — Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-backend-engineering-6c509fbf.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "39dfc409-9514-46c1-b162-dd427c302f5e",
-      "dedupe_key": "4f47c688aeac91ed0838f0af",
-      "title": "Engineering Manager, Brand Safety & Verification",
-      "summary": "Reddit — Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-brand-safety-verification-4f47c688.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/reddit-engineering-manager-brand-safety-verification?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "b96b601e-3be4-4080-8ef4-ce576d4b5753",
-      "dedupe_key": "bcc8bf2997995c6964fd716e",
-      "title": "General Manager, Southeast Asia",
-      "summary": "OKX — Headquarters: Southeast Asia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/general-manager-southeast-asia-bcc8bf29.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/okx-general-manager-southeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "8e5aec3b-b895-4e17-bc05-d34636f89abe",
-      "dedupe_key": "b8e70ecc28cca83016605c78",
-      "title": "Senior Software Engineer",
-      "summary": "Clover Health — Headquarters: Remote - USA At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-b8e70ecc.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "06212ad5-cb78-4203-8649-9faca7c8c8cd",
-      "dedupe_key": "f6dd8770eb4ce697b5fbd23c",
-      "title": "Cloud Services Software Engineer",
-      "summary": "NVIDIA — Joining NVIDIA's DGX Cloud Team means contributing to the infrastructure that powers our innovative AI research. This team focuses on optimizing efficiency and resiliency of ML workloads, as well as developing…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/cloud-services-software-engineer-f6dd8770.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "002dcf9e-e268-4637-9d82-923cb4b70862",
-      "dedupe_key": "069d75334ad044b21c45307c",
-      "title": "Staff Software Engineer, Identity Platform",
-      "summary": "Maven Clinic — Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/staff-software-engineer-identity-platform-069d7533.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2026-12-29"
-    },
-    {
-      "id": "698aa8d9-9648-4bb8-a8e4-e2164fb058eb",
-      "dedupe_key": "26258c9cf06b2cf9d7713049",
-      "title": "Customer Experience Manager",
-      "summary": "Protective Life — The work we do has an impact on millions of lives, and you can be a part of it. We help protect our customers against lifeâs uncertainties. Regardless of where you work within the company, youâll…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/customer-experience-manager-26258c9c.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-experience-manager-protective-life-1139547",
-      "date_posted": "2026-12-29"
+      "hub_url": "https://dtp-global.github.io/jobs/product-manager-ai-inference-model-serving-48fa51f5.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+      "date_posted": "2026-12-30"
     }
   ]
 }
