@@ -1,10 +1,17 @@
 {
-  "video_id": "hjiS97G6ZEg",
-  "title": "Officials: NYPD increasing New Year's Eve security amid US conflicts overseas",
+  "video_id": "5rQo_x8nbew",
+  "title": "LIVE: ABC News Live - Friday, January 1",
   "source": "ABC News",
-  "url": "https://www.youtube.com/watch?v=hjiS97G6ZEg",
-  "published_at": "2027-01-01T01:01:07+00:00",
+  "url": "https://www.youtube.com/watch?v=5rQo_x8nbew",
+  "published_at": "2026-12-23T22:30:32+00:00",
   "items": [
+    {
+      "video_id": "5rQo_x8nbew",
+      "title": "LIVE: ABC News Live - Friday, January 1",
+      "source": "ABC News",
+      "url": "https://www.youtube.com/watch?v=5rQo_x8nbew",
+      "published_at": "2026-12-23T22:30:32+00:00"
+    },
     {
       "video_id": "hjiS97G6ZEg",
       "title": "Officials: NYPD increasing New Year's Eve security amid US conflicts overseas",
@@ -13,11 +20,11 @@
       "published_at": "2027-01-01T01:01:07+00:00"
     },
     {
-      "video_id": "TrnxNAG01HI",
-      "title": "LIVE: New Year’s 2027: Fireworks Around the World | NBC News NOW",
+      "video_id": "UnziRR1jGk8",
+      "title": "LIVE: NBC News NOW - Jan. 1",
       "source": "NBC News",
-      "url": "https://www.youtube.com/watch?v=TrnxNAG01HI",
-      "published_at": "2026-12-31T19:09:30+00:00"
+      "url": "https://www.youtube.com/watch?v=UnziRR1jGk8",
+      "published_at": "2026-12-31T22:39:49+00:00"
     },
     {
       "video_id": "D4WODdR5VsM",
@@ -27,5 +34,5 @@
       "published_at": ""
     }
   ],
-  "updated_at": "2027-01-01T01:35:00Z"
+  "updated_at": "2027-01-01T12:17:34Z"
 }
