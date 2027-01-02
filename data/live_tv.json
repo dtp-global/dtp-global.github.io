@@ -1,16 +1,23 @@
 {
-  "video_id": "5rQo_x8nbew",
-  "title": "LIVE: ABC News Live - Friday, January 1",
+  "video_id": "e7dWH1V0N4g",
+  "title": "Iran launches missiles at Israel moments after U.S. strikes Iran",
   "source": "ABC News",
-  "url": "https://www.youtube.com/watch?v=5rQo_x8nbew",
-  "published_at": "2026-12-23T22:30:32+00:00",
+  "url": "https://www.youtube.com/watch?v=e7dWH1V0N4g",
+  "published_at": "2027-01-02T00:08:36+00:00",
   "items": [
     {
-      "video_id": "5rQo_x8nbew",
-      "title": "LIVE: ABC News Live - Friday, January 1",
+      "video_id": "e7dWH1V0N4g",
+      "title": "Iran launches missiles at Israel moments after U.S. strikes Iran",
       "source": "ABC News",
-      "url": "https://www.youtube.com/watch?v=5rQo_x8nbew",
-      "published_at": "2026-12-23T22:30:32+00:00"
+      "url": "https://www.youtube.com/watch?v=e7dWH1V0N4g",
+      "published_at": "2027-01-02T00:08:36+00:00"
+    },
+    {
+      "video_id": "f47wfVenTmo",
+      "title": "U.S. hits Iran with missile, aerial and drone strikes, Trump says",
+      "source": "ABC News",
+      "url": "https://www.youtube.com/watch?v=f47wfVenTmo",
+      "published_at": "2027-01-02T00:07:53+00:00"
     },
     {
       "video_id": "5c2jgEqDPAc",
@@ -20,6 +27,13 @@
       "published_at": "2027-01-01T13:11:35+00:00"
     },
     {
+      "video_id": "V4rSnWxGUKI",
+      "title": "Home swept away in dangerous California storm",
+      "source": "NBC News",
+      "url": "https://www.youtube.com/watch?v=V4rSnWxGUKI",
+      "published_at": "2027-01-02T00:38:20+00:00"
+    },
+    {
       "video_id": "D4WODdR5VsM",
       "title": "US Breaking News Updates",
       "source": "DTP Global",
@@ -27,5 +41,5 @@
       "published_at": ""
     }
   ],
-  "updated_at": "2027-01-02T00:00:17Z"
+  "updated_at": "2027-01-02T01:29:00Z"
 }
