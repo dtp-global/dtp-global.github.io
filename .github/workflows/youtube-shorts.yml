@@ -185,7 +185,10 @@ jobs:
                   cut = voice_script[:780]
                   last_dot = max(cut.rfind("."), cut.rfind("!"), cut.rfind("?"))
                   voice_script = cut[: last_dot + 1] if last_dot > 120 else cut.rstrip(" ,;:-") + "."
-              voice_script = f"{voice_script} For full coverage, visit dtp-global.github.io."
+              voice_script = (
+                  f"{voice_script} Subscribe to DTP Global News for live breaking updates, "
+                  "and visit dtp-global.github.io for full coverage."
+              )
 
               photo_path = "data/news_photo.jpg"
               if os.path.exists(photo_path):
