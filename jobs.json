@@ -1,7 +1,84 @@
 {
-  "updated_at": "2027-01-01T23:46:08Z",
+  "updated_at": "2027-01-02T06:33:20Z",
   "hub_url": "https://dtp-global.github.io/jobs.html",
   "jobs": [
+    {
+      "id": "65af9623-1650-45a6-9df3-ebcd5ba31595",
+      "dedupe_key": "38931db124ad9b2dad3f8f9f",
+      "title": "Principal Cyber Security Engineer",
+      "summary": "MANTECH — Headquarters: Chantilly, Virginia, United States URL: Description & Requirements Unlock the secrets of intelligence with MANTECH! Join a dynamic team at the forefront of national security, providing advanced…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/principal-cyber-security-engineer-38931db1.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/mantech-principal-cyber-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2027-01-02"
+    },
+    {
+      "id": "64a96ce0-c927-4ab3-94c4-7e2f9d12cff7",
+      "dedupe_key": "0c4ee4e506e0081a3d8c4ff2",
+      "title": "Enterprise Tier 2 Service Ops & Data Analyst",
+      "summary": "Shadow Objects — Headquarters: URL: Enterprise Tier 2 Service Operations & Data Analyst – Multiple Experience Levels Junior, Journeyman, and Senior Employment Type: Full Time Work Location: Remote Clearance Requirement…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/enterprise-tier-2-service-ops-data-analyst-0c4ee4e5.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/shadow-objects-enterprise-tier-2-service-ops-data-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2027-01-02"
+    },
+    {
+      "id": "b7244781-31c4-45cd-b050-f31c90884aea",
+      "dedupe_key": "2f6cd73326c4e8a931125b9a",
+      "title": "Manager, Data Science - Marketplace Intelligence & Forecasting (Inference)",
+      "summary": "Airbnb — Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/manager-data-science-marketplace-intelligence-forecasting-inferen-2f6cd733.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2027-01-02"
+    },
+    {
+      "id": "0a52dcb8-adae-4040-9deb-724b4946d16f",
+      "dedupe_key": "9ab1817c79bde58d6f66094d",
+      "title": "Lead HRBP Sales and Marketing",
+      "summary": "Wrike — Headquarters: US - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/lead-hrbp-sales-and-marketing-9ab1817c.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2027-01-02"
+    },
+    {
+      "id": "7bbf1f5e-4c4e-4f7e-8077-5c4193a1a3c2",
+      "dedupe_key": "868141d64a9eb7461b7d88d2",
+      "title": "Senior Analytics Engineer - Marketing",
+      "summary": "Mercury — Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1989, Tim Berners-Lee wrote a proposal for CERN. CERN lost knowledge when people left because its…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-analytics-engineer-marketing-868141d6.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2027-01-02"
+    },
+    {
+      "id": "a22aa058-1874-42e1-a2dd-713e137f8e54",
+      "dedupe_key": "b97187d2c13079700919e29c",
+      "title": "Art Director - Stories",
+      "summary": "Mercury — Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1954, Eero Saarinen designed a bank with glass walls, no offices, and a completely open floor plan in…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/art-director-stories-b97187d2.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/mercury-art-director-stories?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2027-01-02"
+    },
+    {
+      "id": "fc28ed26-4d88-4a46-96e9-80e2f1bc67d1",
+      "dedupe_key": "96b1b6630a5bb92cc5489ef3",
+      "title": "Engineering Manager, Ad Formats Foundation",
+      "summary": "Reddit — Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-ad-formats-foundation-96b1b663.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ad-formats-foundation?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "date_posted": "2027-01-02"
+    },
     {
       "id": "26a7ca9a-d511-4e5c-83a3-bccbf07d9ec1",
       "dedupe_key": "8a99784811926612151273ec",
@@ -11,6 +88,28 @@
       "location_or_type": "US Only",
       "hub_url": "https://dtp-global.github.io/jobs/applied-ai-solution-architect-remote-opportunity-8a997848.html",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "date_posted": "2027-01-01"
+    },
+    {
+      "id": "d60f984a-35d2-457c-beb4-8ba0ebdd3a8f",
+      "dedupe_key": "14ab71336c579562a9b9f84e",
+      "title": "Solutions Architect (Pre-sales) - Kansai Region",
+      "summary": "Databricks — Headquarters: Remote - Japan Location: Osaka, Japan Req ID: FEQ427R278 Reporting to: Manager, Field Engineering Language requirements: Fluent level Japanese required; low business-level English preferred…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/solutions-architect-pre-sales-kansai-region-14ab7133.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-pre-sales-kansai-region?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "date_posted": "2027-01-01"
+    },
+    {
+      "id": "b710f3ac-1064-49f1-8d9a-f10e1dac83bb",
+      "dedupe_key": "edecd0ae1554312f8b31e8e3",
+      "title": "Senior Software Engineer II, Agentic Apps",
+      "summary": "Kit — Headquarters: Remote Kit is the email marketing platform experts choose to grow their audience, deepen their relationships, and build a business around the work they love. For coaches, YouTubers, authors…",
+      "source_name": "WeWorkRemotely",
+      "location_or_type": "Remote",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-ii-agentic-apps-edecd0ae.html",
+      "apply_url": "https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "date_posted": "2027-01-01"
     },
     {
@@ -102,28 +201,6 @@
       "date_posted": "2027-01-01"
     },
     {
-      "id": "d60f984a-35d2-457c-beb4-8ba0ebdd3a8f",
-      "dedupe_key": "14ab71336c579562a9b9f84e",
-      "title": "Solutions Architect (Pre-sales) - Kansai Region",
-      "summary": "Databricks — Headquarters: Remote - Japan Location: Osaka, Japan Req ID: FEQ427R278 Reporting to: Manager, Field Engineering Language requirements: Fluent level Japanese required; low business-level English preferred…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/solutions-architect-pre-sales-kansai-region-14ab7133.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-pre-sales-kansai-region?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2027-01-01"
-    },
-    {
-      "id": "b710f3ac-1064-49f1-8d9a-f10e1dac83bb",
-      "dedupe_key": "edecd0ae1554312f8b31e8e3",
-      "title": "Senior Software Engineer II, Agentic Apps",
-      "summary": "Kit — Headquarters: Remote Kit is the email marketing platform experts choose to grow their audience, deepen their relationships, and build a business around the work they love. For coaches, YouTubers, authors…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-ii-agentic-apps-edecd0ae.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2027-01-01"
-    },
-    {
       "id": "b06d2595-11b5-420d-8595-e9a4839e4276",
       "dedupe_key": "5ae21e0441f5d7dca50b86b0",
       "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
@@ -165,17 +242,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/solution-engineer-60fde86e.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/snowflake-solution-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2027-01-01"
-    },
-    {
-      "id": "c8ec7a6e-8af9-4037-a209-eb477d94cfad",
-      "dedupe_key": "6c37f163e347b8fc37e3cdb5",
-      "title": "Senior Product Designer",
-      "summary": "Super Dispatch — About the role Super Dispatch is looking for a Senior Product Designer for Shipper TMS. Dealerships, auctions, and auto transport brokers use Shipper TMS every day to manage their vehicle shipments…",
-      "source_name": "RemoteOK",
-      "location_or_type": "Europe",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-product-designer-6c37f163.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
       "date_posted": "2027-01-01"
     },
     {
@@ -223,6 +289,17 @@
       "date_posted": "2027-01-01"
     },
     {
+      "id": "c8ec7a6e-8af9-4037-a209-eb477d94cfad",
+      "dedupe_key": "6c37f163e347b8fc37e3cdb5",
+      "title": "Senior Product Designer",
+      "summary": "Super Dispatch — About the role Super Dispatch is looking for a Senior Product Designer for Shipper TMS. Dealerships, auctions, and auto transport brokers use Shipper TMS every day to manage their vehicle shipments…",
+      "source_name": "RemoteOK",
+      "location_or_type": "Europe",
+      "hub_url": "https://dtp-global.github.io/jobs/senior-product-designer-6c37f163.html",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
+      "date_posted": "2027-01-01"
+    },
+    {
       "id": "6805baad-17e8-4ce8-a922-d94c109b4751",
       "dedupe_key": "37844e1df996cd9376a32c6f",
       "title": "Business Process Engineer",
@@ -253,83 +330,6 @@
       "location_or_type": "Remote",
       "hub_url": "https://dtp-global.github.io/jobs/vice-president-of-engineering-10a68040.html",
       "apply_url": "https://weworkremotely.com/remote-jobs/revelation-pharma-vice-president-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2027-01-01"
-    },
-    {
-      "id": "3177a95e-a8e6-4717-97d2-59532496ca0c",
-      "dedupe_key": "2773d24cad1a83bf7c4c1d3c",
-      "title": "Full-Stack Software Engineer, Signals",
-      "summary": "Reddit — Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/full-stack-software-engineer-signals-2773d24c.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2027-01-01"
-    },
-    {
-      "id": "ba55dbf2-97ac-46a4-b02f-9048441e1651",
-      "dedupe_key": "34704e0964e9a375a0409911",
-      "title": "Integration Engineer (Chicago)",
-      "summary": "Stripe — Headquarters: Chicago, US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/integration-engineer-chicago-34704e09.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2027-01-01"
-    },
-    {
-      "id": "b1487012-d001-4e46-9c1a-e22959629b01",
-      "dedupe_key": "b6391710251024cead8011ba",
-      "title": "Senior Database Reliability Engineer",
-      "summary": "Sezzle — Headquarters: Argentina, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-database-reliability-engineer-b6391710.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2027-01-01"
-    },
-    {
-      "id": "4b30ce34-2eae-47da-8fe4-db15f526bc0d",
-      "dedupe_key": "9c238a1fea1abf217ff8b238",
-      "title": "Senior Software Engineer",
-      "summary": "Doximity — Headquarters: San Francisco, CA or Remote (U.S.) Location : This role is remote in the United States, Canada, or some countries in South America. Visa sponsorship is not available for this role. At Doximity…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/senior-software-engineer-9c238a1f.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2027-01-01"
-    },
-    {
-      "id": "c639deab-27a8-4e88-b698-796595a8957f",
-      "dedupe_key": "803a5bf0f7fc7cacbc292696",
-      "title": "Engineering Manager - Payroll",
-      "summary": "Mercury — Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Payday is the one day every employee notices whether a system works. When it goes right, nobody thinks…",
-      "source_name": "WeWorkRemotely",
-      "location_or_type": "Remote",
-      "hub_url": "https://dtp-global.github.io/jobs/engineering-manager-payroll-803a5bf0.html",
-      "apply_url": "https://weworkremotely.com/remote-jobs/mercury-engineering-manager-payroll?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "date_posted": "2027-01-01"
-    },
-    {
-      "id": "88beca82-84bc-49aa-8f23-64cc57b5a0c4",
-      "dedupe_key": "1b842ac243242ea58519e032",
-      "title": "Sr. Manager, Core Operations",
-      "summary": "Samsara — Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operationsâ¢ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/sr-manager-core-operations-1b842ac2.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
-      "date_posted": "2027-01-01"
-    },
-    {
-      "id": "bef6657b-9662-4d80-b325-48d65c4661d4",
-      "dedupe_key": "f48a9f103bf978279d697dff",
-      "title": "Account Executive, Commercial - Private Equity",
-      "summary": "Zscaler — Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from…",
-      "source_name": "RemoteOK",
-      "location_or_type": "US Only",
-      "hub_url": "https://dtp-global.github.io/jobs/account-executive-commercial-private-equity-f48a9f10.html",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-commercial-private-equity-zscaler-1139614",
       "date_posted": "2027-01-01"
     }
   ]
